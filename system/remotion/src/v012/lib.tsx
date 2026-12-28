@@ -6,6 +6,7 @@ import {s0} from './clock';
 export * from '../v008/lib';
 export {w, s0, s1} from './clock'; // this video's words win over 008's
 export {Layer};
+export {Person, Crowd, kick, no} from './act'; // this film's people react (D-148)
 export type K = [number, number, number, number];
 export type Part = {from: number; draw: React.FC<{t: number}>; cams: K[][]; note: string; ev?: Ev[]; hold?: boolean};
 /** Cut just before a line. */

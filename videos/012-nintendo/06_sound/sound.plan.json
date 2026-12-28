@@ -8,7 +8,7 @@
   "attack_s": 0.15,
   "release_s": 0.3,
   "gap_min_s": 0.8,
-  "gap_lift_lu": 5.0,
+  "gap_lift_lu": 3.0,
   "amb_duck_db": 0
  },
  "target": {
@@ -77,28 +77,24 @@
    "file": "CITYN",
    "licence": "LIC-FS-0105"
   },
-  "CLICK": {
-   "file": "CLICK",
-   "licence": "LIC-FS-0043"
-  },
   "COIN": {
    "file": "COIN",
    "licence": "LIC-FS-0027"
-  },
-  "COURT": {
-   "file": "COURT",
-   "licence": "LIC-FS-0020"
   },
   "DOOR": {
    "file": "DOOR",
    "licence": "LIC-FS-0029"
   },
+  "DRIP": {
+   "file": "DRIP",
+   "licence": "LIC-FS-0005"
+  },
   "FAIR": {
    "file": "FAIR",
    "licence": "LIC-FS-0071"
   },
-  "FAN": {
-   "file": "FAN",
+  "FANH": {
+   "file": "FANH",
    "licence": "LIC-FS-0119"
   },
   "HALL": {
@@ -109,9 +105,25 @@
    "file": "HAMMER",
    "licence": "LIC-FS-0064"
   },
+  "KETTLE": {
+   "file": "KETTLE",
+   "licence": "LIC-FS-0057"
+  },
+  "KEYBOARD": {
+   "file": "KEYBOARD",
+   "licence": "LIC-FS-0120"
+  },
   "KEYS": {
    "file": "KEYS",
    "licence": "LIC-FS-0048"
+  },
+  "LID": {
+   "file": "LID",
+   "licence": "LIC-FS-0065"
+  },
+  "METALDROP": {
+   "file": "METALDROP",
+   "licence": "LIC-FS-0108"
   },
   "MOTOR": {
    "file": "MOTOR",
@@ -125,17 +137,9 @@
    "file": "PAGE",
    "licence": "LIC-FS-0037"
   },
-  "PING": {
-   "file": "PING",
-   "licence": "LIC-FS-0033"
-  },
   "PLATES": {
    "file": "PLATES",
    "licence": "LIC-FS-0032"
-  },
-  "POP": {
-   "file": "POP",
-   "licence": "LIC-FS-0003"
   },
   "RACE": {
    "file": "RACE",
@@ -177,9 +181,9 @@
    "file": "SLIDE",
    "licence": "LIC-FS-0062"
   },
-  "STAMPEDE": {
-   "file": "STAMPEDE",
-   "licence": "LIC-FS-0030"
+  "STAMP": {
+   "file": "STAMP",
+   "licence": "LIC-FS-0014"
   },
   "STEPS": {
    "file": "STEPS",
@@ -201,6 +205,10 @@
    "file": "SWITCH",
    "licence": "LIC-FS-0055"
   },
+  "THUMP": {
+   "file": "THUMP",
+   "licence": "LIC-FS-0087"
+  },
   "TILL": {
    "file": "TILL",
    "licence": "LIC-FS-0026"
@@ -208,10 +216,6 @@
   "TRAIN": {
    "file": "TRAIN",
    "licence": "LIC-FS-0113"
-  },
-  "WALKCROWD": {
-   "file": "WALKCROWD",
-   "licence": "LIC-FS-0061"
   },
   "WHOOSH": {
    "file": "WHOOSH",
@@ -270,7 +274,7 @@
    "sound": "6_energy",
    "at": 0.0,
    "end": 11.65,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "energy",
    "file": "6_energy",
@@ -361,7 +365,7 @@
    "sound": "3_playful",
    "at": 13.47,
    "end": 28.319000000000003,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "playful",
    "file": "3_playful",
@@ -408,16 +412,16 @@
    "place": "S01"
   },
   {
-   "id": "PAGE.1",
+   "id": "BILLS.1",
    "layer": "sfx",
-   "sound": "PAGE",
+   "sound": "BILLS",
    "at": 26.78,
-   "end": 27.18,
+   "end": 27.28,
    "rel": -18.5,
    "action": "paper lands",
    "want": "paper lands",
-   "file": "PAGE",
-   "length": "0.4 s",
+   "file": "BILLS",
+   "length": "0.5 s",
    "place": "S01"
   },
   {
@@ -434,15 +438,28 @@
    "place": "S01"
   },
   {
+   "id": "DRIP.1",
+   "layer": "sfx",
+   "sound": "DRIP",
+   "at": 28.08,
+   "end": 28.58,
+   "rel": -18.5,
+   "action": "drop of sweat",
+   "want": "drop of sweat",
+   "file": "DRIP",
+   "length": "0.5 s",
+   "place": "S01"
+  },
+  {
    "id": "CLICK.1",
    "layer": "sfx",
-   "sound": "CLICK",
+   "sound": "click",
    "at": 34.25,
    "end": 34.55,
    "rel": -17.0,
    "action": "wheel comes off",
    "want": "wheel comes off",
-   "file": "CLICK",
+   "file": "click",
    "length": "0.3 s",
    "place": "S01"
   },
@@ -460,28 +477,28 @@
    "place": "S01"
   },
   {
-   "id": "COURT.1",
+   "id": "ROOM.1",
    "layer": "amb",
-   "sound": "COURT",
+   "sound": "ROOM",
    "at": 36.41,
    "end": 51.12,
    "rel": -26.0,
    "action": "place",
-   "want": "court",
-   "file": "COURT",
+   "want": "room",
+   "file": "ROOM",
    "length": "14.7 s",
    "place": "S02"
   },
   {
-   "id": "PLAYFUL_ALT.1",
+   "id": "PLAYFUL.2",
    "layer": "music",
-   "sound": "3_playful_alt",
+   "sound": "3_playful",
    "at": 36.41,
    "end": 50.936,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
-   "want": "playful_alt",
-   "file": "3_playful_alt",
+   "want": "playful",
+   "file": "3_playful",
    "length": "14.5 s",
    "place": "S02"
   },
@@ -516,12 +533,12 @@
    "layer": "sfx",
    "sound": "CHEER",
    "at": 45.43,
-   "end": 46.63,
-   "rel": -22.5,
+   "end": 46.1,
+   "rel": -30.0,
    "action": "small cheer",
    "want": "small cheer",
    "file": "CHEER",
-   "length": "1.2 s",
+   "length": "0.7 s",
    "place": "S02"
   },
   {
@@ -538,7 +555,7 @@
    "place": "S02"
   },
   {
-   "id": "ROOM.1",
+   "id": "ROOM.2",
    "layer": "amb",
    "sound": "ROOM",
    "at": 51.12,
@@ -556,7 +573,7 @@
    "sound": "2_poised",
    "at": 51.23,
    "end": 54.845,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "poised",
    "file": "2_poised",
@@ -595,7 +612,7 @@
    "sound": "2_poised",
    "at": 57.08,
    "end": 71.763,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "poised",
    "file": "2_poised",
@@ -603,7 +620,7 @@
    "place": "S02"
   },
   {
-   "id": "PAGE.2",
+   "id": "PAGE.1",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 59.64,
@@ -616,7 +633,7 @@
    "place": "S02"
   },
   {
-   "id": "PAGE.3",
+   "id": "PAGE.2",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 62.52,
@@ -629,7 +646,20 @@
    "place": "S02"
   },
   {
-   "id": "PAGE.4",
+   "id": "WHOOSH.2",
+   "layer": "sfx",
+   "sound": "WHOOSH",
+   "at": 63.37,
+   "end": 63.77,
+   "rel": -19.5,
+   "action": "arms up",
+   "want": "arms up",
+   "file": "WHOOSH",
+   "length": "0.4 s",
+   "place": "S02"
+  },
+  {
+   "id": "PAGE.3",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 64.98,
@@ -655,6 +685,19 @@
    "place": "S02"
   },
   {
+   "id": "STRETCHS.1",
+   "layer": "sfx",
+   "sound": "STRETCHS",
+   "at": 69.03,
+   "end": 69.43,
+   "rel": -18.5,
+   "action": "recoil",
+   "want": "recoil",
+   "file": "STRETCHS",
+   "length": "0.4 s",
+   "place": "S02"
+  },
+  {
    "id": "STREET.1",
    "layer": "amb",
    "sound": "STREET",
@@ -668,12 +711,12 @@
    "place": "S02"
   },
   {
-   "id": "PLAYFUL.2",
+   "id": "PLAYFUL.3",
    "layer": "music",
    "sound": "3_playful",
    "at": 72.43,
    "end": 85.37400000000001,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "playful",
    "file": "3_playful",
@@ -704,6 +747,19 @@
    "want": "engine roar",
    "file": "RACE",
    "length": "1.6 s",
+   "place": "S02"
+  },
+  {
+   "id": "WHOOSH.3",
+   "layer": "sfx",
+   "sound": "WHOOSH",
+   "at": 78.91,
+   "end": 79.31,
+   "rel": -19.5,
+   "action": "arms up",
+   "want": "arms up",
+   "file": "WHOOSH",
+   "length": "0.4 s",
    "place": "S02"
   },
   {
@@ -785,12 +841,12 @@
    "place": "S02"
   },
   {
-   "id": "PLAYFUL.3",
+   "id": "PLAYFUL.4",
    "layer": "music",
    "sound": "3_playful",
    "at": 89.54,
    "end": 98.385,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "playful",
    "file": "3_playful",
@@ -824,6 +880,19 @@
    "place": "S02"
   },
   {
+   "id": "THUMP.1",
+   "layer": "sfx",
+   "sound": "THUMP",
+   "at": 95.06,
+   "end": 95.36,
+   "rel": -19.5,
+   "action": "small jump",
+   "want": "small jump",
+   "file": "THUMP",
+   "length": "0.3 s",
+   "place": "S02"
+  },
+  {
    "id": "HAMMER.2",
    "layer": "sfx",
    "sound": "HAMMER",
@@ -837,16 +906,42 @@
    "place": "S02"
   },
   {
-   "id": "CLICK.2",
+   "id": "THUMP.2",
    "layer": "sfx",
-   "sound": "CLICK",
+   "sound": "THUMP",
+   "at": 96.98,
+   "end": 97.28,
+   "rel": -19.5,
+   "action": "small jump",
+   "want": "small jump",
+   "file": "THUMP",
+   "length": "0.3 s",
+   "place": "S02"
+  },
+  {
+   "id": "THUMP.3",
+   "layer": "sfx",
+   "sound": "THUMP",
+   "at": 98.78,
+   "end": 99.08,
+   "rel": -19.5,
+   "action": "small jump",
+   "want": "small jump",
+   "file": "THUMP",
+   "length": "0.3 s",
+   "place": "S02"
+  },
+  {
+   "id": "KEYS.2",
+   "layer": "sfx",
+   "sound": "KEYS",
    "at": 102.23,
-   "end": 102.53,
+   "end": 102.63,
    "rel": -17.0,
    "action": "chain snaps",
    "want": "chain snaps",
-   "file": "CLICK",
-   "length": "0.3 s",
+   "file": "KEYS",
+   "length": "0.4 s",
    "place": "S02"
   },
   {
@@ -855,7 +950,7 @@
    "sound": "1_calm",
    "at": 102.62,
    "end": 110.553,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "calm",
    "file": "1_calm",
@@ -873,6 +968,19 @@
    "want": "heavy fall",
    "file": "HAMMER",
    "length": "1.0 s",
+   "place": "S02"
+  },
+  {
+   "id": "DING.1",
+   "layer": "sfx",
+   "sound": "ding",
+   "at": 103.84,
+   "end": 104.64,
+   "rel": -18.5,
+   "action": "idea",
+   "want": "idea",
+   "file": "ding",
+   "length": "0.8 s",
    "place": "S02"
   },
   {
@@ -933,7 +1041,7 @@
    "sound": "2_poised",
    "at": 110.76,
    "end": 122.004,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "poised",
    "file": "2_poised",
@@ -941,7 +1049,7 @@
    "place": "S03"
   },
   {
-   "id": "PAGE.5",
+   "id": "PAGE.4",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 114.72,
@@ -967,7 +1075,7 @@
    "place": "S03"
   },
   {
-   "id": "WHOOSH.2",
+   "id": "WHOOSH.4",
    "layer": "sfx",
    "sound": "WHOOSH",
    "at": 122.38,
@@ -993,55 +1101,68 @@
    "place": "S03"
   },
   {
-   "id": "PLAYFUL_ALT.2",
+   "id": "PLAYFUL.5",
    "layer": "music",
-   "sound": "3_playful_alt",
+   "sound": "3_playful",
    "at": 124.5,
    "end": 133.402,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
-   "want": "playful_alt",
-   "file": "3_playful_alt",
+   "want": "playful",
+   "file": "3_playful",
    "length": "8.9 s",
    "place": "S03"
   },
   {
-   "id": "SUITCASE.2",
+   "id": "PLATES.1",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "PLATES",
    "at": 124.7,
-   "end": 125.2,
+   "end": 125.1,
    "rel": -18.5,
    "action": "object down",
    "want": "object down",
-   "file": "SUITCASE",
-   "length": "0.5 s",
+   "file": "PLATES",
+   "length": "0.4 s",
    "place": "S03"
   },
   {
    "id": "POP.1",
    "layer": "sfx",
-   "sound": "POP",
+   "sound": "pop",
    "at": 126.2,
    "end": 126.5,
    "rel": -18.5,
    "action": "buttons",
    "want": "buttons",
-   "file": "POP",
+   "file": "pop",
    "length": "0.3 s",
    "place": "S03"
   },
   {
-   "id": "CLICK.3",
+   "id": "CLICK.2",
    "layer": "sfx",
-   "sound": "CLICK",
+   "sound": "click",
    "at": 130.46,
    "end": 130.76,
    "rel": -17.0,
    "action": "click",
    "want": "click",
-   "file": "CLICK",
+   "file": "click",
    "length": "0.3 s",
+   "place": "S03"
+  },
+  {
+   "id": "WHOOSH.5",
+   "layer": "sfx",
+   "sound": "WHOOSH",
+   "at": 131.3,
+   "end": 131.7,
+   "rel": -19.5,
+   "action": "arms up",
+   "want": "arms up",
+   "file": "WHOOSH",
+   "length": "0.4 s",
    "place": "S03"
   },
   {
@@ -1058,15 +1179,15 @@
    "place": "S03"
   },
   {
-   "id": "SUITCASE.3",
+   "id": "POP.2",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "pop",
    "at": 132.16,
-   "end": 132.51,
-   "rel": -19.5,
+   "end": 132.46,
+   "rel": -18.5,
    "action": "plate",
    "want": "plate",
-   "file": "SUITCASE",
+   "file": "pop",
    "length": "0.3 s",
    "place": "S03"
   },
@@ -1075,34 +1196,34 @@
    "layer": "music",
    "sound": "2_poised",
    "at": 133.95,
-   "end": 134.49,
-   "rel": -16.0,
+   "end": 136.13,
+   "rel": -8.0,
    "action": "story turn",
    "want": "poised",
    "file": "2_poised",
-   "length": "0.5 s",
+   "length": "2.2 s",
    "place": "S03"
   },
   {
-   "id": "SUITCASE.4",
+   "id": "KEYBOARD.1",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "KEYBOARD",
    "at": 134.45,
-   "end": 134.8,
-   "rel": -19.5,
+   "end": 135.45,
+   "rel": -13.0,
    "action": "plate",
    "want": "plate",
-   "file": "SUITCASE",
-   "length": "0.4 s",
+   "file": "KEYBOARD",
+   "length": "1.0 s",
    "place": "S03"
   },
   {
-   "id": "PLAYFUL.4",
+   "id": "PLAYFUL.6",
    "layer": "music",
    "sound": "3_playful",
    "at": 141.15,
    "end": 150.518,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "playful",
    "file": "3_playful",
@@ -1136,41 +1257,41 @@
    "place": "S03"
   },
   {
-   "id": "SUITCASE.5",
+   "id": "THUMP.4",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "THUMP",
    "at": 147.26,
    "end": 147.66,
-   "rel": -20.5,
+   "rel": -19.5,
    "action": "bump",
    "want": "bump",
-   "file": "SUITCASE",
+   "file": "THUMP",
    "length": "0.4 s",
    "place": "S03"
   },
   {
-   "id": "SUITCASE.6",
+   "id": "THUMP.5",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "THUMP",
    "at": 147.92,
    "end": 148.32,
-   "rel": -20.5,
+   "rel": -19.5,
    "action": "bump",
    "want": "bump",
-   "file": "SUITCASE",
+   "file": "THUMP",
    "length": "0.4 s",
    "place": "S03"
   },
   {
-   "id": "SUITCASE.7",
+   "id": "THUMP.6",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "THUMP",
    "at": 148.4,
    "end": 148.8,
-   "rel": -20.5,
+   "rel": -19.5,
    "action": "bump",
    "want": "bump",
-   "file": "SUITCASE",
+   "file": "THUMP",
    "length": "0.4 s",
    "place": "S03"
   },
@@ -1180,7 +1301,7 @@
    "sound": "2_poised",
    "at": 150.81,
    "end": 165.61,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "poised",
    "file": "2_poised",
@@ -1201,41 +1322,41 @@
    "place": "S03"
   },
   {
-   "id": "SUITCASE.8",
+   "id": "POP.3",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "pop",
    "at": 154.09,
-   "end": 154.59,
+   "end": 154.39,
    "rel": -18.5,
    "action": "object down",
    "want": "object down",
-   "file": "SUITCASE",
-   "length": "0.5 s",
+   "file": "pop",
+   "length": "0.3 s",
    "place": "S03"
   },
   {
-   "id": "POP.2",
+   "id": "POP.4",
    "layer": "sfx",
-   "sound": "POP",
+   "sound": "pop",
    "at": 154.77,
    "end": 155.07,
    "rel": -18.5,
    "action": "soft pop",
    "want": "soft pop",
-   "file": "POP",
+   "file": "pop",
    "length": "0.3 s",
    "place": "S03"
   },
   {
-   "id": "PING.1",
+   "id": "DING.2",
    "layer": "sfx",
-   "sound": "PING",
+   "sound": "ding",
    "at": 156.51,
    "end": 157.31,
    "rel": -18.5,
    "action": "soft chime",
    "want": "soft chime",
-   "file": "PING",
+   "file": "ding",
    "length": "0.8 s",
    "place": "S03"
   },
@@ -1253,20 +1374,20 @@
    "place": "S03"
   },
   {
-   "id": "CLICK.4",
+   "id": "CLICK.3",
    "layer": "sfx",
-   "sound": "CLICK",
+   "sound": "click",
    "at": 164.51,
    "end": 164.81,
    "rel": -17.0,
    "action": "click",
    "want": "click",
-   "file": "CLICK",
+   "file": "click",
    "length": "0.3 s",
    "place": "S03"
   },
   {
-   "id": "POP.1",
+   "id": "POP.5",
    "layer": "sfx",
    "sound": "pop",
    "at": 166.04,
@@ -1279,7 +1400,7 @@
    "place": "S03"
   },
   {
-   "id": "POP.2",
+   "id": "POP.6",
    "layer": "sfx",
    "sound": "pop",
    "at": 167.94,
@@ -1292,7 +1413,7 @@
    "place": "S03"
   },
   {
-   "id": "CLICK.1",
+   "id": "CLICK.4",
    "layer": "sfx",
    "sound": "click",
    "at": 169.44,
@@ -1328,6 +1449,19 @@
    "want": "race cars pass",
    "file": "RACEPASS",
    "length": "3.5 s",
+   "place": "S03"
+  },
+  {
+   "id": "STRETCHS.2",
+   "layer": "sfx",
+   "sound": "STRETCHS",
+   "at": 173.74,
+   "end": 174.14,
+   "rel": -18.5,
+   "action": "recoil",
+   "want": "recoil",
+   "file": "STRETCHS",
+   "length": "0.4 s",
    "place": "S03"
   },
   {
@@ -1375,7 +1509,7 @@
    "sound": "1_calm",
    "at": 176.44,
    "end": 186.51000000000002,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "calm",
    "file": "1_calm",
@@ -1383,28 +1517,15 @@
    "place": "S04"
   },
   {
-   "id": "HALL.2",
+   "id": "SWITCH.1",
    "layer": "sfx",
-   "sound": "HALL",
-   "at": 177.14,
-   "end": 179.14,
-   "rel": -22.5,
-   "action": "hall",
-   "want": "hall",
-   "file": "HALL",
-   "length": "2.0 s",
-   "place": "S04"
-  },
-  {
-   "id": "CLICK.5",
-   "layer": "sfx",
-   "sound": "CLICK",
+   "sound": "SWITCH",
    "at": 182.49,
    "end": 182.79,
    "rel": -18.5,
    "action": "soft click",
    "want": "soft click",
-   "file": "CLICK",
+   "file": "SWITCH",
    "length": "0.3 s",
    "place": "S04"
   },
@@ -1422,7 +1543,7 @@
    "place": "S04"
   },
   {
-   "id": "STRETCHS.1",
+   "id": "STRETCHS.3",
    "layer": "sfx",
    "sound": "STRETCHS",
    "at": 187.11,
@@ -1448,15 +1569,15 @@
    "place": "S04"
   },
   {
-   "id": "PLAYFUL_ALT.3",
+   "id": "PLAYFUL.7",
    "layer": "music",
-   "sound": "3_playful_alt",
+   "sound": "3_playful",
    "at": 188.93,
    "end": 198.155,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
-   "want": "playful_alt",
-   "file": "3_playful_alt",
+   "want": "playful",
+   "file": "3_playful",
    "length": "9.2 s",
    "place": "S04"
   },
@@ -1487,41 +1608,41 @@
    "place": "S04"
   },
   {
-   "id": "POP.3",
+   "id": "POP.7",
    "layer": "sfx",
-   "sound": "POP",
+   "sound": "pop",
    "at": 194.29,
    "end": 194.59,
    "rel": -18.5,
    "action": "soft pop",
    "want": "soft pop",
-   "file": "POP",
+   "file": "pop",
    "length": "0.3 s",
    "place": "S04"
   },
   {
-   "id": "POP.4",
+   "id": "POP.8",
    "layer": "sfx",
-   "sound": "POP",
+   "sound": "pop",
    "at": 195.38,
    "end": 195.68,
    "rel": -18.5,
    "action": "soft pop",
    "want": "soft pop",
-   "file": "POP",
+   "file": "pop",
    "length": "0.3 s",
    "place": "S04"
   },
   {
-   "id": "POP.5",
+   "id": "POP.9",
    "layer": "sfx",
-   "sound": "POP",
+   "sound": "pop",
    "at": 196.53,
    "end": 196.83,
    "rel": -18.5,
    "action": "soft pop",
    "want": "soft pop",
-   "file": "POP",
+   "file": "pop",
    "length": "0.3 s",
    "place": "S04"
   },
@@ -1536,6 +1657,19 @@
    "want": "race cars pass",
    "file": "RACEPASS",
    "length": "3.5 s",
+   "place": "S04"
+  },
+  {
+   "id": "SLIDE.2",
+   "layer": "sfx",
+   "sound": "SLIDE",
+   "at": 203.58,
+   "end": 204.08,
+   "rel": -20.5,
+   "action": "small slide",
+   "want": "small slide",
+   "file": "SLIDE",
+   "length": "0.5 s",
    "place": "S04"
   },
   {
@@ -1557,7 +1691,7 @@
    "sound": "1_calm",
    "at": 205.12,
    "end": 219.42000000000002,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "calm",
    "file": "1_calm",
@@ -1578,28 +1712,28 @@
    "place": "S04"
   },
   {
-   "id": "FAN.1",
+   "id": "FANH.1",
    "layer": "sfx",
-   "sound": "FAN",
+   "sound": "FANH",
    "at": 211.8,
    "end": 213.6,
-   "rel": -20.5,
+   "rel": -18.5,
    "action": "small fan",
    "want": "small fan",
-   "file": "FAN",
+   "file": "FANH",
    "length": "1.8 s",
    "place": "S04"
   },
   {
-   "id": "CLICK.6",
+   "id": "SWITCH.2",
    "layer": "sfx",
-   "sound": "CLICK",
+   "sound": "SWITCH",
    "at": 212.96,
    "end": 213.26,
    "rel": -18.5,
    "action": "soft click",
    "want": "soft click",
-   "file": "CLICK",
+   "file": "SWITCH",
    "length": "0.3 s",
    "place": "S04"
   },
@@ -1617,15 +1751,28 @@
    "place": "S04"
   },
   {
-   "id": "CLICK.7",
+   "id": "KETTLE.1",
    "layer": "sfx",
-   "sound": "CLICK",
+   "sound": "KETTLE",
+   "at": 217.38,
+   "end": 218.18,
+   "rel": -19.5,
+   "action": "steam",
+   "want": "steam",
+   "file": "KETTLE",
+   "length": "0.8 s",
+   "place": "S04"
+  },
+  {
+   "id": "SWITCH.3",
+   "layer": "sfx",
+   "sound": "SWITCH",
    "at": 217.58,
    "end": 217.88,
    "rel": -18.5,
    "action": "soft click",
    "want": "soft click",
-   "file": "CLICK",
+   "file": "SWITCH",
    "length": "0.3 s",
    "place": "S04"
   },
@@ -1643,12 +1790,12 @@
    "place": "S04"
   },
   {
-   "id": "PLAYFUL.5",
+   "id": "PLAYFUL.8",
    "layer": "music",
    "sound": "3_playful",
    "at": 219.61,
    "end": 228.629,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "playful",
    "file": "3_playful",
@@ -1656,20 +1803,20 @@
    "place": "S04"
   },
   {
-   "id": "POP.6",
+   "id": "POP.10",
    "layer": "sfx",
-   "sound": "POP",
+   "sound": "pop",
    "at": 221.19,
    "end": 221.49,
    "rel": -18.5,
    "action": "soft pop",
    "want": "soft pop",
-   "file": "POP",
+   "file": "pop",
    "length": "0.3 s",
    "place": "S04"
   },
   {
-   "id": "WHOOSH.3",
+   "id": "WHOOSH.6",
    "layer": "sfx",
    "sound": "WHOOSH",
    "at": 224.01,
@@ -1682,7 +1829,7 @@
    "place": "S04"
   },
   {
-   "id": "WHOOSH.4",
+   "id": "WHOOSH.7",
    "layer": "sfx",
    "sound": "WHOOSH",
    "at": 225.71,
@@ -1695,7 +1842,7 @@
    "place": "S04"
   },
   {
-   "id": "PAGE.6",
+   "id": "PAGE.5",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 226.65,
@@ -1708,20 +1855,20 @@
    "place": "S04"
   },
   {
-   "id": "STAMPEDE.1",
+   "id": "SCRATCH.1",
    "layer": "sfx",
-   "sound": "STAMPEDE",
+   "sound": "SCRATCH",
    "at": 227.87,
-   "end": 228.57,
-   "rel": -24.5,
+   "end": 228.07,
+   "rel": -20.5,
    "action": "cat runs",
    "want": "cat runs",
-   "file": "STAMPEDE",
-   "length": "0.7 s",
+   "file": "SCRATCH",
+   "length": "0.2 s",
    "place": "S04"
   },
   {
-   "id": "WHOOSH.5",
+   "id": "WHOOSH.8",
    "layer": "sfx",
    "sound": "WHOOSH",
    "at": 228.27,
@@ -1760,15 +1907,15 @@
    "place": "S04"
   },
   {
-   "id": "POISED.6",
+   "id": "PLAYFUL_ALT.1",
    "layer": "music",
-   "sound": "2_poised",
+   "sound": "3_playful_alt",
    "at": 231.34,
    "end": 246.595,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
-   "want": "poised",
-   "file": "2_poised",
+   "want": "playful_alt",
+   "file": "3_playful_alt",
    "length": "15.3 s",
    "place": "S04"
   },
@@ -1786,7 +1933,7 @@
    "place": "S04"
   },
   {
-   "id": "BILLS.1",
+   "id": "BILLS.2",
    "layer": "sfx",
    "sound": "BILLS",
    "at": 238.8,
@@ -1799,7 +1946,7 @@
    "place": "S04"
   },
   {
-   "id": "BILLS.2",
+   "id": "BILLS.3",
    "layer": "sfx",
    "sound": "BILLS",
    "at": 239.84,
@@ -1812,7 +1959,7 @@
    "place": "S04"
   },
   {
-   "id": "BILLS.3",
+   "id": "BILLS.4",
    "layer": "sfx",
    "sound": "BILLS",
    "at": 242.85,
@@ -1822,6 +1969,19 @@
    "want": "banknotes",
    "file": "BILLS",
    "length": "1.2 s",
+   "place": "S04"
+  },
+  {
+   "id": "LID.1",
+   "layer": "sfx",
+   "sound": "LID",
+   "at": 245.21,
+   "end": 245.51,
+   "rel": -18.5,
+   "action": "hand on till",
+   "want": "hand on till",
+   "file": "LID",
+   "length": "0.3 s",
    "place": "S04"
   },
   {
@@ -1838,12 +1998,25 @@
    "place": "S04"
   },
   {
+   "id": "DRIP.2",
+   "layer": "sfx",
+   "sound": "DRIP",
+   "at": 245.56,
+   "end": 246.06,
+   "rel": -18.5,
+   "action": "drop of sweat",
+   "want": "drop of sweat",
+   "file": "DRIP",
+   "length": "0.5 s",
+   "place": "S04"
+  },
+  {
    "id": "ENERGY.2",
    "layer": "music",
    "sound": "6_energy",
    "at": 247.22,
    "end": 256.925,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "energy",
    "file": "6_energy",
@@ -1851,16 +2024,16 @@
    "place": "S04"
   },
   {
-   "id": "SUITCASE.9",
+   "id": "TILL.2",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "TILL",
    "at": 248.56,
-   "end": 248.91,
-   "rel": -19.5,
+   "end": 249.16,
+   "rel": -18.5,
    "action": "plate",
    "want": "plate",
-   "file": "SUITCASE",
-   "length": "0.3 s",
+   "file": "TILL",
+   "length": "0.6 s",
    "place": "S04"
   },
   {
@@ -1916,29 +2089,16 @@
    "place": "S05"
   },
   {
-   "id": "CLICK.8",
+   "id": "STAMP.1",
    "layer": "sfx",
-   "sound": "CLICK",
+   "sound": "STAMP",
    "at": 258.08,
-   "end": 258.38,
-   "rel": -17.0,
+   "end": 258.48,
+   "rel": -18.5,
    "action": "ticket punch",
    "want": "ticket punch",
-   "file": "CLICK",
-   "length": "0.3 s",
-   "place": "S05"
-  },
-  {
-   "id": "FAIR.2",
-   "layer": "sfx",
-   "sound": "FAIR",
-   "at": 258.78,
-   "end": 261.28,
-   "rel": -21.5,
-   "action": "park",
-   "want": "park",
-   "file": "FAIR",
-   "length": "2.5 s",
+   "file": "STAMP",
+   "length": "0.4 s",
    "place": "S05"
   },
   {
@@ -1955,59 +2115,59 @@
    "place": "S05"
   },
   {
-   "id": "PLAYFUL_ALT.4",
+   "id": "PLAYFUL.9",
    "layer": "music",
-   "sound": "3_playful_alt",
+   "sound": "3_playful",
    "at": 260.18,
    "end": 266.64300000000003,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
-   "want": "playful_alt",
-   "file": "3_playful_alt",
+   "want": "playful",
+   "file": "3_playful",
    "length": "6.5 s",
    "place": "S05"
   },
   {
-   "id": "PAGE.7",
+   "id": "ZIP.2",
    "layer": "sfx",
-   "sound": "PAGE",
+   "sound": "ZIP",
    "at": 264.19,
-   "end": 264.59,
+   "end": 264.54,
    "rel": -18.5,
    "action": "ticket torn",
    "want": "ticket torn",
-   "file": "PAGE",
+   "file": "ZIP",
    "length": "0.4 s",
    "place": "S05"
   },
   {
-   "id": "PAGE.8",
+   "id": "ZIP.3",
    "layer": "sfx",
-   "sound": "PAGE",
+   "sound": "ZIP",
    "at": 264.85,
-   "end": 265.25,
+   "end": 265.2,
    "rel": -18.5,
    "action": "ticket torn",
    "want": "ticket torn",
-   "file": "PAGE",
-   "length": "0.4 s",
+   "file": "ZIP",
+   "length": "0.3 s",
    "place": "S05"
   },
   {
-   "id": "PAGE.9",
+   "id": "ZIP.4",
    "layer": "sfx",
-   "sound": "PAGE",
+   "sound": "ZIP",
    "at": 265.69,
-   "end": 266.09,
+   "end": 266.04,
    "rel": -18.5,
    "action": "ticket torn",
    "want": "ticket torn",
-   "file": "PAGE",
+   "file": "ZIP",
    "length": "0.4 s",
    "place": "S05"
   },
   {
-   "id": "SUITCASE.10",
+   "id": "SUITCASE.2",
    "layer": "sfx",
    "sound": "SUITCASE",
    "at": 266.64,
@@ -2033,25 +2193,25 @@
    "place": "S05"
   },
   {
-   "id": "FAIR.3",
+   "id": "BIRDS.2",
    "layer": "amb",
-   "sound": "FAIR",
+   "sound": "BIRDS",
    "at": 270.44,
    "end": 293.36,
    "rel": -26.0,
    "action": "place",
-   "want": "fair",
-   "file": "FAIR",
+   "want": "birds",
+   "file": "BIRDS",
    "length": "22.9 s",
    "place": "S05"
   },
   {
-   "id": "POISED.7",
+   "id": "POISED.6",
    "layer": "music",
    "sound": "2_poised",
    "at": 270.64,
    "end": 279.001,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "poised",
    "file": "2_poised",
@@ -2059,7 +2219,7 @@
    "place": "S05"
   },
   {
-   "id": "SCRATCH.1",
+   "id": "SCRATCH.2",
    "layer": "sfx",
    "sound": "SCRATCH",
    "at": 271.86,
@@ -2072,7 +2232,7 @@
    "place": "S05"
   },
   {
-   "id": "SCRATCH.2",
+   "id": "SCRATCH.3",
    "layer": "sfx",
    "sound": "SCRATCH",
    "at": 277.02,
@@ -2085,7 +2245,20 @@
    "place": "S05"
   },
   {
-   "id": "SCRATCH.3",
+   "id": "BLIPS.1",
+   "layer": "sfx",
+   "sound": "blips",
+   "at": 280.48,
+   "end": 280.88,
+   "rel": -18.5,
+   "action": "question mark",
+   "want": "question mark",
+   "file": "blips",
+   "length": "0.4 s",
+   "place": "S05"
+  },
+  {
+   "id": "SCRATCH.4",
    "layer": "sfx",
    "sound": "SCRATCH",
    "at": 283.06,
@@ -2098,12 +2271,12 @@
    "place": "S05"
   },
   {
-   "id": "PLAYFUL.6",
+   "id": "PLAYFUL.10",
    "layer": "music",
    "sound": "3_playful",
    "at": 283.72,
    "end": 292.88899999999995,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "playful",
    "file": "3_playful",
@@ -2111,16 +2284,29 @@
    "place": "S05"
   },
   {
-   "id": "PING.2",
+   "id": "DING.3",
    "layer": "sfx",
-   "sound": "PING",
+   "sound": "ding",
    "at": 283.72,
    "end": 284.52,
    "rel": -18.5,
    "action": "soft chime",
    "want": "soft chime",
-   "file": "PING",
+   "file": "ding",
    "length": "0.8 s",
+   "place": "S05"
+  },
+  {
+   "id": "WHOOSH.9",
+   "layer": "sfx",
+   "sound": "WHOOSH",
+   "at": 283.77,
+   "end": 284.17,
+   "rel": -19.5,
+   "action": "arms up",
+   "want": "arms up",
+   "file": "WHOOSH",
+   "length": "0.4 s",
    "place": "S05"
   },
   {
@@ -2137,33 +2323,33 @@
    "place": "S05"
   },
   {
-   "id": "POP.7",
+   "id": "POP.11",
    "layer": "sfx",
-   "sound": "POP",
+   "sound": "pop",
    "at": 287.05,
    "end": 287.35,
    "rel": -18.5,
    "action": "ten tickets",
    "want": "ten tickets",
-   "file": "POP",
+   "file": "pop",
    "length": "0.3 s",
    "place": "S05"
   },
   {
-   "id": "SUITCASE.11",
+   "id": "STAMP.2",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "STAMP",
    "at": 289.49,
    "end": 289.99,
    "rel": -18.5,
    "action": "object down",
    "want": "object down",
-   "file": "SUITCASE",
+   "file": "STAMP",
    "length": "0.5 s",
    "place": "S05"
   },
   {
-   "id": "BIRDS.2",
+   "id": "BIRDS.3",
    "layer": "amb",
    "sound": "BIRDS",
    "at": 293.36,
@@ -2181,7 +2367,7 @@
    "sound": "6_energy",
    "at": 293.46,
    "end": 307.361,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "energy",
    "file": "6_energy",
@@ -2189,42 +2375,42 @@
    "place": "S05"
   },
   {
-   "id": "SUITCASE.12",
+   "id": "KEYS.3",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "KEYS",
    "at": 293.76,
-   "end": 294.26,
+   "end": 294.46,
    "rel": -18.5,
    "action": "object down",
    "want": "object down",
-   "file": "SUITCASE",
-   "length": "0.5 s",
+   "file": "KEYS",
+   "length": "0.7 s",
    "place": "S05"
   },
   {
-   "id": "SUITCASE.13",
+   "id": "THUMP.7",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "THUMP",
    "at": 294.86,
    "end": 295.36,
    "rel": -18.5,
    "action": "object down",
    "want": "object down",
-   "file": "SUITCASE",
+   "file": "THUMP",
    "length": "0.5 s",
    "place": "S05"
   },
   {
-   "id": "SUITCASE.14",
+   "id": "PAGE.6",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "PAGE",
    "at": 295.98,
-   "end": 296.48,
+   "end": 296.38,
    "rel": -18.5,
    "action": "object down",
    "want": "object down",
-   "file": "SUITCASE",
-   "length": "0.5 s",
+   "file": "PAGE",
+   "length": "0.4 s",
    "place": "S05"
   },
   {
@@ -2241,7 +2427,7 @@
    "place": "S05"
   },
   {
-   "id": "POP.3",
+   "id": "POP.12",
    "layer": "sfx",
    "sound": "pop",
    "at": 299.95,
@@ -2254,7 +2440,7 @@
    "place": "S05"
   },
   {
-   "id": "CLICK.2",
+   "id": "CLICK.5",
    "layer": "sfx",
    "sound": "click",
    "at": 301.1,
@@ -2280,7 +2466,7 @@
    "place": "S05"
   },
   {
-   "id": "BLIPS.1",
+   "id": "BLIPS.2",
    "layer": "sfx",
    "sound": "blips",
    "at": 302.45,
@@ -2319,12 +2505,12 @@
    "place": "S06"
   },
   {
-   "id": "PLAYFUL_ALT.5",
+   "id": "PLAYFUL_ALT.2",
    "layer": "music",
    "sound": "3_playful_alt",
    "at": 309.1,
    "end": 319.382,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "playful_alt",
    "file": "3_playful_alt",
@@ -2345,7 +2531,7 @@
    "place": "S06"
   },
   {
-   "id": "PAGE.10",
+   "id": "PAGE.7",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 309.7,
@@ -2358,20 +2544,20 @@
    "place": "S06"
   },
   {
-   "id": "SUITCASE.15",
+   "id": "LID.2",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "LID",
    "at": 312.86,
    "end": 313.36,
    "rel": -18.5,
    "action": "object down",
    "want": "object down",
-   "file": "SUITCASE",
+   "file": "LID",
    "length": "0.5 s",
    "place": "S06"
   },
   {
-   "id": "SLIDE.2",
+   "id": "SLIDE.3",
    "layer": "sfx",
    "sound": "SLIDE",
    "at": 317.44,
@@ -2397,7 +2583,20 @@
    "place": "S06"
   },
   {
-   "id": "SLIDE.3",
+   "id": "BLIPS.3",
+   "layer": "sfx",
+   "sound": "blips",
+   "at": 320.18,
+   "end": 320.58,
+   "rel": -18.5,
+   "action": "question mark",
+   "want": "question mark",
+   "file": "blips",
+   "length": "0.4 s",
+   "place": "S06"
+  },
+  {
+   "id": "SLIDE.4",
    "layer": "sfx",
    "sound": "SLIDE",
    "at": 321.56,
@@ -2410,7 +2609,7 @@
    "place": "S06"
   },
   {
-   "id": "SLIDE.4",
+   "id": "SLIDE.5",
    "layer": "sfx",
    "sound": "SLIDE",
    "at": 322.28,
@@ -2423,12 +2622,12 @@
    "place": "S06"
   },
   {
-   "id": "POISED.8",
+   "id": "POISED.7",
    "layer": "music",
    "sound": "2_poised",
    "at": 324.18,
    "end": 338.13800000000003,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "poised",
    "file": "2_poised",
@@ -2436,33 +2635,33 @@
    "place": "S06"
   },
   {
-   "id": "SUITCASE.16",
+   "id": "STAMP.3",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "STAMP",
    "at": 326.58,
-   "end": 327.18,
-   "rel": -16.5,
+   "end": 326.88,
+   "rel": -19.5,
    "action": "soft bump",
    "want": "soft bump",
-   "file": "SUITCASE",
-   "length": "0.6 s",
+   "file": "STAMP",
+   "length": "0.3 s",
    "place": "S06"
   },
   {
-   "id": "SUITCASE.17",
+   "id": "SLIDE.6",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "SLIDE",
    "at": 329.06,
-   "end": 329.41,
-   "rel": -19.5,
+   "end": 329.56,
+   "rel": -18.5,
    "action": "plate",
    "want": "plate",
-   "file": "SUITCASE",
-   "length": "0.4 s",
+   "file": "SLIDE",
+   "length": "0.5 s",
    "place": "S06"
   },
   {
-   "id": "PAGE.11",
+   "id": "PAGE.8",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 332.54,
@@ -2475,7 +2674,7 @@
    "place": "S06"
   },
   {
-   "id": "BILLS.4",
+   "id": "BILLS.5",
    "layer": "sfx",
    "sound": "BILLS",
    "at": 333.14,
@@ -2485,6 +2684,19 @@
    "want": "banknotes",
    "file": "BILLS",
    "length": "1.2 s",
+   "place": "S06"
+  },
+  {
+   "id": "DRIP.3",
+   "layer": "sfx",
+   "sound": "DRIP",
+   "at": 333.14,
+   "end": 333.64,
+   "rel": -18.5,
+   "action": "drop of sweat",
+   "want": "drop of sweat",
+   "file": "DRIP",
+   "length": "0.5 s",
    "place": "S06"
   },
   {
@@ -2514,15 +2726,15 @@
    "place": "S06"
   },
   {
-   "id": "HALL.3",
+   "id": "ROOM.3",
    "layer": "amb",
-   "sound": "HALL",
+   "sound": "ROOM",
    "at": 338.59,
    "end": 353.46,
    "rel": -26.0,
    "action": "place",
-   "want": "hall",
-   "file": "HALL",
+   "want": "room",
+   "file": "ROOM",
    "length": "14.9 s",
    "place": "S06"
   },
@@ -2558,7 +2770,7 @@
    "sound": "1_calm",
    "at": 344.44,
    "end": 352.84099999999995,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "calm",
    "file": "1_calm",
@@ -2579,7 +2791,7 @@
    "place": "S06"
   },
   {
-   "id": "SWITCH.1",
+   "id": "SWITCH.4",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 350.76,
@@ -2592,7 +2804,7 @@
    "place": "S06"
   },
   {
-   "id": "ROOM.2",
+   "id": "ROOM.4",
    "layer": "amb",
    "sound": "ROOM",
    "at": 353.46,
@@ -2605,12 +2817,12 @@
    "place": "S06"
   },
   {
-   "id": "POISED.9",
+   "id": "POISED.8",
    "layer": "music",
    "sound": "2_poised",
    "at": 353.66,
    "end": 366.92400000000004,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "poised",
    "file": "2_poised",
@@ -2618,46 +2830,46 @@
    "place": "S06"
   },
   {
-   "id": "SUITCASE.18",
+   "id": "KEYBOARD.2",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "KEYBOARD",
    "at": 355.69,
-   "end": 356.19,
-   "rel": -18.5,
+   "end": 356.29,
+   "rel": -13.0,
    "action": "red bar",
    "want": "red bar",
-   "file": "SUITCASE",
-   "length": "0.5 s",
+   "file": "KEYBOARD",
+   "length": "0.6 s",
    "place": "S06"
   },
   {
-   "id": "SUITCASE.19",
+   "id": "KEYBOARD.3",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "KEYBOARD",
    "at": 356.33,
-   "end": 356.83,
-   "rel": -18.5,
+   "end": 356.93,
+   "rel": -13.0,
    "action": "red bar",
    "want": "red bar",
-   "file": "SUITCASE",
-   "length": "0.5 s",
+   "file": "KEYBOARD",
+   "length": "0.6 s",
    "place": "S06"
   },
   {
-   "id": "SUITCASE.20",
+   "id": "KEYBOARD.4",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "KEYBOARD",
    "at": 357.44,
-   "end": 357.94,
-   "rel": -18.5,
+   "end": 358.04,
+   "rel": -13.0,
    "action": "red bar",
    "want": "red bar",
-   "file": "SUITCASE",
-   "length": "0.5 s",
+   "file": "KEYBOARD",
+   "length": "0.6 s",
    "place": "S06"
   },
   {
-   "id": "PAGE.12",
+   "id": "PAGE.9",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 359.44,
@@ -2670,7 +2882,7 @@
    "place": "S06"
   },
   {
-   "id": "SLIDE.5",
+   "id": "SLIDE.7",
    "layer": "sfx",
    "sound": "SLIDE",
    "at": 360.03,
@@ -2696,12 +2908,12 @@
    "place": "S06"
   },
   {
-   "id": "POISED.10",
+   "id": "POISED.9",
    "layer": "music",
    "sound": "2_poised",
    "at": 374.78,
    "end": 379.462,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "poised",
    "file": "2_poised",
@@ -2709,7 +2921,7 @@
    "place": "S06"
   },
   {
-   "id": "SUITCASE.21",
+   "id": "SUITCASE.3",
    "layer": "sfx",
    "sound": "SUITCASE",
    "at": 378.44,
@@ -2748,12 +2960,25 @@
    "place": "S06"
   },
   {
+   "id": "STRETCHS.4",
+   "layer": "sfx",
+   "sound": "STRETCHS",
+   "at": 384.29,
+   "end": 384.69,
+   "rel": -18.5,
+   "action": "recoil",
+   "want": "recoil",
+   "file": "STRETCHS",
+   "length": "0.4 s",
+   "place": "S06"
+  },
+  {
    "id": "CALM.5",
    "layer": "music",
    "sound": "1_calm",
    "at": 384.86,
    "end": 390.74199999999996,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "calm",
    "file": "1_calm",
@@ -2761,16 +2986,16 @@
    "place": "S06"
   },
   {
-   "id": "SUITCASE.22",
+   "id": "KEYBOARD.5",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "KEYBOARD",
    "at": 385.21,
-   "end": 385.56,
-   "rel": -19.5,
+   "end": 386.21,
+   "rel": -13.0,
    "action": "plate",
    "want": "plate",
-   "file": "SUITCASE",
-   "length": "0.4 s",
+   "file": "KEYBOARD",
+   "length": "1.0 s",
    "place": "S06"
   },
   {
@@ -2787,7 +3012,7 @@
    "place": "S06"
   },
   {
-   "id": "ROOM.3",
+   "id": "ROOM.5",
    "layer": "amb",
    "sound": "ROOM",
    "at": 391.25,
@@ -2800,7 +3025,7 @@
    "place": "S06"
   },
   {
-   "id": "SWITCH.2",
+   "id": "SWITCH.5",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 391.35,
@@ -2826,7 +3051,7 @@
    "place": "S06"
   },
   {
-   "id": "PAGE.13",
+   "id": "PAGE.10",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 404.05,
@@ -2865,12 +3090,12 @@
    "place": "S07"
   },
   {
-   "id": "POISED.11",
+   "id": "POISED.10",
    "layer": "music",
    "sound": "2_poised",
    "at": 407.13,
    "end": 419.60499999999996,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "poised",
    "file": "2_poised",
@@ -2904,33 +3129,33 @@
    "place": "S07"
   },
   {
-   "id": "SUITCASE.23",
+   "id": "METALDROP.1",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "METALDROP",
    "at": 411.91,
-   "end": 412.26,
-   "rel": -19.5,
+   "end": 412.41,
+   "rel": -18.5,
    "action": "plate",
    "want": "plate",
-   "file": "SUITCASE",
-   "length": "0.3 s",
+   "file": "METALDROP",
+   "length": "0.5 s",
    "place": "S07"
   },
   {
-   "id": "SUITCASE.24",
+   "id": "METALDROP.2",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "METALDROP",
    "at": 412.25,
-   "end": 412.6,
-   "rel": -19.5,
+   "end": 412.75,
+   "rel": -18.5,
    "action": "plate",
    "want": "plate",
-   "file": "SUITCASE",
-   "length": "0.4 s",
+   "file": "METALDROP",
+   "length": "0.5 s",
    "place": "S07"
   },
   {
-   "id": "WHOOSH.6",
+   "id": "WHOOSH.10",
    "layer": "sfx",
    "sound": "WHOOSH",
    "at": 416.81,
@@ -2956,15 +3181,15 @@
    "place": "S07"
   },
   {
-   "id": "CLICK.9",
+   "id": "CLICK.6",
    "layer": "sfx",
-   "sound": "CLICK",
+   "sound": "click",
    "at": 420.0,
    "end": 420.35,
    "rel": -13.0,
    "action": "one perfect click",
    "want": "one perfect click",
-   "file": "CLICK",
+   "file": "click",
    "length": "0.4 s",
    "place": "S07"
   },
@@ -2974,7 +3199,7 @@
    "sound": "1_calm",
    "at": 420.56,
    "end": 429.519,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "calm",
    "file": "1_calm",
@@ -2982,7 +3207,7 @@
    "place": "S07"
   },
   {
-   "id": "SLIDE.6",
+   "id": "SLIDE.8",
    "layer": "sfx",
    "sound": "SLIDE",
    "at": 420.64,
@@ -3008,7 +3233,7 @@
    "place": "S07"
   },
   {
-   "id": "PAGE.14",
+   "id": "PAGE.11",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 428.5,
@@ -3021,7 +3246,7 @@
    "place": "S07"
   },
   {
-   "id": "PAGE.15",
+   "id": "PAGE.12",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 440.53,
@@ -3034,7 +3259,7 @@
    "place": "S07"
   },
   {
-   "id": "BIRDS.3",
+   "id": "BIRDS.4",
    "layer": "amb",
    "sound": "BIRDS",
    "at": 441.13,
@@ -3052,7 +3277,7 @@
    "sound": "6_energy",
    "at": 441.33,
    "end": 458.724,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "energy",
    "file": "6_energy",
@@ -3060,7 +3285,7 @@
    "place": "S07"
   },
   {
-   "id": "ZIP.2",
+   "id": "ZIP.5",
    "layer": "sfx",
    "sound": "ZIP",
    "at": 442.39,
@@ -3073,42 +3298,42 @@
    "place": "S07"
   },
   {
-   "id": "SUITCASE.25",
+   "id": "KEYS.4",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "KEYS",
    "at": 445.19,
-   "end": 445.69,
+   "end": 445.89,
    "rel": -18.5,
    "action": "object down",
    "want": "object down",
-   "file": "SUITCASE",
-   "length": "0.5 s",
+   "file": "KEYS",
+   "length": "0.7 s",
    "place": "S07"
   },
   {
-   "id": "SUITCASE.26",
+   "id": "THUMP.8",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "THUMP",
    "at": 449.05,
    "end": 449.55,
    "rel": -18.5,
    "action": "object down",
    "want": "object down",
-   "file": "SUITCASE",
+   "file": "THUMP",
    "length": "0.5 s",
    "place": "S07"
   },
   {
-   "id": "SUITCASE.27",
+   "id": "PAGE.13",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "PAGE",
    "at": 452.11,
-   "end": 452.61,
+   "end": 452.51,
    "rel": -18.5,
    "action": "object down",
    "want": "object down",
-   "file": "SUITCASE",
-   "length": "0.5 s",
+   "file": "PAGE",
+   "length": "0.4 s",
    "place": "S07"
   },
   {
@@ -3125,15 +3350,15 @@
    "place": "S07"
   },
   {
-   "id": "CLICK.10",
+   "id": "CLICK.7",
    "layer": "sfx",
-   "sound": "CLICK",
+   "sound": "click",
    "at": 454.54,
    "end": 454.84,
    "rel": -17.0,
    "action": "click",
    "want": "click",
-   "file": "CLICK",
+   "file": "click",
    "length": "0.3 s",
    "place": "S07"
   },
@@ -3190,12 +3415,12 @@
    "place": "S08"
   },
   {
-   "id": "PLAYFUL.7",
+   "id": "PLAYFUL.11",
    "layer": "music",
    "sound": "3_playful",
    "at": 462.67,
    "end": 468.60999999999996,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "playful",
    "file": "3_playful",
@@ -3216,29 +3441,29 @@
    "place": "S08"
   },
   {
-   "id": "SUITCASE.28",
+   "id": "RATCHET.2",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "RATCHET",
    "at": 464.91,
-   "end": 465.41,
+   "end": 465.61,
    "rel": -18.5,
    "action": "object down",
    "want": "object down",
-   "file": "SUITCASE",
-   "length": "0.5 s",
+   "file": "RATCHET",
+   "length": "0.7 s",
    "place": "S08"
   },
   {
-   "id": "SUITCASE.29",
+   "id": "KEYBOARD.6",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "KEYBOARD",
    "at": 466.07,
-   "end": 466.42,
-   "rel": -19.5,
+   "end": 467.07,
+   "rel": -13.0,
    "action": "plate",
    "want": "plate",
-   "file": "SUITCASE",
-   "length": "0.4 s",
+   "file": "KEYBOARD",
+   "length": "1.0 s",
    "place": "S08"
   },
   {
@@ -3255,29 +3480,29 @@
    "place": "S08"
   },
   {
-   "id": "PAGE.16",
+   "id": "WHOOSH.11",
    "layer": "sfx",
-   "sound": "PAGE",
+   "sound": "WHOOSH",
    "at": 470.11,
    "end": 470.51,
-   "rel": -16.5,
+   "rel": -18.5,
    "action": "tag flips",
    "want": "tag flips",
-   "file": "PAGE",
+   "file": "WHOOSH",
    "length": "0.4 s",
    "place": "S08"
   },
   {
-   "id": "SUITCASE.30",
+   "id": "SWITCH.6",
    "layer": "sfx",
-   "sound": "SUITCASE",
+   "sound": "SWITCH",
    "at": 472.27,
-   "end": 472.77,
+   "end": 472.57,
    "rel": -18.5,
    "action": "object down",
    "want": "object down",
-   "file": "SUITCASE",
-   "length": "0.5 s",
+   "file": "SWITCH",
+   "length": "0.3 s",
    "place": "S08"
   },
   {
@@ -3286,7 +3511,7 @@
    "sound": "6_energy",
    "at": 473.98,
    "end": 479.779,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "energy",
    "file": "6_energy",
@@ -3307,33 +3532,46 @@
    "place": "S08"
   },
   {
-   "id": "WALKCROWD.1",
+   "id": "WHOOSH.12",
    "layer": "sfx",
-   "sound": "WALKCROWD",
-   "at": 478.91,
-   "end": 481.41,
-   "rel": -22.5,
-   "action": "crowd",
-   "want": "crowd",
-   "file": "WALKCROWD",
-   "length": "2.5 s",
-   "place": "S08"
-  },
-  {
-   "id": "PAGE.17",
-   "layer": "sfx",
-   "sound": "PAGE",
-   "at": 482.9,
-   "end": 483.3,
-   "rel": -16.5,
-   "action": "tag flips",
-   "want": "tag flips",
-   "file": "PAGE",
+   "sound": "WHOOSH",
+   "at": 478.96,
+   "end": 479.36,
+   "rel": -19.5,
+   "action": "arms up",
+   "want": "arms up",
+   "file": "WHOOSH",
    "length": "0.4 s",
    "place": "S08"
   },
   {
-   "id": "BIRDS.4",
+   "id": "BLIPS.4",
+   "layer": "sfx",
+   "sound": "blips",
+   "at": 480.75,
+   "end": 481.15,
+   "rel": -18.5,
+   "action": "question mark",
+   "want": "question mark",
+   "file": "blips",
+   "length": "0.4 s",
+   "place": "S08"
+  },
+  {
+   "id": "WHOOSH.13",
+   "layer": "sfx",
+   "sound": "WHOOSH",
+   "at": 482.9,
+   "end": 483.3,
+   "rel": -18.5,
+   "action": "tag flips",
+   "want": "tag flips",
+   "file": "WHOOSH",
+   "length": "0.4 s",
+   "place": "S08"
+  },
+  {
+   "id": "BIRDS.5",
    "layer": "amb",
    "sound": "BIRDS",
    "at": 484.02,
@@ -3346,12 +3584,12 @@
    "place": "S09"
   },
   {
-   "id": "POISED.12",
+   "id": "POISED.11",
    "layer": "music",
    "sound": "2_poised",
    "at": 484.22,
    "end": 495.51599999999996,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "poised",
    "file": "2_poised",
@@ -3359,59 +3597,59 @@
    "place": "S09"
   },
   {
-   "id": "CLICK.11",
+   "id": "BIKE.7",
    "layer": "sfx",
-   "sound": "CLICK",
+   "sound": "BIKE",
    "at": 487.16,
-   "end": 487.46,
+   "end": 487.66,
    "rel": -18.5,
    "action": "soft click",
    "want": "soft click",
-   "file": "CLICK",
-   "length": "0.3 s",
+   "file": "BIKE",
+   "length": "0.5 s",
    "place": "S09"
   },
   {
-   "id": "CLICK.12",
+   "id": "KEYS.5",
    "layer": "sfx",
-   "sound": "CLICK",
+   "sound": "KEYS",
    "at": 489.16,
-   "end": 489.46,
+   "end": 489.56,
    "rel": -18.5,
    "action": "soft click",
    "want": "soft click",
-   "file": "CLICK",
-   "length": "0.3 s",
+   "file": "KEYS",
+   "length": "0.4 s",
    "place": "S09"
   },
   {
-   "id": "CLICK.13",
+   "id": "RATCHET.3",
    "layer": "sfx",
-   "sound": "CLICK",
+   "sound": "RATCHET",
    "at": 491.54,
-   "end": 491.84,
+   "end": 492.04,
    "rel": -18.5,
    "action": "soft click",
    "want": "soft click",
-   "file": "CLICK",
-   "length": "0.3 s",
+   "file": "RATCHET",
+   "length": "0.5 s",
    "place": "S09"
   },
   {
-   "id": "CLICK.14",
+   "id": "CLICK.8",
    "layer": "sfx",
-   "sound": "CLICK",
+   "sound": "click",
    "at": 493.76,
    "end": 494.06,
    "rel": -18.5,
    "action": "soft click",
    "want": "soft click",
-   "file": "CLICK",
+   "file": "click",
    "length": "0.3 s",
    "place": "S09"
   },
   {
-   "id": "STRETCHS.2",
+   "id": "STRETCHS.5",
    "layer": "sfx",
    "sound": "STRETCHS",
    "at": 496.16,
@@ -3424,7 +3662,7 @@
    "place": "S09"
   },
   {
-   "id": "HALL.4",
+   "id": "HALL.2",
    "layer": "amb",
    "sound": "HALL",
    "at": 499.83,
@@ -3437,25 +3675,12 @@
    "place": "S09"
   },
   {
-   "id": "HALL.5",
-   "layer": "sfx",
-   "sound": "HALL",
-   "at": 499.93,
-   "end": 501.43,
-   "rel": -24.5,
-   "action": "hall goes quiet",
-   "want": "hall goes quiet",
-   "file": "HALL",
-   "length": "1.5 s",
-   "place": "S09"
-  },
-  {
    "id": "CALM.7",
    "layer": "music",
    "sound": "1_calm",
    "at": 500.03,
    "end": 514.0649999999999,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "calm",
    "file": "1_calm",
@@ -3463,7 +3688,7 @@
    "place": "S09"
   },
   {
-   "id": "PAGE.18",
+   "id": "PAGE.14",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 504.09,
@@ -3489,7 +3714,7 @@
    "place": "S09"
   },
   {
-   "id": "BIRDS.5",
+   "id": "BIRDS.6",
    "layer": "amb",
    "sound": "BIRDS",
    "at": 514.06,
@@ -3502,12 +3727,12 @@
    "place": "S09"
   },
   {
-   "id": "PLAYFUL.8",
+   "id": "PLAYFUL.12",
    "layer": "music",
    "sound": "3_playful",
    "at": 514.26,
    "end": 529.5333333333333,
-   "rel": -16.0,
+   "rel": -8.0,
    "action": "story turn",
    "want": "playful",
    "file": "3_playful",
@@ -3515,7 +3740,7 @@
    "place": "S09"
   },
   {
-   "id": "BIRDS.6",
+   "id": "BIRDS.7",
    "layer": "sfx",
    "sound": "BIRDS",
    "at": 514.26,
@@ -3528,7 +3753,7 @@
    "place": "S09"
   },
   {
-   "id": "DING.1",
+   "id": "DING.4",
    "layer": "sfx",
    "sound": "ding",
    "at": 518.52,
@@ -3541,7 +3766,7 @@
    "place": "S09"
   },
   {
-   "id": "CLICK.3",
+   "id": "CLICK.9",
    "layer": "sfx",
    "sound": "click",
    "at": 518.78,
@@ -3554,7 +3779,7 @@
    "place": "S09"
   },
   {
-   "id": "POP.4",
+   "id": "POP.13",
    "layer": "sfx",
    "sound": "pop",
    "at": 518.87,
@@ -3580,7 +3805,7 @@
    "place": "S09"
   },
   {
-   "id": "PLATES.1",
+   "id": "PLATES.2",
    "layer": "sfx",
    "sound": "PLATES",
    "at": 520.32,
