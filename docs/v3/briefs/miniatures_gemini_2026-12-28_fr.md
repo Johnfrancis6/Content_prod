@@ -144,3 +144,5 @@ YouTube thumbnail, 16:9. Dark, cinematic sticker cartoon. CHARACTER: use the att
 ```
 
 Musk redessiné (Franco, 28/12/2026, avec la miniature « ELON MUSK » de Crayon Capital : « modifi un peu les trait de mon perso pour qu'il ressemble a celui ci ») : `system/thumbs/musk2.mjs`, première version refusée (« la face ne  ressemble pas a musk ») ; deuxième : mâchoire carrée, grand front, cheveux courts en arrière, yeux plissés, nez long, T-shirt noir uni ; notre propre dessin (D-103). À valider. Refusée aussi : « trop vieux  inspire toi  de l'image avec quelque petit ajustements ». Troisième version : visage jeune et lisse de trois quarts, grosse masse de cheveux, petits yeux ovales ; à nous : l'oreille, le nez, le menton, la fusée sur le T-shirt.
+
+Musk validé par Franco (« Valider ce Musk », 28/12/2026). Modèles : `musk2_stubborn`, `musk2_sly`, `musk2_worry`.
