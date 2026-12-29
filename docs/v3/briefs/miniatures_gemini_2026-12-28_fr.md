@@ -148,7 +148,7 @@ Musk redessiné (Franco, 28/12/2026, avec la miniature « ELON MUSK » de Crayon
 Musk validé par Franco (« Valider ce Musk », 28/12/2026). Modèles : `musk2_stubborn`, `musk2_sly`, `musk2_worry`.
 
 ## Dessin à l'encre, ombres franches (version actuelle, remplace la section précédente)
-Franco, 28/12/2026, sur l'image SpaceX : « trop lisse  avec changement de style ». Cause : les prompts demandaient des dégradés doux. Prompts envoyés, cinq images reçues le 28/12, noms ajoutés avec `system/thumbs/title.mjs` (exemple : `job_008_012.json`). À valider.
+Franco, 28/12/2026, sur l'image SpaceX : « trop lisse  avec changement de style ». Cause : les prompts demandaient des dégradés doux. Prompts envoyés, cinq images reçues le 28/12, noms ajoutés avec `system/thumbs/title.mjs` (exemple : `job_008_012.json`). Les cinq validées par Franco le 29/12/2026 : « je valide les miniature ».
 
 ### 1. SpaceX (joindre `musk2_stubborn`)
 ```
