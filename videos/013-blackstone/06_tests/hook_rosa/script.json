@@ -1,0 +1,146 @@
+{
+ "video": "013-blackstone",
+ "version": 7,
+ "locked": false,
+ "sections": [
+  {
+   "id": "S01",
+   "title": "A \u00b7 The hook",
+   "blocks": [
+    {
+     "id": "B01.01",
+     "context": "The biggest and the seller",
+     "where": "a street of towers at dusk; then a marble hall at night",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the subject named and shown at once, one huge fact, then the reversal",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "a black tower so tall that the camera has to climb; its windows light up one by one, a piggy bank in each; sign BLACKROCK; small label \"$15.5 trillion managed, 30 Sept 2026\"",
+       "facts": [
+        "F001"
+       ]
+      },
+      {
+       "text": "across the street a lower black tower, sign BLACKSTONE; on its shelf an empty dusty place with a price tag \"BLACKROCK \u00b7 sold 1994 \u00b7 $240,000,000 for the whole company\"",
+       "facts": [
+        "F037"
+       ]
+      },
+      {
+       "text": "Steve Schwarzman, badge, looks at the empty place, then at the tower through the window; he closes the blind: the picture says what he thinks",
+       "facts": []
+      },
+      {
+       "text": "two tills on the pavement; into each a hundred-dollar note; the big till gives a few coins, the small one a pile six times higher",
+       "facts": [
+        "F009",
+        "F010"
+       ]
+      }
+     ],
+     "sound": [
+      "windows, tick after tick; a blind"
+     ],
+     "lines": [
+      {
+       "id": "L01.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "This is Rosa. She's a nurse. Every month, a little of her pay goes into her pension. She never sees where it goes.",
+       "facts": [
+        "F001",
+        "F003"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L01.01.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Tonight, the house next door gets a new owner. So does the hotel down the road.",
+       "facts": [
+        "F001",
+        "F003"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L01.01.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Same buyer. Blackstone.",
+       "facts": [
+        "F001",
+        "F003"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L01.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And part of the money it's spending may come from people like her.",
+       "facts": [
+        "F001",
+        "F003"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L01.01.05",
+       "speaker": "CH02",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Hang on. Is that my pension?",
+       "facts": [
+        "F001",
+        "F003"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L01.01.06",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Could be. So who really gets rich here? Rosa, or the giant next door?",
+       "facts": [
+        "F001",
+        "F003"
+       ],
+       "keywords": [],
+       "words": 22
+      }
+     ],
+     "beats": []
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "words": 1809,
+  "dialogue_share": 0.006,
+  "est_duration_s": 696.875,
+  "wpm_used": 160
+ }
+}
