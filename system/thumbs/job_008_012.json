@@ -5,19 +5,19 @@
   "w": 1344,
   "h": 756,
   "zoom": [
-   1,
-   0,
-   48
+   0.885,
+   77,
+   126
   ],
-  "patch": "<rect width=\"1344\" height=\"50\" fill=\"#090c1a\"/>",
   "name": "SPACEX",
-  "base": 192,
-  "size": 228,
-  "width": 1270,
+  "base": 190,
+  "size": 238,
+  "width": 1280,
   "light": "#ff8a2a",
   "lift": 1.2,
   "head": "M500 143 L520 144 Q528 124 548 108 L590 84 L598 98 Q630 66 692 50 L700 66 Q752 62 806 96 L798 108 Q846 148 854 220 V300 H518 V190Z",
-  "over": "<ellipse cx=\"670\" cy=\"608\" rx=\"420\" ry=\"220\" fill=\"url(#g)\" opacity=\"0.4\" style=\"mix-blend-mode:screen\"/>"
+  "over": "<ellipse cx=\"670\" cy=\"610\" rx=\"380\" ry=\"200\" fill=\"url(#g)\" opacity=\"0.4\" style=\"mix-blend-mode:screen\"/>",
+  "bg": "spacex_bg.png"
  },
  {
   "raw": "nintendo.png",
@@ -25,13 +25,19 @@
   "w": 1344,
   "h": 756,
   "name": "NINTENDO",
-  "base": 206,
-  "size": 226,
-  "width": 1290,
+  "base": 208,
+  "size": 240,
+  "width": 1296,
   "light": "#ffb52e",
   "lift": 1.28,
   "head": "M511 330 Q508 170 632 170 Q660 171 676 182 Q694 170 724 170 Q836 176 833 330 V400 H511Z",
-  "over": "<ellipse cx=\"670\" cy=\"640\" rx=\"420\" ry=\"190\" fill=\"url(#g)\" opacity=\"0.45\" style=\"mix-blend-mode:screen\"/>"
+  "over": "<ellipse cx=\"670\" cy=\"648\" rx=\"400\" ry=\"180\" fill=\"url(#g)\" opacity=\"0.45\" style=\"mix-blend-mode:screen\"/>",
+  "zoom": [
+   0.95,
+   34,
+   40
+  ],
+  "bg": "nintendo_bg.png"
  },
  {
   "raw": "s1.png",
@@ -39,16 +45,22 @@
   "w": 756,
   "h": 1344,
   "name": "MUSK",
-  "base": 262,
-  "size": 250,
+  "base": 330,
+  "size": 262,
   "width": 690,
   "sub": "SOLD IT TO HIMSELF",
-  "subBase": 372,
-  "subSize": 80,
-  "subWidth": 690,
+  "subBase": 444,
+  "subSize": 84,
+  "subWidth": 620,
   "light": "#ffc83d",
   "lift": 1.2,
-  "over": "<ellipse cx=\"378\" cy=\"960\" rx=\"360\" ry=\"260\" fill=\"url(#g)\" opacity=\"0.45\" style=\"mix-blend-mode:screen\"/>"
+  "over": "<ellipse cx=\"378\" cy=\"1078\" rx=\"360\" ry=\"260\" fill=\"url(#g)\" opacity=\"0.4\" style=\"mix-blend-mode:screen\"/>",
+  "zoom": [
+   1,
+   0,
+   118
+  ],
+  "bg": "s1_bg.png"
  },
  {
   "raw": "s2.png",
@@ -56,16 +68,22 @@
   "w": 756,
   "h": 1344,
   "name": "TESLA",
-  "base": 250,
-  "size": 232,
+  "base": 325,
+  "size": 250,
   "width": 690,
   "sub": "WHOSE GARAGE?",
-  "subBase": 358,
-  "subSize": 88,
-  "subWidth": 690,
+  "subBase": 440,
+  "subSize": 92,
+  "subWidth": 610,
   "light": "#ff9a35",
   "lift": 1.2,
-  "over": "<ellipse cx=\"273\" cy=\"946\" rx=\"6.5\" ry=\"5.5\" fill=\"#cf2a22\"/>"
+  "over": "<ellipse cx=\"273\" cy=\"1064\" rx=\"6.5\" ry=\"5.5\" fill=\"#cf2a22\"/>",
+  "zoom": [
+   1,
+   0,
+   118
+  ],
+  "bg": "s2_bg.png"
  },
  {
   "raw": "s3.png",
@@ -75,18 +93,19 @@
   "zoom": [
    1.2,
    -60,
-   -70
+   45
   ],
   "name": "MUSK",
-  "base": 262,
-  "size": 250,
+  "base": 330,
+  "size": 262,
   "width": 690,
   "sub": "KEPT OUT",
-  "subBase": 384,
+  "subBase": 452,
   "subSize": 112,
-  "subWidth": 600,
+  "subWidth": 560,
   "light": "#ffc83d",
   "lift": 1.12,
-  "patch": "<defs><linearGradient id=\"ft\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#05080f\"/><stop offset=\".76\" stop-color=\"#05080f\"/><stop offset=\"1\" stop-color=\"#05080f\" stop-opacity=\"0\"/></linearGradient><linearGradient id=\"fb\" x1=\"0\" y1=\"1\" x2=\"0\" y2=\"0\"><stop offset=\"0\" stop-color=\"#05080f\"/><stop offset=\".45\" stop-color=\"#05080f\"/><stop offset=\"1\" stop-color=\"#05080f\" stop-opacity=\"0\"/></linearGradient></defs><rect y=\"0\" width=\"756\" height=\"500\" fill=\"url(#ft)\"/><rect y=\"1080\" width=\"756\" height=\"264\" fill=\"url(#fb)\"/>"
+  "bg": "s3_bg.png",
+  "patch": "<defs><linearGradient id=\"ft\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#05080f\"/><stop offset=\".76\" stop-color=\"#05080f\"/><stop offset=\"1\" stop-color=\"#05080f\" stop-opacity=\"0\"/></linearGradient><linearGradient id=\"fb\" x1=\"0\" y1=\"1\" x2=\"0\" y2=\"0\"><stop offset=\"0\" stop-color=\"#05080f\"/><stop offset=\".45\" stop-color=\"#05080f\"/><stop offset=\"1\" stop-color=\"#05080f\" stop-opacity=\"0\"/></linearGradient></defs><rect y=\"150\" width=\"756\" height=\"480\" fill=\"url(#ft)\"/><rect width=\"756\" height=\"152\" fill=\"#05080f\"/>"
  }
 ]

@@ -4,3 +4,5 @@ Thumbnails in the D-153 style (`lit.mjs`: models lit from below in a dark scene,
 Last step for every picture: `name.mjs JOB.json` (giant name behind the head, lights lifted); example: `job_010_sony.json` (paths relative to the picture folder).
 
 `title.mjs JOB.json`: name behind a hand-traced head for the inked pictures, 16:9 or 9:16 with a second line (example `job_008_012.json`: SpaceX, its three Shorts, Nintendo). `ink.py`: takes the airbrushed look off a generated picture. `musk2.mjs OUT mood:colour:ink`: models with hard shadows.
+
+`place.py RAW OUT zoom dx dy`: shrinks or moves the picture first so that the head never hides the name (then `bg` and `zoom` in the `title.mjs` job).
