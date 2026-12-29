@@ -3,7 +3,7 @@ import json,sys,numpy as np,soundfile as sf
 from faster_whisper import WhisperModel
 from scipy.signal import resample_poly
 SR=24000; pick=json.loads(sys.argv[1]) if len(sys.argv)>1 else {}
-gap=[1.15,.42,.75,.45,.5,1.1]; txt=[l['text'] for l in json.load(open('script.json'))['sections'][0]['blocks'][0]['lines']]
+gap=[1.15,.42,.75,.45,.5,1.1]; txt=[l['text'] for l in json.load(open('hook_lines.json'))['sections'][0]['blocks'][0]['lines']]
 m=WhisperModel('small.en',device='cpu',compute_type='int8'); t=.35; parts=[];words=[]
 for i,x in enumerate(txt):
     d=pick.get(str(i+1),'take1236'); y,_=sf.read(f'{d}/L01.01.0{i+1}.wav'); y=y if y.ndim==1 else y.mean(1)
@@ -15,4 +15,4 @@ for i,x in enumerate(txt):
     parts.append((t,y)); t+=len(y)/SR+gap[i]
 o=np.zeros(int(t*SR)+1)
 for a,y in parts: i=int(a*SR); o[i:i+len(y)]+=y
-sf.write('voice.wav',o,SR); json.dump({'lines':words,'end':round(t,2)},open('words.json','w')); print('end',t)
+sf.write('voice.wav',o,SR); json.dump({'lines':words,'end':round(t,2)},open('hook_times.json','w')); print('end',t)

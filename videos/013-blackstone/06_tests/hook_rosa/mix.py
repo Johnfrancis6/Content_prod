@@ -1,6 +1,6 @@
 import json,re,subprocess,sys,numpy as np,soundfile as sf
 sys.path.insert(0,'/home/user/Content_prod/system/sound_v3'); from effects import effect,music,SR
-D='/tmp/claude-0/s/775772029901/scratchpad/snd/'; T=json.load(open('cues.json')); W=json.load(open('words.json')); n=int(W['end']*SR)
+D='/tmp/claude-0/s/775772029901/scratchpad/snd/'; T=json.load(open('cues.json')); W=json.load(open('hook_times.json')); n=int(W['end']*SR)
 def load(f): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2).astype(float)
 def lufs(f): return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
 subprocess.run(['ffmpeg','-v','error','-y','-i','voice.wav','-af','highpass=f=70','-ar',str(SR),'-ac','2','v48.wav'],check=True); v=load('v48.wav')*10**((-16-lufs('v48.wav'))/20); mix=np.zeros((n,2)); mix[:len(v)]+=v[:n]
