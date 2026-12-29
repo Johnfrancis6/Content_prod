@@ -1,0 +1,59 @@
+[
+ {
+  "raw": "giant.png",
+  "bg": "giant_bg.png",
+  "zoom": [
+   0.85,
+   120,
+   128
+  ],
+  "w": 1344,
+  "h": 756,
+  "name": "BLACKSTONE",
+  "out": "Blackstone_1_geant.png",
+  "base": 181,
+  "size": 224,
+  "width": 1296,
+  "light": "#ffb23e",
+  "lift": 1.1,
+  "over": "<ellipse cx=\"700\" cy=\"720\" rx=\"560\" ry=\"150\" fill=\"url(#g)\" opacity=\"0.16\" style=\"mix-blend-mode:screen\"/>"
+ },
+ {
+  "raw": "money.png",
+  "bg": "money_bg.png",
+  "zoom": [
+   1.08,
+   -54,
+   -4
+  ],
+  "w": 1344,
+  "h": 756,
+  "name": "BLACKSTONE",
+  "out": "Blackstone_2_argent.png",
+  "base": 181,
+  "size": 224,
+  "width": 1296,
+  "light": "#ffc83d",
+  "lift": 1.18,
+  "over": "<ellipse cx=\"690\" cy=\"600\" rx=\"430\" ry=\"200\" fill=\"url(#g)\" opacity=\"0.4\" style=\"mix-blend-mode:screen\"/>"
+ },
+ {
+  "raw": "brand.png",
+  "bg": "brand_bg.png",
+  "zoom": [
+   1.13,
+   -86,
+   -62
+  ],
+  "w": 1344,
+  "h": 756,
+  "name": "BLACKSTONE",
+  "out": "Blackstone_3_marque.png",
+  "base": 205,
+  "size": 184,
+  "width": 1030,
+  "light": "#ffc04d",
+  "lift": 1.2,
+  "patch": "<ellipse cx=\"672\" cy=\"140\" rx=\"640\" ry=\"170\" fill=\"url(#g)\" opacity=\"0.2\" style=\"mix-blend-mode:screen\"/>"
+ }
+]
