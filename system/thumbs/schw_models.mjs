@@ -1,0 +1,4 @@
+// node system/thumbs/schw_models.mjs OUTDIR   → one model per mood, for Gemini
+import {mkdirSync} from 'fs'; import {shot} from './faces.mjs'; import {schw, P} from './schw.mjs';
+const out = process.argv[2]; mkdirSync(out, {recursive: true});
+await shot(['grin', 'joy', 'regret'].map((m) => [`<body style="margin:0;background:#141022"><svg width="1200" height="1200" viewBox="0 120 1200 1200"><path d="M0 1320 L120 900 L330 1010 L300 640 L520 860 L600 560 L700 860 L910 640 L880 1010 L1090 900 L1200 1320Z" fill="#ffb23e" opacity=".22"/><path d="M170 1320 L300 1080 L420 1130 L600 860 L790 1130 L910 1080 L1040 1320Z" fill="#ffb23e" opacity=".4"/>${schw({mood: m, arms: P('M420 1070 Q300 1120 270 1330 M786 1070 Q910 1120 940 1330', 'none', 22)})}</svg>`, 1200, 1200, `${out}/schwarzman_${m}.png`]));
