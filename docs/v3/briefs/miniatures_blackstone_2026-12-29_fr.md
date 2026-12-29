@@ -7,4 +7,4 @@ Partie commune : dessin à l'encre et ombres franches, comme dans `miniatures_ge
 2. L'argent (`schwarzman_joy`), texte BLACKSTONE : une vague de billets et de pièces sur les immeubles, il est dessus.
 3. La marque (`schwarzman_grin`, petit) : une tour noire avec une grande enseigne vide, où BLACKSTONE est écrit ici ; des câbles vers une maison, un hôtel, des immeubles.
 
-Images reçues et noms ajoutés le 29/12 (`system/thumbs/job_013.json`, Drive `013-blackstone/06_tests/miniature_D153`) : 1 géant, 2 argent, 3 marque. Choix de Franco attendu.
+Images reçues et noms ajoutés le 29/12 (`system/thumbs/job_013.json`, Drive `013-blackstone/06_tests/miniature_D153`) : 1 géant, 2 argent, 3 marque. Choix de Franco, 29/12 : « 3 », la marque, en principale ; le géant est rangé à côté pour un test, proposition non validée.
