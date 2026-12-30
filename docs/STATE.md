@@ -9,6 +9,7 @@ System **v3.2** (`docs/v3/`, D-102–D-108, brief `docs/v3/briefs/system_v3_2_br
 - Franco's answers (2026-12-20): images by Cloudflare (« utilise cloudflare »), sound heard at V4 only, two tracks (light: animatic not cut; videos up to ≈ 20 min), hook workshop lightened; weekly amended: Sunday ≤ 4 h = full packaging of 6 videos + thumbnail ideas described, thumbnails generated on each video's day.
 
 ## Open points
+- **013-blackstone** (2026-12-30): hook v3 awaits Franco's score (`HANDOVER.md`).
 - **012-nintendo** (2026-12-27): final film (8:49), waiting for V4.
 - **010-sony-sensor** (2026-12-27): final film (11:41) on Drive, V4 scored 4/5, go-ahead to publish not given (`HANDOVER.md`).
 - **009-jet-engines** (2026-12-27): final film made (15:15), V4 approved, Franco uploads.
@@ -25,7 +26,7 @@ System **v3.2** (`docs/v3/`, D-102–D-108, brief `docs/v3/briefs/system_v3_2_br
 - Gemini API image models: 429, free-tier limit 0 (all 6).
 - Sharpness gate: 99.5th pct |Laplacian| at 1280 px ≥ 110 (accepted images 127–208; blurred ≤ 33; 1/3 upscale ≤ 82).
 - YouTube Data API: `wd-yt outliers "Warren Buffett"` = 172 units (log `research_notes/yt/quota_log.jsonl`); `relevanceLanguage` does not separate languages.
-- Render ≈ 1.1 s per video second, 0 API calls; mix 40 s in ≈ 11 s; 3D toon only with `--gl=swangle`.
+- 3D toon only with `--gl=swangle`.
 - Machine: 4 CPU, no GPU, 15 GB.
 
 ## Not verified

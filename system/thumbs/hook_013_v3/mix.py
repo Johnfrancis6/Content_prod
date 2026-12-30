@@ -33,13 +33,13 @@ for k in ('rent', 'food'): fx('n/444431', T[k] - .02, .6, -20)
 fx('sfx/BILLS', T['rent'] - .5, .5, -24); fx('n/444431', T['later'] - .15, .5, -21); fx('n/400116', T['drop'] + .1, .8, -17); fx('cta/pop', T['drop'] + .14, .3, -21); fx('n/369710', T['drop'] + .12 + .1, .4, -24, muf=1)
 for i in range(4): fx('n/449955', T['later'] + .1 + i * .39, .3, -32, muf=1)
 fx('sfx/SLURP', T['end3'] + .35, .4, -25)
-for i, k in enumerate(('h1', 'h2', 'h3')): fx('sfx/WHOOSH', T[k] - .16, .3, -25); fx(H, T[k], .7, [-13, -12, -9][i], [.05, .7, 2.0][i] - .005)
+for i, k in enumerate(('h1', 'h2', 'h3')): fx('sfx/WHOOSH', T[k] - .16, .3, -25); fx(H, T[k], .7, [-8, -7, -8][i], [.05, .7, 2.0][i] - .005)
 fx('n/500283', T['h3'], .8, -13); fx('sfx/STRETCHS', T['h3'] + .66, .35, -25); fx('n/447922', T['h3'] + .2, .3, -25)
 Q = [T['next1'] + .02, T['next2'] + .02, T['next2'] + .55, T['next2'] + .95, T['next2'] + 1.25]
 for i, q in enumerate(Q): fx('cta/swoosh', q - .4, .4, [-20, -20, -23, -25, -26][i]); fx(H, q, .5, [-12, -13, -16, -18, -20][i], [.7, 1.35, 2.0, .05, .7][i] - .005); fx('n/253659', q + .14, .2, -26 - i)
 fx('n/856174', T['nobody'] + .3, 3., -17)
 a = T['end5']; cs = a + .62; on = cs + .06; fx('n/369052', a - .45, 1.3, -16); fx('n/637161', a + .18, .7, -17); fx('n/253659', on, .3, -16); fx('n/181115', on + .6, 1.2, -18); fx('cta/pop', T['hang'] - .02, .3, -22)
-fx('sfx/KEYS', T['sold'] - .3, .9, -20); fx('sfx/SLIDE', T['who'] + .15, 1., -25); fx('n/444431', T['rosa'] - .1, .5, -23); fx('n/400116', T['rosa'] + .75, .8, -18)
+fx('sfx/KEYS', T['sold'] - .3, .9, -13); fx('sfx/SLIDE', T['who'] + .15, 1., -25); fx('n/444431', T['rosa'] - .1, .5, -23); fx('n/400116', T['rosa'] + .75, .8, -18)
 fx('n/856174', T['giant'] - .4, 3., -13); fx('n/825391', T['giant'] + .34, 3.2, -10); fx('n/253659', T['giant'] + .42, .3, -17)
 # the voice stays in front: the rest dips under it
 e = np.sqrt(np.convolve((X['voice'] ** 2).mean(1), np.ones(960) / 960, 'same')); g = np.convolve((e > .012).astype(float), np.hanning(int(.35 * SR)) / np.hanning(int(.35 * SR)).sum(), 'same').clip(0, 1)[:, None]
