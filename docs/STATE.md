@@ -1,5 +1,5 @@
 # State — 2026-12-20
-System **v3.2** (`docs/v3/`, D-102–D-108, brief `docs/v3/briefs/system_v3_2_brief.md`). Older history: Git log.
+System **v3.2** (`docs/v3/`, D-102–D-108, brief `docs/v3/briefs/system_v3_2_brief.md`).
 
 ## Where we are
 - **001-nvidia** published 2026-12-06 (https://youtu.be/wxtdeFH8ETw); **002-anthropic** published 2026-12-14 (https://youtu.be/xZJdzIk9I0A).
