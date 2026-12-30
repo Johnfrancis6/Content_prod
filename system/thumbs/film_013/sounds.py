@@ -57,7 +57,7 @@ FX = {
  '09': [('kit/KIT_CUP_A_ov', .2, .7, -21), (POP, '1 rich', .4, -18), (COIN, '2 both -.05', .6, -17, dict(n=6, gap=.2)), ('a10/WATER', '2 both', 1.6, -23), (SW, '2 lose', .5, -21), ('n/856174', "3 doesn't", 2.6, -17), ('a10/WATER', '3 same -.6', 1., -25), (SW, '3 loses', .5, -20), (ENV, '3 bill', .5, -17), (COIN, '3 comes', .6, -18, dict(n=4, gap=.5)), ('sfx/STRETCHS', '3 thinner', .6, -21),
   ('n/856174', '4 giant', 2.4, -19), (THUD, "4 isn't", .5, -17), ('sfx/SCRIBBLE', '4 owns +.1', .5, -19), (THUD, '4 paid -.1', .6, -15), (COIN, '4 paid +.2', .4, -20, dict(n=3, gap=.35)), (POP, "4 teachers", .3, -19), (POP, "4 firefighters", .3, -19), (POP, "4 nurses", .3, -18),
   ('n/182351', "5 five -.45", .62, -18), (STEP, "5 five +.4", .3, -14), (CLK, '5 five +.41', .2, -20), ('n/56268', '5 payday +.1', .4, -18), (ENV, '5 rent', .6, -19), (ENV, '5 food', .6, -19), (ENV, '5 later -.1', .5, -20), (COIN, '5 later +.85', .8, -15), ('kit/KIT_CLO_A_ov', '5 turns', .5, -22), (THUD, '5 turns +.4', .3, -21, dict(muf=1)), ('kit/KIT_PAP_ov', '5 reads', .6, -17),
-  (POP, '6 tell', .3, -20), ('kit/KIT_PAP_ov', '6 do', .5, -20), (DING, '6 yours e +.1', 1., -18)],
+  (POP, '6 tell', .3, -20), ('kit/KIT_PAP_ov', '6 do', .5, -20), (DING, '6 yours e +.1', 1., -18), (SW, '6 yours e +1.', .5, -22)],
 }
 AMB = [('a12/CITYN', ('02', 0), ('02', '5 it -.2'), 30, -40), ('a12/KITCHEN', ('02', '5 it -.2'), ('02', '7 so -.1'), 5, -44), ('a08/amb/HALL', ('02', '7 so -.1'), ('02', '8 blackstone'), 4, -42), ('a12/NIGHT', ('02', '8 blackstone'), ('02', '9 now'), 3, -42),
  ('a10/OFFICE', ('02', '9 now'), ('03', '4 then -.1'), 20, -43), ('kit/KIT_CUP_A_ov' if 0 else 'a12/KITCHEN', ('03', '4 then -.1'), ('03', '6 one'), 40, -40), ('a10/OFFICE', ('03', '6 one'), ('04', 0), 70, -42),
