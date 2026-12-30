@@ -9,3 +9,4 @@
 - Measured: 1920x1080, 30 fps, -14.2 LUFS, true peak -1.3 dBTP, no black or frozen passage; speech recognition on the mix finds every word. **Nobody has listened to it by ear yet.**
 - Title and main thumbnail unchanged. The old 013 files are kept.
 - Next, after the score: his notes on the hook, then his go-ahead on the script, then the moment sheets of the other sections.
+- To weigh after the score (redesign session, 008 at D+3, ≈ 45 engaged views, tendency only; `docs/v3/tests.md`): 69.9 % still there at 0:30, about half at 1:30, then almost flat. The minute after the hook must keep its energy: re-read section 2 of the script with that in mind.
