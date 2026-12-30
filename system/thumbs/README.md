@@ -10,3 +10,5 @@ Last step for every picture: `name.mjs JOB.json` (giant name behind the head, li
 `hook_013.mjs OUT WORDS.json [seconds|cues]`: 013, hook « Rosa » (28 s, about 25 s to draw), with `rosa.mjs` (Rosa, Penny) and `night.mjs` (street props).
 
 `schw.mjs`: Steve Schwarzman in the thumbnail style, animated; `schw_models.mjs OUT`: his models for Gemini; `street_013.mjs OUT [frames]`: 8 s style test of the films (D-154), 240 frames in about 10 s.
+
+`scenes/`: film look drawn by hand (2026-12-30, not approved yet): `kit.mjs` (line, light, faces, props), `rosa_hook.mjs OUT [1,2,..]` (six scenes of the hook of 013).
