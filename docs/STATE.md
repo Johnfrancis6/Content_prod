@@ -4,12 +4,12 @@ System **v3.2** (`docs/v3/`, D-102–D-108, brief `docs/v3/briefs/system_v3_2_br
 ## Where we are
 - **001-nvidia** published 2026-12-06 (https://youtu.be/wxtdeFH8ETw); **002-anthropic** published 2026-12-14 (https://youtu.be/xZJdzIk9I0A).
 - **003-nvidia**: block D (`videos/003-nvidia/HANDOVER.md`), finishes on v3.
-- **004-buffett**: block C (session C 2, `videos/004-buffett/HANDOVER.md`). v3.2 applies to its thumbnail, block D and complex images (default, Franco did not object). Test set made 2026-12-20: 3 generated T1 thumbnails (`07_publish/thumbnails/T1_gen_A/B/C.png`) + scene `bg_L2_annual_meeting.png`, all past the gate; Franco to pick.
+- **004-buffett**: block C (session C 2, `videos/004-buffett/HANDOVER.md`). v3.2 applies to its thumbnail, block D and complex images. Test set made 2026-12-20: 3 generated T1 thumbnails (`07_publish/thumbnails/T1_gen_A/B/C.png`) + scene `bg_L2_annual_meeting.png`, all past the gate; Franco to pick.
 - **v3.2 done** (system session 2026-12-20): images and thumbnails generated (`wd-image`, Cloudflare FLUX.2), copy rule (D-103), weekly program (`docs/v3/weekly.md`, D-104), two tracks light/full, hook by the agent, sound lighter (D-105: 1–2 channel tracks, effects placed by the agent, heard at V4), caricature + logos + titles loosened (D-106), dubbing planned (D-107), bible rewritten (D-108, 1,622 words).
 - Franco's answers (2026-12-20): images by Cloudflare (« utilise cloudflare »), sound heard at V4 only, two tracks (light: animatic not cut; videos up to ≈ 20 min), hook workshop lightened; weekly amended: Sunday ≤ 4 h = full packaging of 6 videos + thumbnail ideas described, thumbnails generated on each video's day.
 
 ## Open points
-- **013-blackstone** (2026-12-30): V4 validated 4/5, corrected final (9:07) on Drive, Franco uploads; 3 Shorts in production.
+- **013-blackstone** (2026-12-30): V4 validated 4/5, corrected final (9:07) on Drive, Franco uploads; 3 Shorts made, score awaited.
 - **012-nintendo** (2026-12-27): final film (8:49), waiting for V4.
 - **010-sony-sensor** (2026-12-27): final film (11:41) on Drive, V4 scored 4/5, go-ahead to publish not given (`HANDOVER.md`).
 - **009-jet-engines** (2026-12-27): final film made (15:15), V4 approved, Franco uploads.
