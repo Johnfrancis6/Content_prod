@@ -17,7 +17,7 @@ FX = {
   ('sfx/SCRIBBLE', '2 even +.2', 1.0, -23), (SW, '2 black -.1', .4, -20), (SW, '2 stone -.1', .4, -20), (THUD, '2 blackstone -.02', .6, -14), (DING, '2 lovely', .7, -23), ('a10/CRICKET', '2 nobody', 1.6, -25),
   (THUD, '3 buy', .5, -15), (HAM, '3 make', .5, -16, dict(n=3, gap=.24, st=.045)), (DING, '3 better', .7, -20), ('sfx/CHACHING', '3 sell', 1.4, -20), (SW, '3 sell +.3', .5, -22), ('kit/KIT_CLO_B_ov', "3 other", .5, -23), ('sfx/GULP', '3 money', .3, -23),
   ('sfx/SCRIBBLE', '3 write -.1', 1.0, -23), (SW, '3 write +.2', .4, -23, dict(n=5, gap=.3)), ('kit/KIT_PAP_ov', '3 imagine', .5, -21), ('sfx/BILLS', '3 five', .9, -21), (THUD, '3 phone', .4, -19), ('a10/CRICKET', '3 never', 1.6, -25),
-  ('kit/KIT_CUP_A_ov', '4 then', .7, -23), ('sfx/PLATES', '4 lunch', .5, -21), ('kit/KIT_PAP_ov', '4 menu', .7, -18), (POP, '4 desserts', .3, -22), ("sfx/SCRATCH", "4 aren't", .5, -22), (POP, '4 calories', .3, -19),
+  ('kit/KIT_CUP_A_ov', '4 then', .7, -23), (DING, '4 yes', .6, -23), ('sfx/SLIDE' if 0 else 'sfx/PLATES', '4 lunch', .5, -21), ('kit/KIT_CLO_B_ov', '4 giant -.05', .5, -17), (SW, '4 giant -.05', .4, -23), ('kit/KIT_PAP_ov', '4 menu', .7, -18), (POP, '4 desserts', .3, -22), ("sfx/SCRATCH", "4 aren't", .5, -22), (POP, '4 calories', .3, -19),
   ('sfx/PLATES', '5 why -.6', .4, -24), (POP, '5 why -.1', .3, -23), ('sfx/GASP', '5 dollars', .8, -25), ('sfx/PLATES', '5 dollars e +.1', .6, -18),
   (THUD, '6 yes', .4, -20), (STEP, '6 yes +.3', .3, -23, dict(n=4, gap=.36)), (DING, '6 changes', .7, -23), (SW, '6 nobody', .4, -24), (POP, '6 asks', .3, -20, dict(n=3, gap=.22)),
   (THUD, '7 money', .4, -21), (STEP, '7 within', .3, -25, dict(n=5, gap=.4)), ('sfx/DOOR', '7 something', 1.0, -18), ('n/856174', '7 back', 2.2, -19), (POP, '7 sell', .3, -19)],
