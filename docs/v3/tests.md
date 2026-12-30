@@ -25,6 +25,7 @@ Approved by Franco on 2026-12-27 (« Valider le programme »). Aim: find which f
 | start | 007 | thumbnail A (character), before T1 | D+2 (2026-12-27) | ≈ 200 (23.3 h ÷ 7:00) | 3,800 | 3.2 | 38 | +1 | 606 public views; no spoken subscribe call |
 | start | 008 Short 1 (MUSK vs MUSK) | — | 11 h (2026-12-27) | ≈ 527 (70.6 % of 747) | — | — | — | +1 | 70.6 % stayed to watch; 8 likes |
 | start | 008 Short 1 (MUSK vs MUSK) | — | ≈ 17 h (2026-12-27) | ≈ 850 (70.6 % of 1.2K) | — | — | — | +2 | 523 views in the last 60 minutes; 95 % Shorts feed; 11 likes; 5.0 h |
+| reading | 008 SpaceX (long) | drawn Musk thumbnail live on the day of reading (date of the change not known) | D+3 (2026-12-30) | ≈ 45 (2.9 h ÷ 3:54) | 1,600 | 2.1 | 39 | +1 | 170 public views; 69.9 % at 0:30; 1 like; 82 % Browse, 12 % Suggested. A tendency only |
 
 ## Status
 - **From 013 (D-146)**: thumbnails keep one formula (known name, drawn face, same style). T1 goes on with 007 and the thumbnails already made for 009 to 012; later A/B tests change one thing inside the formula (expression, or the object behind, or the words).
