@@ -17,3 +17,5 @@ Images : `system/thumbs/scenes/rosa_hook.mjs OUT`, outils `kit.mjs`. Drive : `01
 À vérifier avant la voix : une rue entière est une image (Blackstone dit posséder environ 0,06 % des maisons américaines, F068) ; F063 pour les achats de maisons. Rosa et le commissaire sont inventés.
 
 Retour de Franco, 30/12 : « dessinne bien les trais ( ils sont mal un peu  dregradee) ». Cause : un filtre déformait les pixels. Les traits sont maintenant redessinés en vecteur (`ink()` dans `kit.mjs`), images en 2560 px. Note attendue.
+
+**Validé par Franco le 30/12** (les six scènes, traits refaits) : « je valide mais je veux que la session de conception fasse chaque  moment de maniere miniteux sans oublier les details important , bien captiver le  viewer  par  la qualiter du contenu et de la narration.mais avant de lancer  le process dis moi   ce que tu as compris des lacunes que j'ai signaler , ce que tu en deduis , les partie non  soulignes et les ameliorations futurs ». La session dédiée ne s'ouvre pas avant son accord sur cette analyse.
