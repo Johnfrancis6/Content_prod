@@ -1,0 +1,6 @@
+"""Hook sound + body sound → film mix. join.py PLAN.json BODY.wav OUT.wav. The body starts at `hook_len`, without its first `body_cut` seconds (silence before the first word); what the hook still sounds after that point fades under it in 0.8 s, so a shorter hook has no cut tail (Franco, 2026-12-30: « reduit le temps more a la  seconde 0:38-39 »)."""
+import json, subprocess, sys, numpy as np
+P = json.load(open(sys.argv[1])); SR = 48000; Q = lambda f: np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2).astype(float)
+h, b = Q(P['hook']), Q(sys.argv[2])[int(round(P.get('body_cut', 0) * SR)):]; f = int(.06 * SR) * (P.get('body_cut', 0) > 0); b = b.copy(); b[:f] *= np.linspace(0, 1, f)[:, None]; k = int(round(P['hook_len'] * SR)); y = np.zeros((k + len(b), 2)); m = min(k, len(h)); y[:m] = h[:m]; y[k:] = b
+t = h[k:k + int(.8 * SR)]; y[k:k + len(t)] += t * np.linspace(1, 0, len(t))[:, None] ** 1.5 if len(t) else 0; print('peak', round(20 * np.log10(np.abs(y).max()), 2), 'dBFS;', round(len(y) / SR, 3), 's')
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-i', '-', '-c:a', 'pcm_s24le', sys.argv[3]], input=y.astype(np.float32).tobytes(), check=True)

@@ -9,7 +9,7 @@ Préparé le 2026-12-30. Je ne publie rien : c'est toi qui mets la vidéo en lig
 ## Les fichiers
 | Quoi | Fichier |
 |---|---|
-| Vidéo finale | `013-blackstone_final_v4_decors.mp4` : @DUR@, 1080p |
+| Vidéo finale | `013-blackstone_final.mp4` : @DUR@, 1080p |
 | Miniatures | `thumbnail_0_BLACKSTONE_main.jpg` (principale), `thumbnail_0b_BLACKSTONE_test.jpg` (test) |
 | Titres | `titles.txt` |
 | Description | `description.txt` (courte, 9 chapitres, 3 liens) |
@@ -18,7 +18,7 @@ Préparé le 2026-12-30. Je ne publie rien : c'est toi qui mets la vidéo en lig
 | Français | pas encore fait pour cette version |
 
 ## Pas à pas dans YouTube Studio
-1. **Créer → Importer des vidéos** → `013-blackstone_final_v4_decors.mp4`.
+1. **Créer → Importer des vidéos** → `013-blackstone_final.mp4`.
 2. **Titre** : `Blackstone Explained: The Company That Sold BlackRock`
 3. **Description** : colle tout `description.txt`.
 4. **Miniature** : `thumbnail_0_BLACKSTONE_main.jpg`.

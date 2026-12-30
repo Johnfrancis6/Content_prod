@@ -1,6 +1,20 @@
 [
  {
-  "path": "00_PUBLISH/013-blackstone_final_v4_decors.mp4",
+  "path": "00_PUBLISH/013-blackstone_final.mp4",
+  "sha256": "fa6970cfb454f54c774a2ad260fe88dea5b003a8b51af8d3a8c696bba343b8fa",
+  "drive_id": "1PnQbfAfdCuoGA6T8-wjtXf27Ii3gx-Bd",
+  "added": "2026-12-30",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/film_v3/013_film_v5_mix.flac",
+  "sha256": "95c3840607d500f3488196556ae40d6060756b63ccfda11493cf41c763573ec8",
+  "drive_id": "17Rqpq5Ps8qTDq4VNtopjaVDKsxRVe93Q",
+  "added": "2026-12-30",
+  "by": "production"
+ },
+ {
+  "path": "05_production/old_finals/013-blackstone_film_v4_decors.mp4",
   "sha256": "6336e417c582048e661fe756dfea3a2f73a55a28951d19b1c1c6403a988d0413",
   "drive_id": "1LSlbDBJLrkvOmu4K2-1R3zkVf4QvWVMN",
   "added": "2026-12-30",
@@ -14,7 +28,7 @@
   "by": "production"
  },
  {
-  "path": "00_PUBLISH/013-blackstone_final.mp4",
+  "path": "05_production/old_finals/013-blackstone_film_v3.mp4",
   "sha256": "41ad314a11c95c37225a0e28a49d49aa4cba69a2fab935e765b6ae5c508e6d5d",
   "drive_id": "1zx7cjK9StgqKj-LQxhE6k_6xajetClER",
   "added": "2026-12-30",

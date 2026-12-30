@@ -9,7 +9,7 @@ Préparé le 2026-12-30. Je ne publie rien : c'est toi qui mets la vidéo en lig
 ## Les fichiers
 | Quoi | Fichier |
 |---|---|
-| Vidéo finale | `013-blackstone_final_v4_decors.mp4` : 9 min 08, 1080p |
+| Vidéo finale | `013-blackstone_final.mp4` : 9 min 07, 1080p |
 | Miniatures | `thumbnail_0_BLACKSTONE_main.jpg` (principale), `thumbnail_0b_BLACKSTONE_test.jpg` (test) |
 | Titres | `titles.txt` |
 | Description | `description.txt` (courte, 9 chapitres, 3 liens) |
@@ -18,7 +18,7 @@ Préparé le 2026-12-30. Je ne publie rien : c'est toi qui mets la vidéo en lig
 | Français | pas encore fait pour cette version |
 
 ## Pas à pas dans YouTube Studio
-1. **Créer → Importer des vidéos** → `013-blackstone_final_v4_decors.mp4`.
+1. **Créer → Importer des vidéos** → `013-blackstone_final.mp4`.
 2. **Titre** : `Blackstone Explained: The Company That Sold BlackRock`
 3. **Description** : colle tout `description.txt`.
 4. **Miniature** : `thumbnail_0_BLACKSTONE_main.jpg`.
@@ -27,7 +27,7 @@ Préparé le 2026-12-30. Je ne publie rien : c'est toi qui mets la vidéo en lig
    - **Contenu modifié** : **Non**, ta décision pour la chaîne (D-79, D-84 Q15). Tu peux cocher « Oui » par prudence.
    - **Langue** : anglais. **Sous-titres** : « Avec code temporel » → `subtitles_en.srt`. **Catégorie** : Éducation.
    - **Tags** : `Blackstone, BlackRock, Steve Schwarzman, Larry Fink, private equity, Hilton, BREIT, pension funds, asset management, business story, company story`
-7. **Écran de fin** : de **9:02 à 9:08**. Une **vidéo** en haut à droite, au-dessus de la tirelire, et **S'abonner** à sa gauche (Rosa est à gauche, la tirelire en bas à droite).
+7. **Écran de fin** : de **9:01 à 9:07**. Une **vidéo** en haut à droite, au-dessus de la tirelire, et **S'abonner** à sa gauche (Rosa est à gauche, la tirelire en bas à droite).
 8. **Vérifications** : attends la fin du contrôle des droits d'auteur. Si YouTube signale quelque chose, envoie-moi une capture avant de publier.
 9. **Test des miniatures** (si ton compte l'a) : les 2 miniatures, même titre.
 10. **Visibilité** : d'abord **Non répertoriée**. Regarde-la une fois en entier, puis passe-la en **Publique**.

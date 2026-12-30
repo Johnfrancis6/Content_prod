@@ -55,7 +55,7 @@ e = np.sqrt(np.convolve((X['voice'] ** 2).mean(1), np.ones(960) / 960, 'same'));
 g = fftconvolve((e > .012).astype(float), h / h.sum(), 'same').clip(0, 1)[:, None]; X['music'] *= 10 ** ((2.5 - 3.5 * g) / 20); X['fx'] *= 10 ** ((3 - 1.5 * g) / 20)
 y = sum(X.values()); y *= 10 ** ((-14 - lufs(y)) / 20); wavfile.write('/dev/shm/m013.wav', SR, y.astype(np.float32)); B = O.replace('.wav', '_body.wav')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/dev/shm/m013.wav', '-af', 'aresample=192000,alimiter=limit=0.82:attack=3:release=60:level=0,aresample=48000', '-c:a', 'pcm_s24le', B], check=True)
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', P['hook'], '-i', B, '-filter_complex', f"[0:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{P['hook_len']},apad=whole_dur={P['hook_len']}[a];[a][1:a]concat=n=2:v=0:a=1", '-c:a', 'pcm_s24le', O], check=True)
+subprocess.run([sys.executable, str(H / 'join.py'), sys.argv[1], B, O], check=True)
 q = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', O, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr; print('final', re.findall(r'I:\s+(-?[\d.]+) LUFS', q)[-1], 'LUFS, true peak', re.findall(r'Peak:\s+(-?[\d.]+)', q)[-1], 'dBTP;', len(LOG), 'effects,', f'{n / SR:.1f} s')
 db = lambda z: 20 * np.log10(np.sqrt((z ** 2).mean()) + 1e-9)
 for s, v in S.items():
