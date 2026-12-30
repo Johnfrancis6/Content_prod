@@ -194,5 +194,19 @@
   "target": "6:05, 5:25",
   "problem": "Two amounts on screen contradict the voice",
   "resolution": "Corrected; 17 of 20 faults fixed"
+ },
+ {
+  "id": "N0015",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "session 013, 2026-12-30, answer to « Quelle note sur 5 donnes-tu au hook ? »",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "animated hook v3",
+  "problem": "Franco, 2026-12-30: « 4/5 » (no comment)",
+  "resolution": "The brief asks for 4/5 at least before the film: production goes on, chapter by chapter. The score covers the animated hook only; the script of the other sections has not been scored."
  }
 ]
