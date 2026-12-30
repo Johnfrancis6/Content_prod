@@ -1,4 +1,4 @@
-"""Every sound of film v3 → its licence id. Writes licences_film_v3.json; fails if one is missing or not ok. Run with the Python of the sound mix."""
+"""Every sound of film v3 → its licence id. Writes licences_film_v3.md; fails if one is missing or not ok. Run with the Python of the sound mix."""
 import ast, glob, json, re, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[3]; sys.path.insert(0, str(R / 'system/thumbs/film_013')); import sounds as s
@@ -18,6 +18,6 @@ for i, x in L.items():
 U = {'1_calm': 'LIC-MUS-0001', '2_poised': 'LIC-MUS-0002', '3_playful': 'LIC-MUS-0003', '3_playful_alt': 'LIC-MUS-0004', '6_energy': 'LIC-MUS-0005'}; O = {}
 for u in sorted({r[0] for v in s.FX.values() for r in v} | {a[0] for a in s.AMB}): b = u.split('/')[-1]; O[u] = F.get(b) if u[0] == 'n' else K.get(b.replace('_ov', '')) if u.startswith('kit') else M.get(b)
 for m in s.MUS: O['music/' + m[0]] = U.get(m[0])
-bad = [k for k, v in O.items() if not v or L[v]['status'] != 'ok']; json.dump(O, open(Path(__file__).with_suffix('.json'), 'w'), indent=1); print(len(O), 'sounds; missing or not ok:', bad)
+bad = [k for k, v in O.items() if not v or L[v]['status'] != 'ok']; Path(__file__).with_suffix('.md').write_text('# Sounds of film v3 and their licence (`channel/licences.json`)\n\n' + ''.join(f'- {k}: {v}\n' for k, v in O.items())); print(len(O), 'sounds; missing or not ok:', bad)
 if '-v' in sys.argv: [print(k, v, L[v]['item'][:70]) for k, v in O.items() if v]
 sys.exit(bool(bad))

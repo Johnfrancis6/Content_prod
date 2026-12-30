@@ -25,6 +25,7 @@ def at(sec, q):                                                                 
         if len(w) <= int(m[4] or 0): raise SystemExit(f'{sec}: no word for {q}')
         v = w[int(m[4] or 0)][2 if m[5] else 1]
     return s['t0'] + v + float(m[6] or 0)
+MUS, AMB = ([x for x in T if x[1][0] in S and x[2][0] in S] for T in (MUS, AMB)); FX = {k: v for k, v in FX.items() if k in S}
 def put(k, y, t):
     i = max(0, int(t * SR)); y = y[:max(0, n - i)]; X[k][i:i + len(y)] += y
 def fades(y, a, b): i, o = int(a * SR), int(b * SR); y[:i] *= np.linspace(0, 1, i)[:, None]; y[-o:] *= np.linspace(1, 0, o)[:, None] ** 1.5; return y

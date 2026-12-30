@@ -5,9 +5,19 @@ CH = {'02': "Whose money is it?", '03': 'Two men and a phone', '04': 'The cake c
 
 t0 = P['hook_len']; W = [(HT['words'], 0)]; ch = [(0, 'Five in the morning')]
 for s in P['sections']: J = json.load(open(s['times'])); W.append((J['words'], t0)); ch.append((t0, CH[s['id']])); t0 += round(J['end'] * 30) / 30
+SCRIPT = """It's almost five in the morning. Rosa's asleep. Her street isn't. Five o'clock. She's a nurse. Somebody has to be up first. Today's payday. This much for rent. This much for food. And a little for later, for the day that alarm stops ringing. Next door, a man is hammering in a sign. Blackstone. Then the next house. And the next. Nobody here has ever met the buyer. So whose money is it? Hang on. Is that my pension? It could be. So when a street gets sold, who gets rich? Rosa? Or the giant who bought it?""".split()
+hook = True
 cues = []
 for lines, off in W:
     for w in lines:
+        w = [list(x) for x in w]  # split words of the recogniser joined back: o 'clock, second -hand
+        for i in range(len(w) - 1, 0, -1):
+            j = next((k for k in ("o'clock", 'second-hand', 'twenty-six', 'Twenty-four') if (w[i - 1][0] + w[i][0].lstrip('-')).replace("'", '').lower().rstrip('.,?!') == k.replace("'", '').replace('-', '').lower()), None)
+            if j: w[i - 1][0] = j + w[i][0][len(w[i][0].rstrip('.,?!')):]; w[i - 1][2] = w[i][2]; del w[i]
+        if hook:  # the hook's words come from the recogniser: take the script's spelling and punctuation
+            for x in w:
+                s = SCRIPT.pop(0); assert s.lower().strip('.,?') == x[0].lower().strip('.,?'), (s, x[0]); x[0] = s
+            hook = bool(SCRIPT)
         cur = []
         for i, (x, a, b) in enumerate(w):
             cur.append((x, a + off, b + off)); s = ' '.join(c[0] for c in cur); nxt = len(w[i + 1][0]) + 1 if i + 1 < len(w) else 0; gap = w[i + 1][1] - b if nxt else 9
@@ -19,4 +29,4 @@ def two(s):
 f = lambda t: f'{int(t // 3600):02d}:{int(t // 60 % 60):02d}:{int(t % 60):02d},{int(round(t % 1 * 1000)) % 1000:03d}'
 open(O + '/subtitles.srt', 'w').write('\n'.join(f'{i}\n{f(a)} --> {f(b)}\n{two(s)}\n' for i, (a, b, s) in enumerate(cues, 1)))
 C = '\n'.join(f'{int(t // 60)}:{int(t % 60):02d} {n}' for t, n in ch); D = open(O + '/description.template.txt').read().replace('@CHAPTERS@', C); open(O + '/description.txt', 'w').write(D)
-json.dump(dict(chapters=[dict(t=round(t, 3), title=n) for t, n in ch], running_time_s=round(t0, 3), subtitles=len(cues)), open(O + '/timing.json', 'w'), indent=1); print(C); print(len(cues), 'subtitles,', f'{t0:.1f} s; shortest', round(min(c[1] - c[0] for c in cues), 2))
+print(C); print(len(cues), 'subtitles,', f'{t0:.1f} s; shortest', round(min(c[1] - c[0] for c in cues), 2))
