@@ -3,7 +3,7 @@ export const K = '#17141c';
 export const p = (d, f = 'none', w = 5, s = K, x = '') => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${x}/>`;
 export const sh = (d, o = .28, c = '#1a1233') => `<path d="${d}" fill="${c}" opacity="${o}"/>`;
 export const g = (x, y, k, s, r = 0) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${Array.isArray(k) ? k.join(' ') : k})">${s}</g>`;
-let n = 0; export const clip = (d, s) => { const i = 'c' + n++; return `<clipPath id="${i}"><path d="${d}"/></clipPath><g clip-path="url(#${i})">${s}</g>`; };
+let n = 0; export const clip = (d, s) => { const i = 'clp_' + n++; return `<clipPath id="${i}"><path d="${d}"/></clipPath><g clip-path="url(#${i})">${s}</g>`; };
 export const hand = (s) => `<g class="ink">${s}</g>`;            // redrawn by ink() in the page
 // Clean ink line (Franco, 2026-12-30: « dessinne bien les trais ( ils sont mal un peu  dregradee) »): the shapes themselves are bent a little, never the pixels, so every edge stays sharp.
 // Runs in the page. amp: how far a line may leave its place, in pixels. A second, slightly shifted pass gives the thick and thin of a pen.

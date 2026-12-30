@@ -23,32 +23,39 @@ CH02 (tension): Hang on. Is that my pension?
 NARRATOR (question): It could be. So when a street gets sold, who gets rich? Rosa? Or the giant who bought it?
 
 ## S02 · The line on the payslip
-<!-- Q: how can a nurse's savings end up buying a house? -->
-### B02.01 · Breathe
-> where: the same street; the signs fold away one by one; the camera climbs above thousands of roofs
+<!-- Q: how can a nurse's money end up buying a house? Rewritten 2026-12-30 after the score of the hook: the minute after the hook must not slow down (008: half the viewers gone by 1:30). It is now a chase: Rosa follows her pig. -->
+### B02.01 · Follow the pig
+> where: the street of the hook, the giant still standing; then the roofs of a whole country; then Rosa runs
 > who: NARRATOR, CH02
-> intent: fairness first: the street is an image; then the true part
+> intent: fairness first, without slowing down: the street is an image; then the true part, then the chase
 > recon: yes
-> show: Rosa pulls the sign out of her neighbour's lawn, turns it over: the back says DRAWING; six roofs light up in a carpet of ten thousand [F068]
-> show: LINK one of the six lit windows becomes the little window of an envelope: her payslip
+> show: Rosa puts her palm up: the giant stops, one foot in the air; she pushes him with one finger: cardboard, he falls flat behind the roofs [F068]
+> show: ten thousand roofs, six lit; she counts them on her fingers
+> show: house, hotel and factory drop into the black car's boot; the pig squeezed between them
+> show: a big black pebble rolls past, half of it breaks off and rolls away; the officer watches it go, hat in hand
+> show: LINK the car drives off, Rosa runs after it in her slippers; it drives into a sheet of paper as tall as a wall: her payslip
 
-NARRATOR (calm): First, breathe. That street is a drawing. Nobody has bought all of it, and Rosa isn't real. By its own count, Blackstone owns about six American houses in every ten thousand [F068].
-NARRATOR (reveal): But it does buy houses. And hotels. And whole companies. And part of the money really does come from pensions [F025]. It's also the company that once owned half of BlackRock [F030], and let it go [F040]. We'll get to that. It still hurts.
-NARRATOR (question): So let's start with a piece of paper you know. Your payslip.
+NARRATOR (tension): Okay. Stop the giant. That street's a drawing, and so is Rosa. By its own count, the real giant owns about six American houses in every ten thousand [F068].
+NARRATOR (reveal): But the money part? That's real. It buys houses. And hotels. And whole companies. And some of that money does come from pensions [F025].
+NARRATOR (irony): It even owned half of BlackRock, once [F030]. And let it go [F040]. We'll get to that. It still hurts.
+NARRATOR (question): So how does a nurse's money end up in that car? Come on. Follow the pig.
 
-### B02.02 · Later
-> where: Rosa at the hospital, locker room, end of shift; then a hall full of piggy banks
+### B02.02 · The keeper
+> where: inside the payslip; a hall full of piggy banks; the keepers' door
 > who: NARRATOR, CH02
 > intent: what a pension fund is, from the viewer's own life; managed is not owned
 > recon: yes
-> show: her finger goes down the payslip and stops at the smallest line: LATER; the pig walks off the page, into a hall where thousands of pigs queue, each with a collar: TEACHER, FIREFIGHTER, NURSE [F027]
-> show: a tired clerk tries to feed them all; one pig nibbles his tie; he opens a door marked KEEPERS
-> show: a large hand takes ROSA'S PENSION; its thumb slides off the name
+> show: Rosa runs along the lines of the payslip, trips on the smallest: LATER; the pig drops out of it
+> show: a drawer: the pig sleeps in it, wakes up old with a white beard, and gets half a sandwich
+> show: a hall where hundreds of pigs queue, each with a collar: TEACHER, FIREFIGHTER, NURSE [F027]; one tired clerk with one bottle; one pig eats his tie
+> show: a door opens: BLACKSTONE, KEEPER; a black glove takes the lead; Rosa grabs the collar and turns it to us: ROSA'S PENSION
+> show: LINK the keeper's portraits on the wall: two young men, two desks, one phone
 
-NARRATOR (calm): Somewhere on it, there's a line you never look at. A little bit of your pay, gone, for later. It doesn't sleep in a drawer. If it did, by the time you're old, it would buy you half a sandwich.
-NARRATOR (calm): So it goes into a pension fund, with the money of thousands of other people. And the fund's job is to make it grow. It does some of that itself. And some of it, it hands to a keeper.
-NARRATOR (reveal): Blackstone is a keeper. So picture that pension as a piggy bank, and let's say Rosa's fund picked Blackstone. Many funds do [F026]. Nearly all the money it invests this way isn't its own [F028]. It gets to hold the pig. But read the collar. She still belongs to the savers.
-NARRATOR (question): Now, would you hand your pension to two men with a borrowed table and a phone that never rings? Because that's who they were.
+NARRATOR (calm): It starts on your payslip. There's a line on it you never look at. A little bit of your pay, gone, for later.
+NARRATOR (irony): Leave it in a drawer, and by the time you're old, it buys you half a sandwich.
+NARRATOR (calm): So it goes into a pension fund, with the money of thousands of other people. And the fund has to make them all grow. That's a lot of pigs. So it hands some of them to a keeper.
+NARRATOR (reveal): Blackstone is a keeper. Let's say Rosa's fund picked it. Many funds do [F026]. And nearly all the money it invests this way isn't its own [F028]. It gets to hold the pig. But read the collar. She still belongs to the savers.
+NARRATOR (question): Now, would you hand your pension to two men with a second-hand table, and a phone that never rings? Because that's who they were.
 
 ## S03 · Two desks and a phone
 <!-- Q: who would trust them first? -->
