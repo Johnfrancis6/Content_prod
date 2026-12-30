@@ -9,7 +9,7 @@ System **v3.2** (`docs/v3/`, D-102–D-108, brief `docs/v3/briefs/system_v3_2_br
 - Franco's answers (2026-12-20): images by Cloudflare (« utilise cloudflare »), sound heard at V4 only, two tracks (light: animatic not cut; videos up to ≈ 20 min), hook workshop lightened; weekly amended: Sunday ≤ 4 h = full packaging of 6 videos + thumbnail ideas described, thumbnails generated on each video's day.
 
 ## Open points
-- **013-blackstone** (2026-12-30): V4 validated 4/5, corrected final (9:07) on Drive, Franco uploads; 3 Shorts made, score awaited.
+- **013-blackstone** (2026-12-30): V4 validated 4/5, corrected final (9:07) on Drive, Franco uploads; 3 Shorts validated.
 - **012-nintendo** (2026-12-27): final film (8:49), waiting for V4.
 - **010-sony-sensor** (2026-12-27): final film (11:41) on Drive, V4 scored 4/5, go-ahead to publish not given (`HANDOVER.md`).
 - **009-jet-engines** (2026-12-27): final film made (15:15), V4 approved, Franco uploads.
