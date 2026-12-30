@@ -15,3 +15,5 @@ Images : `system/thumbs/scenes/rosa_hook.mjs OUT`, outils `kit.mjs`. Drive : `01
 | 6 | La voiture | Rosa: "Hang on. Is that my pension?" / It could be. The buyer is called Blackstone. So when a street gets sold, who gets rich: Rosa, or the giant who buys it? | sa tirelire à l'arrière |
 
 À vérifier avant la voix : une rue entière est une image (Blackstone dit posséder environ 0,06 % des maisons américaines, F068) ; F063 pour les achats de maisons. Rosa et le commissaire sont inventés.
+
+Retour de Franco, 30/12 : « dessinne bien les trais ( ils sont mal un peu  dregradee) ». Cause : un filtre déformait les pixels. Les traits sont maintenant redessinés en vecteur (`ink()` dans `kit.mjs`), images en 2560 px. Note attendue.
