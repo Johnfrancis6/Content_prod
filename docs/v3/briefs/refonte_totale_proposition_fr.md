@@ -1,6 +1,6 @@
-# Refonte totale : proposition (2026-12-31) — NON APPROUVÉE
+# Refonte totale : le nouveau système (2026-12-31)
 
-Rien ici n'est en vigueur avant l'accord de Franco. **[F]** = demandé par Franco le 31/12. **[P]** = proposé par l'agent. **[M]** = mesuré.
+Mise en place demandée par Franco le 31/12 (`nouveau_systeme_mise_en_place_2026-12-31.md`) ; les points [P] n'ont pas été approuvés un par un et peuvent être modifiés. **[F]** = demandé par Franco le 31/12. **[P]** = proposé par l'agent. **[M]** = mesuré.
 
 ## 1. Promesse
 - [F] Entreprises technologiques : partir du vécu des gens, basculer vers l'entreprise ; fonctionnement, histoire, modèle économique, appliqués à la vie courante. Test d'un mois, qualité d'abord, ton ludique.
