@@ -11,5 +11,6 @@ Nothing here is decided. One channel = an idea; three different channels = a can
 | 5 | One stable title formula, to convert viewers into subscribers | 63 channels with enough views | 5.5 against 3.3 subscribers per 1,000 views (small sample) | titles built one by one |
 | 6 | Judge a promise on about 8 long videos, then repeat what broke out | 85 channels with a breakout | 74 % broke out within 8 videos | the count of the 22-day experiment, if Franco agrees |
 | 7 | Fewer or no Shorts during the test | 353 new channels | 29 % reach 1,000 subscribers without Shorts, 7 % with 10–29 (cause unknown) | 1 Short per long video (D-150) |
+| 8 | Domain: technology, narrow angle "the hidden part inside something you own, and who gets paid" | The Apple Worm, Tradeoff Layer | 27 % of 55 new tech channels reach 1,000 subscribers, 19 % of 322 other business ones (small sample) | no target domain |
 
 ## Off the current question (later)
