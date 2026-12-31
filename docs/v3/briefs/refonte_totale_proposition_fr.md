@@ -43,12 +43,29 @@ Rien ici n'est en vigueur avant l'accord de Franco. **[F]** = demandé par Franc
 | 0. Centrale [F] | contrôle, cohérence, refus motivé | feu vert à chaque étape |
 | 1. Sujet et packaging [P] | sujets, preuves, faits sourcés, 4 paires | dossier, prompts Gemini des personnages |
 | 2. Script [F] | rédaction seule | script |
+| 2b. Lecture [F] | se met à la place du public, juge le script validé par Franco | courbe d'intérêt, fils, points de départ |
 | 3. Animatique [F] | plans, caméra, rythme | animatique |
 | 4. Animation [P] | personnages découpés, 2D, 3D, mascotte | image finale |
 | 5. Son [F] | voix, musique, bruitages, mixage | son final |
-- [P] Une session par métier pour les 3 vidéos du lot : 6 sessions par lot, au lieu de 15 ou plus. Une seule travaille à la fois.
+- [P] Une session par métier pour les 3 vidéos du lot : 7 sessions par lot, au lieu de 15 ou plus. Une seule travaille à la fois.
 - [P] La centrale monte le fichier final et prépare la publication.
-- [P] Franco décide à 3 moments : sujets et packaging ; animatique ; film final. Il fournit les planches Gemini, la voix et les musiques.
+- [P] Franco décide à 4 moments : sujets et packaging ; script ; animatique ; film final. Il fournit les planches Gemini, la voix et les musiques.
+
+## 6b. La lecture du public
+- [F] Après l'accord de Franco sur le script : évaluer captivité, intérêt, attention, clarté, dans la peau du public ; noter les fils de la narration. Des faits justes ne suffisent pas : l'intérêt vient de la capacité à faire comprendre et voyager, par des explications profondes et simples.
+- [P] Une session neuve : le titre, la miniature et le script, jamais le dossier. Trois spectateurs : fatigué, curieux, sans connaissance technique.
+- [P] Elle rend : l'intérêt passage par passage, les endroits où chacun partirait et pourquoi, le tableau des fils (ouvert, rappelé, fermé), les mots à double sens, ce qu'on sait raconter après une lecture. Chaque remarque cite la phrase.
+- [P] Refus si : un départ probable avant 60 s ; un fil sans réponse ni explication ; un principe que le lecteur ne sait pas redire ; deux passages plats de suite.
+- [P] Elle ne réécrit pas. La session Script corrige, deux tours au plus. Franco ne relit que les changements ; aucun de ses choix ne tombe sans son accord.
+- [P] Après publication, comparer ses prévisions à la courbe de rétention, et corriger la grille.
+- [M] Pourquoi pas seulement une note : le script de 010 avait reçu 4,1/5 en moyenne d'un lecteur automatique (film final).
+
+## 6c. Outils de clarté [P]
+- Fiche d'histoire : une phrase, une question, ce que le public y gagne.
+- Fiche de principe : idée, image familière, expérience à faire de tête, limite de l'image.
+- Lexique : un mot = une chose, une image par mécanisme.
+- Carte de scène : ce qu'on voit, ce qui change, ce qu'on ressent, ce qu'on veut savoir ensuite ; comprise sans le son.
+- Pilote de 60 s validé avant d'animer le reste.
 
 ## 7. Qualité (note sur 5, minimum 4 partout) [P]
 Compris sans le son · une question tenue · faits sourcés · chaque plan utile · mascotte utile · promesse du titre tenue · envie de voir la suivante.
