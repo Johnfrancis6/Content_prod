@@ -12,5 +12,9 @@ Nothing here is decided. One channel = an idea; three different channels = a can
 | 6 | Judge a promise on about 8 long videos, then repeat what broke out | 85 channels with a breakout | 74 % broke out within 8 videos | the count of the 22-day experiment, if Franco agrees |
 | 7 | Fewer or no Shorts during the test | 353 new channels | 29 % reach 1,000 subscribers without Shorts, 7 % with 10–29 (cause unknown) | 1 Short per long video (D-150) |
 | 8 | Domain: technology, narrow angle "the hidden part inside something you own, and who gets paid" | The Apple Worm, Tradeoff Layer | 27 % of 55 new tech channels reach 1,000 subscribers, 19 % of 322 other business ones (small sample) | no target domain |
+| 9 | Ask to subscribe once, inside the story, with a joke or a choice, after the promise is paid at least once | Finary | "92 subscribers" at 15 %, "which country next?" at 49 % of the film | early call to subscribe (viewers leave, D-154) |
+| 10 | An abstract mechanism is told through one person | Finary | Luc 2.07 M views, David 859,000 | strings of figures (D-154) |
+| 11 | Two fixed series: one wide, one that builds loyalty | Finary | 2026 medians: tycoons 961,376, audience portfolios 131,087 with 2 to 3 times more comments | mixed subjects |
 
 ## Off the current question (later)
+- What Whose Dime converts to besides subscribers (newsletter, free tool), seen on Finary.
