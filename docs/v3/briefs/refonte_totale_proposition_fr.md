@@ -56,6 +56,8 @@ Rien ici n'est en vigueur avant l'accord de Franco. **[F]** = demandé par Franc
 - [P] Une session neuve : le titre, la miniature et le script, jamais le dossier. Trois spectateurs : fatigué, curieux, sans connaissance technique.
 - [P] Elle rend : l'intérêt passage par passage, les endroits où chacun partirait et pourquoi, le tableau des fils (ouvert, rappelé, fermé), les mots à double sens, ce qu'on sait raconter après une lecture. Chaque remarque cite la phrase.
 - [P] Refus si : un départ probable avant 60 s ; un fil sans réponse ni explication ; un principe que le lecteur ne sait pas redire ; deux passages plats de suite.
+- [P] Repères tirés de l'essai sur 9 vidéos de référence : 3 questions au plus dans la première minute, environ 1 par minute ensuite ; le personnage du début revient ; chaque solution crée le problème suivant ; l'objection du public est dite avant lui. Détail : `research_notes/concurrence/lecture_public_references_2026-12-31_fr.md`.
+- [P] Le titre et la miniature ont leur propre lecture, avant le script. [M] Un script clair n'explique pas les vues : Tradeoff Visa 6 563, Sony 525 007.
 - [P] Elle ne réécrit pas. La session Script corrige, deux tours au plus. Franco ne relit que les changements ; aucun de ses choix ne tombe sans son accord.
 - [P] Après publication, comparer ses prévisions à la courbe de rétention, et corriger la grille.
 - [M] Pourquoi pas seulement une note : le script de 010 avait reçu 4,1/5 en moyenne d'un lecteur automatique (film final).
