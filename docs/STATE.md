@@ -1,5 +1,5 @@
 # State — 2026-12-31
-System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. **Next: Franco chooses a subject** in `research_notes/sujets/sujets_lot1_2026-12-31_fr.md`; then the Gemini character sheets and a 10 s animation test. No script before.
+System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. Subjects chosen (D-157): Uber, Google Maps, tap to pay. **Next: Franco makes the mascot in Gemini** (`docs/v3/briefs/gemini_mascotte_lot1_2026-12-31_fr.md`), then a 10 s animation test. No script before.
 
 ## Where we are
 - **001-nvidia** published 2026-12-06 (https://youtu.be/wxtdeFH8ETw); **002-anthropic** published 2026-12-14 (https://youtu.be/xZJdzIk9I0A).
@@ -7,7 +7,7 @@ System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. **Nex
 - **004-buffett**: block C (session C 2, `videos/004-buffett/HANDOVER.md`). v3.2 applies to its thumbnail, block D and complex images. Test set made 2026-12-20: 3 generated T1 thumbnails (`07_publish/thumbnails/T1_gen_A/B/C.png`) + scene `bg_L2_annual_meeting.png`, all past the gate; Franco to pick.
 
 ## Open points
-- **Franco to answer**: name, same channel or new, mascot, 3 batches or 2, D-150 and Shorts paused during the test.
+- **Franco to answer**: one batch with one video per subject, or three batches. New name Economics Ground: he renames on YouTube; profile, banner and description to redo with the new mascot.
 - **013-blackstone**: film and 3 Shorts online since 2026-12-30.
 - **012-nintendo** and **010-sony-sensor**: online since 2026-12-29 (YouTube API, 2026-12-31).
 - **011-china-nvidia**: online since 2026-12-30 (YouTube API).

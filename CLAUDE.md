@@ -1,6 +1,6 @@
 # Whose Dime — production system v4
 
-Whose Dime is a faceless English YouTube channel: documented stories of what one company lived through (failures, successes, money), each with its own central question; length follows the story (D-94). Franco is the showrunner: agents propose and build, he decides. Videos 001 and 002 are done on the old system (v2); 001 to 013 use v3 (`docs/v3/`). **From 014, every video uses v4** (`docs/v4/`, D-155): technology companies, starting from what people live; batches of 3 videos; one craft per session.
+Whose Dime (new name chosen by Franco on 2026-12-31: **Economics Ground**, D-157) is a faceless English YouTube channel: documented stories of what one company lived through (failures, successes, money), each with its own central question; length follows the story (D-94). Franco is the showrunner: agents propose and build, he decides. Videos 001 and 002 are done on the old system (v2); 001 to 013 use v3 (`docs/v3/`). **From 014, every video uses v4** (`docs/v4/`, D-155): technology companies, starting from what people live; batches of 3 videos; one craft per session.
 
 ## Read at start (≤ 3,000 words)
 **Reader session (2b): read only `docs/v4/sessions/2b_reader.md` and the pack you are given. Stop here.**
