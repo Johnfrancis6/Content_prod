@@ -1,5 +1,7 @@
 # Session rules v3 (D-90)
 
+> **Superseded from video 014 (D-155, 2026-12-31)** by `docs/v4/overview.md` and `docs/v4/sessions/0_central.md`. Kept for videos 001 to 013.
+
 **From 010, autonomous mode (D-143) comes first: `autonomous.md`** (no stop before V4, one session per video, in order).
 
 ## Start

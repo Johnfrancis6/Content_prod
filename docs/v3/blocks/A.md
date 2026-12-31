@@ -1,5 +1,7 @@
 # Block A — Packaging + research (1–2 sessions) → P, V1
 
+> **Superseded from video 014 (D-155, 2026-12-31)** by `docs/v4/sessions/1_subject.md`. Kept for videos 001 to 013.
+
 **Goal**: a promise people click (title + thumbnail), then a story Franco understands and facts he trusts (D-97: packaging first).
 
 **Inputs**: the idea packaged on Sunday (`research_notes/weekly/YYYY-Www/ideas.md`, `docs/v3/weekly.md`) or Franco's subject + angle (`00_brief/brief.md`); his thumbnail ideas, when he sends some, are suggestions for the prompts (D-102). Track: **light** or **full** (D-104).

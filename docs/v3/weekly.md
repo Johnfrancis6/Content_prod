@@ -1,5 +1,7 @@
 # Weekly program (D-104)
 
+> **Superseded from video 014 (D-155, 2026-12-31)** by `docs/v4/sessions/1_subject.md` (its copy rule and subject gate stay). Kept for videos 001 to 013.
+
 **Sunday** (≤ 4 h of work): study and **full packaging of the 6 videos**. **Monday–Saturday**: creation, one video's day each (thumbnails generated that day). Videos may reach ≈ 20 min.
 Outputs: `research_notes/weekly/YYYY-Www/` (ISO week of the coming Monday; text in Git, images on Drive). Report to Franco in French: `report_fr.md` on Drive + a 5-line chat summary.
 

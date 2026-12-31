@@ -1,12 +1,13 @@
-# Whose Dime — production system v3
+# Whose Dime — production system v4
 
-Whose Dime is a faceless English YouTube channel: documented stories of what one company lived through (failures, successes, money), each with its own central question; length follows the story (D-94). Franco is the showrunner: agents propose and build, he decides. Videos 001 and 002 are done on the old system (v2); **every new video uses v3** (`docs/v3/`); from 004, v3.1 "packaging first": titles + thumbnails picked before research (D-97).
+Whose Dime is a faceless English YouTube channel: documented stories of what one company lived through (failures, successes, money), each with its own central question; length follows the story (D-94). Franco is the showrunner: agents propose and build, he decides. Videos 001 and 002 are done on the old system (v2); 001 to 013 use v3 (`docs/v3/`). **From 014, every video uses v4** (`docs/v4/`, D-155): technology companies, starting from what people live; batches of 3 videos; one craft per session.
 
 ## Read at start (≤ 3,000 words)
-1. `docs/v3/overview.md` (pipeline, rules written once), `docs/v3/sessions.md` (start, handover, counting).
-   From 010: `docs/v3/autonomous.md` (D-143) — the system designs, Franco scores the final film.
-2. Your block card `docs/v3/blocks/A.md` … `D.md` and the channel cards it names (`docs/v3/channel/characters.md`, `animation.md`, `sound.md`).
-3. `videos/<id>/HANDOVER.md`.
+**Reader session (2b): read only `docs/v4/sessions/2b_reader.md` and the pack you are given. Stop here.**
+1. `docs/v4/overview.md` (path of a batch, rules).
+2. Your card in `docs/v4/sessions/`, and the channel cards it names (`docs/v3/channel/animation.md`, `sound.md`).
+3. `batches/<id>/BOARD.md` (state of the batch, the only hand-off file).
+For a video numbered 013 or less: `docs/v3/overview.md`, `sessions.md`, `autonomous.md`, its block card and `videos/<id>/HANDOVER.md`.
 Look up only (search, never read whole): `docs/DECISIONS.md` (Franco's decisions, they **override every other file**), `docs/system/bible.en.md`, `docs/system/formats.md`.
 
 ## Rules
@@ -18,6 +19,6 @@ Look up only (search, never read whole): `docs/DECISIONS.md` (Franco's decisions
 - Never write a key or secret into the repo; `RCLONE_CONFIG_WDDRIVE_*`: names only, never values.
 - Third-party content (model, sound, music, font, image): source + licence in `channel/licences.json`.
 - Commit and push after each meaningful step (`git pull --rebase` first). Heavy files on Drive, listed in `media.json`.
-- `docs/STATE.md` ≤ 450 words. Handoff at 50 % of context, 80 % when autocompaction is on (D-95, `docs/v3/sessions.md`).
-- A validated video gets its upload folder on Drive: `videos/<id>/00_PUBLISH/` (final video, thumbnail, subtitles, description, titles, upload guide) + `docs/` + `README.md` index (block D).
+- `docs/STATE.md` ≤ 450 words. Handoff at 50 % of context, 80 % when autocompaction is on (D-95): on the board.
+- A validated video gets its upload folder on Drive: `videos/<id>/00_PUBLISH/` (final video, thumbnail, subtitles, description, titles, upload guide) + `docs/` + `README.md` index (central session).
 - The bible has a copy in `system/bible.en.md` (identical, checked by `wd-ci`).

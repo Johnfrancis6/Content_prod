@@ -1,5 +1,7 @@
 # Autonomous mode (D-143)
 
+> **Superseded from video 014 (D-155, 2026-12-31)** by `docs/v4/overview.md` (Franco approves packaging, scripts, animatics and films again). Kept for videos 001 to 013.
+
 Since 2026-12-27, "for the moment" (« pour  le moment »): **the system designs the videos, Franco scores the final result.** Applies from 010. It replaces the stops at P, V1, V2 and V3; everything else in the block cards holds (quality, checks, facts, licences). Franco can stop it or step in at any time: his word comes first.
 
 ## Who decides

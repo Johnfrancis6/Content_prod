@@ -1,0 +1,83 @@
+#!/usr/bin/env python3
+"""Reader pack and simple text checks (system v4).
+  wd-reading VIDEO_DIR [--title "…"] [--thumb "description or path"] [--wpm 160]
+Reads 02_story/script.md, writes 02_story/reader_pack.md (no fact ids, no production notes) and prints
+the measures the script session corrects before the reading. Times are estimated from the word count.
+Exit 1 when a threshold of docs/v4/sessions/2_script.md is passed. It cannot judge interest or clarity.
+"""
+import argparse
+import re
+import sys
+from pathlib import Path
+
+MAX_Q_FIRST_MIN, MAX_Q_PER_MIN, MAX_MEAN_SENTENCE = 3, 1.5, 20
+REF = re.compile(r"\s*\[[FC]\d+\]")
+LINE = re.compile(r"^([A-Z][A-Z0-9_]*) \(([^)]*)\): (.+)$")
+
+
+def parse(text):
+    """Return [(kind, text, speaker)] in order: scene titles, what is shown, spoken lines."""
+    out = []
+    for raw in text.splitlines():
+        if raw.startswith("## "):
+            out.append(("scene", raw[3:].strip(), None))
+        elif raw.startswith("> show:"):
+            out.append(("show", REF.sub("", raw[7:]).strip(), None))
+        elif m := LINE.match(raw):
+            out.append(("line", REF.sub("", m[3]).strip(), m[1]))
+    return out
+
+
+def measure(items, wpm=160):
+    words, first, total = 0, 0, 0
+    text = []
+    for kind, t, _ in items:
+        if kind != "line":
+            continue
+        for sentence in re.findall(r"[^.!?]+[.!?]*", t):
+            if words / wpm < 1:
+                first += sentence.count("?")
+            total += sentence.count("?")
+            words += len(sentence.split())
+        text.append(t)
+    minutes = words / wpm
+    sentences = [s for s in re.split(r"[.!?]+", " ".join(text)) if s.strip()]
+    return {"words": words, "minutes": minutes, "q_first_min": first, "questions": total,
+            "q_per_min_after": (total - first) / max(minutes - 1, 1e-9) if minutes > 1 else 0,
+            "mean_sentence": words / max(len(sentences), 1)}
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("video"); ap.add_argument("--title", default="(to fill)")
+    ap.add_argument("--thumb", default="(to fill)"); ap.add_argument("--wpm", type=float, default=160)
+    a = ap.parse_args(argv)
+    story = Path(a.video) / "02_story"
+    items = parse((story / "script.md").read_text(encoding="utf-8"))
+    if not any(k == "line" for k, _, _ in items):
+        print("no spoken line found in script.md", file=sys.stderr)
+        return 2
+    m = measure(items, a.wpm)
+    out, words = [f"# Reader pack\nTitle: {a.title}\nThumbnail: {a.thumb}\nTimes are estimates from the word count.\n"], 0
+    for kind, t, who in items:
+        if kind == "scene":
+            s = int(words / a.wpm * 60)
+            out.append(f"\n## {s // 60}:{s % 60:02d}")  # the scene's working title would give the plan away
+        elif kind == "show":
+            out.append(f"*(on screen: {t})*")
+        else:
+            out.append(t if who == "NARRATOR" else f"{who}: {t}")
+            words += len(t.split())
+    (story / "reader_pack.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+    bad = [msg for test, msg in (
+        (m["q_first_min"] > MAX_Q_FIRST_MIN, f"{m['q_first_min']} questions in the first minute (max {MAX_Q_FIRST_MIN})"),
+        (m["q_per_min_after"] > MAX_Q_PER_MIN, f"{m['q_per_min_after']:.1f} questions per minute after it (max {MAX_Q_PER_MIN})"),
+        (m["mean_sentence"] > MAX_MEAN_SENTENCE, f"mean sentence {m['mean_sentence']:.0f} words (max {MAX_MEAN_SENTENCE})")) if test]
+    print(f"{m['words']} words, about {m['minutes']:.1f} min, {m['questions']} questions, mean sentence {m['mean_sentence']:.1f} words")
+    for b in bad:
+        print("TO FIX ", b)
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

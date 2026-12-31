@@ -1,5 +1,7 @@
 # Block C — Script, voice, animatic (4 sessions) → V3
 
+> **Superseded from video 014 (D-155, 2026-12-31)** by `docs/v4/sessions/2_script.md`, `2b_reader.md`, `3_animatic.md`, `5_sound.md`. Kept for videos 001 to 013.
+
 **Goal**: a full-length animatic with the final voice that Franco approves.
 
 **Inputs**: V2 approved; the chosen title + thumbnail (`07_publish/packaging_fr.md`); Franco's scenes (`02_story/scenes_franco_fr.md`); `synopsis_fr.md`; `cast.json`; `facts.json`.

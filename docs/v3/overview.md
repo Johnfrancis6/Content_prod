@@ -1,5 +1,7 @@
 # Whose Dime production system v3 — overview (D-90)
 
+> **Superseded from video 014 (D-155, 2026-12-31)** by `docs/v4/overview.md`. Kept for videos 001 to 013.
+
 Status: **v3.2** (2026-12-20, D-102–D-108: generated images, copy what works, weekly program `docs/v3/weekly.md`, two tracks, lighter sound). v3.1 (D-97 "packaging first") still holds. Applies from video 004; 003 finishes on v3.
 
 ## The channel

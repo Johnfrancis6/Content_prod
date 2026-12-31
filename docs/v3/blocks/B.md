@@ -1,5 +1,7 @@
 # Block B — Synopsis + characters (1 session) → V2 → Franco's scenes
 
+> **Superseded from video 014 (D-155, 2026-12-31)** by `docs/v4/sessions/1_subject.md` and `2_script.md`. Kept for videos 001 to 013.
+
 **Goal**: Franco agrees on what the video tells and who appears, then writes the scenes.
 
 **Inputs**: V1 approved; `facts.json`; `summary_fr.md`; Franco's chosen angle; the channel character base (`channel/characters/`; how to cast: `docs/v3/channel/characters.md`).

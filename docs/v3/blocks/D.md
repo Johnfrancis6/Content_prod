@@ -1,5 +1,7 @@
 # Block D — Picture, sound, packaging, publish (4 sessions) → V4
 
+> **Superseded from video 014 (D-155, 2026-12-31)** by `docs/v4/sessions/4_animation.md`, `5_sound.md`, `0_central.md` (step 4, upload folder, still used). Kept for videos 001 to 013.
+
 **Goal**: the final cut and its packaging, approved by Franco, published.
 
 **Inputs**: V3 approved (script, voice, animatic locked: no timing change after V3); `channel/sound_lessons.md`.
