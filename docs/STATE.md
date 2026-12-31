@@ -1,5 +1,5 @@
 # State — 2026-12-31
-System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. **Next: Franco chooses a subject** in `research_notes/sujets/`; then the Gemini character sheets and a 10 s animation test. No script before.
+System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. **Next: Franco chooses a subject** in `research_notes/sujets/sujets_lot1_2026-12-31_fr.md`; then the Gemini character sheets and a 10 s animation test. No script before.
 
 ## Where we are
 - **001-nvidia** published 2026-12-06 (https://youtu.be/wxtdeFH8ETw); **002-anthropic** published 2026-12-14 (https://youtu.be/xZJdzIk9I0A).
@@ -9,8 +9,8 @@ System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. **Nex
 ## Open points
 - **Franco to answer**: name, same channel or new, mascot, 3 batches or 2, D-150 and Shorts paused during the test.
 - **013-blackstone**: film and 3 Shorts online since 2026-12-30.
-- **012-nintendo** (2026-12-27): final film (8:49), waiting for V4.
-- **010-sony-sensor** (2026-12-27): final film (11:41) on Drive, V4 scored 4/5, go-ahead to publish not given (`HANDOVER.md`).
+- **012-nintendo** and **010-sony-sensor**: online since 2026-12-29 (YouTube API, 2026-12-31).
+- **011-china-nvidia**: online since 2026-12-30 (YouTube API).
 - **009-jet-engines** (2026-12-27): final film made (15:15), V4 approved, Franco uploads.
 - Cloudflare allocation: 5 FLUX.2 images/day free; 3 thumbnails per video day fit it.
 - YouTube Analytics: Franco's steps in `research_notes/youtube_analytics_acces_fr.md` (env names `YT_OAUTH_CLIENT_ID`, `YT_OAUTH_CLIENT_SECRET`, `YT_OAUTH_REFRESH_TOKEN`); then add `wd-yt stats`.
@@ -25,6 +25,7 @@ System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. **Nex
 - Gemini API image models: 429, free-tier limit 0 (all 6).
 - Sharpness gate: 99.5th pct |Laplacian| at 1280 px ≥ 110 (accepted images 127–208; blurred ≤ 33; 1/3 upscale ≤ 82).
 - YouTube Data API: `wd-yt outliers "Warren Buffett"` = 172 units (log `research_notes/yt/quota_log.jsonl`); `relevanceLanguage` does not separate languages.
+- YouTube `search`: a separate daily limit, reached 2026-12-31 (429 « Search Queries per day »); other calls still work.
 - 3D toon only with `--gl=swangle`.
 - Machine: 4 CPU, no GPU, 15 GB.
 
