@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""wd-channel @handle|UC… [out.json] — whole-channel public numbers (YouTube Data API, ~1 unit per 50 videos).
+Key: YOUTUBE_API_KEY (never printed). Prints channel, medians, monthly pace, every video."""
+import json, os, re, statistics as st, sys, urllib.error, urllib.parse, urllib.request
+from collections import defaultdict
+from datetime import datetime, timezone
+
+def api(path, **p):
+    p["key"] = os.environ["YOUTUBE_API_KEY"]
+    try:
+        with urllib.request.urlopen(f"https://www.googleapis.com/youtube/v3/{path}?{urllib.parse.urlencode(p)}", timeout=30) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        sys.exit(f"YouTube API {path}: HTTP {e.code}")
+
+def secs(d):
+    m = re.match(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", d or "")
+    a, h, mi, s = (int(x or 0) for x in m.groups()) if m else (0, 0, 0, 0)
+    return a * 86400 + h * 3600 + mi * 60 + s
+
+def main():
+    if len(sys.argv) < 2:
+        sys.exit(__doc__)
+    who = sys.argv[1]
+    sel = {"id": who} if who.startswith("UC") else {"forHandle": who}
+    items = api("channels", part="snippet,statistics,contentDetails,brandingSettings", **sel).get("items")
+    if not items:
+        sys.exit("channel not found")
+    ch = items[0]
+    ids, tok = [], None
+    while True:
+        p = {"part": "contentDetails", "maxResults": 50, "playlistId": ch["contentDetails"]["relatedPlaylists"]["uploads"]}
+        if tok:
+            p["pageToken"] = tok
+        r = api("playlistItems", **p)
+        ids += [i["contentDetails"]["videoId"] for i in r["items"]]
+        tok = r.get("nextPageToken")
+        if not tok:
+            break
+    now, vids = datetime.now(timezone.utc), []
+    for i in range(0, len(ids), 50):
+        for v in api("videos", part="snippet,statistics,contentDetails", id=",".join(ids[i:i + 50]))["items"]:
+            s, d = v["statistics"], v["snippet"]["publishedAt"]
+            vids.append(dict(id=v["id"], title=v["snippet"]["title"], date=d[:10], sec=secs(v["contentDetails"].get("duration")),
+                             age=(now - datetime.fromisoformat(d.replace("Z", "+00:00"))).days,
+                             views=int(s.get("viewCount", 0)), likes=int(s.get("likeCount", 0)),
+                             comments=int(s.get("commentCount", 0)), desc=v["snippet"]["description"]))
+    vids.sort(key=lambda v: v["date"])
+    s = ch["snippet"]
+    print(s["title"], ch["id"], "created", s["publishedAt"][:10], s.get("country"), ch["statistics"])
+    print("ABOUT:", s["description"][:900])
+    for name, g in (("LONG >180s", [v for v in vids if v["sec"] > 180]), ("<=180s", [v for v in vids if v["sec"] <= 180])):
+        old = [v["views"] for v in g if v["age"] >= 7]
+        if old:
+            print(f"{name}: n={len(g)} (>=7 days {len(old)}) median={st.median(old):.0f} top3 share={sum(sorted(old)[-3:]) / max(sum(old), 1):.0%} median length={st.median(v['sec'] for v in g):.0f}s")
+    months = defaultdict(list)
+    for v in vids:
+        months[v["date"][:7]].append(v["views"])
+    for m, x in sorted(months.items()):
+        print(m, "n", len(x), "median", int(st.median(x)), "total", sum(x))
+    for v in vids:
+        print(f"{v['date']} {v['sec'] // 60}:{v['sec'] % 60:02d} {v['views']:>9} L{v['likes']} C{v['comments']} {v['id']} {v['title']}")
+    if len(sys.argv) > 2:
+        json.dump(dict(channel=ch, videos=vids), open(sys.argv[2], "w"), ensure_ascii=False, indent=1)
+
+if __name__ == "__main__":
+    main()
