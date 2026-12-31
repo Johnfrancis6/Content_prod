@@ -15,6 +15,7 @@ Nothing here is decided. One channel = an idea; three different channels = a can
 | 9 | Ask to subscribe once, inside the story, with a joke or a choice, after the promise is paid at least once | Finary | "92 subscribers" at 15 %, "which country next?" at 49 % of the film | early call to subscribe (viewers leave, D-154) |
 | 10 | An abstract mechanism is told through one person | Finary | Luc 2.07 M views, David 859,000 | strings of figures (D-154) |
 | 11 | Two fixed series: one wide, one that builds loyalty | Finary | 2026 medians: tycoons 961,376, audience portfolios 131,087 with 2 to 3 times more comments | mixed subjects |
+| 12 | Narration mix: played scenes and short lines (Crayon), one question and a personal stake (Finary), one strong figure per scene | Crayon Capital, Finary | 15–24 figures per 1,000 words at Crayon, 34–52 at Finary; 7 scripts read | strings of figures (D-154) |
 
 ## Off the current question (later)
 - What Whose Dime converts to besides subscribers (newsletter, free tool), seen on Finary.
