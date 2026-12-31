@@ -19,3 +19,8 @@ Nothing here is decided. One channel = an idea; three different channels = a can
 
 ## Off the current question (later)
 - What Whose Dime converts to besides subscribers (newsletter, free tool), seen on Finary.
+
+## Ajouts du 2026-12-31 (rien de décidé)
+- 13 [Franco] Avant chaque vidéo, concevoir les personnages dans Gemini ; l'agent les reconstruit proprement en 2D ou 3D.
+- 14 [Franco] Style visé : celui de Tradeoff Layer, personnage clair, marque et objet identifiables, pas de mystère dans le packaging, la preuve du problème traité.
+- 15 [Agent] Garder cette grammaire, avec notre propre visage récurrent et notre propre trait (D-103). 3D calculée en 1920, jamais agrandie. Voir `research_notes/concurrence/styles_personnages_2026-12-31_fr.md`.
