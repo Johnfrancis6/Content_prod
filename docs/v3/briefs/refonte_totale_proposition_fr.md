@@ -28,24 +28,27 @@ Rien ici n'est en vigueur avant l'accord de Franco. **[F]** = demandé par Franc
 ## 4. Image
 - [F] Caméra contrôlée, 3D narrative sans excès d'effets, décors compris tout de suite, codes de cinéma, pas de style robotique.
 - [P] Chaque plan a une raison : montrer, rapprocher, révéler, faire réagir. Un genre connu par séquence (enquête, braquage, tribunal, cuisine).
-- [P] 2D en base ; 3D pour la mascotte face caméra et les mécanismes. [M] Blender : environ 2 min de calcul par seconde en 720p, soit environ 20 h pour 10 min.
+- [F] Avant chaque vidéo, personnages conçus dans Gemini, puis reconstruits proprement par l'agent.
+- [F] Style visé : personnage clair, objet et marque identifiables, pas de mystère. [P] La recette de Tradeoff Layer, avec notre visage et notre trait (D-103).
+- [P] Une planche par personnage (face, trois quarts, profil, expressions, mains), découpée en pièces animées en 2D. À tester sur un personnage et 10 s.
+- [P] 3D pour les objets et les mécanismes seulement, 3 plans de 4 s au plus par vidéo, calculés en 1920. [M] 21 s par image, soit environ 35 min par plan.
 
 ## 5. Packaging
-- [F] 4 titres et 4 miniatures par vidéo, simples et cohérents.
+- [F] 4 titres et 4 miniatures par vidéo, simples et cohérents ; marque explicite, preuve du problème traité.
 - [P] 4 paires conçues avant le script, la plus faible écartée, 3 testées : YouTube accepte 3 variantes au plus (aide YouTube, lue le 31/12). Peu de vues = pas de gagnant fiable.
 
 ## 6. Sessions
 | Session | Mission | Rend |
 |---|---|---|
 | 0. Centrale [F] | contrôle, cohérence, refus motivé | feu vert à chaque étape |
-| 1. Sujet et packaging [P] | sujets, preuves, faits sourcés, 4 paires | dossier |
+| 1. Sujet et packaging [P] | sujets, preuves, faits sourcés, 4 paires | dossier, prompts Gemini des personnages |
 | 2. Script [F] | rédaction seule | script |
 | 3. Animatique [F] | plans, caméra, rythme | animatique |
-| 4. Animation [P] | dessin, 3D, mascotte | image finale |
+| 4. Animation [P] | personnages découpés, 2D, 3D, mascotte | image finale |
 | 5. Son [F] | voix, musique, bruitages, mixage | son final |
 - [P] Une session par métier pour les 3 vidéos du lot : 6 sessions par lot, au lieu de 15 ou plus. Une seule travaille à la fois.
 - [P] La centrale monte le fichier final et prépare la publication.
-- [P] Franco décide à 3 moments : sujets et packaging ; animatique ; film final.
+- [P] Franco décide à 3 moments : sujets et packaging ; animatique ; film final. Il fournit les planches Gemini, la voix et les musiques.
 
 ## 7. Qualité (note sur 5, minimum 4 partout) [P]
 Compris sans le son · une question tenue · faits sourcés · chaque plan utile · mascotte utile · promesse du titre tenue · envie de voir la suivante.
