@@ -1,5 +1,5 @@
 # State — 2027-01-01
-System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. Subjects chosen (D-157): Uber, Google Maps, tap to pay. Mascot approved (D-158), with notebook, pen and glint (D-159), detective clothes and magnifying glass (D-160), articulated in `system/characters/mascot_v5/`; trials beside it: fairy (D-161), two spirits (D-162). Its part in the films: `docs/v4/mascot.md` (D-163), demo made; **next: Franco judges the demo, picks the characters and the hat**, then the three characters. No script before.
+System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. Subjects chosen (D-157): Uber, Google Maps, tap to pay. Mascot approved (D-158), with notebook, pen and glint (D-159), detective clothes and magnifying glass (D-160), articulated in `system/characters/mascot_v5/`; trials beside it: fairy (D-161), two spirits (D-162). Its part in the films: `docs/v4/mascot.md` (D-163); demo and hat A approved (D-164). Three people drawn (Sam, Rosa, Theo): **next: Franco judges them**, and says if the spirits stay. No script before.
 
 ## Where we are
 - **001-nvidia** published 2026-12-06 (https://youtu.be/wxtdeFH8ETw); **002-anthropic** published 2026-12-14 (https://youtu.be/xZJdzIk9I0A).

@@ -1,5 +1,5 @@
 # The mascot in a film (D-163, 2027-01-01)
-**[F]** = Franco's words, never changed without asking him. **[A]** = the agent's, may change between batches. Code: `system/characters/mascot_v5/`. Demo: `test_roles.mjs`.
+**[F]** = Franco's words, never changed without asking him. **[A]** = the agent's, may change between batches. Code: `system/characters/mascot_v5/`. Demo: `test_roles.mjs`, approved by Franco with hat A, the felt hat (D-164).
 
 ## 1. The notebook opens the chapter [F]
 - When a question comes before a chapter and the timing allows it, he writes the sentence in his notebook. Most often at the beginning: he opens the first chapter with his notebook.

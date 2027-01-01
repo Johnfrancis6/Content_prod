@@ -12,4 +12,6 @@ Spirits trial (D-162): `spirit(pose({...MALIN, ...ruse}))`, `JUSTE`, `ferme`; `w
 
 Part in the films (D-163, rules in `docs/v4/mascot.md`): `ROLE.post`, `ROLE.plumb`, `MOUSE` with `mouse()`, `walk(d)`, `winkA` / `winkB`; `extras.mjs` = passers-by (`person({...ANNA})`, no glasses); `notebook.mjs` = handwriting, drawn lines and page turn in time; `test_roles.mjs OUTDIR` = 38 s demo with the time stop.
 
+People of the first subjects (D-164, not approved yet): `SAM`, `ROSA`, `THEO` and `MOOD` in `extras.mjs`; `ROLE.waiter`; hands `phone`, `card`, `terminal`, `spoon`, `tray`; `sets.mjs` = street, café, counter. `sheet_cast.mjs OUT.png`, `test_cast.mjs OUTDIR` (15 s).
+
 Limits: front view with a small head turn only (no profile, no back); no lip-sync yet.
