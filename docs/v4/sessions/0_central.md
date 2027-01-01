@@ -19,6 +19,13 @@
 
 **Assembly (step 9)**: picture + mix, 1920x1080; look at one still every 2 s; `clearance.py`; loudness; then `00_PUBLISH/` for each video as in `docs/v3/blocks/D.md` step 4. Franco uploads the three as private first; central then adds the links between them; he makes them public together.
 
+**Cleanup, last act of every video [F] (D-171)**, once the film is accepted and `00_PUBLISH/` is complete. Method [A]:
+1. List the video's files with their checksums (`rclone lsjson -R --hash`), on Drive and in the repo.
+2. Remove: exact copies (keep the one in `00_PUBLISH/`, else the one in `media.json`), replaced versions, sketches, tests, intermediate renders.
+3. Keep: `00_PUBLISH/`, facts and sources, script, final voices and music, licences, and every file that code or `media.json` still uses (search the repo for its path first).
+4. On Drive use the trash (`--drive-use-trash=true`, 30 days), after checking that the kept copy has the same checksum. Update `media.json`; `wd-ci` green.
+5. Tell Franco what went and how much space. A final film, a voice or a whole video folder: only with his explicit yes.
+
 **Output**: accepted batch, `BOARD.md` complete with the real duration of each step.
 
 **Franco refuses it if**: he has to explain something twice; a refusal has no reason; a session asked him a question the board could answer.

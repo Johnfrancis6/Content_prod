@@ -21,4 +21,5 @@ Look up only (search, never read whole): `docs/DECISIONS.md` (Franco's decisions
 - Commit and push after each meaningful step (`git pull --rebase` first). Heavy files on Drive, listed in `media.json`.
 - `docs/STATE.md` ≤ 450 words. Handoff at 50 % of context, 80 % when autocompaction is on (D-95): on the board.
 - A validated video gets its upload folder on Drive: `videos/<id>/00_PUBLISH/` (final video, thumbnail, subtitles, description, titles, upload guide) + `docs/` + `README.md` index (central session).
+- End of every video: remove duplicates and useless files (D-171, method in `docs/v4/sessions/0_central.md`).
 - The bible has a copy in `system/bible.en.md` (identical, checked by `wd-ci`).

@@ -13,4 +13,4 @@ Last step for every picture: `name.mjs JOB.json` (giant name behind the head, li
 
 `scenes/`: film look drawn by hand (2026-12-30, not approved yet): `kit.mjs` (line, light, faces, props), `rosa_hook.mjs OUT [1,2,..]` (six scenes of the hook of 013).
 
-`film_014/sketches.mjs OUTDIR [CHECK.png]`: 014 Uber, one sketch per thumbnail pair with the v5 mascot, `board.png`, and a 160 px check; then reduce the PNG to 256 colours.
+`film_014/gemini_ref.mjs OUT.png`: clean sheet of the v5 mascot to attach in Gemini.

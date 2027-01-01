@@ -3,18 +3,19 @@ Subject and everyday moment: three things people did this week: ask for a ride, 
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
-Now: step 2 for 014 only: facts and 4 pairs written, waiting for central's check and the reader's packaging test, then Franco's choice. Franco's go-ahead: « Ouvre la session Uber » (2027-01-01).
+Now: step 2 of 014 done, packaging chosen (D-170). Next: central opens step 3, the script.
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
 | 1 Subjects | set-up session | accepted: Franco chose 2, 3, 7 | D-157 | |
 | Characters | set-up session | approved by Franco | D-158 to D-165 | |
-| 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | facts accepted for the titles; 4 pairs accepted by central; Franco: thumbnails made in Gemini, some inspired by those that work (D-167); 4 prompts **version 2** (D-168: mascot on A and C only, normal colours; `gemini_prompts_fr.md`), given to Franco in the subject session; pictures A, B, C received, D not; two more prompts E and F, founder and city (D-169); E and F received and clean; Franco on the corrected F: « C'est bon » (image approved); **waiting for him to confirm the title and THE thumbnail (P)**. Central: F shows Uber's story, not the price, so the title must say it. A stays close in idea to Business Insider's picture: watch the result (D-103) | fd91f8c | |
+| 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | facts accepted for the titles; 4 pairs accepted by central; Franco: thumbnails made in Gemini, some inspired by those that work (D-167); 4 prompts **version 2** (D-168: mascot on A and C only, normal colours; `gemini_prompts_fr.md`), given to Franco in the subject session; pictures A, B, C received, D not; two more prompts E and F, founder and city (D-169); E and F received and clean; Franco on the corrected F: « C'est bon » (image approved); **P: Franco chose F and "How Uber Decides What You Pay"** (D-170). Central: F shows Uber's story, not the price, so the title must say it. A stays close in idea to Business Insider's picture: watch the result (D-103) | fd91f8c | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
 - 2027-01-01, mascot: « Mascotte validée » (D-158); « Démo validée, chapeau A » (D-164); people and spirits: « Validés, avec esprits » (D-165)
 - 2027-01-01, order of work: « on fini une video  avant  de passer a une autre » (D-166)
+- 2027-01-01, packaging of 014: « JE prend F  et le titre. » (D-170)
 
 ## Characters (fixed, drawn in code: no Gemini sheet needed for them)
 | Who | Video | Code |

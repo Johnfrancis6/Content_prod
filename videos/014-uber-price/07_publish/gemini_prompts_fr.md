@@ -101,11 +101,11 @@ Write only this word, spelled exactly, once: "UBER". No other text: no street na
 # Images reçues (01/01/2027)
 Sur Drive `07_publish/gemini/` : A, B, C (1344 x 756, netteté bonne, mots et prix exacts). A : le chapeau couvre le bas du B et du E, à retoucher si elle est choisie. B : les cheveux touchent le bord du U, lisible. C : rien à corriger. D : pas reçue.
 
-E et F reçues le 01/01/2027 : mot exact, netteté bonne. E : rien à corriger. F (gardée sous `F_v1.png`) : la route bleue sort de l'écran.
+E et F reçues le 01/01/2027 : mot exact, netteté bonne. E : rien à corriger. F, première version (supprimée depuis, D-171) : la route bleue sort de l'écran.
 
 ## F2. Correction de F
 Franco : « pour la  2eme miniature  , montrer un poit de  localisation sur la voiture   et   reparer le debordement de route. Le fondateur tenant une paire de cle  en main ». Lecture de l'agent : la voiture noire ; la route bleue reste dans l'écran.
-Fichier : `F.png` · Joindre l'image F reçue (`F_v1.png`)
+Fichier : `F.png` · Joindre l'image F reçue, première version
 ```
 Edit the attached image. Keep the same drawing style, the same man with the same face and clothes, the same city, the same yellow taxis, the same phone and the same word "UBER". Change only these three things:
 

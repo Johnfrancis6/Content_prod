@@ -28,7 +28,7 @@ Each video stands alone: its title and first minute never need the other two.
 | 6 | 3 Animatic | full-length animatics with the voice | **approves the animatics** |
 | 7 | 4 Animation | 60 s pilot, then the pictures | batch 1 only: sees the pilot |
 | 8 | 5 Sound, pass 2 | final mix | supplies music if he wants a new track |
-| 9 | 0 Central | final films, publishing folders | **scores the films, uploads** |
+| 9 | 0 Central | final films, publishing folders, then cleanup (D-171) | **scores the films, uploads** |
 
 Cards: `sessions/`. Templates: `templates.md`. State of a batch: `batches/<id>/BOARD.md`.
 
