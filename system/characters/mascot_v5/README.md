@@ -6,4 +6,6 @@ Drawing approved by Franco on 2027-01-01 (D-158): `mascot_D.svg`, made by `masco
 - `test_detective.mjs OUTDIR [all | stills:0.4]`: 12.4 s silent test, 1920x1080, 30 images per second (`test10_coin.mjs`: first test, with the coin; `test_notebook.mjs`: second test, without the detective clothes; both need the rig of their own commit). Measured 2027-01-01: 300 images of the first test in 6 s, 4 CPUs.
 - `mascot.mjs`, `mascot_A/B/C.svg`: earlier trials, not used.
 
+Fairy trial (D-161): `pose({...FAIRY, ...FLY})`, `flap: 0..1` = wings; `sheet_fairy.mjs OUT.png`, `test_fairy.mjs OUTDIR` (11 s: the detective turns into a fairy).
+
 Limits: front view with a small head turn only (no profile, no back); no lip-sync yet.

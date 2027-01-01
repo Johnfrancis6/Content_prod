@@ -30,6 +30,7 @@ const HANDS = {
   two: [[-4, -16, -9, -40, -14, -62, 11], [3, -16, 7, -40, 11, -62, 11]],
   three: [[-5, -16, -13, -36, -21, -56, 11], [0, -18, 0, -42, 0, -66, 11], [5, -16, 12, -36, 19, -56, 11]],
   fist: [],
+  wand: [[-8, -12, -20, -20, -15, -35], [4, -18, 2, -32, -9, -42], [9, -13, 12, -26, 0, -33]],
   loupe: [[-8, -12, -20, -20, -15, -35], [4, -18, 2, -32, -9, -42], [9, -13, 12, -26, 0, -33]],
   pen: [[-8, -12, -20, -20, -15, -35], [4, -18, 2, -32, -9, -42], [9, -13, 12, -26, 0, -33]],
 };
@@ -41,8 +42,13 @@ export const book = () => P('M-47 -142 H53 V-16 H-47Z', 5, '#fff') + P('M-53 -14
 // magnifying glass, 0,0 = wrist, lens centre at 0,-134; eye = look of the magnified eye, or null
 export const loupe = (eye = null) => P('M-8 -6 H8 V-74 H-8Z', 5, '#8a5a3c') + P('M-6 -72 H6 V-82 H-6Z', 5, '#c9ced3') + (eye ? `<circle cx="0" cy="-134" r="52" fill="#eef9fd"/><g transform="translate(${eye[0] * 1.5} ${-134 + eye[1] * 1.3}) rotate(${eye[3] || 0}) scale(1 ${eye[2] ?? 1})"><ellipse rx="23" ry="33" fill="${K}"/><circle cx="-7" cy="-13" r="8.5" fill="#fff"/></g>` : '<circle cx="0" cy="-134" r="52" fill="#d8f1fa" opacity=".55"/>')
   + `<circle cx="0" cy="-134" r="52" fill="none" stroke="${K}" stroke-width="15"/><circle cx="0" cy="-134" r="52" fill="none" stroke="#c9ced3" stroke-width="5"/>` + P('M-34 -142 Q-30 -162 -12 -168', 6, 'none', '#fff');
+// four-point sparkle and five-point star, centre 0,0
+export const spark = (x, y, s, rot = 0, f = '#ffe98a', w = 5) => s < .02 ? '' : `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">${P('M0 -33Q4.6 -4.6 33 0Q4.6 4.6 0 33Q-4.6 4.6 -33 0Q-4.6 -4.6 0 -33Z', w, f)}<path d="M0 -15Q2 -2 15 0Q2 2 0 15Q-2 2 -15 0Q-2 -2 0 -15Z" fill="#fff"/></g>`;
+const star5 = (q) => 'M' + [...Array(10).keys()].map((i) => { const a = -Math.PI / 2 + i * Math.PI / 5, d = i % 2 ? q * .48 : q; return `${(d * Math.cos(a)).toFixed(1)} ${(d * Math.sin(a)).toFixed(1)}`; }).join('L') + 'Z';
+// magic wand, 0,0 = wrist, star at 0,-140
+export const wand = () => P('M-5 20 V-112 H5 V20Z', 4.5, '#fbf6ea') + `<g transform="translate(0 -140)">${P(star5(40), 7, '#fdb528')}${P('M-12 -4 Q-9 -14 0 -18', 5, 'none', '#fff3cd')}</g>`;
 const TIP = [-15, -66];
-export const hand = (k, [x, y], a, flip, eye) => `<g transform="translate(${x} ${y}) rotate(${a}) scale(${flip ? -1 : 1} 1)">${k === 'pen' ? `<g transform="translate(${TIP[0]} ${TIP[1]}) rotate(-17)">${pen()}</g>` : k === 'loupe' ? `<g transform="scale(${flip ? -1 : 1} 1) rotate(0)">${loupe(eye)}</g>` : ''}<ellipse cx="0" cy="-10" rx="${['relax', 'hold', 'open'].includes(k) ? 11 : 15}" ry="${['relax', 'hold', 'open'].includes(k) ? 13 : 15}" fill="${K}"/>${HANDS[k].map((f) => finger(...f)).join('')}</g>`;
+export const hand = (k, [x, y], a, flip, eye) => `<g transform="translate(${x} ${y}) rotate(${a}) scale(${flip ? -1 : 1} 1)">${k === 'pen' ? `<g transform="translate(${TIP[0]} ${TIP[1]}) rotate(-17)">${pen()}</g>` : k === 'loupe' ? `<g transform="scale(${flip ? -1 : 1} 1) rotate(0)">${loupe(eye)}</g>` : k === 'wand' ? wand() : ''}<ellipse cx="0" cy="-10" rx="${['relax', 'hold', 'open'].includes(k) ? 11 : 15}" ry="${['relax', 'hold', 'open'].includes(k) ? 13 : 15}" fill="${K}"/>${HANDS[k].map((f) => finger(...f)).join('')}</g>`;
 export const coin = (x, y, {r = 59, spin = 1, rot = 0, gap = 0} = {}) => {
   const R = (q) => { if (gap < .01) return `M${-q} 0A${q} ${q} 0 1 1 ${q} 0A${q} ${q} 0 1 1 ${-q} 0Z`; const a = -gap / 2 - .5, b = gap / 2 - .5, o = (q === 59 ? 0 : 1); return o ? `M${q * Math.cos(b + .12)} ${q * Math.sin(b + .12)}A${q} ${q} 0 1 1 ${q * Math.cos(a - .12)} ${q * Math.sin(a - .12)}` : `M0 0L${q * Math.cos(b)} ${q * Math.sin(b)}A${q} ${q} 0 1 1 ${q * Math.cos(a)} ${q * Math.sin(a)}Z`; };
   return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${r / 59 * (Math.abs(spin) < .1 ? .1 : spin)} ${r / 59})">${P(R(59), 8, '#fdb528')}${P(R(43), 3.5, 'none', '#a86f0c')}${P('M-34 -20 Q-26 -40 -8 -46', 7, 'none', '#fff3cd')}</g>`;
@@ -57,7 +63,16 @@ const BODY = P('M419 452 V506 H466 V452', 7, '#fff') + P('M398 503 H487 L444 640
 const COAT = P('M419 452 V506 H466 V452', 7, '#fff') + P('M398 503 H487 L444 650Z', 5, '#fff') + P('M433 527 L441 519 L450 527 L447 541 L458 604 L441 640 L427 604 L437 541Z', 5, '#86233a')
   + P('M398 504 Q356 508 354 556 L348 700 L328 862 Q442 884 558 862 L536 700 L530 556 Q526 508 487 504 L443 640Z', 8, '#d2a566') + P('M443 640 L452 872', 6) + P('M398 503 L364 526 L372 606 L408 594 L443 650 M486 503 L522 526 L514 606 L478 594 L443 650', 6, '#e2bb80')
   + P('M349 692 H537 L539 722 H346Z', 6, '#7a5234') + P('M428 686 H466 V728 H428Z', 6, '#fdb528') + P('M366 768 L404 772 M482 772 L522 768', 7) + [[418, 664], [474, 664], [424, 800], [480, 800]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="5.5" fill="${K}"/>`).join('');
+// fairy clothes (trial asked by Franco, 2027-01-01): petal tunic, wings, flower wreath
+const petal = (x, y, w, h, f) => P(`M${x - w} ${y} Q${x - w * 1.25} ${y + h * .7} ${x} ${y + h} Q${x + w * 1.25} ${y + h * .7} ${x + w} ${y}Z`, 6, f);
+const DRESS = P('M419 452 V512 H466 V452', 7, '#fff') + petal(365, 742, 34, 104, '#9f7fd6') + petal(519, 742, 34, 104, '#9f7fd6') + petal(408, 748, 32, 112, '#9f7fd6') + petal(476, 748, 32, 112, '#9f7fd6')
+  + P('M402 506 Q362 510 360 556 L376 672 L330 758 Q442 800 554 758 L508 672 L524 556 Q522 510 482 506 Q442 540 402 506Z', 8, '#c3a8ec') + petal(372, 700, 24, 74, '#dccbf6') + petal(419, 704, 24, 84, '#dccbf6') + petal(466, 704, 24, 84, '#dccbf6') + petal(512, 700, 24, 74, '#dccbf6')
+  + P('M374 668 H510 L514 700 H370Z', 6, '#fdb528') + P('M400 510 Q420 548 442 536 Q464 548 484 510 Q464 530 442 524 Q420 530 400 510Z', 5, '#7cc08a') + P('M442 548 L406 530 V570Z M442 548 L478 530 V570Z', 6, '#86233a') + `<circle cx="442" cy="549" r="8" fill="#86233a" stroke="${K}" stroke-width="5"/>`;
+const wings = (f) => [-1, 1].map((s) => `<g transform="translate(442 0) scale(${s * (1 - .38 * f)} ${1 + .05 * f})"><g opacity=".88">${P('M20 590 C60 420 250 290 330 350 C400 420 260 590 20 612Z', 8, '#d3f1fb')}${P('M20 612 C140 600 270 690 236 770 C190 840 60 740 20 640Z', 8, '#f6d3e6')}</g>${P('M50 578 C120 480 210 410 276 396 M70 592 C160 540 230 500 280 458 M56 636 C110 650 160 690 186 738', 4.5, 'none', '#8fc6da')}${P('M290 372 q14 4 18 18', 6, 'none', '#fff')}</g>`).join('');
+const flower = (x, y, f, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})">${[0, 72, 144, 216, 288].map((a) => `<circle cx="${13 * Math.sin(a / 57.3)}" cy="${-13 * Math.cos(a / 57.3)}" r="11" fill="${f}" stroke="${K}" stroke-width="4.5"/>`).join('')}<circle r="8" fill="#fdb528" stroke="${K}" stroke-width="4"/></g>`;
+const WREATH = (T) => { const A = [[316, 262], [350, 224], [396, 200], [442, 192], [488, 200], [534, 224], [568, 262]].map(([x, y]) => [x + 10 * T * Math.cos((x - 442) / 126 * 1.2), y]); return P('M' + A.map((a) => a.join(' ')).join('L'), 13, 'none', '#4f9a62') + A.slice(1).map(([x, y], i) => { const [a, b] = A[i]; return P(`M${(x + a) / 2} ${(y + b) / 2} q-4 -20 14 -26 q8 18 -14 26Z`, 4, '#7cc08a'); }).join('') + A.map(([x, y], i) => flower(x, y, ['#f3a3c0', '#fff', '#f7c65a', '#f3a3c0', '#fff', '#f7c65a', '#f3a3c0'][i], i % 2 ? .9 : 1.08)).join(''); };
 const HATS = {
+  fairy: (T, strand) => strand + WREATH(T),
   fedora: (T, strand) => { const d = 8 * T; return `<g transform="translate(${d} 0)"><g transform="translate(0 -62)">${strand}</g>${P('M318 246 Q316 128 380 124 Q442 150 500 124 Q566 128 566 246Z', 8, '#7a5234')}${P('M317 212 Q442 192 567 212 V250 H317Z', 6, '#86233a')}${P('M256 246 Q300 262 322 240 Q442 224 562 240 Q584 262 628 246 Q612 284 442 270 Q272 284 256 246Z', 8, '#7a5234')}</g>`; },
   deer: (T, strand, id) => { const d = 8 * T, dome = 'M294 268 Q288 146 442 142 Q596 146 590 268 Q442 236 294 268Z'; return `<g transform="translate(${d} 0)"><g transform="translate(0 -44)">${strand}</g><clipPath id="${id}h"><path d="${dome}"/></clipPath>${P(dome, 8, '#b98a55')}<g clip-path="url(#${id}h)">${[330, 386, 442, 498, 554].map((x) => P(`M${442 + (x - 442) * .55} 138 Q${x} 180 ${442 + (x - 442) * 1.15} 280`, 5, 'none', '#7a5234')).join('')}${[178, 216, 254].map((y) => P(`M280 ${y + 12} Q442 ${y - 16} 604 ${y + 12}`, 5, 'none', '#7a5234')).join('')}</g>${P(dome, 8)}`
     + P('M296 262 Q300 196 356 176 Q404 168 436 148 Q420 214 372 236 Q332 248 296 262Z M588 262 Q584 196 528 176 Q480 168 448 148 Q464 214 512 236 Q552 248 588 262Z', 7, '#9a6d3f') + P('M442 148 Q404 118 400 142 Q404 162 442 148 Q480 118 484 142 Q480 162 442 148Z', 6, '#86233a') + P('M322 254 Q442 208 562 254 Q572 276 442 264 Q312 276 322 254Z', 8, '#9a6d3f') + '</g>'; },
@@ -66,7 +81,7 @@ const HATS = {
 export const REST = {
   x: 0, y: 0, by: 0, lean: 0, sx: 1, sy: 1, shrug: 0, tilt: 0, turn: 0, hx: 0, hy: 0, strand: 0,
   look: [0, 0], eye: 1, blink: 0, lid: 0, lidA: 0, browL: [0, 0], browR: [0, 0], smile: 1, open: 0, mw: 38, mx: 0,
-  l: {at: [276, 690], a: -8, bend: .4, h: 'hold', front: 0}, r: {at: [612, 726], a: 172, bend: -.7, h: 'loupe', front: 0, e: [618, 690], ew: 0}, book: 1, penEar: 0, coat: 1, hat: 'fedora', zoom: 0, glint: null,
+  l: {at: [276, 690], a: -8, bend: .4, h: 'hold', front: 0}, r: {at: [612, 726], a: 172, bend: -.7, h: 'loupe', front: 0, e: [618, 690], ew: 0}, book: 1, penEar: 0, coat: 1, hat: 'fedora', zoom: 0, fairy: 0, flap: 0, glint: null,
   fl: [407, 1018], fr: [477, 1018], dl: -1, dr: 1, kl: .06, kr: -.06, coin: null,
 };
 export const blend = (a, b, t) => t <= 0 ? a : t >= 1 ? b : typeof a === 'number' ? mix(a, b, t) : Array.isArray(a) ? a.map((v, i) => mix(v, b[i], t)) : a && b && typeof a === 'object' ? Object.fromEntries([...new Set([...Object.keys(a), ...Object.keys(b)])].map((k) => [k, k in a && k in b ? blend(a[k], b[k], t) : k in b ? b[k] : a[k]])) : t < .5 ? a : b;
@@ -98,8 +113,8 @@ export const mascot = (p) => {
   const [al, hl, el] = arm('l', [372, 550]), [ar, hr] = arm('r', [512, 548]), [gl] = joint([397, 760 + p.by], p.fl, 300, p.kl, 27, 18, .1), [gr] = joint([489, 760 + p.by], p.fr, 300, p.kr, 27, 18, .1);
   const c = p.coin ? coin(p.coin.at[0], p.coin.at[1], p.coin) : '';
   const note = p.book ? `<g transform="translate(${el[0]} ${el[1]}) rotate(${p.l.a})">${book()}</g>` : '', ear = p.penEar ? `<g transform="translate(530 372) rotate(${-112})">${pen()}</g>` : '';
-  return `<g transform="translate(${p.x} ${p.y}) translate(442 1048) scale(${p.sx} ${p.sy}) translate(-442 -1048)">${gl}${gr}${foot(p.fl, p.dl, p.al || 0)}${foot(p.fr, p.dr, p.ar || 0)}<g transform="translate(0 ${p.by}) rotate(${p.lean} 442 760)">${p.l.front ? '' : al}${p.r.front ? '' : ar + hr}`
-    + `<g transform="translate(0 ${-p.shrug * .35})">${p.coat ? COAT : BODY}</g><g transform="translate(${p.hx} ${p.hy}) rotate(${p.tilt} 442 470)">${ear}${head(p)}</g>${p.r.front ? ar + hr : ''}${p.l.front ? al : ''}${note}${c}${hl}</g></g>`;
+  return `<g transform="translate(${p.x} ${p.y}) translate(442 1048) scale(${p.sx} ${p.sy}) translate(-442 -1048)">${gl}${gr}${foot(p.fl, p.dl, p.al || 0)}${foot(p.fr, p.dr, p.ar || 0)}<g transform="translate(0 ${p.by}) rotate(${p.lean} 442 760)">${p.fairy ? wings(p.flap) : ''}${p.l.front ? '' : al}${p.r.front ? '' : ar + hr}`
+    + `<g transform="translate(0 ${-p.shrug * .35})">${p.fairy ? DRESS : p.coat ? COAT : BODY}</g><g transform="translate(${p.hx} ${p.hy}) rotate(${p.tilt} 442 470)">${ear}${head(p)}</g>${p.r.front ? ar + hr : ''}${p.l.front ? al : ''}${note}${c}${hl}</g></g>`;
 };
 // expressions (face only) and gestures (arms), to mix freely
 export const FACE = {
@@ -111,6 +126,9 @@ export const FACE = {
   note: {look: [-3, 14], browL: [3, 4], browR: [3, -4], smile: .5, mw: 24, tilt: -3, hy: 6, lid: .12},
   pense: {look: [8, -13], browL: [-3, -3], browR: [-9, 5], smile: .05, mw: 20, mx: 12, tilt: -5, turn: .2},
 };
+// fairy: spread over a pose, with FAIRY.r for the arm that holds the wand
+export const FAIRY = {fairy: 1, hat: 'fairy', book: 0, l: {at: [292, 720], a: 200, h: 'relax', bend: .5}, r: {at: [640, 540], a: 24, h: 'wand', bend: .9}};
+export const FLY = {fl: [414, 1004], fr: [462, 990], kl: -.1, kr: .5, al: -34, ar: 30};
 export const GESTE = {
   carnet: {},
   observe: {zoom: 1, r: {at: [548, 476], a: -22, e: [650, 640], ew: 1, front: 1}},

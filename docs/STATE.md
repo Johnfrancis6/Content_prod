@@ -1,5 +1,5 @@
 # State — 2027-01-01
-System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. Subjects chosen (D-157): Uber, Google Maps, tap to pay. Mascot approved (D-158), with notebook, pen and glint (D-159), detective clothes and magnifying glass (D-160), articulated in `system/characters/mascot_v5/`; **next: Franco picks the hat and judges the test**, then the three characters. No script before.
+System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. Subjects chosen (D-157): Uber, Google Maps, tap to pay. Mascot approved (D-158), with notebook, pen and glint (D-159), detective clothes and magnifying glass (D-160), articulated in `system/characters/mascot_v5/`; fairy trial beside it (D-161); **next: Franco picks detective (and hat) or fairy**, then the three characters. No script before.
 
 ## Where we are
 - **001-nvidia** published 2026-12-06 (https://youtu.be/wxtdeFH8ETw); **002-anthropic** published 2026-12-14 (https://youtu.be/xZJdzIk9I0A).
