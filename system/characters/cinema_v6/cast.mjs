@@ -1,0 +1,48 @@
+// The cast in style A (D-174). Same person in every video: change a look only through central.
+import {mix} from './vec.mjs';
+const INK = '#0b0b10', g = (d, v, s) => Math.exp(-((d[0] - v[0]) ** 2 + (d[1] - v[1]) ** 2 + (d[2] - v[2]) ** 2) / s);
+const line = (k) => (a) => { let i = 0; while (i < k.length - 2 && a > k[i + 1][0]) i++; const u = Math.min(1, Math.max(0, (a - k[i][0]) / (k[i + 1][0] - k[i][0]))), e = u * u * (3 - 2 * u); return mix(k[i][1], k[i + 1][1], e); };
+const streak = (pts, w, col) => (K) => { const q = pts.map((v) => K.P(v.map((x) => x * 1.05))); if (q[0].z < 0 && q.at(-1).z < 0) return; K.curve(K.c, q); K.ink(K.c, K.lw * w, col); };
+const hoodie = [[-.06, .182, .15], [.1, .178, .15], [.5, .178, .148], [.85, .168, .13], [1, .125, .1], [1.05, .08, .075]];
+const shirt = [[-.02, .165, .135], [.5, .165, .135], [.85, .16, .12], [1, .12, .09], [1.05, .075, .065]];
+
+export const LEO = {
+  skin: '#f6bd93', skin2: '#eba878', top: '#ff7a1a', hoodIn: '#c9560a', hood: 1, torso: hoodie, browC: '#1a120c', brow: 1.9, jaw: .05, tall: 1,
+  hair: {c: '#a85f14', r: 1.045, line: (a, s) => line([[0, .6], [30, .56], [52, .42], [66, .32], [84, .0], [100, -.16], [125, -.34], [180, -.5]])(a) + .05 * Math.exp(-((s + 42) ** 2) / 260), bump: (d) => .1 * g(d, [-.35, .72, .6], .22) + .05 * g(d, [.3, .85, .35], .2), in: streak([[.45, .8, .35], [.1, .9, .42], [-.3, .82, .48]], 1.1, '#cf8430')},
+  cloth: (K) => { K.patch([[-44, .06], [-40, .3], [-20, .38], [20, .38], [40, .3], [44, .06]], '#f06a0c', .6); K.line([[-13, .98], [-15, .84], [-13, .74]], .55, '#fff4e2'); K.line([[13, .98], [15, .86], [12, .78]], .55, '#fff4e2'); K.line([[-180, .02], [-120, .02], [-60, .02], [0, .02], [60, .02], [120, .02], [180, .02]], .5); },
+};
+export const NINA = {
+  skin: '#8f5d3f', skin2: '#7a4c32', top: '#149b8a', torso: [[-.46, .262, .215], [-.2, .215, .18], [.1, .172, .14], [.45, .138, .115], [.8, .152, .115], [1, .105, .08], [1.05, .066, .06]], browC: '#170d0a', brow: 1.35, lash: 1, eye: {u: .33, v: .04, a: .235, b: .25}, nose: {r: .07, out: 1.15, v: -.15}, jaw: .03, ring: 1,
+  hair: {c: '#33201c', r: 1.05, line: line([[0, .62], [25, .5], [50, .22], [75, .06], [95, -.1], [130, -.32], [180, -.46]]), in: streak([[.5, .72, .4], [.25, .88, .3], [.05, .98, .05]], .9, '#5d3d33'),
+    back: (K) => bun(K, false), front: (K) => bun(K, true)},
+  cloth: (K) => { K.patch([[-38, 1.06], [-20, .93], [0, .76], [20, .93], [38, 1.06]], '#8f5d3f', 0); K.patch([[-40, 1.06], [-24, .92], [0, .74], [0, .64], [-30, .87], [-56, 1.06]], '#fff', .5); K.patch([[40, 1.06], [24, .92], [0, .74], [0, .64], [30, .87], [56, 1.06]], '#fff', .5); K.line([[-180, .32], [-120, .32], [-60, .31], [0, .3], [60, .31], [120, .32], [180, .32]], .5); K.line([[18, -.1], [24, -.28], [26, -.44]], .4); K.line([[-30, -.14], [-36, -.3], [-38, -.44]], .4); },
+};
+const bun = (K, front) => { const h = K.p.hang?.hair || [0, 0], v = K.view([h[0] * 2, 1.12 + h[1], -.5]); if ((v[2] > .25) !== front) return; const q = K.P2(v[0], v[1]), r = K.k * .33, f = (keep) => { if (!keep) K.c.beginPath(); K.c.ellipse(q[0], q[1], r * 1.06, r * .94, 0, 0, 7); K.c.closePath(); }; K.shaded(K.c, f, '#33201c', K.L, r); f(); K.ink(K.c, K.lw); K.c.beginPath(); K.c.arc(q[0], q[1], r * .55, 3.3, 5); K.ink(K.c, K.lw * .8, '#5d3d33'); };
+const curls = (d) => .05 + .045 * Math.abs(Math.sin(5.2 * Math.atan2(d[0], d[2]) + 2)) + .045 * Math.abs(Math.sin(6 * d[1] + 3 * d[0]));
+export const SAM = {
+  skin: '#9a6242', skin2: '#86523a', top: '#f3efe4', torso: shirt, browC: '#1b1614', brow: 2, nose: {r: .095, out: 1.18, v: -.14},
+  hair: {c: '#2b2420', r: 1.05, bump: curls, line: (a, s) => line([[0, .5], [40, .44], [65, .24], [88, -.1], [125, -.36], [180, -.5]])(a) + .035 * Math.abs(Math.sin(s * D5))},
+  beard: (K) => { const q = []; for (let i = 0; i <= 24; i++) { const a = (-96 + 8 * i) * Math.PI / 180, y = -.12 - .3 * Math.cos(a) ** 2 * (Math.abs(a) < 1.2 ? 1 : .5) + .1 * Math.exp(-((a / .28) ** 2)); const s = Math.sqrt(1 - y * y); q.push(K.P([Math.sin(a) * s, y, Math.cos(a) * s], 1)); } const e = [q.at(-1), q[0]].map(([x, y]) => [x, y]); const low = []; for (let i = 0; i <= 30; i++) { const a = (96 - 6.4 * i) * Math.PI / 180, y = -.62 - .38 * Math.cos(a * .5) ** 3; const s = Math.sqrt(Math.max(0, 1 - y * y)); low.push(K.P([Math.sin(a) * s * 1.06, y * 1.06, Math.cos(a) * s * 1.06], 1)); } const f = (keep) => { if (!keep) K.c.beginPath(); [...q, ...low].forEach((z, i) => i ? K.c.lineTo(z[0], z[1]) : K.c.moveTo(z[0], z[1])); K.c.closePath(); }; K.shaded(K.c, f, '#2b2420', K.L, K.k * .8); f(); K.ink(K.c, K.lw * .8); },
+  mouthBack: (K) => { const q = K.ring((a) => K.P(K.on(Math.cos(a) * .3, -.42 + Math.sin(a) * .13, 1.005), 1), 30); K.poly(K.c, q); K.fill(K.c, '#9a6242'); },
+  cloth: (K) => { for (const s of [1, -1]) { K.patch([[s * 24, 1.06], [s * 30, .7], [s * 26, .3], [s * 28, -.03], [s * 80, -.03], [s * 130, -.03], [s * 178, -.03], [s * 178, 1.06], [s * 100, 1.06]], '#6f8a4e', .6); K.patch([[s * 22, 1.05], [s * 40, .78], [s * 62, .86], [s * 60, 1.05]], '#86a263', .5); } },
+};
+const D5 = Math.PI / 180 * 6;
+export const MERCHANT = {
+  skin: '#e8b58c', skin2: '#d69d72', top: '#7fa6c9', torso: shirt.map(([v, a, b]) => [v, a * 1.12, b * 1.2]), browC: '#8d8d8d', brow: 2.1, nose: {r: .11, out: 1.2, v: -.12}, jaw: .08,
+  hair: {c: '#a3a3a3', r: 1.04, line: line([[0, .97], [55, .9], [68, .3], [90, -.05], [120, -.3], [180, -.42]])},
+  moust: (K) => { const m = K.p.mouth || {o: 0}, l = [[0, -.24], [.12, -.22], [.28, -.28], [.38, -.4], [.24, -.37], [.1, -.33], [0, -.34]], q = [...l, ...[...l].reverse().map(([u, v]) => [-u, v])].map(([u, v]) => K.P(K.on(u, v, 1.04), 1)); if (K.view([0, 0, 1])[2] < -.2) return; K.poly(K.c, q); K.fill(K.c, '#b4b4b4'); K.ink(K.c, K.lw * .8); },
+  hat: {back: (K) => brim(K, 1, '#f0cd6b', 1.5, .42, 0), front: (K) => { brim(K, 0, '#f0cd6b', 1.5, .42, 0); crown(K, '#f0cd6b', .98, .74, .42, 1.1, '#3f8f5f'); }},
+  cloth: (K) => { K.patch([[-34, .74], [34, .74], [44, .5], [92, .36], [92, -.03], [-92, -.03], [-92, .36], [-44, .5]], '#f7f3e6', .6); for (const a of [-60, -30, 0, 30, 60]) K.line([[a * .9, a ? .46 : .72], [a, .2], [a, -.03]], .8, '#5f9a6d'); K.line([[-34, .74], [-30, .9], [-28, 1.04]], .7); K.line([[34, .74], [30, .9], [28, 1.04]], .7); },
+};
+// hats: a brim (ring) and a crown (hull of two rings), in head units
+const ringY = (K, r, y, wave = 0, n = 48, o = [0, 0]) => K.ring((a) => { const v = [Math.sin(a) * r + o[0], y + wave * Math.sin(a) ** 2, Math.cos(a) * r + o[1]]; return K.P(v); }, n);
+const brim = (K, backHalf, col, r, y, wave) => { const q = ringY(K, r, y, wave), inn = ringY(K, .92, y, 0), f = (keep) => { if (!keep) K.c.beginPath(); if (backHalf) q.forEach((z, i) => i ? K.c.lineTo(z[0], z[1]) : K.c.moveTo(z[0], z[1])); else { const n = q.length, st = q.findIndex((z, i) => z.z > 0 && q[(i + n - 1) % n].z <= 0), a = []; for (let i = 0; i < n && q[(st + i) % n].z > 0; i++) a.push(q[(st + i) % n]); a.forEach((z, i) => i ? K.c.lineTo(z[0], z[1]) : K.c.moveTo(z[0], z[1])); const e = ringY(K, .99, y + .1, 0), m = []; for (let i = 0; i < n && m.length < 40; i++) { const z = e[(st + n + n / 2 - i) % n | 0]; if (z.z > 0) m.push(z); } m.sort((p, t) => (p[0] - t[0]) * Math.sign(a.at(-1)[0] - a[0][0]) * -1).forEach((z) => K.c.lineTo(z[0], z[1])); } K.c.closePath(); }; K.shaded(K.c, f, col, K.L, K.k * .5); f(); K.ink(K.c, K.lw); };
+const crown = (K, col, r0, r1, y0, y1, band, dent) => { const a = ringY(K, r0, y0), b = ringY(K, r1, y1, dent ? .06 : 0), h = K.hull([...a, ...b]), f = (keep) => { if (!keep) K.c.beginPath(); h.forEach((z, i) => i ? K.c.lineTo(z[0], z[1]) : K.c.moveTo(z[0], z[1])); K.c.closePath(); }; K.shaded(K.c, f, col, K.L, K.k * .8); K.c.save(); f(); K.c.clip(); const bd = K.hull([...a, ...ringY(K, mix(r0, r1, .3), mix(y0, y1, .3))]); K.poly(K.c, bd); K.fill(K.c, band); K.ink(K.c, K.lw * .7); K.c.restore(); f(); K.ink(K.c, K.lw); if (dent) { const q = [[0, y1 + .02, r1 * .8], [.05, y1 - .1, r1 * .5], [0, y1 - .14, r1 * .1]].map((v) => K.P(v)); if (K.view([0, 0, 1])[2] > -.1) { K.curve(K.c, q); K.ink(K.c, K.lw * .8); } } };
+const strand = (K, y, z) => { const h = K.p.hang?.hair || [0, 0], a = [[.1, y, z], [0, y + .24, z + .02], [.16, y + .42 + h[1], z], [.34 + h[0], y + .3 + h[1], z]].map((v) => K.P(v)); K.c.beginPath(); K.c.moveTo(a[0][0], a[0][1]); K.c.bezierCurveTo(a[1][0], a[1][1], a[2][0], a[2][1], a[3][0], a[3][1]); K.ink(K.c, K.lw * .8); };
+export const DETECTIVE = {
+  skin: '#ffffff', skin2: '#ffffff', neckC: '#f4f1ea', top: '#c99f5f', torso: [[-.5, .225, .19], [-.1, .2, .168], [.3, .178, .148], [.85, .17, .13], [1, .125, .1], [1.05, .08, .075]], brow: 1.5, pupil: .3, pupilTall: 1.5, lid: '#fff',
+  eye: {u: .3, v: -.02, a: .245, b: .245}, glasses: {r: 1.27}, nose: {r: 0, out: 1, v: 0}, mouthV: -.56,
+  hat: {back: (K) => brim(K, 1, '#7a5234', 1.5, .44, .16), front: (K) => { strand(K, 1.16, 0); brim(K, 0, '#7a5234', 1.5, .44, .16); crown(K, '#7a5234', .97, .76, .5, 1.2, '#86233a', 1); }},
+  cloth: (K) => { K.patch([[-24, 1.06], [0, .62], [24, 1.06]], '#fff', .5); K.patch([[-7, .98], [-5, .86], [-9, .68], [0, .6], [9, .68], [5, .86], [7, .98]], '#86233a', .5); K.line([[2, .6], [4, .2], [4, -.48]], .6); for (const s of [1, -1]) K.patch([[s * 22, 1.06], [s * 2, .6], [s * 30, .68], [s * 24, .78], [s * 44, .82], [s * 46, 1.06]], '#b58a4b', .6); K.patch([[-180, .285], [180, .285], [180, .39], [-180, .39]], '#a97d41', .5); K.patch([[-8, .29], [-8, .39], [10, .39], [10, .29]], '#f0bd3a', .6); for (const v of [.5, .12]) for (const a of [-16, 20]) K.dot(a, v, .012, '#7a5526'); },
+};
+export const KALANICK_NOTE = 'real person: silent, drawn with respect; to be drawn when his block starts';
