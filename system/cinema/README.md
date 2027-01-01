@@ -51,6 +51,8 @@ All of them play in `scenes/hook_parts.mjs`, one second each: copy from there.
 | run or walk, slip, dance a step | `acting.mjs`: `gait(metres, {run: 1})`, `slip(t, t0)`, `dance(t)`, spread over the state |
 | pumpkin on the head, in the hands, under the arm, on the ground | `cast.mjs` `LEO_PUMPKIN`; `props.mjs` `pumpkinAt(place, radius, rotation)` |
 | Nina as a witch, costumed extras | `NINA_WITCH`, `EXTRA(number, 1)`: the same number is always the same person |
+| costumes that read from behind | `EXTRA(0 to 5, 1)`: ghost, pirate, witch, mummy, pumpkin, green witch; `MUMMY` is the detective, round glasses |
+| a person becomes pencil lines, the phone keeps its colour | `pencil: 0 to 1` beside `look` in the cast |
 | light of each place | `street({mood: 'rain' or 'dusk' or 'night', halloween: 1})`, `shop`, `mapTable`, `notebook`, `stall` in `sets/details.mjs` |
 | rain, water thrown | `weather.mjs`, called in `over` |
 | cars | `street({cars})` lights on us, `street({side})` passing |

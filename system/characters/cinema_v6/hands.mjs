@@ -65,7 +65,7 @@ export const grip = (h, p, s) => {
   };
   const facing = (cam) => dot(sub(cam.pos, O), F[2]) > 0;
   const palmFirst = (cam) => facing(cam);
-  return {wrist: W(sk.wrist), objAt,
+  return {wrist: W(sk.wrist), objAt, thing: (c, cam, L) => { if (!o) return; obj(c, cam, L); const {cap} = parts(c, cam, L); if (facing(cam)) { sk.parts.forEach((q) => q.tip && cap(q.tip, q.r, 0)); sk.parts.filter((q) => q.z > 0).forEach((q) => cap(q.p, q.r)); } },
     back: (c, cam, L) => { const {cap} = parts(c, cam, L); if (!o) return; if (facing(cam)) { sk.parts.filter((q) => q.z < 0).reverse().forEach((q) => cap(q.p, q.r)); } else { sk.parts.filter((q) => q.z > 0).forEach((q) => cap(q.p, q.r)); sk.parts.forEach((q) => q.tip && cap(q.tip, q.r, 0)); obj(c, cam, L); } },
     front: (c, cam, L) => { const K = parts(c, cam, L);
       if (!o) { const ord = [...sk.parts].sort((a, b) => (a.z - b.z) * (palmFirst(cam) ? 1 : -1)); if (facing(cam)) { K.palm(); ord.forEach((q) => K.cap(q.p, q.r)); } else { ord.forEach((q) => K.cap(q.p, q.r)); K.palm(); } return; }
