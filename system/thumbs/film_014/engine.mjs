@@ -1,0 +1,18 @@
+// 014 animatic → frames. Camera = data (plan.mjs), drawing = worlds (s01.mjs …). 960x540, 30/s.
+// node engine.mjs OUT [all | a-b | t,t,… | stills:STEP | cuts] [workers]; CAM=track.json node engine.mjs - : writes the camera of every frame, no picture. W=1920 for full size.
+import {createRequire} from 'module'; import {mkdirSync, readFileSync, writeFileSync} from 'fs'; import {fileURLToPath} from 'url';
+const font = (n, f) => `@font-face{font-family:${n};font-weight:700;src:url(data:font/woff2;base64,${readFileSync(new URL('../../remotion/node_modules/@fontsource/' + f, import.meta.url)).toString('base64')})}`;
+export const FONTS = `<style>${font('Int', 'inter/files/inter-latin-800-normal.woff2')}${font('Kal', 'kalam/files/kalam-latin-700-normal.woff2')}</style>`, FPS = 30;
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const [, , out, mode = 'all', wk = 4] = process.argv, {SHOTS, END, camAt} = await import('./plan.mjs'), N = Math.round(END * FPS), idx = (t) => { let i = 0; while (i + 1 < SHOTS.length && t >= SHOTS[i + 1].at - 1e-6) i++; return i; };
+  if (process.env.CAM) { writeFileSync(process.env.CAM, JSON.stringify({cuts: SHOTS.map((s) => s.at), end: N / FPS, track: [...Array(N).keys()].map((n) => camAt(SHOTS[idx(n / FPS)], n / FPS).map((v) => +v.toFixed(4)))})); process.exit(0); }
+  const {WORLDS, TR, prepare} = await import('./worlds.mjs'), wide = +(process.env.W || 960);
+  const shot = (i, t) => { const s = SHOTS[i], [k, x, y] = camAt(s, t), w = WORLDS[s.world]; if (!w) throw new Error('no world ' + s.world); return `<g transform="translate(960 540) scale(${k}) translate(${-x} ${-y})">${w(t, s)}</g>`; };
+  const frame = (t) => { const i = idx(t); return `<svg xmlns="http://www.w3.org/2000/svg" width="${wide}" height="${wide * 9 / 16}" viewBox="0 0 1920 1080" style="display:block;isolation:isolate">${TR(t, i, SHOTS, shot)}</svg>`; };
+  const all = [...Array(N).keys()], m = mode.match(/^([\d.]+)-([\d.]+)$/), jobs = mode === 'all' ? all : m ? all.filter((n) => n >= +m[1] * FPS - .01 && n < +m[2] * FPS - .01) : mode.startsWith('stills:') ? all.filter((n) => n % Math.round(+mode.slice(7) * FPS) === 0) : mode === 'cuts' ? SHOTS.flatMap((s, i) => i ? [Math.round(s.at * FPS) - 1, Math.round(s.at * FPS) + (s.type === 'page' ? 26 : s.type === 'fade' ? 12 : 0)] : []) : mode.split(',').map((v) => Math.min(N - 1, Math.round(+v * FPS)));
+  mkdirSync(out, {recursive: true}); const {chromium} = createRequire('/')('playwright'), b = await chromium.launch(), t0 = Date.now(), total = jobs.length; let bad = 0;
+  const pages = await Promise.all([...Array(+wk)].map(async () => { const q = await b.newPage({viewport: {width: wide, height: wide * 9 / 16}}); await q.setContent(`<head>${FONTS}</head><body style="margin:0;overflow:hidden">`); await q.evaluate(() => Promise.all([document.fonts.load('700 30px Int'), document.fonts.load('700 30px Kal')])); return q; }));
+  await prepare(pages[0]);
+  await Promise.all(pages.map(async (q) => { while (jobs.length) { const n = jobs.shift(); let h; try { h = frame(n / FPS); } catch (e) { if (bad++ < 5) console.log('frame', n, (n / FPS).toFixed(2), e.stack.split('\n').slice(0, 3).join(' | ')); continue; } if (/NaN|undefined/.test(h) && bad++ < 5) console.log('NaN or undefined at', (n / FPS).toFixed(2), h.match(/.{60}(NaN|undefined).{20}/)?.[0]); await q.evaluate((v) => { document.body.innerHTML = v; }, h); await q.screenshot({path: `${out}/f${String(n).padStart(5, '0')}.jpg`, type: 'jpeg', quality: 92}); } }));
+  await b.close(); console.log(total, 'frames', ((Date.now() - t0) / 1000).toFixed(1), 's', bad ? bad + ' ERRORS' : ''); process.exit(bad ? 1 : 0);
+}
