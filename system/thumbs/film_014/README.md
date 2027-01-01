@@ -1,1 +1,1 @@
-014 Uber: `sketches.mjs OUTDIR [CHECK.png]` draws one sketch per thumbnail pair (v5 mascot, in code), `board.png`, and a 160 px check. Not final thumbnails.
+014 Uber: `sketches.mjs OUTDIR [CHECK.png]` draws one sketch per thumbnail pair (v5 mascot, in code), `board.png`, and a 160 px check. Not final thumbnails. `gemini_ref.mjs OUT.png`: clean sheet of the mascot to attach in Gemini.
