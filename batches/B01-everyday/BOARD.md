@@ -9,7 +9,7 @@ Now: step 2 for 014 only: facts and 4 pairs written, waiting for central's check
 |---|---|---|---|---|
 | 1 Subjects | set-up session | accepted: Franco chose 2, 3, 7 | D-157 | |
 | Characters | set-up session | approved by Franco | D-158 to D-165 | |
-| 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | facts accepted for the titles; packaging **refused 1**: pair B only (see Central check) | fd91f8c | |
+| 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | facts accepted for the titles; 4 pairs accepted on text (B after 1 refusal); sketches asked | fd91f8c | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
@@ -55,7 +55,8 @@ Numbers in "Do it in your head" are examples, not facts.
 ## Central check, step 2 of 014 (2027-01-01)
 - Four sources opened again by central, quotes read in context: F002, F003, F013, F022, F023, F024, F026, F031, F058, F059 are right; F060 recomputed (89.05 - 65.95 = 23.10).
 - F023 rests on one outlet (The Capitol Forum) that quotes Uber's spokesperson; one web search found no second source. Say "Uber told The Capitol Forum" in the source list, not "everyone knows".
-- Accepted: pairs A, C, D. **Refused: the thumbnail of pair B.** One phone with the old price crossed out and "10% OFF. $23 MORE." reads as "the discount raised the price", which our facts deny (F022) and packaging_fr.md forbids. Expected: both prices visible, two phones, so that "$23 more" is clearly "than the other rider".
+- Accepted: pairs A, C, D. **Refused: the thumbnail of pair B.** One phone with the old price crossed out and "10% OFF. $23 MORE." reads as "the discount raised the price", which our facts deny (F022) and packaging_fr.md forbids. Expected: both prices visible, two phones, so that "$23 more" is clearly "than the other rider". **Corrected and accepted** (0cb3f31).
+- Asked next: one sketch per thumbnail, 1280x720, from the code rig, so that Franco chooses on pictures. Sketches, not final thumbnails.
 - Independent check of the other facts (`counter_check`): at step 3, before Franco reads the script.
 
 ## Last hand-off (overwrite)
