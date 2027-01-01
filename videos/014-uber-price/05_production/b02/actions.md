@@ -1,5 +1,5 @@
 # 014, b02 (B02.01 "The merchant"): exact time of each action in the picture (for the sound session)
-Film `014_b02.mp4`, 39.20 to 91.49 s of the film, 30 frames a second, 1569 pictures (frames 1176 to 2744), scene `system/cinema/scenes/b02.mjs`. Times in seconds **of the whole film**: take away 39.20 for the time inside this file; frame = time x 30. They come from the code that draws the action. They were not checked by ear.
+Film `014_b02_v2.mp4` (only the line of Leo's hand, 80.00 to 83.25, differs from v1), 39.20 to 91.49 s of the film, 30 frames a second, 1569 pictures (frames 1176 to 2744), scene `system/cinema/scenes/b02.mjs`. Times in seconds **of the whole film**: take away 39.20 for the time inside this file; frame = time x 30. They come from the code that draws the action. They were not checked by ear.
 
 | Time | Frame | Action |
 |---|---|---|
@@ -59,8 +59,8 @@ Film `014_b02.mp4`, 39.20 to 91.49 s of the film, 30 frames a second, 1569 pictu
 | 78.80 to 79.22 | 2364 to 2377 | **the brim comes down** over the picture |
 | 79.00 to 79.30 | 2370 to 2379 | Nina's phone comes up below the brim |
 | 79.62 | 2389 | **cut**: the hat is over his eyes, both hands on the brim; he lets go 80.10 to 80.60 |
-| 80.00 to 81.55 | 2400 to 2446 | Leo waves at him, no answer |
-| 81.60 to 83.10 | 2448 to 2493 | both hands open beside his head, he makes faces |
+| 79.95 to 82.95 | 2398 to 2488 | Leo waves at him with one hand, wider (up and down too) from 81.50; no answer |
+| 82.95 to 83.25 | 2488 to 2498 | his hand drops |
 | 83.20 | 2496 | Leo turns to us |
 | 84.00 | 2520 | **cut**: the mouse on the box |
 | 84.55 to 85.15 | 2536 to 2554 | **glint** on the glasses |

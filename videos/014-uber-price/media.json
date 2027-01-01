@@ -1335,5 +1335,47 @@
   "drive_id": "1CK4pavGaPh6RumPC53W3dOrkXKJ_6NSg",
   "added": "2027-01-01",
   "by": "session 3, common parts"
+ },
+ {
+  "path": "05_production/b02/014_b02_v2.mp4",
+  "sha256": "64d0a95e1ba077d38cd10fedcd9e6383f3bc0c89d687fbcf488e8e4f4eeb1edd",
+  "drive_id": "1JWmLWgnRUv6bKXv0zSpzclf9gG_aodmt",
+  "added": "2027-01-01",
+  "by": "block b02, v2"
+ },
+ {
+  "path": "05_production/b02/014_b02_v2_silent.mp4",
+  "sha256": "2b72389225ba3bb51bb94809d7fd3b95def6df2340fb75288788bb5fe603107c",
+  "drive_id": "10j-O6EGf4Ivtv1T5IiL6JD4ABYNLM_Pw",
+  "added": "2027-01-01",
+  "by": "block b02, v2"
+ },
+ {
+  "path": "05_production/b02/014_b02_v2_still_55.27.jpg",
+  "sha256": "d21901b9edaeb2961f2936e6ecf98246228d3b2717a73bb4a8bc6253f32cdeae",
+  "drive_id": "1cvbSmgsdiaZW0R1SPZ4ePp977tvogGRU",
+  "added": "2027-01-01",
+  "by": "block b02, v2"
+ },
+ {
+  "path": "05_production/b02/014_b02_v2_still_73.20.jpg",
+  "sha256": "e7ac6af9508905bacc1b9dbe3ad7a7cc82de7b693a9c8a5cbce6c5200a02acaf",
+  "drive_id": "1KcaKl67YWFKnFIMldYR-rbVMjgS9vbTX",
+  "added": "2027-01-01",
+  "by": "block b02, v2"
+ },
+ {
+  "path": "05_production/b02/014_b02_v2_still_82.00.jpg",
+  "sha256": "5a6d9ca4e2146ebd8a2438fd51dc8b41610b970a3335401b1e4f5a41275e29d6",
+  "drive_id": "1BJ-_sDW_N6ZqJK9ik9TiGNW3j78F6KL4",
+  "added": "2027-01-01",
+  "by": "block b02, v2"
+ },
+ {
+  "path": "05_production/b02/014_b02_v2_still_88.40.jpg",
+  "sha256": "e117040fd4afc6c1ecb47ef327ee9a06398b79dffe54d059cfcd7197427c8466",
+  "drive_id": "1FPNQMOayKnb4MF3JymzQFFbK0BRaKV_I",
+  "added": "2027-01-01",
+  "by": "block b02, v2"
  }
 ]
