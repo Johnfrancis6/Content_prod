@@ -116,12 +116,12 @@
   },
   {
    "id": "CH05",
-   "label": "The two neighbours",
+   "label": "The two neighbours, Leo and Nina",
    "base_id": null,
    "status": "franco_ok",
    "story": {
     "archetype": "same ride, two prices; the film opens on them and comes back to them",
-    "temperament": "ordinary people, one proud of the discount",
+    "temperament": "ordinary people; Leo is proud of his discount, Nina never speaks, she acts",
     "real_person": false,
     "tier": "key",
     "speech": "free"
@@ -156,6 +156,28 @@
    },
    "look": {
     "style": "Respectful drawn caricature (D-106), as on thumbnail F: dark blazer, light blue shirt. Left the board at the end of 2019: never beside a 2026 price or an accusation",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH07",
+   "label": "The merchant",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "invented; sells with no price tags and carries the image of each principle; stands for the company, so never played by the mascot",
+    "temperament": "quick, observant, never mean",
+    "real_person": false,
+    "tier": "extra",
+    "speech": "none"
+   },
+   "voice_group": null,
+   "voice": {
+    "brief": "silent",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "To draw at the animatic: same man and same stall in B02.01, B03.02, B05.02, B06.01; no round glasses",
     "status": "draft"
    }
   }

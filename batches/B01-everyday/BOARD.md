@@ -10,7 +10,7 @@ Now: step 3 for 014, session 2 Script. Franco's go-ahead: « F, lance le script 
 | 1 Subjects | set-up session | accepted: Franco chose 2, 3, 7 | D-157 | |
 | Characters | set-up session | approved by Franco | D-158 to D-165 | |
 | 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | accepted; **P approved by Franco** (D-170): title How Uber Decides What You Pay, thumbnail F; 11 facts on Uber's beginnings added (F062 to F072) | fd91f8c | |
-| 3 Script (014) | https://claude.ai/code/session_01Cw13Lf2L4zNQdpGYN33H5E | script v1 delivered to central, not yet read by Franco; facts checked before by central: `counter_check.md`, facts v2, 74 facts | see git log | |
+| 3 Script (014) | https://claude.ai/code/session_01Cw13Lf2L4zNQdpGYN33H5E | script v1 read by central, five corrections made, not yet read by Franco; facts checked before by central: `counter_check.md`, facts v2, 74 facts | see git log | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
@@ -42,7 +42,7 @@ Who we follow from start to end: the two neighbours (invented) and their two pho
 | P2 | Many riders, few drivers: the price goes up | The merchant sells umbrellas when it rains | 10 people, 5 umbrellas: 5 leave | A higher price is also meant to bring more drivers | F037 to F039 |
 | P3 | Some prices are tests, drawn at random | The merchant rolls a die: a bit more, a bit less, and notes who buys | 100 customers, half at $10, half at $11: who walks away? | Reported as 10 percent at most, on a small part of trips | F023 to F026 |
 | P4 | A discount goes to the one who may leave | The merchant gives a coupon to the customer near the door | $40 less 10 percent is $36; less 25 percent, $30 | Internal documents, one outlet; Uber says discounts only lower prices | F021, F022, F027 to F029 |
-| P5 | Uber keeps what lies between two prices | Two envelopes: one from the rider, one for the driver | Rider $20, driver $12: $8 between | Insurance, taxes and fees come out of the $8; true in many markets, not all | F045 to F051 |
+| P5 | Uber keeps what lies between two prices | Two envelopes: one from the rider, one for the driver | Rider $20, driver $12: $8 between | Insurance comes out of the $8; true in many markets, not all | F045 to F051 |
 Numbers in "Do it in your head" are examples, not facts.
 
 ## Word list, 014
@@ -69,16 +69,16 @@ Numbers in "Do it in your head" are examples, not facts.
 
 ## Last hand-off (overwrite)
 From / to: 2 Script / 0 Central
-Done: script v1 of 014 in `videos/014-uber-price/02_story/`: `script.md`, `script.json`, `script_fr.md`, and `reader_pack.md` (made by `wd-reading`, for 2b). 1,595 words, 8 chapters, 18 scenes: about 10 min at 160 words a minute, 10:45 at 150. `convert`, `wd-reading` and `wd-validate ci` green. Not read by Franco, not approved.
+Done: script v1 of 014, with central's five corrections, in `videos/014-uber-price/02_story/`: `script.md`, `script.json`, `script_fr.md`, and `reader_pack.md` (made by `wd-reading`, for 2b). 1,601 words, 8 chapters, 18 scenes: about 10 min at 160 words a minute, 10:45 at 150. `convert`, `wd-reading` and `wd-validate ci` green. Not read by Franco, not approved.
 Not done or uncertain:
-1. **The merchant** carries all five principles but is not in `cast.json`: silent, invented, never played by the mascot (he stands for the company). To add and draw before the animatic.
+1. **The merchant** (CH07) carries all five principles: silent, invented, never played by the mascot (he stands for the company). His look is to be drawn at the animatic.
 2. Nina never speaks: a woman's line needs a female voice (D-111). Only Leo speaks for the neighbours.
 3. Consumer Reports is named once in the voice, because its figures need their source (D-154 limits such names); The Capitol Forum is not named in the voice.
 4. Old v3 measure S2 (share of dialogue, 10 to 25 %) fails: 6 %. Not a rule of the v4 card, left as it is.
-5. Weakest scenes, by my own reading: B05.01 (three careful sentences in a row about the test) and B07.02 (two ways to count the share, four figures).
+5. Weakest scene, by my own reading: B07.02 (two ways to count the share, three figures), kept by central.
 The next session must know:
 1. Example numbers (apple, umbrellas, die, lamp, envelopes) are invented and carry the word "example" on screen. 22.70 is F069 applied to three miles.
-2. Uber's answer stands beside each claim: B01.02, B05.01, B05.02, B06.01, B06.02, B07.02. Do not separate them in a cut.
+2. Uber's answer stands beside each claim: B01.02, B05.01 (on screen only), B05.02, B06.01, B06.02, B07.02. Do not separate them in a cut.
 3. Time stop: B07.01 only. Spirits: B06.03 only. Subscribe: B04.02 only. Kalanick: B03.01 and B04.01 only, silent, gone before anything of 2026.
 4. Left out on purpose: F028, F031, F025, F050, F051, F052 to F054.
 5. Planted for the end: Sam waiting in the first shot, and the same destination on both maps (they share one car in B08.02).
@@ -95,17 +95,17 @@ The next session must know:
 | B04.01 3:21 | the reasons leave the screen | inside a giant phone, 2016 | Kalanick silent, then gone; M cleaner | bolt, "2x", pop-up, keys | none | 2016 [F041]; 2017 [F071], 2019 [F072]; nothing of 2026 while he is there | wink |
 | B04.02 3:55 | first answer, subscribe | notebook, double page | M detective | napkin, phone, two pins | left "2011", right "2016" | the sum [F069]; one price [F041] | none; subscribe 5 s at most |
 | B05.01 4:08 | they are not alone; limits of the test | street at night, wall of phones | Leo, Nina, M with magnifying glass | phones | none | 42.4 %, "Uber and Lyft, discounts included" [F002]; New York row [F010]; "not measured: drivers, traffic, exact position" [F012]; Uber's answer [F014] | none |
-| B05.02 4:45 | price tests | stall in the sun, then map of cars | merchant, customers, Leo, M detective | die, umbrella, two lines | 50 x 10 = 500; 46 x 11 = 506, circled, "example" | November 2026, up and down [F023]; blindfold [F024]; 10 % at most, one unnamed source [F026] | none |
+| B05.02 4:38 | price tests | stall in the sun, then map of cars | merchant, customers, Leo, M detective | die, umbrella, two lines | 50 x 10 = 500; 46 x 11 = 506, circled, "example" | November 2026, up and down [F023]; blindfold [F024]; 10 % at most, one unnamed source [F026]; Uber's own website, no date [F073] | none |
 | B06.01 5:51 | a discount holds back the one who leaves | shop with a door and a bell | LEO, merchant, two customers, M cat | lamp, coupons, paper file | none | forty, thirty, thirty-six (ex.); "internal documents, one news outlet" [F027] and Uber's answer, same size [F022] [F029] | none |
-| B06.02 6:36 | read the last price | two living rooms side by side | two invented riders, M goldfish | two phones, party horn | none | $82.08 crossed out, $65.95, and $65.95 alone; Uber's answer [F032] | wink |
-| B06.03 6:59 | base price and discounts kept apart | desk at night, one lamp | DETECTIVE, CUNNING SPIRIT, FAIR SPIRIT | phone with low battery, scales | "Base price: never personal, says Uber. No proof against it" / "Discounts: may be personal, says Uber" | [F043] with [F044]; [F029]; [F021] | none; the only debate, no time stop here |
-| B06.04 7:22 | what you can switch off | Leo's kitchen, Sam's car in the window | Leo, M plumber | phone, one switch | none | app, Privacy [F035]; price does not move [F036]; age and income estimates, for discounts only [F034] | none |
-| B07.01 7:42 | Uber's share | inside Sam's car | SAM, DETECTIVE on the back seat | two envelopes, eight notes, three trays | none | twenty, twelve, eight (ex.) [F045]; insurance 31 %, California, December 2025, Uber says [F048] | **time stop, 7 s at most**, then wink |
-| B07.02 8:22 | one share, two counts | same dashboard | SAM, M as the air freshener | two calculators | none | $66.73 and $58.41, "one driver, six test rides, Portland, insurance in, city and airport fees apart" [F049]; around 20 %, "Uber, US, insurance out" [F046] | none |
-| B08.01 8:45 | full answer, and what nobody can measure | street of the opening, same frame | Leo, Nina, M detective | umbrella, die, coupon, blank phone back, nine folders | a question mark | $89.05, $65.95 [F058] [F059]; "a study, no accusation" [F055] to [F057] | none |
-| B08.02 9:27 | they share one car | two doors, then Sam's car | Leo, Nina, SAM, M detective | doorbell, two maps with the same dot | he closes the notebook | no new figure; seconds [F014] | last wink, hat tipped |
+| B06.02 6:37 | read the last price | two living rooms side by side | two invented riders, M goldfish | two phones, party horn | none | $82.08 crossed out, $65.95, and $65.95 alone; Uber's answer [F032] | wink |
+| B06.03 7:00 | base price and discounts kept apart | desk at night, one lamp | DETECTIVE, CUNNING SPIRIT, FAIR SPIRIT | phone with low battery, scales | "Base price: never personal, says Uber. No proof against it" / "Discounts: may be personal, says Uber" | [F043] with [F044]; [F029]; [F021] | none; the only debate, no time stop here |
+| B06.04 7:23 | what you can switch off | Leo's kitchen, Sam's car in the window | Leo, M plumber | phone, one switch | none | app, Privacy [F035]; price does not move [F036]; age and income estimates, for discounts only [F034] | none |
+| B07.01 7:43 | Uber's share | inside Sam's car | SAM, DETECTIVE on the back seat | two envelopes, eight notes, two trays (insurance, Uber) | none | twenty, twelve, eight (ex.) [F045]; insurance 31 %, California, December 2025, Uber says [F048] | **time stop, 7 s at most**, then wink |
+| B07.02 8:21 | one share, two counts | same dashboard | SAM, M as the air freshener | two calculators | none | $66.73 and $58.41, "one driver, six test rides, Portland, insurance in, city and airport fees apart" [F049]; around 20 %, "Uber, US, insurance out" [F046] | none |
+| B08.01 8:44 | full answer, and what nobody can measure | street of the opening, same frame | Leo, Nina, M detective | umbrella, die, coupon, blank phone back, nine folders | a question mark | $89.05, $65.95 [F058] [F059]; "a study, no accusation" [F055] to [F057] | none |
+| B08.02 9:28 | they share one car | two doors, then Sam's car | Leo, Nina, SAM, M detective | doorbell, two maps with the same dot | he closes the notebook | about $33 each, half of $65.95 [F059], against $89 [F058]; seconds [F014] | last wink, hat tipped |
 
-**Left open, and who decides.** Merchant: cast entry and drawing (central, before the animatic); also the two riders of B06.02 and the customers, all silent extras. Faces and clothes of Leo and Nina: animatic session, `person()` in `extras.mjs`, no glasses. Kalanick: caricature to draw, model = thumbnail F (`07_publish/gemini/F.png` on Drive), no file of videos 001 to 007. "Taxes and fees" in B07.01: central confirms or changes. Script approval: Franco (gate V2), then reader 2b, then the voice before the animatic.
+**Left open, and who decides.** Merchant: in the cast as CH07, look to draw at the animatic. To draw too: the two riders of B06.02 and the customers, all silent extras. Faces and clothes of Leo and Nina: animatic session, `person()` in `extras.mjs`, no glasses. Kalanick: caricature to draw, model = thumbnail F (`07_publish/gemini/F.png` on Drive), no file of videos 001 to 007. Script approval: Franco (gate V2), then reader 2b, then the voice before the animatic.
 **Voices to record:** narrator (most of it); Leo 2 lines, Sam 3, detective 2, cunning spirit 1, fair spirit 1. Nina, Kalanick and the merchant: none.
 
 Choices that must not change: title and thumbnail F (D-170), subjects, characters, hat A, one craft per session.

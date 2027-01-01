@@ -1,4 +1,4 @@
-# 014 · Uber : le script en français (v1)
+# 014 · Uber : le script en français (v1, corrigée)
 
 *Titre : « How Uber Decides What You Pay ». Environ 10 à 11 minutes. C'est le même texte que la voix anglaise. En italique : ce qu'on voit. Les prix de Leo et de Nina sont vrais ; les deux voisins, Sam et le marchand sont inventés.*
 
@@ -70,15 +70,14 @@ Parce que ce qu'il y a sur la suivante, Uber l'a confirmé lui-même.
 *La rue du début, puis un mur de téléphones.*
 
 Revenons à Leo et Nina, car ils ne sont pas seuls. Dans ce test, Uber et Lyft comptés ensemble, remises comprises, l'écart entre les prix les plus bas et les plus hauts, sur un trajet typique, était d'environ quarante-deux pour cent.
-Mais ce n'est pas partout. Sur un trajet à New York, la plupart des passagers ont vu le même prix, à deux centimes près.
-Uber dit que son marché peut changer en quelques secondes, et ça peut en faire partie. Le test ne suivait ni les chauffeurs ni la circulation : il montre l'écart, mais pas la cause. Pour trouver une cause, il nous faut de nouveau le marchand. Et un dé.
+Mais sur un trajet à New York, la plupart des passagers ont vu le même prix, à deux centimes près, et le test ne suivait ni les chauffeurs ni la circulation. Nous avons donc un écart, et pas de cause. Pour en trouver une, il nous faut de nouveau le marchand. Et un dé.
 
 *Le marchand lance un gros dé. Le détective fait le calcul à la main, avec le mot « exemple ».*
 
 Il vend ses parapluies dix dollars, et il se demande si les gens en paieraient onze. Il ne peut pas le deviner en les regardant. Alors il lance un dé.
 Disons que cent clients passent. La moitié entend dix, l'autre moitié entend onze, par pur hasard, et il note qui achète.
 À dix, les cinquante achètent, et il gagne cinq cents dollars. À onze, quatre personnes s'en vont, et il gagne cinq cent six. Il sait maintenant une chose que personne ne lui a dite.
-Uber le fait aussi. En novembre 2026, il a confirmé qu'il teste des prix, vers le haut et vers le bas, sur des courses prises au hasard. Il dit que ça l'aide à comprendre la demande sur chaque trajet, et à fixer ses prix.
+Uber le fait aussi. En novembre 2026, il a confirmé qu'il teste des prix, vers le haut et vers le bas, sur des courses prises au hasard. Il dit que ça l'aide à comprendre la demande sur chaque trajet, et à fixer ses prix. Son propre site le dit aussi : il mesure l'effet des changements de prix sur des groupes de passagers et de chauffeurs, pris au hasard.
 Au hasard, dit-il, et pas selon qui vous êtes ou ce que vous avez fait avant. Le dé ne connaît pas Leo.
 Et c'est un petit dé. Une source anonyme parle de dix pour cent au maximum, d'habitude, sur une petite partie des courses. À lui seul, ça ne suffit pas pour les vingt-trois dollars de Leo.
 Leo s'en moque. Leo a une remise.
@@ -125,7 +124,7 @@ Imaginez deux enveloppes. Dans la première, ce que paie le passager. Disons vin
 
 *Tout repart.*
 
-Mais tout ne reste pas là. Il faut en sortir l'assurance, les taxes et les frais. Et l'assurance pèse lourd : en Californie, dit Uber, elle mangeait presque un tiers d'une course moyenne à la fin de 2025. Alors, quand on vous donne la part d'Uber, demandez si l'assurance est dedans ou dehors.
+Mais tout ne reste pas là. Il faut en sortir l'assurance, et l'assurance pèse lourd. En Californie, dit Uber, elle mangeait presque un tiers d'une course moyenne à la fin de 2025. Alors, quand on vous donne la part d'Uber, demandez si l'assurance est dedans ou dehors.
 La voici avec l'assurance dedans. Pendant ce test, un vrai chauffeur de Portland a fait six courses. Environ soixante-sept dollars sont allés au chauffeur, et cinquante-huit à Uber. C'est un exemple, pas une moyenne.
 Et la voici avec l'assurance dehors. Comptée comme ça, Uber dit qu'il garde environ vingt pour cent aux États-Unis.
 **Sam :** Donc même ma part a deux prix.
@@ -135,7 +134,7 @@ Et la voici avec l'assurance dehors. Comptée comme ça, Uber dit qu'il garde en
 *La rue du début, la même image. Le détective pose trois objets sur le mur : le parapluie, le dé, le bon.*
 
 Alors, pourquoi quatre-vingt-neuf pour Leo, et soixante-six pour Nina ?
-Il n'y a jamais eu un prix unique qui les attendait tous les deux. Il y a le moment : qui demande, qui conduit. Sur certaines courses, il y a le dé. Et puis il y a le bon, qui est peut-être pour vous, et pas pour votre voisin.
+Il n'y a jamais eu un prix unique qui les attendait tous les deux. Il y a le moment : combien demandent, combien conduisent. Sur certaines courses, il y a le dé. Et puis il y a le bon, qui est peut-être pour vous, et pas pour votre voisin.
 Lequel a fait les vingt-trois dollars de Leo ? L'écran ne le dit pas. Et de l'extérieur, personne ne peut le mesurer.
 En octobre 2026, l'autorité américaine du commerce a demandé à neuf grandes entreprises, dont Uber, d'expliquer si elles utilisent des données personnelles pour fixer leurs prix. C'est une étude. Elle n'accuse personne.
 Sur la serviette, vous pouviez vérifier le prix. Sur l'écran, vous pouvez seulement le prendre ou le laisser.
@@ -144,6 +143,6 @@ Sur la serviette, vous pouviez vérifier le prix. Sur l'écran, vous pouvez seul
 
 Alors oubliez le prix barré, et lisez le dernier. Regardez encore un peu plus tard, car il peut bouger en quelques secondes. Et demandez à côté.
 Leo demande à côté. Et Nina va au même endroit. Depuis la première seconde de ce film.
-Une seule voiture. Le prix de Nina, coupé en deux. Pas de dé, pas de bon.
+Une seule voiture. Le prix de Nina, coupé en deux : environ trente-trois dollars chacun. L'écran de Leo disait quatre-vingt-neuf.
 **Sam :** Super. Et moi, je perds une course.
 À vous. Deux téléphones, même trajet, même moment. Qu'est-ce que vous voyez ? Dites-le-moi en commentaire.

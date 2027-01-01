@@ -1,6 +1,6 @@
 {
  "video": "014-uber-price",
- "version": 5,
+ "version": 6,
  "locked": false,
  "sections": [
   {
@@ -185,7 +185,8 @@
      "who": [
       "NARRATOR",
       "CH05",
-      "CH01"
+      "CH01",
+      "CH07"
      ],
      "intent": "changes: the viewer stops looking for a fixed price | feel: amused, a little annoyed | next: was it always like this? | mascot: a mouse in round glasses in the apple crate, looks up at each answer, wink at the second apple",
      "recon": true,
@@ -393,7 +394,8 @@
      "who": [
       "NARRATOR",
       "CH05",
-      "CH01"
+      "CH01",
+      "CH07"
      ],
      "intent": "changes: the rule meets too many people at once | feel: wet, pressed, then it clicks | next: and in a real emergency? | mascot: sixth in the umbrella line, newspaper on his hat; then wrapped as a mummy with round glasses in the Halloween crowd, wink",
      "recon": true,
@@ -738,9 +740,10 @@
        ]
       },
       {
-       "text": "label: not measured by the test: drivers, traffic, exact position of the phone",
+       "text": "label: not measured by the test: drivers, traffic, exact position of the phone; beside it, same size: Uber: its market can change within seconds",
        "facts": [
-        "F012"
+        "F012",
+        "F014"
        ]
       }
      ],
@@ -764,29 +767,16 @@
       {
        "id": "L05.01.02",
        "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "It isn't everywhere, though. On one New York trip, most riders saw the same price, within two cents.",
-       "facts": [
-        "F010"
-       ],
-       "keywords": [],
-       "words": 18
-      },
-      {
-       "id": "L05.01.03",
-       "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Uber says its market can change within seconds, and that could be part of it. The test didn't follow the drivers or the traffic, so it shows the gap, but not the cause. To find a cause, we need the merchant again. And a die.",
+       "text": "But on one New York trip, most riders saw the same price, within two cents, and the test didn't follow the drivers or the traffic. So we have a gap, and no cause. To find one, we need the merchant again. And a die.",
        "facts": [
-        "F014",
+        "F010",
         "F012"
        ],
        "keywords": [],
-       "words": 45
+       "words": 44
       }
      ]
     },
@@ -797,7 +787,8 @@
      "who": [
       "NARRATOR",
       "CH01",
-      "CH05"
+      "CH05",
+      "CH07"
      ],
      "intent": "changes: a price becomes a question asked to customers | feel: playful, then \"wait, really?\" | next: does the die explain Leo's price? | mascot: detective beside the stall, does the sum by hand on one page, the word \"example\" on top, circles the second total",
      "recon": true,
@@ -869,12 +860,13 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Uber does this too. In November 2026, it confirmed that it tests prices, up and down, on trips picked at random. It says this helps it understand demand on each route, and set its prices.",
+       "text": "Uber does this too. In November 2026, it confirmed that it tests prices, up and down, on trips picked at random. It says this helps it understand demand on each route, and set its prices. Its own website says it too: it measures how price changes work on groups of riders and drivers, picked at random.",
        "facts": [
-        "F023"
+        "F023",
+        "F073"
        ],
        "keywords": [],
-       "words": 35
+       "words": 56
       },
       {
        "id": "L05.02.05",
@@ -929,7 +921,8 @@
      "who": [
       "NARRATOR",
       "CH05",
-      "CH01"
+      "CH01",
+      "CH07"
      ],
      "intent": "changes: a discount becomes a way to hold someone back | feel: amused, a bit stung | next: does my discount mean I pay less than others? | mascot: shop cat in round glasses by the door, its eyes follow each coupon",
      "recon": true,
@@ -1260,7 +1253,7 @@
        ]
       },
       {
-       "text": "the scene restarts: the notes land in three little trays: insurance, taxes and fees, Uber",
+       "text": "the scene restarts: the notes land in two little trays: insurance, Uber",
        "facts": []
       }
      ],
@@ -1326,12 +1319,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "But it doesn't all stay there. Insurance has to come out of it, and taxes, and fees. And insurance is heavy: in California, Uber says, it ate almost a third of an average fare at the end of 2025. So when somebody tells you Uber's share, ask if insurance is in or out.",
+       "text": "But it doesn't all stay there. Insurance has to come out of it, and insurance is heavy. In California, Uber says, it ate almost a third of an average fare at the end of 2025. So when somebody tells you Uber's share, ask if insurance is in or out.",
        "facts": [
         "F048"
        ],
        "keywords": [],
-       "words": 53
+       "words": 49
       }
      ]
     },
@@ -1473,14 +1466,14 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "There was never one price waiting for both of them. There's the moment: who's asking, who's driving. On some trips, there's the die. And then there's the coupon, which may be for you and not for your neighbor.",
+       "text": "There was never one price waiting for both of them. There's the moment: how many are asking, how many are driving. On some trips, there's the die. And then there's the coupon, which may be for you and not for your neighbor.",
        "facts": [
         "F018",
         "F023",
         "F020"
        ],
        "keywords": [],
-       "words": 38
+       "words": 42
       },
       {
        "id": "L08.01.03",
@@ -1547,8 +1540,10 @@
        "facts": []
       },
       {
-       "text": "both climb into the same car; Sam looks at the one request left on his phone; the car goes, the street is empty",
-       "facts": []
+       "text": "both climb into the same car; Sam looks at the one request left on his phone; the car goes, the street is empty; on both phones, about $33",
+       "facts": [
+        "F059"
+       ]
       }
      ],
      "sound": [
@@ -1585,10 +1580,13 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "One car. Nina's price, cut in two. No die, no coupon.",
-       "facts": [],
+       "text": "One car. Nina's price, cut in two: about thirty-three dollars each. Leo's screen said eighty-nine.",
+       "facts": [
+        "F059",
+        "F058"
+       ],
        "keywords": [],
-       "words": 11
+       "words": 15
       },
       {
        "id": "L08.02.04",
@@ -1618,9 +1616,9 @@
   }
  ],
  "stats": {
-  "words": 1595,
+  "words": 1601,
   "dialogue_share": 0.061,
-  "est_duration_s": 605.725,
+  "est_duration_s": 607.975,
   "wpm_used": 160
  }
 }

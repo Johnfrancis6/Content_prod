@@ -1,8 +1,8 @@
-# 014-uber-price — Script v1 (2027-01-01)
+# 014-uber-price — Script v1, corrected after central's reading (2027-01-01)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. French version for Franco: script_fr.md. -->
 <!-- Title: "How Uber Decides What You Pay", thumbnail F (D-170). One question: why does your neighbor pay a different price than you for the same ride? -->
 <!-- Voices (D-111, D-138): NARRATOR says everything else. CH05 = Leo only, CH02 = Sam, CH01 = the detective, CH03 and CH04 = the spirits: narrator's voice, a little higher. Nina never speaks: she acts (a woman's line would need a female voice). -->
-<!-- Invented: Leo, Nina, Sam, the merchant. The merchant is a silent extra, never the mascot: he stands for the company (mascot.md, never the one accused). He is the same man, same stall, in S02, S03, S05, S06. -->
+<!-- Invented: Leo, Nina, Sam, the merchant. The merchant (CH07) is a silent extra, never the mascot: he stands for the company (mascot.md, never the one accused). He is the same man, same stall, in S02, S03, S05, S06. -->
 <!-- Example numbers are spelled out, introduced by "say" or "picture", and carry the word "example" when written on a page: apple two and three; umbrellas ten and five; die ten and eleven; coupon forty, thirty-six, thirty; envelopes twenty, twelve, eight. 22.70 is F069 applied to three miles. -->
 <!-- Prices are rounded in the voice, exact on the phones. Consumer Reports volunteers and the Portland driver are never named. Outlet of F023 to F029: source list only, the voice says "one news outlet". -->
 <!-- Left out on purpose: F028 (one document, contested), F031 (fake discounts, a belief), F025 (nickname), F050 and F051 (UK), F052 to F054 (size). -->
@@ -46,7 +46,7 @@ NARRATOR (question): So how does Uber decide what you pay?
 
 ### B02.01 · The merchant
 > where: a market stall in the notebook, ink and colour; crates, no price tag anywhere
-> who: NARRATOR, CH05, CH01
+> who: NARRATOR, CH05, CH01, CH07
 > intent: changes: the viewer stops looking for a fixed price | feel: amused, a little annoyed | next: was it always like this? | mascot: a mouse in round glasses in the apple crate, looks up at each answer, wink at the second apple
 > recon: yes
 > hook: no
@@ -83,7 +83,7 @@ NARRATOR (irony): The driver could check it. You could check it. Your grandmothe
 
 ### B03.02 · Umbrellas
 > where: the market stall in the rain; then a street on Halloween night, 2011 [F070]
-> who: NARRATOR, CH05, CH01
+> who: NARRATOR, CH05, CH01, CH07
 > intent: changes: the rule meets too many people at once | feel: wet, pressed, then it clicks | next: and in a real emergency? | mascot: sixth in the umbrella line, newspaper on his hat; then wrapped as a mummy with round glasses in the Halloween crowd, wink
 > recon: yes
 > hook: no
@@ -155,16 +155,15 @@ NARRATOR (tension, relaunch): Because what's on the next one, Uber has confirmed
 > hook: no
 > show: Leo and Nina still hold their phones side by side; the street opens on a wall of phones; the lowest and the highest light up: 42.4 % [F002]
 > show: one row of phones, New York: most of them show the same price [F010]
-> show: label: not measured by the test: drivers, traffic, exact position of the phone [F012]
+> show: label: not measured by the test: drivers, traffic, exact position of the phone [F012]; beside it, same size: Uber: its market can change within seconds [F014]
 > sound: small clicks as the phones light up
 
 NARRATOR (calm): Back to Leo and Nina, because they're not alone. In that test, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about forty-two percent [F002].
-NARRATOR (calm): It isn't everywhere, though. On one New York trip, most riders saw the same price, within two cents [F010].
-NARRATOR (tension): Uber says its market can change within seconds [F014], and that could be part of it. The test didn't follow the drivers or the traffic, so it shows the gap, but not the cause [F012]. To find a cause, we need the merchant again. And a die.
+NARRATOR (tension): But on one New York trip, most riders saw the same price, within two cents [F010], and the test didn't follow the drivers or the traffic [F012]. So we have a gap, and no cause. To find one, we need the merchant again. And a die.
 
 ### B05.02 · He rolls it
 > where: the market stall, sunny; then a page of the notebook
-> who: NARRATOR, CH01, CH05
+> who: NARRATOR, CH01, CH05, CH07
 > intent: changes: a price becomes a question asked to customers | feel: playful, then "wait, really?" | next: does the die explain Leo's price? | mascot: detective beside the stall, does the sum by hand on one page, the word "example" on top, circles the second total
 > recon: yes
 > hook: no
@@ -178,7 +177,7 @@ NARRATOR (tension): Uber says its market can change within seconds [F014], and t
 NARRATOR (calm): He sells his umbrellas at ten dollars, and he wonders if people would pay eleven. He can't tell by looking at them. So he rolls a die.
 NARRATOR (calm): Say a hundred customers come by. Half of them hear ten, half hear eleven, by pure chance, and he writes down who buys.
 NARRATOR (reveal): At ten, all fifty buy, and he makes five hundred dollars. At eleven, four people walk away, and he makes five hundred and six. Now he knows something nobody told him.
-NARRATOR (reveal): Uber does this too. In November 2026, it confirmed that it tests prices, up and down, on trips picked at random [F023]. It says this helps it understand demand on each route, and set its prices [F023].
+NARRATOR (reveal): Uber does this too. In November 2026, it confirmed that it tests prices, up and down, on trips picked at random [F023]. It says this helps it understand demand on each route, and set its prices [F023]. Its own website says it too: it measures how price changes work on groups of riders and drivers, picked at random [F073].
 NARRATOR (calm): At random, it says, and not because of who you are or what you did before [F024]. The die doesn't know Leo.
 NARRATOR (calm): And it's a small die. One unnamed source says ten percent at most, normally, on a small part of all trips [F026]. On its own, that's not enough for Leo's twenty-three dollars [F060].
 NARRATOR (irony, relaunch): Leo doesn't mind. Leo has a discount.
@@ -187,7 +186,7 @@ NARRATOR (irony, relaunch): Leo doesn't mind. Leo has a discount.
 
 ### B06.01 · One foot out the door
 > where: the merchant's shop, now with a door and a little bell
-> who: NARRATOR, CH05, CH01
+> who: NARRATOR, CH05, CH01, CH07
 > intent: changes: a discount becomes a way to hold someone back | feel: amused, a bit stung | next: does my discount mean I pay less than others? | mascot: shop cat in round glasses by the door, its eyes follow each coupon
 > recon: yes
 > hook: no
@@ -255,7 +254,7 @@ NARRATOR (tension, relaunch): So much for the riders. But somebody's been sittin
 > silence: 1.0
 > show: Sam puts two envelopes on the dashboard: RIDER PAYS, twenty; DRIVER EARNS, twelve; the word "example" on both
 > show: TIME STOP: the gap between the envelopes glows, eight small notes in the air [F045]
-> show: the scene restarts: the notes land in three little trays: insurance, taxes and fees, Uber
+> show: the scene restarts: the notes land in two little trays: insurance, Uber
 > beat L07.01.04: time stop, speech to camera, 7 s at most
 > sound: clear stop of the background, then clear restart
 
@@ -263,7 +262,7 @@ NARRATOR (calm): This is Sam. He's invented too, and he's very patient.
 CH02 (irony): I had the heating on.
 NARRATOR (calm): Picture two envelopes. In the first one, what the rider pays. Say twenty dollars. In the second, what Sam earns. Say twelve.
 CH01 (reveal): Stop. Look between the two. Eight dollars. In many markets, that gap is Uber's share [F045].
-NARRATOR (calm): But it doesn't all stay there. Insurance has to come out of it, and taxes, and fees. And insurance is heavy: in California, Uber says, it ate almost a third of an average fare at the end of 2025 [F048]. So when somebody tells you Uber's share, ask if insurance is in or out.
+NARRATOR (calm): But it doesn't all stay there. Insurance has to come out of it, and insurance is heavy. In California, Uber says, it ate almost a third of an average fare at the end of 2025 [F048]. So when somebody tells you Uber's share, ask if insurance is in or out.
 
 ### B07.02 · Two ways to count
 > where: the same dashboard; two calculators
@@ -294,7 +293,7 @@ CH02 (irony): So even my share has two prices.
 > sound: three soft landings, then nothing
 
 NARRATOR (question, relaunch): So why eighty-nine for Leo, and sixty-six for Nina [F058] [F059]?
-NARRATOR (reveal): There was never one price waiting for both of them. There's the moment: who's asking, who's driving [F018]. On some trips, there's the die [F023]. And then there's the coupon, which may be for you and not for your neighbor [F020].
+NARRATOR (reveal): There was never one price waiting for both of them. There's the moment: how many are asking, how many are driving [F018]. On some trips, there's the die [F023]. And then there's the coupon, which may be for you and not for your neighbor [F020].
 NARRATOR (tension): Which one made Leo's twenty-three dollars [F060]? The screen doesn't say. And from outside, nobody can measure it.
 NARRATOR (calm): In October 2026, the American trade regulator ordered nine big companies, Uber included, to explain if they use personal data to set prices [F055] [F056]. It's a study. It accuses nobody [F057].
 NARRATOR (reveal): On the napkin, you could check the price. On the screen, you can only take it or leave it.
@@ -308,11 +307,11 @@ NARRATOR (reveal): On the napkin, you could check the price. On the screen, you 
 > silence: 1.2
 > show: Leo covers the crossed-out price with his thumb and looks only at the last one; then he rings next door
 > show: Nina points at her destination, then at his: the same dot on both maps, as in the first shot
-> show: both climb into the same car; Sam looks at the one request left on his phone; the car goes, the street is empty
+> show: both climb into the same car; Sam looks at the one request left on his phone; the car goes, the street is empty; on both phones, about $33 [F059]
 > sound: a doorbell, one car door, then another
 
 NARRATOR (calm): So skip the crossed-out price, and read the last one. Check it again a moment later, because it can move within seconds [F014]. And ask next door.
 NARRATOR (irony): Leo asks next door. And Nina is going to the same place. She has been since the first second of this film.
-NARRATOR (reveal): One car. Nina's price, cut in two. No die, no coupon.
+NARRATOR (reveal): One car. Nina's price, cut in two: about thirty-three dollars each [F059]. Leo's screen said eighty-nine [F058].
 CH02 (irony): Great. And I lose a ride.
 NARRATOR (question): Your turn. Two phones, same ride, same moment. What do you see? Tell me in the comments.
