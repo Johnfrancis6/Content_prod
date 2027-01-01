@@ -1,0 +1,163 @@
+#!/usr/bin/env python3
+"""Camera and transitions of a film, measured on the camera really used (docs/v4/camera.md, D-173).
+  wd-camera TRACK.json [--plan transitions.json]
+TRACK: written by the film engine with CAM=path: {"cuts": [s], "end": s, "track": [[zoom, x, y] per frame, 30/s]}, world px, 1920 wide.
+PLAN: [{"at", "chapter", "from", "to", "type", "link", "eye_out", "eye_in", "why", "strong", "hold"}], one entry per shot,
+      the first at 0 with type "open". eye_* = [x, y] in the picture, 0 to 1. hold = [[t0, t1]] when a figure is being read.
+Prints each point to correct; exit 1 if there is one. It cannot judge whether a move is beautiful or a link is understood.
+"""
+import argparse
+import json
+import math
+import sys
+
+FPS, W = 30, 1920
+STILL = 0.03            # screens per second + zoom per second under which the camera looks still (a slow push-in is below it)
+PAN, ZOOM = 0.5, 0.7    # usual top speeds: half a screen per second; twice as close in one second
+PAN_S, ZOOM_S = 1.2, 1.5  # top speeds of a move marked strong
+REST, SETTLE = 0.35, 0.4  # still part of a shot over 4 s; stillness before the cut, in seconds
+SIZE = 1.25             # smallest change of size between two shots of one place
+EYE = 0.25              # largest jump of the eye, in picture widths
+STRONG_EVERY, WHIP_EVERY = 60, 60
+TYPES = ("open", "cut", "follow", "match", "page", "whip", "fade")
+EYE_FREE = ("open", "page", "whip", "fade")
+
+
+def smooth(v, n=5):
+    h = n // 2
+    return [sum(v[max(0, i - h):i + h + 1]) / len(v[max(0, i - h):i + h + 1]) for i in range(len(v))]
+
+
+def speeds(t):
+    """Signed speeds between frames, smoothed so that a short shake does not count as a move: (pan, zoom)."""
+    vx, vy, vz = [], [], []
+    for (k0, x0, y0), (k1, x1, y1) in zip(t, t[1:]):
+        k = (k0 + k1) / 2
+        vx.append((x1 - x0) * k / W * FPS)
+        vy.append((y1 - y0) * k / W * FPS)
+        vz.append(math.log(k1 / k0) * FPS)
+    vx, vy, vz = smooth(vx), smooth(vy), smooth(vz)
+    return [math.hypot(a, b) for a, b in zip(vx, vy)], vz
+
+
+def turns(vz, eps=0.04):
+    sign = [1 if v > eps else -1 for v in vz if abs(v) > eps]
+    return sum(a != b for a, b in zip(sign, sign[1:]))
+
+
+def measure(track):
+    """One dict per shot."""
+    frames, out = track["track"], []
+    cuts = [round(c * FPS) for c in track["cuts"]] + [len(frames)]
+    for i, (a, b) in enumerate(zip(cuts, cuts[1:])):
+        t = frames[a:b]
+        if len(t) < 3:
+            continue
+        pan, vz = speeds(t)
+        move = [p + abs(z) for p, z in zip(pan, vz)]
+        tail = move[-round(SETTLE * FPS):]
+        out.append({"shot": i + 1, "at": a / FPS, "len": len(t) / FPS, "pan": max(pan), "zoom": max(map(abs, vz)), "turns": turns(vz),
+                    "rest": sum(m < STILL for m in move) / len(move), "settled": max(tail) < 2 * STILL, "move": move,
+                    "k_in": t[0][0], "k_out": t[-1][0]})
+    return out
+
+
+def check_shots(shots, plan=None):
+    bad, strong = [], []
+    for s in shots:
+        p = near(plan, s["at"]) or {}
+        name, free = f"shot {s['shot']} at {s['at']:.1f} s", bool(p.get("strong"))
+        if free:
+            if not p.get("why"):
+                bad.append(f"{name}: strong move without a reason")
+            if strong and s["at"] - strong[-1] < STRONG_EVERY:
+                bad.append(f"{name}: strong move {s['at'] - strong[-1]:.0f} s after the last one (one per minute)")
+            strong.append(s["at"])
+        pan, zoom = (PAN_S, ZOOM_S) if free else (PAN, ZOOM)
+        if s["pan"] > pan:
+            bad.append(f"{name}: slides at {s['pan']:.2f} screens a second (limit {pan})")
+        if s["zoom"] > zoom:
+            bad.append(f"{name}: zooms at {s['zoom']:.2f} a second (limit {zoom})")
+        if s["turns"] > 1:
+            bad.append(f"{name}: the zoom changes direction {s['turns']} times (limit 1)")
+        if s["len"] > 4 and s["rest"] < REST:
+            bad.append(f"{name}: still {s['rest']:.0%} of the time (at least {REST:.0%})")
+        nxt = near(plan, s["at"] + s["len"]) or {}
+        if s["len"] > 2 and not s["settled"] and nxt.get("type") not in ("follow", "match", "whip"):
+            bad.append(f"{name}: still moving at the cut (settle {SETTLE} s, or a follow, match or whip next)")
+        for t0, t1 in p.get("hold", []):
+            a, b = round((t0 - s["at"]) * FPS), round((t1 - s["at"]) * FPS)
+            if a < 0 or b > len(s["move"]) + 1:
+                bad.append(f"{name}: reading time {t0}-{t1} is outside the shot")
+            elif max(s["move"][a:b], default=0) > 2 * STILL:
+                bad.append(f"{name}: the camera moves while a figure is read ({t0}-{t1})")
+    return bad
+
+
+def near(plan, at, tol=0.1):
+    return next((p for p in plan or [] if abs(p["at"] - at) <= tol), None)
+
+
+def check_plan(shots, plan):
+    bad, whip = [], None
+    for prev, s in zip([None] + shots, shots):
+        p, name = near(plan, s["at"]), f"cut at {s['at']:.1f} s"
+        if p is None:
+            bad.append(f"{name}: not in the plan")
+            continue
+        t = p.get("type")
+        if t not in TYPES:
+            bad.append(f"{name}: type {t!r} is not one of {', '.join(TYPES)}")
+            continue
+        if prev is None:
+            continue
+        before = near(plan, prev["at"]) or {}
+        moved = p.get("from") != p.get("to")
+        if before.get("to") not in (None, p.get("from")):
+            bad.append(f"{name}: leaves {p.get('from')!r}, but the shot before was in {before['to']!r}")
+        if not p.get("why"):
+            bad.append(f"{name}: no reason")
+        if moved and t == "cut":
+            bad.append(f"{name}: a plain cut to another place; the viewer needs a link (follow, match, page, whip or fade)")
+        if t != "cut" and not p.get("link"):
+            bad.append(f"{name}: {t} without its link: what does the eye follow?")
+        if "chapter" in p and p["chapter"] != before.get("chapter") and t in ("cut", "whip"):
+            bad.append(f"{name}: new chapter on a {t}; use the page of the notebook, or a follow, match or fade")
+        if t == "whip":
+            if whip is not None and s["at"] - whip < WHIP_EVERY:
+                bad.append(f"{name}: whip {s['at'] - whip:.0f} s after the last one (one per minute)")
+            whip = s["at"]
+        if t not in EYE_FREE:
+            a, b = p.get("eye_out"), p.get("eye_in")
+            if not a or not b:
+                bad.append(f"{name}: eye_out and eye_in are missing")
+            elif math.hypot(a[0] - b[0], (a[1] - b[1]) * 9 / 16) > EYE:
+                bad.append(f"{name}: the eye jumps {math.hypot(a[0] - b[0], (a[1] - b[1]) * 9 / 16):.0%} of the picture (limit {EYE:.0%})")
+        if t == "cut" and not moved:
+            r = s["k_in"] / prev["k_out"]
+            if max(r, 1 / r) < SIZE and not p.get("angle"):
+                bad.append(f"{name}: nearly the same size in the same place (x{r:.2f}): it looks like a mistake; change size or write the new angle")
+    for p in plan:
+        if not any(abs(s["at"] - p["at"]) <= 0.1 for s in shots):
+            bad.append(f"plan entry at {p['at']} s: no cut there")
+    return bad
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("track")
+    ap.add_argument("--plan")
+    a = ap.parse_args(argv)
+    track = json.load(open(a.track, encoding="utf-8"))
+    plan = json.load(open(a.plan, encoding="utf-8")) if a.plan else None
+    shots = measure(track)
+    bad = check_shots(shots, plan) + (check_plan(shots, plan) if plan is not None else [])
+    for b in bad:
+        print(b)
+    rest = sorted(s["rest"] for s in shots)
+    print(f"{len(shots)} shots · still {rest[len(rest) // 2]:.0%} of a typical shot · {len(bad)} to correct" + ("" if plan is not None else " · no plan: transitions not checked"))
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -25,4 +25,4 @@
 - a character's face, clothes or proportions change between scenes without a reason;
 - a character stands still more than 3 s (except in a time stop, `mascot.md`), or moves without a cause;
 - a frame shows a text or figure absent from `facts.json`;
-- a shot differs from the approved animatic.
+- a shot differs from the approved animatic, its camera and transitions included: run `wd-camera` again on the final picture (`docs/v4/camera.md`).

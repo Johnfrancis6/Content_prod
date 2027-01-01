@@ -3,19 +3,21 @@ Subject and everyday moment: three things people did this week: ask for a ride, 
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
-Now: step 3 for 014, session 2 Script. Franco's go-ahead: « F, lance le script » (2027-01-01).
+Now: step 4 for 014, a reader who knows nothing reads the approved script. Then the real voice (5 Sound, pass 1).
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
 | 1 Subjects | set-up session | accepted: Franco chose 2, 3, 7 | D-157 | |
 | Characters | set-up session | approved by Franco | D-158 to D-165 | |
 | 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | accepted; **P approved by Franco** (D-170): title How Uber Decides What You Pay, thumbnail F; 11 facts on Uber's beginnings added (F062 to F072) | fd91f8c | |
-| 3 Script (014) | https://claude.ai/code/session_01Cw13Lf2L4zNQdpGYN33H5E | script v1 read by central, five corrections made and accepted by central, given to Franco on 2027-01-01; **waiting for his word (V2)**; facts checked before by central: `counter_check.md`, facts v2, 74 facts | see git log | |
+| 3 Script (014) | https://claude.ai/code/session_01Cw13Lf2L4zNQdpGYN33H5E | script v1 read by central, five corrections made and accepted by central, **approved by Franco (V2)**, D-173; facts checked before by central: `counter_check.md`, facts v2, 74 facts | see git log | |
+| 4 Reader (014) | to open by central | | | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
 - 2027-01-01, mascot: « Mascotte validée » (D-158); « Démo validée, chapeau A » (D-164); people and spirits: « Validés, avec esprits » (D-165)
 - 2027-01-01, 014 title and thumbnail: « F, lance le script » (D-170)
+- 2027-01-01, script of 014: « J'approuve le script », and « une meilleure coherence des transitions.  Des transitions claires  et bien  places.  Un controle bien calibre des  mouvements de camera » (D-173, `docs/v4/camera.md`)
 - 2027-01-01, order of work: « on fini une video  avant  de passer a une autre » (D-166)
 - 2027-01-01, packaging of 014: « JE prend F  et le titre. » (D-170)
 

@@ -54,4 +54,4 @@ Mots à double sens: · Remarques (5 au plus):
 ```
 
 ## Final quality, each out of 5, minimum 4 (central, before Franco)
-Understood without sound · one question held · facts sourced · each shot useful · mascot useful · title's promise kept · wish to see the next one.
+Understood without sound · one question held · facts sourced · each shot useful · passages clear, camera calm · mascot useful · title's promise kept · wish to see the next one.

@@ -11,7 +11,7 @@
 | 3. Scripts, faits vérifiés | Script, Centrale | **tu approuves les scripts** |
 | 4. Lecture à la place du public, corrections | Lecteur, Script | tu relis seulement les lignes changées |
 | 5. Voix | Son | rien, sauf si une voix manque |
-| 6. Animatique : plans, caméra, rythme | Animatique | **tu approuves** |
+| 6. Animatique : plans, transitions claires, caméra mesurée, rythme | Animatique | **tu approuves** |
 | 7. Animation : d'abord 60 secondes, puis le reste | Animation | premier lot : tu regardes les 60 secondes |
 | 8. Musique, bruitages, mixage | Son | tu donnes une musique si tu en veux une nouvelle |
 | 9. Films finaux, dossiers de publication | Centrale | **tu notes les films et tu publies** |

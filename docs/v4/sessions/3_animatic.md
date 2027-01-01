@@ -1,7 +1,7 @@
 # Session 3: Animatic
 **Mission**: decide every shot, camera move and rhythm, on the real voice, before anything is finished.
 
-**Inputs**: approved script with its changes; final voice and word times (`04_audio/words.json`); character sheets (or a grey stand-in at the same size if a sheet is late); `docs/v3/channel/animation.md` (camera, sizes, timing).
+**Inputs**: approved script with its changes; final voice and word times (`04_audio/words.json`); character sheets (or a grey stand-in at the same size if a sheet is late); `docs/v4/camera.md` **(transitions and camera [F])**; `docs/v3/channel/animation.md` (sizes, timing), where `camera.md` says nothing.
 
 **Rules**
 - Each shot has one reason: show, bring closer, reveal, or make react [A]. Write it.
@@ -15,6 +15,7 @@
 
 **Steps**
 1. `05_production/shot_list.md`: number, time in, time out, size, camera, who does what to which object, reason, 2D or 3D.
+   With it, `05_production/transitions.json`: every passage, its type, link and reason (`camera.md`).
 2. Watch it **without sound**: write what is understood. Fix the shots that say nothing.
 3. Draw simply, move the real camera: `system/thumbs/film_013/engine.mjs` (copy the folder to `film_<NNN>/`). Full length with the voice, 960x540, on Drive.
 4. `views/animatic_fr.md` for Franco: link, 3 points to look at, known weak points.
@@ -25,4 +26,5 @@
 - an animatic has no real voice, or its length differs from the voice;
 - a shot has no reason or nobody acts for more than 3 s without a purpose written down;
 - the story is not understood without sound;
-- a list for the next sessions is missing.
+- a list for the next sessions is missing;
+- `wd-camera` with the plan finds a point to correct, or the contact sheet of the passages (last picture, first picture) is missing.

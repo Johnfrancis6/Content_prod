@@ -34,7 +34,7 @@ Cards: `sessions/`. Templates: `templates.md`. State of a batch: `batches/<id>/B
 
 ## Rules
 1. **One craft per session [F]; one session works at a time.** Central opens the next one and checks what it gives. Animation may take one session per video [A].
-2. **Picture [F]**: controlled camera; the mascot plays several roles and sometimes speaks to camera (`mascot.md`); narrative 3D, no excess of effects; no puzzling set; film-maker methods; nothing robotic; clear character + real object + brand. Characters designed in Gemini before each video, then rebuilt cleanly by the agent.
+2. **Picture [F]**: clear transitions and a calibrated camera (`camera.md`, D-173); the mascot plays several roles and sometimes speaks to camera (`mascot.md`); narrative 3D, no excess of effects; no puzzling set; film-maker methods; nothing robotic; clear character + real object + brand. Characters designed in Gemini before each video, then rebuilt cleanly by the agent.
 3. **Facts**: what is stated as true traces to `facts.json`; central checks it without the researcher's reasoning. Invented scenes look invented; the mascot never plays a real person [A].
 4. **Two rounds of correction at most** per step, then Franco decides.
 5. **Frozen during a batch [A]**: cards change between batches only, except for an error of fact, rights or sound.

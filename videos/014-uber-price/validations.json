@@ -13,5 +13,21 @@
    "N0001"
   ],
   "scores": []
+ },
+ {
+  "gate": "V2",
+  "date": "2027-01-01",
+  "verdict": "approved",
+  "versions": {
+   "facts": 2,
+   "script": 1
+  },
+  "franco_notes": [
+   "J'approuve le script  . En plus du  systeme mis en place pour la production , veille a  une meilleure coherence des transitions.  Des transitions claires  et bien  places.  Un controle bien calibre des  mouvements de camera"
+  ],
+  "notes_decided": [
+   "N0002"
+  ],
+  "scores": []
  }
 ]
