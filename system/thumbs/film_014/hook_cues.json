@@ -1,5 +1,5 @@
 {
- "status": "prepared for picture v3 (D-176), version B with the rattle; exact times of v3 awaited",
+ "status": "final mix on picture v3 (D-176), version B with the rattle; the new end not listened to",
  "voice": "04_audio/voice.flac, commit 4b1dd9f",
  "frames": 1176,
  "music_track": "3_playful.mp3",
@@ -638,7 +638,7 @@
   },
   {
    "id": "glint",
-   "t": 34.5,
+   "t": 34.7,
    "file": "427389",
    "start": 0.095,
    "len": 0.5,
@@ -658,9 +658,23 @@
    "t": 35.38,
    "file": "551691",
    "start": 0.85,
-   "len": 1.84,
+   "len": 0.66,
    "peak": -17,
-   "what": "he writes the question",
+   "what": "he writes the first line",
+   "note": "as long as the hand writes; under the words, so low",
+   "hold": 1,
+   "licence": "LIC-FS-0166",
+   "low": true,
+   "vary": false
+  },
+  {
+   "id": "pen_2",
+   "t": 36.2,
+   "file": "551691",
+   "start": 1.85,
+   "len": 1.02,
+   "peak": -17,
+   "what": "he writes the second line",
    "note": "as long as the hand writes; under the words, so low",
    "hold": 1,
    "licence": "LIC-FS-0166",
@@ -671,14 +685,15 @@
    "id": "page",
    "t": 37.56,
    "file": "484954",
-   "start": 0.55,
-   "len": 1.6,
+   "start": 0.31,
+   "len": 1.47,
    "peak": -15,
    "what": "the page turns over the whole picture",
-   "note": "after \"pay?\"; slightly slower page (D-176); leads into B02.01",
+   "note": "loudest at 38.1, where the page is fastest; after \"pay?\"; slightly slower page (D-176); leads into B02.01",
    "licence": "LIC-FS-0167",
    "low": false,
-   "vary": false
+   "vary": false,
+   "hold": 1
   }
  ]
 }

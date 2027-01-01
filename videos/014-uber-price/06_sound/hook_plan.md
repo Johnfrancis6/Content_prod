@@ -1,8 +1,8 @@
-# 014 · Sound of the hook, mix v1 (2027-01-01, session 5)
-**State: placed and mixed on picture v2** (1129 frames, commit 810458f, same times as v1; times of `05_production/hook/actions.md`), voice of commit 1c25983. Measured, **not listened to by anyone**, not yet heard by Franco. The preparation before the picture is in git, c8f59f9.
-Film with sound: Drive `06_sound/hook/mix_v1/014_hook_v2_sound.mp4`; the same with the die rattling in the fist at 30.56, for central to choose: `014_hook_v2_sound_rattle.mp4`. The film on picture v1 is kept beside them; mix and stems (voice, music, rain, effects) beside it. To redo it: `system/thumbs/film_014/hook_mix.py` + `hook_cues.json` (the only master of times and levels; this page is made from it).
+# 014 · Sound of the hook, final mix on picture v3 (2027-01-01, session 5)
+**State: final mix on picture v3** (1176 frames, 39.20 s, commit 71319b7, times of `05_production/hook/actions.md`), voice with the longer silences of D-176 (commit 4b1dd9f). Central accepted version B (with the rattle); Franco on the hook with its sound, by way of central: « le hook est tres bon », with a slower end on the detective. That new end is measured, **not listened to by anyone**.
+Film with sound: Drive `06_sound/hook/final_v3/014_hook_v3_sound.mp4`; WAV and stems (voice, music, rain, effects) beside it. Older mixes: `06_sound/hook/mix_v1/`. To redo it: `system/thumbs/film_014/hook_mix.py` + `hook_cues.json` (the only master of times and levels; this page is made from it).
 
-**Measured on the film file:** -14.1 LUFS, true peak -1.6 dBTP; limiter at most 1.0 dB. Speech recognition on the full mix finds every word of the script.
+**Measured on the film file:** -14.0 LUFS, true peak -1.6 dBTP; limiter at most 1.1 dB. Speech recognition on the full mix finds every word of the script.
 
 ## The shape
 | Time | What we hear |
@@ -14,7 +14,9 @@ Film with sound: Drive `06_sound/hook/mix_v1/014_hook_v2_sound.mp4`; the same wi
 | 12.47–20.43 | **music back, changed**: same track, its fullest passage, clear, unfiltered |
 | 20.43–21.55 | music cut after "sixty-six"; the pumpkin falls in silence (20.70) |
 | 21.55–33.80 | music in a low passage, −3 dB while we go through the crack |
-| **33.80** | notebook slam, music cut; the last question has only the pen, then the page |
+| **33.80** | notebook slam, music cut; its tail dies into silence |
+| 34.70 | alone in the silence, the faint ring of a glass on the glint |
+| 35.38–39.20 | the question with only the pen, in two strokes; then the page, loudest at 38.1 where it turns fastest |
 
 ## Music and rain
 One track, `3_playful.mp3` (LIC-MUS-0003, CC0): it reads as a minor key from end to end (F sharp minor, by measure), so mischief at night and comedy after the bell come from the same track; the sound card puts it first for lively moments (D-148). Cut on its beat of 0.6125 s. `4_tension` is banned (D-141).
@@ -59,7 +61,7 @@ Peak: real one in the mix, dBFS, before the final gain. None over −10 (D-148).
 | 27.05 | it gives way (mark 25.72) | `121193` crack nut.wav | 0.65 | -10.0 | LIC-FS-0159 | attack of the crack, between "dollars" and "come" |
 | 27.25 | air through the crack | `256862` Howling Wind | 2.00 | -14.0 | LIC-FS-0047 | howling wind already used by the channel; the door draught planned first was too faint |
 | 29.18 | cloth: the merchant pulls his hat down | `399586` jacket | 0.30 | -17.0 | LIC-FS-0161 | jacket cloth |
-| 30.56 | the die rattles in his closed fist (OPTION) | `629983` Dice Shaking in Hand | 0.43 | -11.0 | LIC-FS-0174 | central decides; under "personal", so low |
+| 30.56 | the die rattles in his closed fist | `629983` Dice Shaking in Hand | 0.43 | -11.0 | LIC-FS-0174 | under "personal", so low |
 | 31.85 | the die rolls in his palm | `596041` D12 - Single - 1.wav | 0.14 | -14.0 | LIC-FS-0173 | plastic die on soft leather; under ordinary words, low |
 | 32.84 | the wooden die lands on the map: wood | `558204` GAMEMisc_Dice Roll On Wood_Jaku5.w | 0.27 | -19.1 | LIC-FS-0162 | together with the glass tap: one contact |
 | 32.84 | the die lands on the map: glass | `725663` tap on glass | 0.04 | -10.0 | LIC-FS-0163 | real tap on a window pane, NOT a die: see What is missing |
@@ -68,10 +70,12 @@ Peak: real one in the mix, dBFS, before the final gain. None over −10 (D-148).
 | 33.34 | third car roof | `497545` Dice landing on music stand | 3.84 | -19.0 | LIC-FS-0164 | as light as the two others |
 | 33.60 | the die stops on the map | `558204` GAMEMisc_Dice Roll On Wood_Jaku5.w | 0.70 | -14.0 | LIC-FS-0162 | last small bounces of the wooden die |
 | 33.80 | the notebook slams down on the die | `836521` Book dropped on table | 1.24 | -10.0 | LIC-FS-0165 | heavy leather book on a wooden table; music stops here |
-| 34.68 | he writes the question | `551691` Writing_Pen_2_03.wav | 0.85 | -17.0 | LIC-FS-0166 | as long as the hand writes; under the words, so low |
-| 36.26 | the page turns over the whole picture | `484954` Page Turn - 34 | 0.55 | -15.0 | LIC-FS-0167 | after "pay?"; leads into B02.01 |
+| 34.70 | his left glass shines towards us | `427389` Glass Tap | 0.10 | -26.0 | LIC-FS-0170 | ring of a real drinking glass tapped once, its knock taken off by a 40 ms fade in: soft, alone in the silence |
+| 35.38 | he writes the first line | `551691` Writing_Pen_2_03.wav | 0.85 | -17.0 | LIC-FS-0166 | as long as the hand writes; under the words, so low |
+| 36.20 | he writes the second line | `551691` Writing_Pen_2_03.wav | 1.85 | -17.0 | LIC-FS-0166 | as long as the hand writes; under the words, so low |
+| 37.56 | the page turns over the whole picture | `484954` Page Turn - 34 | 0.31 | -15.0 | LIC-FS-0167 | loudest at 38.1, where the page is fastest; after "pay?"; slightly slower page (D-176); leads into B02.01 |
 
-Without a sound, on purpose: the step he misses (16.35, the bump answers it), his smile (20.28), the wink (20.80), the phone shaken under the labels (the only rest), the glint (34.02, on the notebook's tail), the hat of the stall (36.95, under the page).
+Without a sound, on purpose: the step he misses (16.35, the bump answers it), his smile (20.28), the wink (20.80), the phone shaken under the labels (the only rest), the camera going closer (21.62), the hat of the stall (38.30, under the page).
 
 ## Only close to the real thing
 1. **Die on glass: no recording found.** A wooden die and a real tap on a window pane, together (LIC-FS-0163).
@@ -81,4 +85,4 @@ Without a sound, on purpose: the step he misses (16.35, the bump answers it), hi
 5. Effects are Freesound's high-quality MP3 previews, as in the earlier videos.
 6. The car contacts fall on "random", a key word, because the picture puts them there: kept low.
 
-On Drive but not used in this mix: `503677` (door draught, too faint; replaced by `256862`), spares `640766`, `249930`, `472098`, `427389`.
+On Drive but not used in this mix: `503677` (door draught, too faint; replaced by `256862`), spares `640766`, `249930`, `472098`.
