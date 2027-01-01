@@ -1251,5 +1251,82 @@
   "drive_id": "1OEQ8XirLiUoHyHA-rLNgVFsjZWpXTt7J",
   "added": "2027-01-01",
   "by": "session 3, common parts"
+ },
+ {
+  "path": "05_production/b02/014_b02.mp4",
+  "sha256": "99f5ddbe0fbac87c9df5d5ae1227148c382ab0a9d3d221c4e767a29e9e08a95b",
+  "drive_id": "1Bk1a6mYnTA6dgpkieCB4FcmmVgZFDk4O",
+  "added": "2027-01-01",
+  "by": "block b02"
+ },
+ {
+  "path": "05_production/b02/014_b02_blocking.jpg",
+  "sha256": "2fede7d82ab65808843f7598e8028f7fb7ab0695a25b49f8e4c13cc4ae397e1c",
+  "drive_id": "1ofWiLduX_EXDzk6V2OS6rkXATTWVmaKX",
+  "added": "2027-01-01",
+  "by": "block b02"
+ },
+ {
+  "path": "05_production/b02/014_b02_silent.mp4",
+  "sha256": "d9ef6156174951c8aac2badd6c136dc287743800641c006c34856691b1a2532b",
+  "drive_id": "1JaVSl6pxH-F1dZSRryu4COPWj5_rL35U",
+  "added": "2027-01-01",
+  "by": "block b02"
+ },
+ {
+  "path": "05_production/b02/014_b02_still_48.90.jpg",
+  "sha256": "680fb5138aec7e96a0612ba51f87f0e97d9f43f6ae2466c7ce0fb70634262b39",
+  "drive_id": "129pdIWd98r5pDJqC8ctW-qVXsH06eesF",
+  "added": "2027-01-01",
+  "by": "block b02"
+ },
+ {
+  "path": "05_production/b02/014_b02_still_55.27.jpg",
+  "sha256": "950d43e59eea03d7f2d08d25d5a56e85cfa71d663827ff0e74492219e4c9a991",
+  "drive_id": "1UEoZ4ZJ_0XOLgeARzYlIZO7JLDA1B2yn",
+  "added": "2027-01-01",
+  "by": "block b02"
+ },
+ {
+  "path": "05_production/b02/014_b02_still_62.10.jpg",
+  "sha256": "3f957f0bfa6123c4169c0cef62be838470f12af7cdf8407edca30d32b302fc85",
+  "drive_id": "1RIg5RuJRk6UIDTtaijR3sIF1_Z4onl9Q",
+  "added": "2027-01-01",
+  "by": "block b02"
+ },
+ {
+  "path": "05_production/b02/014_b02_still_73.20.jpg",
+  "sha256": "968d8bb253578fcf815ee85c8525292ac41ed524a2dd5b82444f1a04f278ee61",
+  "drive_id": "1usJjsrkeJXD5ZJGqhq-WYhRcVhioGxns",
+  "added": "2027-01-01",
+  "by": "block b02"
+ },
+ {
+  "path": "05_production/b02/014_b02_still_77.10.jpg",
+  "sha256": "01f0525bb45f3ceeeaf865eec41d70985070f3a811443cfcd5fe69eab696995d",
+  "drive_id": "1v87TGGZIGWddNS_UNJXFU25_m02psfIG",
+  "added": "2027-01-01",
+  "by": "block b02"
+ },
+ {
+  "path": "05_production/b02/014_b02_still_88.40.jpg",
+  "sha256": "4d2468375f9577666e5839774fb273a20b5b30f88149beeebdad9555d3c3c9bf",
+  "drive_id": "1JjLE4WQGoqJ-AgXjeF9wMIrGS0o2W7iQ",
+  "added": "2027-01-01",
+  "by": "block b02"
+ },
+ {
+  "path": "05_production/b02/camera_track.json",
+  "sha256": "28a69235ebf54da94dd158bae0ae6a1a38a5dc88c575ab34ad336903cc5581ba",
+  "drive_id": "1s85_kqpNWobY7Uk007sRbBR3ixvlBgyV",
+  "added": "2027-01-01",
+  "by": "block b02"
+ },
+ {
+  "path": "05_production/b02/plan.json",
+  "sha256": "429f81249d64eee1039911d28f0a2b71464d356c09b9bf538f5e6da6434d9970",
+  "drive_id": "1SXgBD1tIsLvmb0P-91NjKs-cu5CLA0X7",
+  "added": "2027-01-01",
+  "by": "block b02"
  }
 ]

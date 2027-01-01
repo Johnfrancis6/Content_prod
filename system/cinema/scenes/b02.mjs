@@ -168,7 +168,7 @@ export const props = (t) => { const s = shot(t); if (s === 17) return []; return
 const PRICE = (t) => { const flip = soft((t - 72.72) / .22); return {text: flip < .5 ? '$20' : '$25', sy: Math.abs(Math.cos(Math.PI * flip))}; };
 export const over = (c, cam, t, W, H) => { const s = shot(t); if (s === 17) return;
   const grey = t > 50 ? .13 * soft((t - 50) / 1) * (1 - soft((t - 61.2) / .8)) : 0; if (grey) { c.fillStyle = `rgba(60,70,130,${grey})`; c.fillRect(0, 0, W, H); }
-  const g = c.createRadialGradient(W / 2, H * .48, H * .5, W / 2, H / 2, H * 1.1); g.addColorStop(0, 'rgba(10,8,40,0)'); g.addColorStop(1, 'rgba(10,8,40,.16)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  const g = c.createRadialGradient(W / 2, H * .48, H * .5, W / 2, H / 2, H * 1.1); g.addColorStop(0, 'rgba(10,8,40,0)'); g.addColorStop(1, `rgba(10,8,40,${s === 1 ? .12 : .16})`); c.fillStyle = g; c.fillRect(0, 0, W, H);
   if (s === 5) priceAt(c, cam, W, H, [-1.27, 1.66, .28], '$2', act(t, 48.2, .32, 0, .2), .19, [0, 1]);
   if (s === 7) priceAt(c, cam, W, H, [.06, 1.72, .28], '$3', act(t, 53.95, .32, 0, .2), .19, [0, 1]);
   if (s === 8) { const o = 1 - soft((t - 55.6) / .2); priceAt(c, cam, W, H, [-.17, 1.74, .6], '$3', o, .15); priceAt(c, cam, W, H, [-2.02, 1.92, 1.3], '$2', o * act(t, 54.95, .3, 0, .2), .15); }
