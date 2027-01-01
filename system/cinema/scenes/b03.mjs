@@ -208,8 +208,9 @@ S.push({at: 191.2, rig: [[191.2, 193.1, P22], [193.9, 195.7, P22b]],
 // it is a drawing in his notebook; then the page turns
 let PIC = null; const PICT = 195.65; export const init = async () => { const q = await fetch('/videos/014-uber-price/05_production/b04/first.jpg'); if (!q.ok) throw Error('b04/first.jpg is missing'); NEXT = await createImageBitmap(await q.blob()); const st = new Stage(1280, 720); st.frame({camera: () => P22b, set: S22.set, cast: S22.cast, props: S22.props, over: S22.over}, PICT); PIC = document.createElement('canvas'); PIC.width = 1280; PIC.height = 720; PIC.getContext('2d').drawImage(st.cv, 0, 0); }, S22 = S.at(-1);
 let NEXT = null;   // first picture of b04: what the page turns on
+const FILLED = {...PAGE.fill, pos: [0, -.0001, 1.1601]};   // the page is exactly the picture: no jump at the cut
 const PG = (t) => [{obj: (c, w, h) => c.drawImage(PIC, 0, 0, w, h), x: 560, y: 400, w: 860, h: 484, rot: -2, pin: 1, k: 1}, {text: 'when it moves, you can see it', x: 800, y: 850, size: 96, align: 'center', k: (t - 196.3) / 1.35}, {obj: surge({}), x: 1290, y: 420, w: 230, h: 445, scale: 230 / 150, rot: 4, k: (t - 196.45) / .25}];
-S.push({at: 195.7, end: 199.2667, rig: [[195.7, 195.75, {pos: [-.25, .09, .5], to: [-.24, .1, 0], fov: 42, focus: .5, ap: .001}], [196.75, 197.9, PAGE.read], [198.95, 199.27, PAGE.fill]],
+S.push({at: 195.7, end: 199.2667, rig: [[195.7, 195.75, {pos: [-.25, .09, .5], to: [-.24, .1, 0], fov: 42, focus: .5, ap: .001}], [196.75, 197.9, PAGE.read], [198.95, 199.27, FILLED]],
   plan: {from: 'wall of the switch', to: 'notebook page', type: 'match', link: 'the picture becomes a drawing pinned in his notebook', strong: true, why: 'we close the chapter: for now the move is visible; the page turns on 2016', angle: 'above the page', eye_out: [.5, .45], eye_in: [.5, .5]},
   set: (t, cam) => page({lines: PG(t), turn: turning(t, 197.88), under: t > 197.8 ? NEXT : undefined}), over: (c, cam, t, W, H) => vign(c, W, H, .12 * (1 - soft((t - 198.5) / .4)) + .28 * (1 - soft((t - 195.7) / .6)))});
 // ------------------------------------------------------------------ the film
