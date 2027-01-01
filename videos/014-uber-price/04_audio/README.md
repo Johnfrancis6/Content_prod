@@ -1,5 +1,7 @@
 # 04_audio, 014: the English voice with hook A (session 5, 2027-01-01)
-Script v3, word for word. **10:00.30** (600.30 s), 1,647 words, 165 words a minute with the silences. Franco approved the voice of script v2 (« Voix validée, continue »); the new hook and the two corrected lines too (« Hook et phrases validés », 2027-01-01).
+Script v3, word for word. **10:01.86** (601.86 s), 1,647 words, 164 words a minute with the silences. Franco approved the voice of script v2 (« Voix validée, continue »); the new hook and the two corrected lines too (« Hook et phrases validés », 2027-01-01).
+
+**Silences changed by central (D-176, 2027-01-01)**: 1.7 s instead of 0.4 after "never random" (L01.04.01), 1.65 s instead of 1.4 after "pay?" (L01.05.01), so that the detective's gesture is seen. No word touched: compared sample by sample. Everything from L01.05.01 is 1.30 s later, everything from L02.01.01 is 1.55 s later. `verify.json` and the two light mp3 are from before this change.
 
 | File | Where | What |
 |---|---|---|
@@ -15,7 +17,7 @@ Script v3, word for word. **10:00.30** (600.30 s), 1,647 words, 165 words a minu
 Made again with `system/thumbs/film_014/` (its README; choices in `choices.json`). `blocks.json` names the chapter file of each scene, but its times are those of the whole film.
 
 ## Chapters
-S01 37.2 s · S02 52.3 s · S03 107.8 s · S04 48.9 s · S05 95.7 s · S06 110.9 s · S07 66.7 s · S08 80.9 s. A chapter file starts 0.45 s before its first word.
+S01 38.7 s · S02 52.3 s · S03 107.8 s · S04 48.9 s · S05 95.7 s · S06 110.9 s · S07 66.7 s · S08 80.9 s. A chapter file starts 0.45 s before its first word.
 
 ## Scenes
 | Scene | | Voice starts | Voice ends | Seconds | Silence after |
@@ -23,24 +25,24 @@ S01 37.2 s · S02 52.3 s · S03 107.8 s · S04 48.9 s · S05 95.7 s · S06 110.9
 | B01.01 | Yes to double | 0.25 (0:00.25) | 8.19 (0:08.19) | 7.9 | 0.9 |
 | B01.02 | One price | 9.09 (0:09.09) | 20.89 (0:20.89) | 11.8 | 0.35 |
 | B01.03 | The crack | 21.24 (0:21.24) | 28.05 (0:28.05) | 6.8 | 0.4 |
-| B01.04 | Behind the wall | 28.45 (0:28.45) | 33.50 (0:33.50) | 5.0 | 0.4 |
-| B01.05 | The notebook | 33.90 (0:33.90) | 36.24 (0:36.24) | 2.3 | 1.4 |
-| B02.01 | The merchant | 37.64 (0:37.64) | 88.54 (1:28.54) | 50.9 | 1.4 |
-| B03.01 | A black car | 89.94 (1:29.94) | 124.22 (2:04.22) | 34.3 | 1.1 |
-| B03.02 | Umbrellas | 125.32 (2:05.32) | 164.25 (2:44.25) | 38.9 | 1.1 |
-| B03.03 | The storm | 165.35 (2:45.35) | 196.31 (3:16.31) | 31.0 | 1.4 |
-| B04.01 | The reasons leave | 197.71 (3:17.71) | 230.28 (3:50.28) | 32.6 | 1.1 |
-| B04.02 | First answer | 231.38 (3:51.38) | 245.22 (4:05.22) | 13.8 | 1.4 |
-| B05.01 | How big is the gap | 246.62 (4:06.62) | 274.01 (4:34.01) | 27.4 | 1.1 |
-| B05.02 | He rolls it | 275.11 (4:35.11) | 340.89 (5:40.89) | 65.8 | 1.4 |
-| B06.01 | One foot out the door | 342.29 (5:42.29) | 384.98 (6:24.98) | 42.7 | 1.1 |
-| B06.02 | Same price, two faces | 386.08 (6:26.08) | 410.13 (6:50.13) | 24.0 | 1.1 |
-| B06.03 | The two spirits | 411.23 (6:51.23) | 433.68 (7:13.68) | 22.5 | 1.1 |
-| B06.04 | The switch you have | 434.78 (7:14.78) | 451.76 (7:31.76) | 17.0 | 1.4 |
-| B07.01 | Sam | 453.16 (7:33.16) | 486.58 (8:06.58) | 33.4 | 1.1 |
-| B07.02 | Two ways to count | 487.68 (8:07.68) | 518.50 (8:38.50) | 30.8 | 1.4 |
-| B08.01 | The answer | 519.90 (8:39.90) | 563.61 (9:23.61) | 43.7 | 1.1 |
-| B08.02 | Next door | 564.71 (9:24.71) | 599.11 (9:59.11) | 34.4 | 1.2 |
+| B01.04 | Behind the wall | 28.45 (0:28.45) | 33.50 (0:33.50) | 5.0 | 1.7 |
+| B01.05 | The notebook | 35.20 (0:35.20) | 37.54 (0:37.54) | 2.3 | 1.65 |
+| B02.01 | The merchant | 39.19 (0:39.19) | 90.09 (1:30.09) | 50.9 | 1.4 |
+| B03.01 | A black car | 91.49 (1:31.49) | 125.77 (2:05.77) | 34.3 | 1.1 |
+| B03.02 | Umbrellas | 126.87 (2:06.87) | 165.80 (2:45.80) | 38.9 | 1.1 |
+| B03.03 | The storm | 166.90 (2:46.90) | 197.86 (3:17.86) | 31.0 | 1.4 |
+| B04.01 | The reasons leave | 199.26 (3:19.26) | 231.83 (3:51.83) | 32.6 | 1.1 |
+| B04.02 | First answer | 232.93 (3:52.93) | 246.77 (4:06.77) | 13.8 | 1.4 |
+| B05.01 | How big is the gap | 248.17 (4:08.17) | 275.56 (4:35.56) | 27.4 | 1.1 |
+| B05.02 | He rolls it | 276.66 (4:36.66) | 342.44 (5:42.44) | 65.8 | 1.4 |
+| B06.01 | One foot out the door | 343.84 (5:43.84) | 386.53 (6:26.53) | 42.7 | 1.1 |
+| B06.02 | Same price, two faces | 387.63 (6:27.63) | 411.68 (6:51.68) | 24.0 | 1.1 |
+| B06.03 | The two spirits | 412.78 (6:52.78) | 435.23 (7:15.23) | 22.5 | 1.1 |
+| B06.04 | The switch you have | 436.33 (7:16.33) | 453.31 (7:33.31) | 17.0 | 1.4 |
+| B07.01 | Sam | 454.71 (7:34.71) | 488.13 (8:08.13) | 33.4 | 1.1 |
+| B07.02 | Two ways to count | 489.23 (8:09.23) | 520.05 (8:40.05) | 30.8 | 1.4 |
+| B08.01 | The answer | 521.45 (8:41.45) | 565.16 (9:25.16) | 43.7 | 1.1 |
+| B08.02 | Next door | 566.26 (9:26.26) | 600.66 (10:00.66) | 34.4 | 1.2 |
 
 The film ends 1.2 s after the last word (silence asked by the script).
 
@@ -48,9 +50,9 @@ The film ends 1.2 s after the last word (silence asked by the script).
 Same takes, same silences, moved. **Three offsets, not one**, because script v3 also corrects two later lines, recorded again:
 | From | To | Add to the old time |
 |---|---|---|
-| L02.01.01 | L04.01.03 (new take, +0.54 s) | -0.47 s |
-| L04.01.04 | L05.01.01 (new take, +2.40 s) | +0.07 s |
-| L05.01.02 | end | +2.47 s |
+| L02.01.01 | L04.01.03 (new take, +0.54 s) | +1.08 s |
+| L04.01.04 | L05.01.01 (new take, +2.40 s) | +1.62 s |
+| L05.01.02 | end | +4.02 s |
 
 ## Hook A, marks
 Held silences: before the click, and after "sixty-six". The others are 0.3 to 0.4 s.
@@ -65,24 +67,24 @@ Held silences: before the click, and after "sixty-six". The others are 0.3 to 0.
 | hat pulled down | 29.18 | "base price" |
 | hand opens on the **die** | 31.51 | "But some prices" |
 | die thrown, then the map | 32.62 | "tests"; the three cars on "random", 33.04 to 33.34 |
-| **notebook** slams on the die | 33.80 | 0.28 s before "So how" |
-| he writes | 34.08 | to "pay?", ends 35.92 |
-| page turns | 36.24 to 37.64 | the merchant speaks of apples from 37.64 |
+| **notebook** slams on the die | 33.80 | 1.58 s before "So how": his look up and the glint have the silence to themselves |
+| he writes | 35.38 | to "pay?", ends 37.22 |
+| page turns | 37.54 to 39.19 | the merchant speaks of apples from 39.19 |
 
 ## Page turns between chapters
-- S01 → next chapter: silence from 36.24 to 37.64 (1.4 s)
-- S02 → next chapter: silence from 88.54 to 89.94 (1.4 s)
-- S03 → next chapter: silence from 196.31 to 197.71 (1.4 s)
-- S04 → next chapter: silence from 245.22 to 246.62 (1.4 s)
-- S05 → next chapter: silence from 340.89 to 342.29 (1.4 s)
-- S06 → next chapter: silence from 451.76 to 453.16 (1.4 s)
-- S07 → next chapter: silence from 518.50 to 519.90 (1.4 s)
+- S01 → next chapter: silence from 37.54 to 39.19 (1.65 s)
+- S02 → next chapter: silence from 90.09 to 91.49 (1.4 s)
+- S03 → next chapter: silence from 197.86 to 199.26 (1.4 s)
+- S04 → next chapter: silence from 246.77 to 248.17 (1.4 s)
+- S05 → next chapter: silence from 342.44 to 343.84 (1.4 s)
+- S06 → next chapter: silence from 453.31 to 454.71 (1.4 s)
+- S07 → next chapter: silence from 520.05 to 521.45 (1.4 s)
 
 ## Time stop (B07.01, L07.01.04)
-silence 468.52 to 469.32 (0.8 s, the scene freezes here) · "Stop." at 469.32 · "Look" 470.48 · "Eight" 471.94 · speech ends 475.77 (6.4 s, limit 7) · silence to 476.72 (0.95 s, sits back, wink, restart).
+silence 470.07 to 470.87 (0.8 s, the scene freezes here) · "Stop." at 470.87 · "Look" 472.03 · "Eight" 473.49 · speech ends 477.32 (6.4 s, limit 7) · silence to 478.27 (0.95 s, sits back, wink, restart).
 
 ## Call to subscribe (L04.02.02)
-238.44 to 241.31 (2.9 s, limit 5).
+239.99 to 242.86 (2.9 s, limit 5).
 
 ## Words that carry a picture
 | Picture | Word | Starts at |
@@ -92,28 +94,28 @@ silence 468.52 to 469.32 (0.8 s, the scene freezes here) · "Stop." at 469.32 ·
 | Nina's price, $65.95 | L01.02.03 "sixty-six" | 19.89 |
 | pencil lines, first label | L01.03.01 "Invented" | 21.24 |
 | second label | L01.03.01 "Two" | 23.70 |
-| question written in the notebook | L01.05.01 "So" | 34.08 |
-| the causes drop in the box | L02.01.04 "length" | 63.31 |
-| hat over his eyes | L02.01.05 "Uber" | 77.50 |
-| napkin, the sum starts | L03.01.03 "Three" | 113.35 |
-| 22.70 circled | L03.01.03 "twenty-two" | 117.57 |
-| umbrellas become cars | L03.02.02 "Now" | 136.83 |
-| pop-up, yes | L03.02.04 "yes" | 162.49 |
-| bolt and pop-up leave | L04.01.01 "No" | 201.14 |
-| Kalanick leaves | L04.01.04 "Kalanick" | 222.76 |
-| he is gone | L04.01.04 "What" | 228.21 |
-| forty-two percent | L05.01.01 "forty-two" | 259.40 |
-| the die is taken out | L05.01.02 "die" | 273.55 |
-| five hundred | L05.02.03 "hundred" | 293.49 |
-| 506 circled | L05.02.03 "six" | 297.67 |
-| die onto the map of cars | L05.02.04 "Uber" | 301.58 |
-| the coupon goes to the door | L06.01.03 "The" | 357.35 |
-| $82.08 crossed out | L06.02.01 "eighty-two" | 393.24 |
-| the switch | L06.04.01 "Privacy" | 442.92 |
-| a car has been waiting | L06.04.02 "somebody's" | 449.06 |
-| insurance tray | L07.01.05 "Insurance" | 478.08 |
-| umbrella | L08.01.02 "moment" | 527.65 |
-| die | L08.01.02 "die" | 532.94 |
-| coupon | L08.01.02 "coupon" | 534.81 |
-| the car they share | L08.02.03 "One" | 582.12 |
-| thirty-three | L08.02.03 "thirty-three" | 585.48 |
+| question written in the notebook | L01.05.01 "So" | 35.38 |
+| the causes drop in the box | L02.01.04 "length" | 64.86 |
+| hat over his eyes | L02.01.05 "Uber" | 79.05 |
+| napkin, the sum starts | L03.01.03 "Three" | 114.90 |
+| 22.70 circled | L03.01.03 "twenty-two" | 119.12 |
+| umbrellas become cars | L03.02.02 "Now" | 138.38 |
+| pop-up, yes | L03.02.04 "yes" | 164.04 |
+| bolt and pop-up leave | L04.01.01 "No" | 202.69 |
+| Kalanick leaves | L04.01.04 "Kalanick" | 224.31 |
+| he is gone | L04.01.04 "What" | 229.76 |
+| forty-two percent | L05.01.01 "forty-two" | 260.95 |
+| the die is taken out | L05.01.02 "die" | 275.10 |
+| five hundred | L05.02.03 "hundred" | 295.04 |
+| 506 circled | L05.02.03 "six" | 299.22 |
+| die onto the map of cars | L05.02.04 "Uber" | 303.13 |
+| the coupon goes to the door | L06.01.03 "The" | 358.90 |
+| $82.08 crossed out | L06.02.01 "eighty-two" | 394.79 |
+| the switch | L06.04.01 "Privacy" | 444.47 |
+| a car has been waiting | L06.04.02 "somebody's" | 450.61 |
+| insurance tray | L07.01.05 "Insurance" | 479.63 |
+| umbrella | L08.01.02 "moment" | 529.20 |
+| die | L08.01.02 "die" | 534.49 |
+| coupon | L08.01.02 "coupon" | 536.36 |
+| the car they share | L08.02.03 "One" | 583.67 |
+| thirty-three | L08.02.03 "thirty-three" | 587.03 |

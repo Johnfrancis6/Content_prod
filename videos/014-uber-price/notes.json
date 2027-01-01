@@ -61,13 +61,13 @@
   "author": "franco",
   "to": "producer",
   "severity": "major",
-  "status": "open",
+  "status": "closed",
   "evidence": "central session, 2027-01-01, sample of chapters 1 and 2 (commit 850308f)",
   "reason": null,
-  "closed_by": null,
+  "closed_by": "producer",
   "target": "animatic sample of video 014, 0:00 to 1:29",
   "problem": "Franco, 2027-01-01: « Les mouvements de camera  ne sont pas efficient .  Vise  a realiser des mouvement fluide immersifs , et qui s'inspiree de  regles de cinema.  de plus l'animatique est  molle et  ne captive pas le lecteur.  et les mains sont mal  agencee.  Beaucoup  de temps mort . La transision est corrects(  mais ercrivant puis secon  traffic).  le camera  est trop  monotone et ne captive pas le viewer , les personnages sont sans vie , des gros yeux ouvert .  C'est un  cinema  qu'on met  en place  pas du simple theatre. Revois les style des personnages .  J'avais dis pour la conception diviser les scene par block attriber a  differentes sessions pour garantir la qualiter et une gestion fines des details , du sens de la narration.  Je n'est toujours pas vue le hook. tu peux aussi me poser toutes les questions dont tu as besoin pour  accomplir au mieux ta mission. » · Answers, same day: « A, notre style vivant » / « Nouveau hook, moments forts » / « Ils sont bien » (writing 0:34, traffic 1:03) / « Deux blocs à la fois »",
-  "resolution": null
+  "resolution": "Hook v2 (commit 810458f, sound 0f21b53). Franco, 2027-01-01: « le hook est tres bon », then one change, N0010."
  },
  {
   "id": "N0006",
@@ -103,13 +103,13 @@
   "author": "franco",
   "to": "producer",
   "severity": "major",
-  "status": "open",
+  "status": "closed",
   "evidence": "central session, 2027-01-01, corrected proof scene (commit 724405b)",
   "reason": null,
-  "closed_by": null,
+  "closed_by": "producer",
   "target": "style of the cinema kit, and go for the hook of video 014",
   "problem": "Asked: « Est-ce que le style de la scène de preuve corrigée te plaît, et je lance l'animation du hook ? » Franco, 2027-01-01: « Oui mais avant la commera  est trop  flottante  sur les visages .  reduit la mobilite quant le spectateur doit remarquer quelque  chose. »",
-  "resolution": null
+  "resolution": "Hook v2 (commit 810458f, sound 0f21b53). Franco, 2027-01-01: « le hook est tres bon », then one change, N0010."
  },
  {
   "id": "N0009",
@@ -117,12 +117,26 @@
   "author": "franco",
   "to": "producer",
   "severity": "major",
-  "status": "open",
+  "status": "closed",
   "evidence": "central session, 2027-01-01",
   "reason": null,
-  "closed_by": null,
+  "closed_by": "producer",
   "target": "hook of video 014, camera and angles",
   "problem": "Franco, 2027-01-01: « le style deja fais est bon mais il faut jouer sur le  mouvement de la camera et la gestion  des differents  angles  pour  une meilleurs visibilite et une narration immersive »",
+  "resolution": "Hook v2 (commit 810458f, sound 0f21b53). Franco, 2027-01-01: « le hook est tres bon », then one change, N0010."
+ },
+ {
+  "id": "N0010",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "open",
+  "evidence": "central session, 2027-01-01, hook v2 with sound",
+  "reason": null,
+  "closed_by": null,
+  "target": "hook of video 014, 33.5 s to the end",
+  "problem": "Franco, 2027-01-01: « le hook est tres bon. Mais il faut  ralentir un peu  vers le dective  vers la fin pour qu'on remarque mieux son geste.  Son oeil gauche brille un peut vers le spectateur  et  onle vois  ercrire . Puis la transistion immersive  un tout petit peu redui en vitesse( juste legerement) »",
   "resolution": null
  }
 ]

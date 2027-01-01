@@ -3,7 +3,7 @@ Subject and everyday moment: three things people did this week: ask for a ride, 
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
-Now: hook v1 complete (f06da94), seen by central and shown to Franco with its defects; v2 corrections (six points, same times) and the sound mix are running. Next: Franco's word on the hook.
+Now: hook v2 « tres bon » (Franco), with one change: slower on the detective and the page turn (D-176). Voice silences lengthened by central; picture v3, then sound v3, running.
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
@@ -95,7 +95,7 @@ Waits for: central.
 Voice facts that still hold (session 5; earlier full text in git, 9dc3c78):
 The next session must know:
 1. Every time is counted from the first sample of `voice.flac`; use it whole, or the chapter files end to end (same samples).
-2. Time stop (voice of script v3): freeze at 468.52, "Stop." at 469.32, speech ends 475.77, restart before 476.72.
+2. Time stop (voice of script v3): freeze at 470.07, "Stop." at 470.87, speech ends 477.32, restart before 478.27.
 3. Script rules that still hold: example numbers are invented and carry the word "example" on screen; Uber's answer stands beside each claim (B01.03 and B01.04, B05.01 on screen only, B05.02, B06.01, B06.02, B07.02), never separated by a cut; Spirits B06.03 only; subscribe B04.02 only; Kalanick B03.01 and B04.01 only, silent, gone before anything of 2026; B06.02 uses Nina, never "two other riders, on another route" (F032, F059); left out on purpose: F028, F031, F025, F050 to F054.
 4. Planted in B01.01, from its first picture, because recorded lines come back to them: the same destination on Leo's and Nina's maps (B08.02, "since the first second of this film") and Sam's car, lights on (B06.04, "since the start of this film"); the car is seen again in B01.02. Same costumes and same mummy in B03.02. Chapter 1 is hook A, the pumpkin (script v3): staging, camera and sound in `script.md`, second by second in `hook_v2.md`. B04.01, B04.02 and later: one price without the 2x is right; never draw that the app announces nothing today (Uber says it still tells riders when prices are higher than usual, F075). The merchant (CH07) is silent, never played by the mascot; his look is to be drawn at the animatic.
 
