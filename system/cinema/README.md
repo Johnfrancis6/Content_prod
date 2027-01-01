@@ -60,7 +60,7 @@ A place seen in the picture: `inView` in `hook.mjs` puts a phone where the eye m
 | | What | Where |
 |---|---|---|
 | Places | street of Leo and Nina, both directions, `mood` rain, dusk, night, `halloween` | `sets/street.mjs` `street` |
-| | dark shop; table with the map of little cars; market stall by day; the bell of a door | `sets/details.mjs` `shop` + `shopFront`, `mapTable`, `stall` + `stallFront`, `streetBell`, `doorbell` |
+| | dark shop; table with the map of little cars; the flat stall of the hook; the bell of a door | `sets/details.mjs` `shop` + `shopFront`, `mapTable`, `stall` + `stallFront`, `streetBell`, `doorbell` |
 | | notebook: lines that write themselves, page that turns on the next place | `notebook({lines, turn, under: cam.hole})`, `lineWidth` (where the pen must be) |
 | People | LEO, NINA, SAM, MERCHANT, DETECTIVE | `cast.mjs` |
 | | extras: the same number is always the same person; `EXTRA(n, 1)` in costume, 0 to 5 read from behind (ghost, pirate, witch, mummy, pumpkin, green witch) | `EXTRA` |
@@ -80,7 +80,7 @@ Copy from `scenes/hook.mjs` (finished), `scenes/hook_parts.mjs` (each part alone
 | s | Part | Function, file | Note |
 |---|---|---|---|
 | 0 | head raised under a hat | nothing to do: `aim` up | eyes stay seen, all hats |
-| 1, 2 | stall from any side, sun or rain, slate | `market({cam, mood, extra: [slate({text, old, note})]})` in `sets/details.mjs`; people: `light: STALL_LIGHT[mood], tint: STALL_TINT[mood]` | front view in the sun = the picture of the hook; customers from z 1.2; `rain()` in `over` |
+| 1, 2 | **the stall by day**, any side, sun or rain, slate (empty by default), branch in the foreground | `sets/market.mjs`: `market({cam, mood, extra: [slate({text, old}), branch([x, y, z])], open: 1 without the stall})`; people: `light: STALL_LIGHT[mood], tint: STALL_TINT[mood]`, the merchant `STALL_TINT.under` | one sun, low on the right; `light.shadow` gives one direction to all shadows; a branch: 50 to 80 cm from the camera, on an edge; customers from z 1.3; mouse at z .66; `rain()` in `over` |
 | 3 | tags | `labels.mjs`: `label` (two lines if too long), `pair` (claim, then Uber's answer), `example`, `caption` | called in `over`, k 0 to 1 = arrival |
 | 4 | double page, things pinned, napkin | `sets/notebook.mjs`: `page({left, right, turn})`, `napkin(SUM(k))`; held: `obj: 'napkin'` | what can be written: `write`, in the file |
 | 5 | single page, circle, line; **the page turn between chapters** | `page({lines, turn, under: cam.hole})`; `chapter({from, t0, next, lines})` gives camera, set, portal, shots | 1.09 s, soft at both ends; no orange edge left at the end |
@@ -117,7 +117,8 @@ Franco's words: D-174, D-175, D-176 in `docs/DECISIONS.md`. The rest was asked b
 
 ## Fragile, or not there
 - **Nobody can sit or lie down.** Two people who hug or hold the same thing: not possible. Two people close together are sorted one by one: an arm never passes behind one and in front of the other.
-- `stall()` is the front view only, kept for the hook: use `market()`.
+- `stall()` is the flat front view of the hook, kept as it was: use `market()` (`sets/market.mjs`). The two do not match at a cut: see the last second of the hook.
+- No price or number on a default phone or slate: the script gives it.
 - **Cars are flat**: front with lights (`street({cars})`) or side passing (`side`). None opens, turns or has an inside.
 - **A hand must be able to reach**: if the arm is too short the hand leaves the object. Bring the body closer, then `lean` and `twist`.
 - **Writing**: take the place of the pen from `lineWidth`, never by eye. `penHand` is the old hand without a body: do not use it.
