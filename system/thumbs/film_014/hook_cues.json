@@ -1,7 +1,7 @@
 {
- "status": "mix v1 on picture v2 (commit 810458f); measured, not listened to",
- "voice": "04_audio/voice.flac, commit 1c25983",
- "frames": 1129,
+ "status": "prepared for picture v3 (D-176), version B with the rattle; exact times of v3 awaited",
+ "voice": "04_audio/voice.flac, commit 4b1dd9f",
+ "frames": 1176,
  "music_track": "3_playful.mp3",
  "music_licence": "LIC-MUS-0003",
  "dull": [
@@ -108,8 +108,12 @@
    33.7
   ],
   [
-   34.1,
-   36.2
+   33.85,
+   35.3
+  ],
+  [
+   35.4,
+   37.2
   ]
  ],
  "cues": [
@@ -519,9 +523,8 @@
    "dip": 5,
    "low": true,
    "hold": 1,
-   "option": 1,
-   "what": "the die rattles in his closed fist (OPTION)",
-   "note": "central decides; under \"personal\", so low",
+   "what": "the die rattles in his closed fist",
+   "note": "under \"personal\", so low",
    "licence": "LIC-FS-0174",
    "vary": false
   },
@@ -634,11 +637,28 @@
    "vary": false
   },
   {
+   "id": "glint",
+   "t": 34.5,
+   "file": "427389",
+   "start": 0.095,
+   "len": 0.5,
+   "peak": -26,
+   "what": "his left glass shines towards us",
+   "note": "ring of a real drinking glass tapped once, its knock taken off by a 40 ms fade in: soft, alone in the silence",
+   "hold": 1,
+   "in": 0.04,
+   "highpass": 500,
+   "cap": -26,
+   "licence": "LIC-FS-0170",
+   "low": false,
+   "vary": false
+  },
+  {
    "id": "pen",
-   "t": 34.68,
+   "t": 35.38,
    "file": "551691",
    "start": 0.85,
-   "len": 1.32,
+   "len": 1.84,
    "peak": -17,
    "what": "he writes the question",
    "note": "as long as the hand writes; under the words, so low",
@@ -649,13 +669,13 @@
   },
   {
    "id": "page",
-   "t": 36.26,
+   "t": 37.56,
    "file": "484954",
    "start": 0.55,
    "len": 1.6,
    "peak": -15,
    "what": "the page turns over the whole picture",
-   "note": "after \"pay?\"; leads into B02.01",
+   "note": "after \"pay?\"; slightly slower page (D-176); leads into B02.01",
    "licence": "LIC-FS-0167",
    "low": false,
    "vary": false
