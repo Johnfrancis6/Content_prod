@@ -1,6 +1,6 @@
 // 014 animatic: helpers shared by every scene. World = 1920x1080 units at zoom 1, centre 960,540. Times = seconds of voice.flac.
 import {readFileSync} from 'fs';
-import {K, clamp, mix, ease, pose, blend, walk, mascot, coin} from '../../characters/mascot_v5/rig.mjs';
+import {K, clamp, mix, ease, pose, blend, walk, mascot, coin, limb, hand as handK} from '../../characters/mascot_v5/rig.mjs';
 import {person} from '../../characters/mascot_v5/extras.mjs';
 export {K, clamp, mix, ease, pose, blend, walk, mascot, person, coin};
 export const WD = JSON.parse(readFileSync(new URL('../../../videos/014-uber-price/04_audio/words.json', import.meta.url)));
@@ -53,6 +53,8 @@ export const rain = (t, n = 70, o = .55) => `<g opacity="${o}">` + [...Array(n).
 export const night = (o) => `<rect x="-1500" y="-900" width="5000" height="3000" fill="#171c45" opacity="${o}"/>`;
 export const hex = (a, b, u) => '#' + [1, 3, 5].map((i) => Math.round(mix(parseInt(a.slice(i, i + 2), 16), parseInt(b.slice(i, i + 2), 16), u)).toString(16).padStart(2, '0')).join('');
 // big hand coming from a side: fingertip at x,y; dir = angle of the arm
-export const bigHand = (x, y, s = 1, r = 0, press = 0) => G(x, y, P('M-30 34 Q-34 -8 0 -10 Q34 -8 30 34 L30 230 Q128 226 132 330 L150 1100 H-120 L-112 340 Q-116 246 -30 230Z', 9, '#161616') + P('M-13 12 Q0 -2 13 12', 4, 'none', '#555'), s * (1 - .04 * press), r);
+export const bigHand = (x, y, s = 1, r = 0, press = 0) => G(x, y, `<g transform="scale(4) translate(3 69)">${limb([0, 0, 4, 60, 10, 140, 16, 330], 15, 27, .1)}${handK('point', [0, 0], 0, 0)}</g>`, s * (1 - .04 * press), r);
+// two hands holding a big object by its lower corners
+export const twoHands = (x, y, dx, s = 3.2) => [-1, 1].map((q) => `<g transform="translate(${x + q * dx} ${y}) scale(${-q * s} ${s}) rotate(24)">${limb([0, 0, -10, 50, -20, 110, -60, 260], 15, 27, .1)}${handK('hold', [0, 0], 0, 0)}</g>`).join('');
 // pencil look: fills go white, lines stay
 export const pencil = (h, u) => u <= 0 ? h : `<g style="filter:grayscale(${u}) brightness(${1 + 2.1 * u}) contrast(${1 + .2 * u})">${h}</g>`;

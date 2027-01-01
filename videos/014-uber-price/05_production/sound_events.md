@@ -141,26 +141,26 @@ Written by `paper.mjs`. Time in seconds of `voice.flac`; recorded sounds only (D
 | 7:57.20 | 477.20 | paper notes land | Uber tray | 78 |
 | 8:06.50 | 486.50 | phone put on plastic | phone | 79 |
 | 8:12.00 | 492.00 | two calculators put down | calculators | 79 |
-| 8:21.60 | 501.60 | calculator keys | calculator 1 | 80 |
-| 8:31.50 | 511.50 | other calculator keys | calculator 2 | 80 |
-| 8:36.65 | 516.65 | page turn | notebook | 82 |
-| 8:37.40 | 517.40 | night street | street | 82 |
-| 8:45.30 | 525.30 | soft landing | umbrella | 83 |
-| 8:50.50 | 530.50 | soft landing | die | 84 |
-| 8:52.40 | 532.40 | soft landing | coupon | 84 |
-| 8:58.30 | 538.30 | phone turned over | phone | 85 |
-| 9:01.20 | 541.20 | pen, question mark | phone | 85 |
-| 9:04.00 | 544.00 | folders put down, one by one | folders | 86 |
-| 9:12.80 | 552.80 | rubber stamp | folder | 87 |
-| 9:17.40 | 557.40 | pen, one tick | napkin | 88 |
-| 9:19.90 | 559.90 | two soft taps | phone | 88 |
-| 9:22.80 | 562.80 | thumb on glass | phone | 89 |
-| 9:27.30 | 567.30 | refresh | phone | 89 |
-| 9:32.00 | 572.00 | doorbell | bell | 90 |
-| 9:32.70 | 572.70 | front door opens | door | 90 |
-| 9:34.50 | 574.50 | finger on glass, twice | phones | 91 |
-| 9:39.30 | 579.30 | car pulls up | Sam's car | 92 |
-| 9:40.90 | 580.90 | car door | Nina | 92 |
-| 9:42.00 | 582.00 | car door | Leo | 92 |
-| 9:49.70 | 589.70 | car drives away | Sam's car | 94 |
-| 9:52.60 | 592.60 | notebook closes | notebook | 94 |
+| 8:21.60 | 501.60 | calculator keys | calculator 1 | 81 |
+| 8:31.50 | 511.50 | other calculator keys | calculator 2 | 81 |
+| 8:36.65 | 516.65 | page turn | notebook | 83 |
+| 8:37.40 | 517.40 | night street | street | 83 |
+| 8:45.30 | 525.30 | soft landing | umbrella | 84 |
+| 8:50.50 | 530.50 | soft landing | die | 85 |
+| 8:52.40 | 532.40 | soft landing | coupon | 85 |
+| 8:58.30 | 538.30 | phone turned over | phone | 86 |
+| 9:01.20 | 541.20 | pen, question mark | phone | 86 |
+| 9:04.00 | 544.00 | folders put down, one by one | folders | 87 |
+| 9:12.80 | 552.80 | rubber stamp | folder | 88 |
+| 9:17.40 | 557.40 | pen, one tick | napkin | 89 |
+| 9:19.90 | 559.90 | two soft taps | phone | 89 |
+| 9:22.80 | 562.80 | thumb on glass | phone | 90 |
+| 9:27.30 | 567.30 | refresh | phone | 90 |
+| 9:32.00 | 572.00 | doorbell | bell | 91 |
+| 9:32.70 | 572.70 | front door opens | door | 91 |
+| 9:34.50 | 574.50 | finger on glass, twice | phones | 92 |
+| 9:39.30 | 579.30 | car pulls up | Sam's car | 93 |
+| 9:40.90 | 580.90 | car door | Nina | 93 |
+| 9:42.00 | 582.00 | car door | Leo | 93 |
+| 9:49.70 | 589.70 | car drives away | Sam's car | 95 |
+| 9:52.60 | 592.60 | notebook closes | notebook | 95 |
