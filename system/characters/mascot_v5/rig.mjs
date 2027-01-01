@@ -74,8 +74,8 @@ export const mascot = (p) => {
   const arm = (k, s) => { const q = p[k], [d, e] = joint([s[0], s[1] - p.shrug], q.at, 262, q.bend, 25, 14, .4, q.e); return [d, hand(q.h, e, q.a, k === 'l' ? 0 : 1), e]; };
   const [al, hl, el] = arm('l', [372, 550]), [ar, hr] = arm('r', [512, 548]), [gl] = joint([397, 760 + p.by], p.fl, 300, p.kl, 27, 18, .1), [gr] = joint([489, 760 + p.by], p.fr, 300, p.kr, 27, 18, .1);
   const c = p.coin ? coin(p.coin.at[0], p.coin.at[1], p.coin) : '';
-  return `<g transform="translate(${p.x} ${p.y}) translate(442 1048) scale(${p.sx} ${p.sy}) translate(-442 -1048)">${gl}${gr}${foot(p.fl, p.dl, p.al || 0)}${foot(p.fr, p.dr, p.ar || 0)}<g transform="translate(0 ${p.by}) rotate(${p.lean} 442 760)">${p.l.front ? '' : al}${p.r.front ? '' : ar}`
-    + `<g transform="translate(0 ${-p.shrug * .35})">${BODY}</g><g transform="translate(${p.hx} ${p.hy}) rotate(${p.tilt} 442 470)">${head(p)}</g>${p.l.front ? al : ''}${p.r.front ? ar : ''}${c}${hl}${hr}</g></g>`;
+  return `<g transform="translate(${p.x} ${p.y}) translate(442 1048) scale(${p.sx} ${p.sy}) translate(-442 -1048)">${gl}${gr}${foot(p.fl, p.dl, p.al || 0)}${foot(p.fr, p.dr, p.ar || 0)}<g transform="translate(0 ${p.by}) rotate(${p.lean} 442 760)">${p.l.front ? '' : al}${p.r.front ? '' : ar + hr}`
+    + `<g transform="translate(0 ${-p.shrug * .35})">${BODY}</g><g transform="translate(${p.hx} ${p.hy}) rotate(${p.tilt} 442 470)">${head(p)}</g>${p.l.front ? al : ''}${p.r.front ? ar : ''}${c}${hl}${p.r.front ? hr : ''}</g></g>`;
 };
 // expressions (face only) and gestures (arms), to mix freely
 export const FACE = {
