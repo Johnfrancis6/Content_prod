@@ -3,7 +3,7 @@ Subject and everyday moment: three things people did this week: ask for a ride, 
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
-Now: script v3 and its voice (10:00) approved by Franco (« Hook et phrases validés »). Cinema kit and proof scene in progress (animatic session), then the hook is animated with its sound.
+Now: proof scene of the cinema kit (14 s, commit d401d7e) accepted by central with corrections, shown to Franco, waiting for his word. Script v3 and its voice are locked. Sound session prepares the hook's effects.
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
