@@ -16,6 +16,21 @@ Joindre **seulement** la première image Gemini, pas la référence (D-103).
 Redraw exactly this character with new body proportions. Keep his face identical: same round white head, same black hair with one single curved strand, same round black glasses, same eyes, same smile. Keep the brown tweed jacket, white shirt, burgundy tie and gold coin. Change only the body: make him slightly taller and slimmer, about three and a half heads high, with a simple narrow jacket shaped like a soft rectangle. His arms are thin solid black lines, like twigs, coming straight out of the jacket, with no sleeves. His hands are tiny and black, twig-like, with three or four short thin fingers. His legs are two long thin solid black lines, with no trousers, ending in small simple black feet. One hand holds the gold coin up beside his head, the other arm hangs relaxed, clearly separated from the body. Clean modern 2D cartoon, smooth black outlines of even thickness, flat vivid colours, one soft shadow tone, no gradient. Full body, standing, front view. Plain light grey background, nothing else. No text on the coin, no text, no logo, no watermark. Not 3D, not realistic. Vertical image, whole body visible with space around it.
 ```
 
+## Étape 1c. Dernière correction demandée par Franco (01/01/2027)
+« je voulais  que les mains  aient les meme epaisseur * style noire que les jambes. une dernier prompt pour corriger . avec le visage y compris ( plus nette et claire ). » Lecture de l'agent : bras et mains. Remplace les bras et mains fins de l'étape 1b ; les étapes 2 et 3 sont à aligner une fois l'image choisie.
+Joindre **seulement** la deuxième image Gemini (corps long, jambes noires).
+```
+Edit the attached character. Keep the same pose, body proportions, brown jacket, white shirt, burgundy tie, black legs, black feet and gold coin. Change only the arms, the hands and the face.
+
+ARMS: redraw both arms as solid black shapes, exactly the same thickness and the same solid black as his legs, with the same thickness from shoulder to wrist, smooth curves and clean edges. No sleeves, no small twig marks, no stray lines.
+
+HANDS: solid black, the same style as his legs and feet, continuing directly from the arms with no gap. Each hand is a small simple black shape with four short, thick, rounded fingers, clearly separated. No white inside the hands, no outline drawing. The raised hand clearly grips the bottom edge of the coin, with the fingers visible in front of it. The coin does not touch his head.
+
+FACE: same character, but cleaner and sharper. Pure white round face with one even black outline. Two large, perfectly round black glasses, the same size, level, with clear white lenses. Two big solid black oval eyes, the same size, each with one small white highlight, looking at the viewer. Two simple thick black eyebrows, fully visible between the hair and the glasses. One simple, clean, curved smile line, with no extra marks at the corners. Two matching simple ears. Neat solid black hair with a clean edge and one single curved strand on top. Nothing overlaps the eyes or the mouth.
+
+STYLE: clean modern flat 2D cartoon, crisp vector-like edges, flat colours, no texture, no blur, no sketchy lines. Full body, standing, front view, plain light grey background. No text, no logo, no watermark. Vertical image, high resolution, whole body visible with space around it.
+```
+
 ## Étape 2. Ses planches (joindre `mascotte_modele.png`)
 Même conversation. Une image par texte.
 
