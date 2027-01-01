@@ -26,7 +26,7 @@ const shaded = (c, path, col, L, s, k = 1) => {
 export const pose = (look, st) => {
   const H = look.h || 1, s = {lean: 0, side: 0, twist: 0, squash: 1, yaw: 0, breath: 0, ...st}, q = s.squash;
   const base = turn(ID, [s.yaw, 0, 0]), pv = {dx: 0, dy: 0, dz: 0, yaw: 0, ...s.pelvis};
-  const P0 = add(s.pos, out(base, [pv.dx, (.645 + pv.dy) * H * (1 - (1 - q) * .5), pv.dz])), pel = turn(base, [pv.yaw, 0, 0]);
+  const P0 = add(s.pos, out(base, [pv.dx, ((look.hip ?? .645) + pv.dy) * H * (1 - (1 - q) * .5), pv.dz])), pel = turn(base, [pv.yaw, 0, 0]);
   const ch = turn(turn(base, [s.twist, 0, 0]), [0, s.lean, s.side]), T = .5 * H * q * (1 + s.breath * .012);
   const up0 = norm(mix(base[1], ch[1], .25)), P1 = add(P0, mul(up0, T * .5)), C = add(P1, mul(ch[1], T * .5));
   const neck = add(C, out(ch, [0, .055 * H, .01])), hc = add(neck, out(turn(ch, [0, -s.lean * .5, -s.side * .4]), [0, .285 * H, .03 + (s.head?.out || 0)]));
@@ -101,8 +101,10 @@ export const draw = (c, cam, look, state, light = {}) => {
   };
   // pov: we are this person, only the arms are seen
   if (look.pov) { [arm('l'), arm('r')].forEach((a, i) => (state[i ? 'r' : 'l']?.obj || state[i ? 'r' : 'l']?.space === 'world') && (look.only ? a.only() : a.draw())); return p; }
-  const A = [arm('l'), arm('r')], order = depth(add(p.P0, p.pel[0])) > depth(sub(p.P0, p.pel[0])) ? ['l', 'r'] : ['r', 'l'];
-  order.forEach((x) => legs(c, cam, look, p, L, x));
+  // small forms (cast.mjs, MOUSE, CAT, FISH): bare = the head alone; behind and after: what is drawn before and after the body (tail, bowl)
+  const X = {c, cam, p, L, k, lw, H, shaded, shapes}; if (look.bare) { look.behind?.(X); head(c, cam, look, p, L, {w, k, lw, hcS}); look.after?.(X); return p; }
+  const A = look.noArms ? [] : [arm('l'), arm('r')], order = depth(add(p.P0, p.pel[0])) > depth(sub(p.P0, p.pel[0])) ? ['l', 'r'] : ['r', 'l'];
+  look.behind?.(X); if (!look.noLegs) order.forEach((x) => legs(c, cam, look, p, L, x));
   A.filter((a) => !a.near).forEach((a) => a.draw());
   const hood = () => { if (!look.hood) return; const hg = p.hang?.hood || [0, 0], q = cam.p(add(p.C, out(p.ch, [0, .03 * H + hg[1], -.1 * H]))), e = Math.abs(dot(p.ch[2], w)), rx = mix(.14, .215, e) * H * cam.F / q[2], ry = .115 * H * cam.F / q[2], f = (keep) => { if (!keep) c.beginPath(); c.moveTo(q[0] + rx, q[1]); c.bezierCurveTo(q[0] + rx * 1.02, q[1] + ry * 1.5, q[0] - rx * 1.02, q[1] + ry * 1.5, q[0] - rx, q[1]); c.bezierCurveTo(q[0] - rx * .95, q[1] - ry * 1.1, q[0] + rx * .95, q[1] - ry * 1.1, q[0] + rx, q[1]); c.closePath(); };
     shaded(c, f, look.top, L, rx * .5); f(); ink(c, lw * .9); if (back) { c.beginPath(); c.ellipse(q[0], q[1] - ry * .28, rx * .72, ry * .42, 0, 0, TAU); fill(c, look.hoodIn || '#b9500c'); ink(c, lw * .7); } };
@@ -112,7 +114,7 @@ export const draw = (c, cam, look, state, light = {}) => {
   torso(c, cam, look, p, L);
   if (back) hood(); else neck(), look.collar?.({c, cam, p, L, k, lw});
   head(c, cam, look, p, L, {w, k, lw, hcS});
-  A.filter((a) => a.near).forEach((a) => a.draw());
+  A.filter((a) => a.near).forEach((a) => a.draw()); look.after?.(X);
   return p;
 };
 
@@ -131,7 +133,7 @@ const head = (c, cam, look, p, L, {w, k, lw, hcS}) => {
   if (look.mask) return look.mask(K);
   const hr = look.hair, rho = (d) => hr.r + (hr.bump ? hr.bump(d) : 0);
   // ears
-  const ear = (s, front) => { const v = view([s * 1.0, -.02, -.04]); if ((v[2] > .12) !== front) return; const q = P2(v[0] * 1.03, v[1]), rx = k * .13 * (front ? .85 : 1), ry = k * .19; const f = (keep) => { if (!keep) c.beginPath(); c.ellipse(q[0], q[1], rx, ry, ro, 0, TAU); }; shaded(c, f, look.skin, L, k * .2); f(); ink(c, lw * .9); if (front) { c.beginPath(); c.arc(q[0], q[1], rx * .5, 1, 4.4); ink(c, lw * .5); } look.ring && (c.beginPath(), c.arc(q[0], q[1] + ry * 1.15, k * .045, 0, TAU), fill(c, '#fdb528'), ink(c, lw * .5)); };
+  const ear = (s, front) => { if (look.noEars) return; const v = view([s * 1.0, -.02, -.04]); if ((v[2] > .12) !== front) return; const q = P2(v[0] * 1.03, v[1]), rx = k * .13 * (front ? .85 : 1), ry = k * .19; const f = (keep) => { if (!keep) c.beginPath(); c.ellipse(q[0], q[1], rx, ry, ro, 0, TAU); }; shaded(c, f, look.skin, L, k * .2); f(); ink(c, lw * .9); if (front) { c.beginPath(); c.arc(q[0], q[1], rx * .5, 1, 4.4); ink(c, lw * .5); } look.ring && (c.beginPath(), c.arc(q[0], q[1] + ry * 1.15, k * .045, 0, TAU), fill(c, '#fdb528'), ink(c, lw * .5)); };
   look.backHead?.(K); hr?.back?.(K); look.hat?.back?.(K); ear(1, false); ear(-1, false);
   skull(); fill(c, INK); shaded(c, skull, look.skin, L, k); skull(); ink(c, lw);
   K.brows = []; face(K);

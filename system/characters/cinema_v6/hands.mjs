@@ -24,7 +24,7 @@ const SK = {
 };
 export const OBJ = {
   phone: {k: 'card', w: .15, h: .29, d: .018, y: -.035, wrap: 1}, paper: {k: 'card', w: .24, h: .16, d: .001, y: -.01, wrap: 0}, coupon: {k: 'card', w: .2, h: .095, d: .001, y: 0, wrap: 0},
-  apple: {k: 'ball', r: .055}, book: {k: 'card', w: .36, h: .26, d: .03, y: -.02, wrap: 1}, letter: {k: 'card', w: .2, h: .13, d: .001, y: 0, wrap: 0}, pen: {k: 'pen'}, handle: {k: 'bar', r: .014}, wheel: {k: 'bar', r: .018},
+  apple: {k: 'ball', r: .055}, book: {k: 'card', w: .36, h: .26, d: .03, y: -.02, wrap: 1}, napkin: {k: 'card', w: .2, h: .2, d: .001, y: -.02, wrap: 0}, letter: {k: 'card', w: .2, h: .13, d: .001, y: 0, wrap: 0}, pen: {k: 'pen'}, handle: {k: 'bar', r: .014}, wheel: {k: 'bar', r: .018}, mop: {k: 'bar', r: .015}, wrench: {k: 'bar', r: .014}, torch: {k: 'bar', r: .022}, umbrella: {k: 'bar', r: .012}, keys: {k: 'bar', r: .012},
 };
 const lineTo = (c, pts) => { c.beginPath(); c.moveTo(pts[0][0], pts[0][1]); if (pts.length === 2) c.lineTo(pts[1][0], pts[1][1]); else for (let i = 1; i < pts.length - 1; i++) { const e = i === pts.length - 2 ? pts[i + 1] : [(pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2]; c.quadraticCurveTo(pts[i][0], pts[i][1], e[0], e[1]); } };
 const st = (c, w, col) => { c.lineWidth = w; c.strokeStyle = col; c.lineJoin = c.lineCap = 'round'; c.stroke(); };
@@ -44,6 +44,14 @@ const slab = (c, cam, W, {w, h, d}, rad, faceFn, backFn, col, L) => {
   return front;
 };
 
+// tools: the bar goes along X of the object, the hand is round it at 0; roll: -90 puts X upward (head of the wrench, lamp of the torch; the mop is at the other end). q(x, y, z) = a point of it on the picture, k = px per metre
+const seg = (c, P, w, col, k) => { lineTo(c, P); st(c, (w + .011) * k, INK); lineTo(c, P); st(c, w * k, col); };
+const TOOL = {
+  mop: (c, q, k) => { seg(c, [q(-.72), q(.45)], .018, '#c98a4e', k); const a = q(-.7), b = q(-.89); for (let i = -3; i <= 3; i++) { const e = q(-.91 - .02 * (i % 2), i * .034); c.beginPath(); c.moveTo(a[0], a[1]); c.quadraticCurveTo(...q(-.79, i * .03).slice(0, 2), e[0], e[1]); st(c, .05 * k, INK); } for (let i = -3; i <= 3; i++) { const e = q(-.91 - .02 * (i % 2), i * .034); c.beginPath(); c.moveTo(a[0], a[1]); c.quadraticCurveTo(...q(-.79, i * .03).slice(0, 2), e[0], e[1]); st(c, .034 * k, i % 2 ? '#dfe7f2' : '#f7f9ff'); } },
+  wrench: (c, q, k) => { seg(c, [q(-.07), q(.17)], .024, '#c0c6d4', k); const o = q(.2), r = .042 * k; c.beginPath(); c.arc(o[0], o[1], r, 0, TAU); c.fillStyle = '#c0c6d4'; c.fill(); st(c, .009 * k, INK); const a = q(.19), b = q(.262); c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); st(c, .03 * k, INK); },
+  torch: (c, q, k) => { seg(c, [q(-.06), q(.09)], .034, '#3d4660', k); seg(c, [q(.1), q(.135)], .062, '#fdb528', k); const o = q(.15); c.beginPath(); c.arc(o[0], o[1], .024 * k, 0, TAU); c.fillStyle = '#fff6cf'; c.fill(); st(c, .007 * k, INK); },
+  keys: (c, q, k) => { const o = q(0, -.035), g = (x0, y0, x1, y1, w, col) => seg(c, [q(x0, y0), q(x1, y1)], w, col, k); c.beginPath(); c.arc(o[0], o[1], .026 * k, 0, TAU); st(c, .015 * k, INK); st(c, .007 * k, '#c0c6d4'); for (const e of [-1, 1]) { g(e * .012, -.062, e * .026, -.1, .03, '#3d4046'); g(e * .028, -.108, e * .044, -.165, .008, '#c0c6d4'); } },
+};
 /* h: {at: [x,y,z], space: 'chest' (default) or 'world', obj: name in OBJ or null, hand: 'relax'|'open'|'point'|'fist'|'flat',
       face: world point the screen or page looks at (default: their own head), roll, yaw, pitch: extra turns of the object, dir/palm: chest vectors for free hands, draw(c, w, h): what is on the screen} */
 export const grip = (h, p, s) => {
@@ -61,6 +69,7 @@ export const grip = (h, p, s) => {
     const kk = cam.F / cam.p(O)[2] * k;
     if (o?.k === 'card') slab(c, cam, W, o, h.obj === 'phone' ? .02 : .003, h.draw, h.obj === 'phone' ? phoneBack(h.shell || '#3a3f52') : h.drawBack, h.obj === 'phone' ? (h.shell || '#3a3f52') : h.paper || '#fffdf3', L);
     else if (h.obj === 'apple') { const q = cam.p(O), r = o.r * kk, f = () => { c.beginPath(); c.moveTo(q[0], q[1] - r * .8); c.bezierCurveTo(q[0] + r * .9, q[1] - r * 1.5, q[0] + r * 1.7, q[1] + r * .5, q[0] + r * .3, q[1] + r); c.quadraticCurveTo(q[0], q[1] + r * .85, q[0] - r * .3, q[1] + r); c.bezierCurveTo(q[0] - r * 1.7, q[1] + r * .5, q[0] - r * .9, q[1] - r * 1.5, q[0], q[1] - r * .8); c.closePath(); }; f(); c.fillStyle = h.color || '#d93a30'; c.fill(); st(c, kk * .012, INK); c.beginPath(); c.moveTo(q[0], q[1] - r * .75); c.quadraticCurveTo(q[0] + r * .1, q[1] - r * 1.2, q[0] + r * .3, q[1] - r * 1.35); st(c, kk * .012, '#4a2a16'); c.beginPath(); c.arc(q[0] - r * .45, q[1] - r * .25, r * .3, 3, 4.6); st(c, kk * .01, 'rgba(255,255,255,.75)'); }
+    else if (TOOL[h.obj]) TOOL[h.obj](c, (x, y = 0, z = 0) => cam.p(W([x, y, z])), kk, h, s);
     else if (h.obj === 'pen') { const a = cam.p(W([0, -.05, 0])), b = cam.p(W([.02 * s, .16, -.05])), t = cam.p(W([.0015 * s, -.032, -.003])); for (const [w, col] of [[.022, L.edge || '#39426e'], [.015, '#c9352b']]) { c.beginPath(); c.moveTo(t[0], t[1]); c.lineTo(b[0], b[1]); st(c, kk * w, col); } c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(t[0], t[1]); st(c, kk * .007, INK); }
   };
   const facing = (cam) => dot(sub(cam.pos, O), F[2]) > 0;

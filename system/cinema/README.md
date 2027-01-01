@@ -76,6 +76,19 @@ A place seen in the picture: `inView` in `hook.mjs` puts a phone where the eye m
 
 Copy from `scenes/hook.mjs` (finished), `scenes/hook_parts.mjs` (each part alone, one second), `scenes/two_prices.mjs` (dialogue with two phones).
 
+### Common parts of 014 (all play in `scenes/common_parts.mjs`, two angles each: copy from there; number = its second)
+| s | Part | Function, file | Note |
+|---|---|---|---|
+| 0 | head raised under a hat | nothing to do: `aim` up | eyes stay seen, all hats |
+| 1, 2 | stall from any side, sun or rain, slate | `market({cam, mood, extra: [slate({text, old, note})]})` in `sets/details.mjs`; people: `light: STALL_LIGHT[mood], tint: STALL_TINT[mood]` | front view in the sun = the picture of the hook; customers from z 1.2; `rain()` in `over` |
+| 3 | tags | `labels.mjs`: `label` (two lines if too long), `pair` (claim, then Uber's answer), `example`, `caption` | called in `over`, k 0 to 1 = arrival |
+| 4 | double page, things pinned, napkin | `sets/notebook.mjs`: `page({left, right, turn})`, `napkin(SUM(k))`; held: `obj: 'napkin'` | what can be written: `write`, in the file |
+| 5 | single page, circle, line; **the page turn between chapters** | `page({lines, turn, under: cam.hole})`; `chapter({from, t0, next, lines})` gives camera, set, portal, shots | 1.09 s, soft at both ends; no orange edge left at the end |
+| 6 | he writes, from the front and over his shoulder | `deskSet`, `onTable().hand(penOn(line))`, `brimOver` | line with `k` 0 to 1: hand and words together |
+| 7, 8 | mouse, cat (sitting), goldfish in its bowl | `cast.mjs` `MOUSE`, `CAT`, `FISH`; `pos: headAt(MOUSE, [x, y, z])` = middle of the head; tail: `hang: {skirt: [x, 0]}` | `shadow: false` for mouse and fish |
+| 9 | electrician, cleaner, plumber | `ELECTRICIAN`, `CLEANER`, `PLUMBER`; `obj: 'torch'`, `'mop'`, `'wrench'`, `'keys'`, `roll: -90` = upright | |
+| 10 | same dot on two maps; phone as big as a wall, its back | `screens.mjs`: `mapScreen({start})`, `requestScreen` (Sam), `bigPhone({draw, at, H, back, id})`; back of a held phone: `yaw: 180` | `DEST` is the place of both: never change it for one of them |
+
 ## What Franco and central accepted or refused (times in hook v3)
 Franco's words: D-174, D-175, D-176 in `docs/DECISIONS.md`. The rest was asked by central on hook v1 and v2.
 1. **The camera rests when there is something to see** (Franco). Good: 19.02 to 19.34, she turns her phone. Travels between two rests stay frank. Floating on a face: refused.
@@ -99,18 +112,16 @@ Franco's words: D-174, D-175, D-176 in `docs/DECISIONS.md`. The rest was asked b
 
 ## Fragile, or not there
 - **Nobody can sit or lie down.** Two people who hug or hold the same thing: not possible. Two people close together are sorted one by one: an arm never passes behind one and in front of the other.
-- **A head raised under a hat is drawn wrong**: the hat covers the eyes, even with a small raise (merchant, detective). Until corrected, raise only the eyes (starter, 42.6).
-- **The stall is made for the front**: from the side, its painted town ends in the sky. Until it is widened stay within about 6 degrees.
+- `stall()` is the front view only, kept for the hook: use `market()`.
 - **Cars are flat**: front with lights (`street({cars})`) or side passing (`side`). None opens, turns or has an inside.
 - **A hand must be able to reach**: if the arm is too short the hand leaves the object. Bring the body closer, then `lean` and `twist`.
 - **Writing**: take the place of the pen from `lineWidth`, never by eye. `penHand` is the old hand without a body: do not use it.
 - The blur is one per character, the sharpest of head, body and held object.
 - The detective from behind, close: his head is not good; use `pov` and a soft brim (hook, 36.20).
-- `label` (the white tag) lives in `hook.mjs`, not in the kit yet.
 - A figure in a picture is always drawn by code. A picture from `wd-image` can be the `tex` of a far plane.
 
 ## What the film still needs (script v3)
-**A. Common: made once, before the blocks.** First = the scene that needs it first.
+**A. Common: made once, before the blocks.** First = the scene that needs it first. **0, 1, 2, 3, 4 and 7 are done** (table above).
 | | Part | First | Also |
 |---|---|---|---|
 | 0 | Head raised under a hat: the hat goes behind the face | B02.01, he looks at the sky | every hat |
