@@ -68,5 +68,19 @@
   "target": "animatic sample of video 014, 0:00 to 1:29",
   "problem": "Franco, 2027-01-01: « Les mouvements de camera  ne sont pas efficient .  Vise  a realiser des mouvement fluide immersifs , et qui s'inspiree de  regles de cinema.  de plus l'animatique est  molle et  ne captive pas le lecteur.  et les mains sont mal  agencee.  Beaucoup  de temps mort . La transision est corrects(  mais ercrivant puis secon  traffic).  le camera  est trop  monotone et ne captive pas le viewer , les personnages sont sans vie , des gros yeux ouvert .  C'est un  cinema  qu'on met  en place  pas du simple theatre. Revois les style des personnages .  J'avais dis pour la conception diviser les scene par block attriber a  differentes sessions pour garantir la qualiter et une gestion fines des details , du sens de la narration.  Je n'est toujours pas vue le hook. tu peux aussi me poser toutes les questions dont tu as besoin pour  accomplir au mieux ta mission. » · Answers, same day: « A, notre style vivant » / « Nouveau hook, moments forts » / « Ils sont bien » (writing 0:34, traffic 1:03) / « Deux blocs à la fois »",
   "resolution": null
+ },
+ {
+  "id": "N0006",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "central session, 2027-01-01",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "new hook of video 014 (02_story/hook_v2.md, versions A and B)",
+  "problem": "Asked: « Quel hook choisis-tu pour le film Uber ? » Franco, 2027-01-01: « Hook A, la citrouille »",
+  "resolution": "Version A, with central's correction (\"Today, no 2x to accept. Just one price.\"), replaces B01.01 and B01.02. Script and voice of the other scenes unchanged."
  }
 ]
