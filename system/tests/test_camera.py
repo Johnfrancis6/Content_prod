@@ -61,9 +61,8 @@ class Camera(unittest.TestCase):
     def test_zoom_back_and_forth(self):
         self.has(self.points(track(shot(ease(1, 1.3, .5, 2, 60) + ease(1.3, 1, 0, 1.5, 60) + ease(1, 1.3, 0, 1.5, 90)))), "changes direction")
 
-    def test_never_still_and_cut_while_moving(self):
+    def test_cut_while_moving(self):
         p = self.points(track(shot([1 * 1.1 ** (i / 30) for i in range(180)])))
-        self.has(p, "still 0%")
         self.has(p, "moving at the cut")
 
     def test_shake_is_not_a_move(self):
@@ -96,9 +95,9 @@ class Camera(unittest.TestCase):
 
     def test_calm_is_not_frozen(self):
         fixed, slow = shot([1.5] * 90), shot(ease(1, 1.1, 0, 5, 150))
-        self.assertEqual(self.points(track(fixed, fixed, fixed, slow)), [])
-        self.has(self.points(track(fixed, fixed, fixed, fixed)), "in a row")
-        self.has(self.points(track(*([fixed, fixed, fixed, slow] * 3))), "moves in 25%")
+        self.assertEqual(self.points(track(fixed, fixed, slow)), [])
+        self.has(self.points(track(fixed, fixed, fixed)), "in a row")
+        self.has(self.points(track(*([fixed, fixed, slow] * 4))), "moves in 33%")
 
 
 if __name__ == "__main__":

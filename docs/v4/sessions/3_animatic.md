@@ -1,6 +1,8 @@
 # Session 3: Animatic
 **Mission**: decide every shot, camera move and rhythm, on the real voice, before anything is finished.
 
+**From D-174 (2027-01-01)**: this card is used per block: one session stages, draws and animates its block, with `4_animation.md`. The full-length animatic in simple drawings is no longer made. `docs/v4/camera.md` wins where they differ.
+
 **Inputs**: approved script with its changes; final voice and word times (`04_audio/words.json`); character sheets (or a grey stand-in at the same size if a sheet is late); `docs/v4/camera.md` **(transitions and camera [F])**; `docs/v3/channel/animation.md` (sizes, timing), where `camera.md` says nothing.
 
 **Rules**

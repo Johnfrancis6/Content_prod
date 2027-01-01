@@ -4,7 +4,7 @@
 TRACK: written by the film engine with CAM=path: {"cuts": [s], "end": s, "track": [[zoom, x, y] per frame, 30/s]}, world px, 1920 wide.
 PLAN: [{"at", "chapter", "from", "to", "type", "link", "eye_out", "eye_in", "why", "strong", "hold"}], one entry per shot,
       the first at 0 with type "open". eye_* = [x, y] in the picture, 0 to 1. hold = [[t0, t1]] when a figure is being read.
-Prints each point to correct; exit 1 if there is one. It cannot judge whether a move is beautiful or a link is understood.
+Prints each point to correct; exit 1 if there is one. It only removes faults: 0 to correct says nothing about cinema, beauty or meaning (camera.md, 8).
 """
 import argparse
 import json
@@ -12,15 +12,15 @@ import math
 import sys
 
 FPS, W = 30, 1920
-ALIVE = 0.40   # share of shots with one camera move, a slow push-in included
-FROZEN_ROW = 3 # fixed shots in a row
+ALIVE = 0.60   # share of shots with one camera move, a slow push-in included
+FROZEN_ROW = 2 # fixed shots in a row
 STILL = 0.03            # screens per second + zoom per second under which the camera looks still (a slow push-in is below it)
-PAN, ZOOM = 0.5, 0.7    # usual top speeds: half a screen per second; twice as close in one second
-PAN_S, ZOOM_S = 1.2, 1.5  # top speeds of a move marked strong
-REST, SETTLE = 0.35, 0.4  # still part of a shot over 4 s; stillness before the cut, in seconds
+PAN, ZOOM = 0.8, 1.0    # usual top speeds, screens per second and zoom (natural log) per second
+PAN_S, ZOOM_S = 2.0, 2.0  # top speeds of a move marked strong
+SETTLE = 0.3            # stillness before the cut, in seconds, when the next shot does not carry the move on
 SIZE = 1.25             # smallest change of size between two shots of one place
 EYE = 0.25              # largest jump of the eye, in picture widths
-STRONG_EVERY, WHIP_EVERY = 60, 60
+STRONG_EVERY, WHIP_EVERY = 20, 60
 TYPES = ("open", "cut", "follow", "match", "page", "whip", "fade")
 EYE_FREE = ("open", "page", "whip", "fade")
 
@@ -74,7 +74,7 @@ def check_shots(shots, plan=None):
             if not p.get("why"):
                 bad.append(f"{name}: strong move without a reason")
             if strong and s["at"] - strong[-1] < STRONG_EVERY:
-                bad.append(f"{name}: strong move {s['at'] - strong[-1]:.0f} s after the last one (one per minute)")
+                bad.append(f"{name}: strong move {s['at'] - strong[-1]:.0f} s after the last one (at least {STRONG_EVERY} s apart)")
             strong.append(s["at"])
         pan, zoom = (PAN_S, ZOOM_S) if free else (PAN, ZOOM)
         if s["pan"] > pan:
@@ -83,8 +83,6 @@ def check_shots(shots, plan=None):
             bad.append(f"{name}: zooms at {s['zoom']:.2f} a second (limit {zoom})")
         if s["turns"] > 1:
             bad.append(f"{name}: the zoom changes direction {s['turns']} times (limit 1)")
-        if s["len"] > 4 and s["rest"] < REST:
-            bad.append(f"{name}: still {s['rest']:.0%} of the time (at least {REST:.0%})")
         nxt = near(plan, s["at"] + s["len"]) or {}
         if s["len"] > 2 and not s["settled"] and nxt.get("type") not in ("follow", "match", "whip"):
             bad.append(f"{name}: still moving at the cut (settle {SETTLE} s, or a follow, match or whip next)")

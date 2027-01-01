@@ -25,16 +25,16 @@ Each video stands alone: its title and first minute never need the other two.
 | 3 | 2 Script; 0 Central checks the facts | the script, English and French | **approves the script** |
 | 4 | 2b Reader (script), 2 Script corrects | reading report, changes | sees the changed lines only |
 | 5 | 5 Sound, pass 1 | real voice and its times | supplies a voice clip only if one is missing |
-| 6 | 3 Animatic | full-length animatics with the voice | **approves the animatics** |
-| 7 | 4 Animation | 60 s pilot, then the pictures | batch 1 only: sees the pilot |
+| 6 | Hook session | the hook, finished, with its sound | **approves the hook**: look, acting, camera |
+| 7 | Block sessions, two at a time (cards 3 and 4 together) | each block staged, drawn, animated | **approves the blocks** as they come |
 | 8 | 5 Sound, pass 2 | final mix | supplies music if he wants a new track |
 | 9 | 0 Central | final films, publishing folders, then cleanup (D-171) | **scores the films, uploads** |
 
 Cards: `sessions/`. Templates: `templates.md`. State of a batch: `batches/<id>/BOARD.md`.
 
 ## Rules
-1. **One craft per session [F]; one session works at a time.** Central opens the next one and checks what it gives. Animation may take one session per video [A].
-2. **Picture [F]**: clear transitions and a calibrated camera (`camera.md`, D-173); the mascot plays several roles and sometimes speaks to camera (`mascot.md`); narrative 3D, no excess of effects; no puzzling set; film-maker methods; nothing robotic; clear character + real object + brand. Characters designed in Gemini before each video, then rebuilt cleanly by the agent.
+1. **One craft per session [F]; one session works at a time**, except picture: **one session per block [F], two at a time, after the hook is approved** (D-174, `camera.md` § 7). Central opens the next one and checks what it gives. Animation may take one session per video [A].
+2. **Picture [F]**: cinema, not theatre: staging, living camera, acting, no dead time, clear transitions (`camera.md`, D-173, D-174); the mascot plays several roles and sometimes speaks to camera (`mascot.md`); narrative 3D, no excess of effects; no puzzling set; film-maker methods; nothing robotic; clear character + real object + brand. Characters designed in Gemini before each video, then rebuilt cleanly by the agent.
 3. **Facts**: what is stated as true traces to `facts.json`; central checks it without the researcher's reasoning. Invented scenes look invented; the mascot never plays a real person [A].
 4. **Two rounds of correction at most** per step, then Franco decides.
 5. **Frozen during a batch [A]**: cards change between batches only, except for an error of fact, rights or sound.

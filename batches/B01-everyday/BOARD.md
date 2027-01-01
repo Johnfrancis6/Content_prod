@@ -3,7 +3,7 @@ Subject and everyday moment: three things people did this week: ask for a ride, 
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
-Now: animatic of 014 stopped after Franco's remarks (D-174). Waiting for his answers: character style A, B or C (`03_cast/style/`), hook, blocks.
+Now: new hook for 014 (two texts, script session) and, at the same time, the cinema kit in style A (animatic session). Then Franco chooses the text.
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
@@ -71,7 +71,7 @@ Numbers in "Do it in your head" are examples, not facts.
 - Kalanick appears before 2:00, in a short history part: 2010, a black car, dearer than a taxi (F066, F067); in 2011 a price you could work out yourself, $8 then $4.90 a mile (F069); Halloween 2011, up to double (F070); 2016, one price on the screen, no reasons (F041). He left in 2017 and 2019 (F071, F072): never beside a 2026 price, test or accusation. He does not speak.
 - This history is the turn of the film: from a price with a rule to a price without a visible rule.
 
-## For the animatic, from central (2027-01-01)
+## For the animatic, from central (2027-01-01), replaced by D-174 and `docs/v4/camera.md`
 - Voice locked: `voice.flac` on Drive (sha256 e256d651f852…), 597.83 s. Its times are final: the picture follows them.
 - Franco's order for this step: « veille a  une meilleure coherence des transitions.  Des transitions claires  et bien  places.  Un controle bien calibre des  mouvements de camera » → `docs/v4/camera.md`, `system/bin/wd-camera`. In 013 the camera was still 20 % of a typical shot, zoomed back and forth in 23 shots of 59, and was moving at the cut in 35.
 - Kit: copy from `system/thumbs/film_013/` into `film_014/` only what you use: `engine.mjs` (also writes the camera, `CAM=track.json`), `decor.mjs`, `cast.mjs`, `motion.py`, `assemble.py`. Do not overwrite the voice scripts already there. `sNN.mjs` of 013 show how a section is timed on the words.
