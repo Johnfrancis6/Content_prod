@@ -2,7 +2,7 @@
 **State: placed and mixed on picture v1** (1129 frames, commit f06da94, times of `05_production/hook/actions.md`), voice of commit 1c25983. Measured, **not listened to by anyone**, not yet heard by Franco. The preparation before the picture is in git, c8f59f9.
 Film with sound: Drive `06_sound/hook/mix_v1/014_hook_v1_sound.mp4`; mix and stems (voice, music, rain, effects) beside it. To redo it: `system/thumbs/film_014/hook_mix.py` + `hook_cues.json` (the only master of times and levels; this page is made from it).
 
-**Measured on the film file:** -14.0 LUFS, true peak -1.6 dBTP; limiter at most 1.0 dB. Speech recognition on the full mix finds every word of the script.
+**Measured on the film file:** -14.1 LUFS, true peak -1.6 dBTP; limiter at most 1.0 dB. Speech recognition on the full mix finds every word of the script.
 
 ## The shape
 | Time | What we hear |
@@ -39,7 +39,7 @@ Peak: real one in the mix, dBFS, before the final gain. None over −10 (D-148).
 | 2.24 | his hand catches the lamp post | `667282` Metal Pole Hit | 0.01 | -10.0 | LIC-FS-0144 | between "2011" and "This" |
 | 4.33 | its water hits him | `506526` JumpIntoPuddle.wav | 0.25 | -10.0 | LIC-FS-0146 | leaves the wheel 4.24, hits the mask 4.50; placed in the gap between the two lines |
 | 5.15 | "2x" and YES fill his screen | `879790` Message Pop | 0.00 | -18.8 | LIC-CTA-0005 | sound already used by the channel |
-| 6.46 | water runs out of the pumpkin's eye | `163731` pouring water short.wav | 0.36 | -16.0 | LIC-FS-0172 | gap 6.51 to 6.95 |
+| 6.46 | water runs out of the pumpkin's eye | `163731` pouring water short.wav | 0.36 | -22.0 | LIC-FS-0172 | central: very low; gap 6.51 to 6.95 |
 | 8.60 | heavy click: his thumb comes down | `404049` Breaker-1.wav | 0.01 | -10.0 | LIC-FS-0147 | the one strong hit of the scene; rain and music stop on this sample |
 | 8.62 | the click becomes a round doorbell | `834128` Doorbell | 0.16 | -14.0 | LIC-FS-0148 | two strokes, 8.62 and 8.95, both before "Today" (9.10); rings out under the voice, not cut |
 | 10.80 | the pumpkin comes off his head (cloth) | `641387` Clothing Ruffle 04.wav | 3.25 | -20.0 | LIC-FS-0149 | gap 10.80 to 11.06 |
@@ -62,9 +62,9 @@ Peak: real one in the mix, dBFS, before the final gain. None over −10 (D-148).
 | 31.85 | the die rolls in his palm | `596041` D12 - Single - 1.wav | 0.14 | -14.0 | LIC-FS-0173 | plastic die on soft leather; under ordinary words, low |
 | 32.84 | the wooden die lands on the map: wood | `558204` GAMEMisc_Dice Roll On Wood_Jaku5.w | 0.27 | -19.1 | LIC-FS-0162 | together with the glass tap: one contact |
 | 32.84 | the die lands on the map: glass | `725663` tap on glass | 0.04 | -10.0 | LIC-FS-0163 | real tap on a window pane, NOT a die: see What is missing |
-| 33.04 | first car roof | `497545` Dice landing on music stand | 0.14 | -22.0 | LIC-FS-0164 | on "random": kept low |
-| 33.19 | second car roof | `497545` Dice landing on music stand | 1.25 | -17.0 | LIC-FS-0164 | same |
-| 33.34 | third car roof | `497545` Dice landing on music stand | 3.84 | -14.0 | LIC-FS-0164 | first free instant after "random" |
+| 33.04 | first car roof | `497545` Dice landing on music stand | 0.14 | -18.3 | LIC-FS-0164 | on "random": kept low |
+| 33.19 | second car roof | `497545` Dice landing on music stand | 1.25 | -14.0 | LIC-FS-0164 | same |
+| 33.34 | third car roof | `497545` Dice landing on music stand | 3.84 | -19.0 | LIC-FS-0164 | as light as the two others |
 | 33.60 | the die stops on the map | `558204` GAMEMisc_Dice Roll On Wood_Jaku5.w | 0.70 | -14.0 | LIC-FS-0162 | last small bounces of the wooden die |
 | 33.80 | the notebook slams down on the die | `836521` Book dropped on table | 1.24 | -10.0 | LIC-FS-0165 | heavy leather book on a wooden table; music stops here |
 | 34.68 | he writes the question | `551691` Writing_Pen_2_03.wav | 0.85 | -17.0 | LIC-FS-0166 | as long as the hand writes; under the words, so low |
@@ -78,6 +78,6 @@ Without a sound, on purpose: the step he misses (16.35, the bump answers it), hi
 3. **Wall crack:** real rock cracking, plus a walnut for the sharp start.
 4. **Hat:** jacket cloth. **Cars:** dice on a metal music stand. **Die in the palm:** a plastic die on soft leather.
 5. Effects are Freesound's high-quality MP3 previews, as in the earlier videos.
-6. Two car contacts fall on "random", a key word, because the picture puts them there: kept low.
+6. The car contacts fall on "random", a key word, because the picture puts them there: kept low.
 
 On Drive but not used in this mix: `503677` (door draught, too faint; replaced by `256862`), spares `640766`, `249930`, `472098`, `427389`.
