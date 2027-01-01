@@ -93,6 +93,12 @@ Copy from `scenes/hook.mjs` (finished), `scenes/hook_parts.mjs` (each part alone
 | 12 | inside of the car: back seat from the front, dashboard from the back seat | `sets/car_inside.mjs`: `inside({cam, drive, mood})`, places `REAR`, `FRONT`, hands `WHEELS`; pose `...sit(1, {lift: .05})` | `drive` = metres done: the town passes by |
 | car_test | car in volume from any side, doors open, someone sits | `sets/car.mjs`: `car({at, yaw, col, doors: {rr: 0 to 1}, taxi})`; gets in: `K.getIn`; people: `depth: K.inside(cam)` or `K.outside(cam)`; pose `...sit(k, {lift: .27})` | copy `scenes/car_test.mjs`; keep the camera lower than 2 m and outside the car |
 | 13 | umbrella open, half, closed; die with a blindfold; coupon | held: `obj: 'umbrella', open, col, roll: -90`; alone: `umbrellaAt`; `dieAt(at, size, rot, {blind: 1})`; `obj: 'coupon', draw: coupon({text, sub}), scale` | the words of the coupon come from the script |
+| room_sheet 0 | **a room in volume**, from inside or outside, day, evening, night; as big as a phone (`shell: 'phone'`) | `sets/room.mjs`: `R = room({W, D, H, pal, mood, windows, hang, items, lamps, rug})`, then `R.set(cam)`, `R.props(cam)`, `R.light`, `R.tint`, `R.wall('back', u, v)` = a point on a wall | the wall in front of the camera is not drawn; `windows: [{door: 1}]` = way out; `poly` = a crack; `people: 1` = somebody stands outside |
+| room_sheet 1 | two rooms side by side | `rooms(cam, A, B)`, `roomProps(cam, A, B)`, `A.sees(cam)`; `shell: 'cut'` | furniture: `sets/furniture.mjs` `sofa, chair, table, cabinet, bin, lamp, plant, box, spot` |
+| room_sheet 2 | somebody behind a desk, arms on it | `table({..., seat: [x, z]})` and `table: behindTable(same options)` on the cast entry | hands in `space: 'world'` |
+| room_sheet 3 | kitchen, real hole in the wall | `pal: 'kitchen', deco: 'tiles', floor: 'tiles'` | the sink is for the block |
+| room_sheet 4 | magnifying glass that really enlarges | `r: lensOver(point, cam.pos, {gap, roll, size, zoom})` (`hands.mjs`) | roll -50 handle down left, -105 down right; who holds it must be drawn last (`depth`) |
+| room_sheet 5 | wall of phones, each with its state | `sets/phones.mjs`: `phoneWall({n, at, state: (i) => ({on, draw, glow, col})})`, `.planes`, `.place(i)` | no figure by default; 17 of 29 (F010) |
 | 14 | a line of customers that moves up when one leaves | `crowd.mjs`: `line({t, n, leave: [{i, t, to}], look, st})` | leaving person i: `st(i, {left})` opens an umbrella |
 
 ## What Franco and central accepted or refused (times in hook v3)
@@ -111,14 +117,14 @@ Franco's words: D-174, D-175, D-176 in `docs/DECISIONS.md`. The rest was asked b
 ## Block 2 starts on the last picture of the hook (39.20 s, frame 1176)
 `scenes/starter.mjs` at 39.20 is that picture: begin from it. Hook: frames 0 to 1175. Yours: from 1176.
 - Merchant at (0, 0, 0), yaw 4, lean 6, hat up (`hatDown: 0`), face `amused` with `tilt: 0`, right fist at his hat, eyes to us; he lowers the arm from about 39.45.
-- Place: `stall()` with `stallFront()`. Light from [2, 4, 3], warm .6, shade .22. Shade at the edges .12.
+- Place: `market()` with its branch, `STALL_LIGHT.sun`, `STALL_TINT.under` (hook v3b). Shade at the edges .12.
 - Camera: pos [0, 1.3, 2.75], to [0, 1.28, 0], fov 38, focus 2.75, ap .004, locked since 38.60. Keep it until about 40.2.
 - Difference: in frame 1175 a thin orange edge of the notebook is still around the picture, and everything is about 1 % smaller. Look at 1175 and 1176 one after the other.
 - Voice: "Picture a merchant" at 39.19.
 
 ## Fragile, or not there
 - People can sit (`sit()` in `acting.mjs`, seats of the car). **Nobody can lie down.** Two people who hug or hold the same thing: not possible. Two people close together are sorted one by one: an arm never passes behind one and in front of the other.
-- `stall()` is the flat front view of the hook, kept as it was: use `market()` (`sets/market.mjs`). The two do not match at a cut: see the last second of the hook.
+- `stall()` is the old flat stall (hook v3): use `market()` (`sets/market.mjs`), as the hook v3b does.
 - No price or number on a default phone or slate: the script gives it.
 - Cars: `sets/car.mjs` is the car in volume (doors, seats, people inside). The cars of `street({cars, side})` are flat: far traffic only. The car in volume does not bend its wheels; keep the camera lower than 2 m and outside. Filmed from inside: `sets/car_inside.mjs`.
 - **Getting in**: `K.getIn('rr', u, cam, {f, l, r})` gives place, pose, order and shadow (u 0 to 1 in about .9 s, door open): never do it by hand, the feet would show under the car. Get out = u from 1 to 0.

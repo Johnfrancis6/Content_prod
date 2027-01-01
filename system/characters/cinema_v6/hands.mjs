@@ -25,7 +25,7 @@ const SK = {
 };
 export const OBJ = {
   phone: {k: 'card', w: .15, h: .29, d: .018, y: -.035, wrap: 1}, paper: {k: 'card', w: .24, h: .16, d: .001, y: -.01, wrap: 0}, coupon: {k: 'card', w: .2, h: .095, d: .001, y: 0, wrap: 0},
-  apple: {k: 'ball', r: .055}, book: {k: 'card', w: .36, h: .26, d: .03, y: -.02, wrap: 1}, napkin: {k: 'card', w: .2, h: .2, d: .001, y: -.02, wrap: 0}, letter: {k: 'card', w: .2, h: .13, d: .001, y: 0, wrap: 0}, pen: {k: 'pen'}, handle: {k: 'bar', r: .014}, wheel: {k: 'bar', r: .018}, mop: {k: 'bar', r: .015}, wrench: {k: 'bar', r: .014}, torch: {k: 'bar', r: .022}, umbrella: {k: 'bar', r: .012}, keys: {k: 'bar', r: .012}, coupon: {k: 'card', w: .26, h: .13, d: .001, y: -.01, wrap: 0},
+  apple: {k: 'ball', r: .055}, book: {k: 'card', w: .36, h: .26, d: .03, y: -.02, wrap: 1}, napkin: {k: 'card', w: .2, h: .2, d: .001, y: -.02, wrap: 0}, letter: {k: 'card', w: .2, h: .13, d: .001, y: 0, wrap: 0}, pen: {k: 'pen'}, handle: {k: 'bar', r: .014}, wheel: {k: 'bar', r: .018}, mop: {k: 'bar', r: .015}, wrench: {k: 'bar', r: .014}, torch: {k: 'bar', r: .022}, umbrella: {k: 'bar', r: .012}, keys: {k: 'bar', r: .012}, lens: {k: 'bar', r: .016}, coupon: {k: 'card', w: .26, h: .13, d: .001, y: -.01, wrap: 0},
 };
 const lineTo = (c, pts) => { c.beginPath(); c.moveTo(pts[0][0], pts[0][1]); if (pts.length === 2) c.lineTo(pts[1][0], pts[1][1]); else for (let i = 1; i < pts.length - 1; i++) { const e = i === pts.length - 2 ? pts[i + 1] : [(pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2]; c.quadraticCurveTo(pts[i][0], pts[i][1], e[0], e[1]); } };
 const st = (c, w, col) => { c.lineWidth = w; c.strokeStyle = col; c.lineJoin = c.lineCap = 'round'; c.stroke(); };
@@ -48,6 +48,9 @@ const slab = (c, cam, W, {w, h, d}, rad, faceFn, backFn, col, L) => {
 // tools: the bar goes along X of the object, the hand is round it at 0; roll: -90 puts X upward (head of the wrench, lamp of the torch; the mop is at the other end). q(x, y, z) = a point of it on the picture, k = px per metre
 const seg = (c, P, w, col, k) => { lineTo(c, P); st(c, (w + .011) * k, INK); lineTo(c, P); st(c, w * k, col); };
 const TOOL = {
+  // magnifying glass: what is seen through it is really enlarged (the stage does it: c.lens). zoom: 1.9, the whole object grows with size
+  lens: (c, q, k, h) => { const r = .09, x0 = .1 + r, ring = (R) => Array.from({length: 40}, (_, i) => q(x0 + Math.cos(i / 40 * TAU) * R, Math.sin(i / 40 * TAU) * R)), go = (g, R) => { g.beginPath(); ring(R).forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.closePath(); }; const rim = (g) => { go(g, r + .006); st(g, .032 * k, INK); go(g, r + .006); st(g, .017 * k, '#e0a63a'); g.save(); go(g, r); g.clip(); const a = q(x0 - r * .55, r * .2), b = q(x0 + r * .1, r * .72), m = q(x0 - r * .1, r * .55); g.beginPath(); g.moveTo(a[0], a[1]); g.quadraticCurveTo(m[0], m[1], b[0], b[1]); st(g, .014 * k, 'rgba(255,255,255,.75)'); g.restore(); };
+    seg(c, [q(-.1), q(.09)], .03, '#8a4a34', k); seg(c, [q(.085), q(.1)], .02, '#e0a63a', k); go(c, r); c.fillStyle = 'rgba(214,240,255,.16)'; c.fill(); rim(c); c.lens = {at: q(x0), path: (g) => go(g, r), rim, zoom: h.zoom ?? 1.9}; },
   mop: (c, q, k) => { seg(c, [q(-.72), q(.45)], .018, '#c98a4e', k); const a = q(-.7), b = q(-.89); for (let i = -3; i <= 3; i++) { const e = q(-.91 - .02 * (i % 2), i * .034); c.beginPath(); c.moveTo(a[0], a[1]); c.quadraticCurveTo(...q(-.79, i * .03).slice(0, 2), e[0], e[1]); st(c, .05 * k, INK); } for (let i = -3; i <= 3; i++) { const e = q(-.91 - .02 * (i % 2), i * .034); c.beginPath(); c.moveTo(a[0], a[1]); c.quadraticCurveTo(...q(-.79, i * .03).slice(0, 2), e[0], e[1]); st(c, .034 * k, i % 2 ? '#dfe7f2' : '#f7f9ff'); } },
   wrench: (c, q, k) => { seg(c, [q(-.07), q(.17)], .024, '#c0c6d4', k); const o = q(.2), r = .042 * k; c.beginPath(); c.arc(o[0], o[1], r, 0, TAU); c.fillStyle = '#c0c6d4'; c.fill(); st(c, .009 * k, INK); const a = q(.19), b = q(.262); c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); st(c, .03 * k, INK); },
   torch: (c, q, k) => { seg(c, [q(-.06), q(.09)], .034, '#3d4660', k); seg(c, [q(.1), q(.135)], .062, '#fdb528', k); const o = q(.15); c.beginPath(); c.arc(o[0], o[1], .024 * k, 0, TAU); c.fillStyle = '#fff6cf'; c.fill(); st(c, .007 * k, INK); },
@@ -56,6 +59,8 @@ const TOOL = {
 };
 /* h: {at: [x,y,z], space: 'chest' (default) or 'world', obj: name in OBJ or null, hand: 'relax'|'open'|'point'|'fist'|'flat',
       face: world point the screen or page looks at (default: their own head), roll, yaw, pitch: extra turns of the object, dir/palm: chest vectors for free hands, draw(c, w, h): what is on the screen} */
+// the magnifying glass held so that `eye` (the camera, or the person's own eye) sees `target` in the middle of it: r: lensOver(point, cam.pos, {gap: .25 metres in front of the point, roll: -70 = handle down})
+export const lensOver = (target, eye, {gap = .25, roll = -70, size = 1, zoom} = {}) => { const Z = norm(sub(eye, target)), X = norm(cross([0, 1, 0], Z)), F = turn([X, cross(Z, X), Z], [0, 0, roll]), C = add(target, mul(Z, gap)); return {obj: 'lens', space: 'world', at: sub(C, mul(F[0], .19 * size)), frame: F, size, zoom}; };
 export const grip = (h, p, s) => {
   const O = h.space === 'world' ? h.at : add(p.C, out(p.ch, mul(h.at, p.H))), o = OBJ[h.obj];
   let F; if (h.frame) F = h.frame; else if (o) { const Z = norm(sub(h.face || p.hc, O)), X = norm(cross([0, 1, 0], Z)); F = turn([X, cross(Z, X), Z], [h.yaw || 0, h.pitch || 0, h.roll || 0]); }
