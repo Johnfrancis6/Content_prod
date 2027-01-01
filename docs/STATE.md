@@ -1,5 +1,5 @@
 # State — 2027-01-01
-System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. Subjects chosen (D-157): Uber, Google Maps, tap to pay. Characters approved (D-158 to D-165): detective mascot with hat A, two spirits, Sam, Rosa, Theo, in `system/characters/mascot_v5/`; the mascot's part in the films: `docs/v4/mascot.md`. Batch 1: `batches/B01-everyday/BOARD.md`; one video at a time (D-166), **Uber first; next: step 2 for 014, facts then packaging, when Franco gives the go-ahead**. No script before.
+System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. Subjects chosen (D-157): Uber, Google Maps, tap to pay. Characters approved (D-158 to D-165): detective mascot with hat A, two spirits, Sam, Rosa, Theo, in `system/characters/mascot_v5/`; the mascot's part in the films: `docs/v4/mascot.md`. Batch 1: `batches/B01-everyday/BOARD.md`; one video at a time (D-166), **Uber first; running: step 2 for 014, facts then packaging, in its own session**. No script before.
 
 ## Where we are
 - **001-nvidia** published 2026-12-06 (https://youtu.be/wxtdeFH8ETw); **002-anthropic** published 2026-12-14 (https://youtu.be/xZJdzIk9I0A).
