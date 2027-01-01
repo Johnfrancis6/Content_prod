@@ -3,13 +3,13 @@ Subject and everyday moment: three things people did this week: ask for a ride, 
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
-Now: step 2 for 014 only, session 1 Subject (pass B facts, then pass C packaging), running. Franco's go-ahead: « Ouvre la session Uber » (2027-01-01).
+Now: step 2 for 014 only: facts and 4 pairs written, waiting for central's check and the reader's packaging test, then Franco's choice. Franco's go-ahead: « Ouvre la session Uber » (2027-01-01).
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
 | 1 Subjects | set-up session | accepted: Franco chose 2, 3, 7 | D-157 | |
 | Characters | set-up session | approved by Franco | D-158 to D-165 | |
-| 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | running | | |
+| 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | given, to check | fd91f8c | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
@@ -25,16 +25,41 @@ Franco's choices (exact words, date):
 | Theo, barista | tap to pay | `THEO` |
 | Rosa, restaurant owner | Google Maps | `ROSA` |
 
-Story cards · Principle cards · Word list: to write in step 2.
+## Story card, 014
+In one sentence: two neighbours ask for the same Uber ride, see two prices, and the detective goes back to what makes them.
+The question: why does your neighbour pay a different price than you for the same ride?
+The answer, in one sentence: there is no fixed price to start from; the moment, random price tests and discounts move it, and the screen does not say which one did.
+What the viewer gains: reads an Uber price, no longer takes a discount for a good deal, knows where to turn off personal offers.
+Who we follow from start to end: the two neighbours (invented) and their two phones; Sam the driver arrives at the end with his share.
+
+## Principle cards, 014 (one merchant carries all the images)
+| | Idea | Familiar image | Do it in your head | Where the image stops being true | Facts |
+|---|---|---|---|---|---|
+| P1 | The price is made for each request, not read from a list | A merchant with no price tags | Same apple, asked twice, two answers | A merchant sees your face; Uber says the base price ignores who you are | F017, F018, F015 |
+| P2 | Many riders, few drivers: the price goes up | The merchant sells umbrellas when it rains | 10 people, 5 umbrellas: 5 leave | A higher price is also meant to bring more drivers | F037 to F039 |
+| P3 | Some prices are tests, drawn at random | The merchant rolls a die: a bit more, a bit less, and notes who buys | 100 customers, half at $10, half at $11: who walks away? | Reported as 10 percent at most, on a small part of trips | F023 to F026 |
+| P4 | A discount goes to the one who may leave | The merchant gives a coupon to the customer near the door | $40 less 10 percent is $36; less 25 percent, $30 | Internal documents, one outlet; Uber says discounts only lower prices | F021, F022, F027 to F029 |
+| P5 | Uber keeps what lies between two prices | Two envelopes: one from the rider, one for the driver | Rider $20, driver $12: $8 between | Insurance, taxes and fees come out of the $8; true in many markets, not all | F045 to F051 |
+Numbers in "Do it in your head" are examples, not facts.
+
+## Word list, 014
+| Word we use | Means only | Never say | Image |
+|---|---|---|---|
+| base price | the price before any discount | real price, normal price | the merchant's first answer |
+| surge | higher price when riders outnumber drivers | dynamic pricing | umbrellas |
+| price test | a price moved up or down at random | experiment on you, wiggle (once at most, as the reported nickname) | the die |
+| discount | what is taken off the base price | promo, promotion, offer | the coupon |
+| Uber's share | rider's price minus driver's pay, and say if insurance is in or out | take rate, commission, profit | between the envelopes |
+| same ride | same start, same end, a few minutes apart | identical ride | the two phones |
 
 ## Last hand-off (overwrite)
-From / to: set-up session / 1 Subject
-Done: subjects with demand, competition and first sources in `research_notes/sujets/sujets_lot1_2026-12-31_fr.md` (§ 2, 3, 7); characters, notebook and sets in code, seen on still frames only.
-Not done or uncertain: no `facts.json`; the sources below were read for the choice of subject, to open again for the facts.
+From / to: 1 Subject / 0 Central
+Done: `videos/014-uber-price/01_research/facts.json`, 61 facts, 29 saved pages of which 15 cited, commit fd91f8c; every quote found by machine in the saved page (`wd-research verify`: clean). `07_publish/packaging_fr.md`: story card, 4 pairs, proof and limit of each. `07_publish/reader_pack_packaging.md`: the pairs alone, for the reader.
+Not done or uncertain: independent check of the facts (`counter_check` empty everywhere, so `wd-validate` K1 fails until central does it). Sources read by search and by useful passages, not in full. Uber's March 2026 Medium post and ftc.gov refused automated reading: replaced by Uber's pricing page and law firms. No thumbnail drawn. `03_cast/cast.json` and the prompts come after Franco's choice.
 The next session must know:
-1. Uber: Consumer Reports (June 2026) gives a 42.4 % median gap between lowest and highest price groups; Uber contests the method, denies personalised prices, states a take rate of about 20 %. Always both versions; never "Uber is watching you".
-2. Google Maps: no public revenue for Maps; Google declined to say if businesses could pay to appear in Ask Maps (March 2026). One strong money figure is still missing.
-3. Tap to pay: the Visa-Mastercard settlement has preliminary approval only (June 2026).
-4. Each video stands alone; the mascot's notebook writes the question that opens chapter 1.
-5. Packaging for Franco: 4 titles and 4 thumbnails for 014 only, brand explicit, no mystery.
+1. New and central: Uber confirmed in November 2026 that it tests higher and lower prices on trips picked at random (F023).
+2. 42.4 percent is right, for Uber and Lyft together, discounts included; 49.8 or "about 50" is the old figure, before correction (F003).
+3. Base price: Uber denies any personal data. Discounts: Uber says it may use it. Never mix the two. Pegasus comes from documents seen by one outlet: always attributed, with Uber's answer (F029).
+4. Uber's share: around 20 percent (Uber, insurance out) against 43 to 49.5 percent (Consumer Reports, insurance in, Portland test). Say what is counted.
+5. Uber's new privacy notice starts on 2027-01-01; personal offers can be turned off (F033 to F036).
 Choices that must not change: subjects, characters, hat A, one craft per session, no script before he chooses the packaging.
