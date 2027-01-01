@@ -30,6 +30,8 @@ const HANDS = {
   two: [[-4, -16, -9, -40, -14, -62, 11], [3, -16, 7, -40, 11, -62, 11]],
   three: [[-5, -16, -13, -36, -21, -56, 11], [0, -18, 0, -42, 0, -66, 11], [5, -16, 12, -36, 19, -56, 11]],
   fist: [],
+  scale: [[-8, -12, -20, -20, -15, -35], [4, -18, 2, -32, -9, -42], [9, -13, 12, -26, 0, -33]],
+  part: [[-6, -14, -20, -22, -21, -40], [-1, -18, -4, -34, -3, -54], [4, -15, 16, -25, 16, -44]],
   wand: [[-8, -12, -20, -20, -15, -35], [4, -18, 2, -32, -9, -42], [9, -13, 12, -26, 0, -33]],
   loupe: [[-8, -12, -20, -20, -15, -35], [4, -18, 2, -32, -9, -42], [9, -13, 12, -26, 0, -33]],
   pen: [[-8, -12, -20, -20, -15, -35], [4, -18, 2, -32, -9, -42], [9, -13, 12, -26, 0, -33]],
@@ -47,8 +49,10 @@ export const spark = (x, y, s, rot = 0, f = '#ffe98a', w = 5) => s < .02 ? '' : 
 const star5 = (q) => 'M' + [...Array(10).keys()].map((i) => { const a = -Math.PI / 2 + i * Math.PI / 5, d = i % 2 ? q * .48 : q; return `${(d * Math.cos(a)).toFixed(1)} ${(d * Math.sin(a)).toFixed(1)}`; }).join('L') + 'Z';
 // magic wand, 0,0 = wrist, star at 0,-140
 export const wand = () => P('M-5 20 V-112 H5 V20Z', 4.5, '#fbf6ea') + `<g transform="translate(0 -140)">${P(star5(40), 7, '#fdb528')}${P('M-12 -4 Q-9 -14 0 -18', 5, 'none', '#fff3cd')}</g>`;
+// small scales, 0,0 = wrist, bal = tilt of the beam in degrees
+export const scales = (bal = 0) => { const a = bal / 57.3, e = [-1, 1].map((s) => [s * 66 * Math.cos(a), -128 + s * 66 * Math.sin(a)]); return P('M0 -6 V-134', 9) + P('M0 -6 V-130', 3.5, 'none', '#fdb528') + e.map(([x, y]) => P(`M${x - 30} ${y + 52} L${x} ${y} L${x + 30} ${y + 52}`, 3.5) + P(`M${x - 34} ${y + 52} Q${x} ${y + 84} ${x + 34} ${y + 52}Z`, 5.5, '#fdb528')).join('') + P(`M${e[0].join(' ')} L${e[1].join(' ')}`, 11) + P(`M${e[0].join(' ')} L${e[1].join(' ')}`, 4, 'none', '#fdb528') + `<circle cx="0" cy="-128" r="10" fill="#fdb528" stroke="${K}" stroke-width="5"/>`; };
 const TIP = [-15, -66];
-export const hand = (k, [x, y], a, flip, eye) => `<g transform="translate(${x} ${y}) rotate(${a}) scale(${flip ? -1 : 1} 1)">${k === 'pen' ? `<g transform="translate(${TIP[0]} ${TIP[1]}) rotate(-17)">${pen()}</g>` : k === 'loupe' ? `<g transform="scale(${flip ? -1 : 1} 1) rotate(0)">${loupe(eye)}</g>` : k === 'wand' ? wand() : ''}<ellipse cx="0" cy="-10" rx="${['relax', 'hold', 'open'].includes(k) ? 11 : 15}" ry="${['relax', 'hold', 'open'].includes(k) ? 13 : 15}" fill="${K}"/>${HANDS[k].map((f) => finger(...f)).join('')}</g>`;
+export const hand = (k, [x, y], a, flip, eye) => `<g transform="translate(${x} ${y}) rotate(${a}) scale(${flip ? -1 : 1} 1)">${k === 'pen' ? `<g transform="translate(${TIP[0]} ${TIP[1]}) rotate(-17)">${pen()}</g>` : k === 'loupe' ? `<g transform="scale(${flip ? -1 : 1} 1) rotate(0)">${loupe(eye)}</g>` : k === 'wand' ? wand() : k === 'scale' ? scales(eye) : k === 'part' ? slice(-22, -44, .95, -30) : ''}<ellipse cx="0" cy="-10" rx="${['relax', 'hold', 'open'].includes(k) ? 11 : 15}" ry="${['relax', 'hold', 'open'].includes(k) ? 13 : 15}" fill="${K}"/>${HANDS[k].map((f) => finger(...f)).join('')}</g>`;
 export const coin = (x, y, {r = 59, spin = 1, rot = 0, gap = 0} = {}) => {
   const R = (q) => { if (gap < .01) return `M${-q} 0A${q} ${q} 0 1 1 ${q} 0A${q} ${q} 0 1 1 ${-q} 0Z`; const a = -gap / 2 - .5, b = gap / 2 - .5, o = (q === 59 ? 0 : 1); return o ? `M${q * Math.cos(b + .12)} ${q * Math.sin(b + .12)}A${q} ${q} 0 1 1 ${q * Math.cos(a - .12)} ${q * Math.sin(a - .12)}` : `M0 0L${q * Math.cos(b)} ${q * Math.sin(b)}A${q} ${q} 0 1 1 ${q * Math.cos(a)} ${q * Math.sin(a)}Z`; };
   return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${r / 59 * (Math.abs(spin) < .1 ? .1 : spin)} ${r / 59})">${P(R(59), 8, '#fdb528')}${P(R(43), 3.5, 'none', '#a86f0c')}${P('M-34 -20 Q-26 -40 -8 -46', 7, 'none', '#fff3cd')}</g>`;
@@ -72,6 +76,8 @@ const wings = (f) => [-1, 1].map((s) => `<g transform="translate(442 0) scale(${
 const flower = (x, y, f, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})">${[0, 72, 144, 216, 288].map((a) => `<circle cx="${13 * Math.sin(a / 57.3)}" cy="${-13 * Math.cos(a / 57.3)}" r="11" fill="${f}" stroke="${K}" stroke-width="4.5"/>`).join('')}<circle r="8" fill="#fdb528" stroke="${K}" stroke-width="4"/></g>`;
 const WREATH = (T) => { const A = [[316, 262], [350, 224], [396, 200], [442, 192], [488, 200], [534, 224], [568, 262]].map(([x, y]) => [x + 10 * T * Math.cos((x - 442) / 126 * 1.2), y]); return P('M' + A.map((a) => a.join(' ')).join('L'), 13, 'none', '#4f9a62') + A.slice(1).map(([x, y], i) => { const [a, b] = A[i]; return P(`M${(x + a) / 2} ${(y + b) / 2} q-4 -20 14 -26 q8 18 -14 26Z`, 4, '#7cc08a'); }).join('') + A.map(([x, y], i) => flower(x, y, ['#f3a3c0', '#fff', '#f7c65a', '#f3a3c0', '#fff', '#f7c65a', '#f3a3c0'][i], i % 2 ? .9 : 1.08)).join(''); };
 const HATS = {
+  horns: (T, strand) => strand + `<g transform="translate(${8 * T} 0)">${P('M318 242 Q296 196 318 150 Q336 190 366 208 Q336 218 318 242Z M566 242 Q588 196 566 150 Q548 190 518 208 Q548 218 566 242Z', 7, '#c8372b')}</g>`,
+  halo: (T, strand) => `<ellipse cx="${442 + 6 * T}" cy="128" rx="92" ry="24" fill="none" stroke="${K}" stroke-width="27"/><ellipse cx="${442 + 6 * T}" cy="128" rx="92" ry="24" fill="none" stroke="#fdb528" stroke-width="14"/>` + P(`M${372 + 6 * T} 118 Q${400 + 6 * T} 107 ${436 + 6 * T} 107`, 5, 'none', '#fff3cd') + strand,
   fairy: (T, strand) => strand + WREATH(T),
   fedora: (T, strand) => { const d = 8 * T; return `<g transform="translate(${d} 0)"><g transform="translate(0 -62)">${strand}</g>${P('M318 246 Q316 128 380 124 Q442 150 500 124 Q566 128 566 246Z', 8, '#7a5234')}${P('M317 212 Q442 192 567 212 V250 H317Z', 6, '#86233a')}${P('M256 246 Q300 262 322 240 Q442 224 562 240 Q584 262 628 246 Q612 284 442 270 Q272 284 256 246Z', 8, '#7a5234')}</g>`; },
   deer: (T, strand, id) => { const d = 8 * T, dome = 'M294 268 Q288 146 442 142 Q596 146 590 268 Q442 236 294 268Z'; return `<g transform="translate(${d} 0)"><g transform="translate(0 -44)">${strand}</g><clipPath id="${id}h"><path d="${dome}"/></clipPath>${P(dome, 8, '#b98a55')}<g clip-path="url(#${id}h)">${[330, 386, 442, 498, 554].map((x) => P(`M${442 + (x - 442) * .55} 138 Q${x} 180 ${442 + (x - 442) * 1.15} 280`, 5, 'none', '#7a5234')).join('')}${[178, 216, 254].map((y) => P(`M280 ${y + 12} Q442 ${y - 16} 604 ${y + 12}`, 5, 'none', '#7a5234')).join('')}</g>${P(dome, 8)}`
@@ -81,7 +87,7 @@ const HATS = {
 export const REST = {
   x: 0, y: 0, by: 0, lean: 0, sx: 1, sy: 1, shrug: 0, tilt: 0, turn: 0, hx: 0, hy: 0, strand: 0,
   look: [0, 0], eye: 1, blink: 0, lid: 0, lidA: 0, browL: [0, 0], browR: [0, 0], smile: 1, open: 0, mw: 38, mx: 0,
-  l: {at: [276, 690], a: -8, bend: .4, h: 'hold', front: 0}, r: {at: [612, 726], a: 172, bend: -.7, h: 'loupe', front: 0, e: [618, 690], ew: 0}, book: 1, penEar: 0, coat: 1, hat: 'fedora', zoom: 0, fairy: 0, flap: 0, glint: null,
+  l: {at: [276, 690], a: -8, bend: .4, h: 'hold', front: 0}, r: {at: [612, 726], a: 172, bend: -.7, h: 'loupe', front: 0, e: [618, 690], ew: 0}, book: 1, penEar: 0, coat: 1, hat: 'fedora', zoom: 0, fairy: 0, flap: 0, skin: '#fff', fang: 0, wav: 0, bal: 0, glint: null,
   fl: [407, 1018], fr: [477, 1018], dl: -1, dr: 1, kl: .06, kr: -.06, coin: null,
 };
 export const blend = (a, b, t) => t <= 0 ? a : t >= 1 ? b : typeof a === 'number' ? mix(a, b, t) : Array.isArray(a) ? a.map((v, i) => mix(v, b[i], t)) : a && b && typeof a === 'object' ? Object.fromEntries([...new Set([...Object.keys(a), ...Object.keys(b)])].map((k) => [k, k in a && k in b ? blend(a[k], b[k], t) : k in b ? b[k] : a[k]])) : t < .5 ? a : b;
@@ -101,11 +107,11 @@ const head = (p) => {
     : `<clipPath id="${id}m"><path d="M${mx - w} ${yc} Q${mx} ${yc + 8 * p.smile} ${mx + w} ${yc} C${mx + w} ${yc + 20 + 50 * o} ${mx - w} ${yc + 20 + 50 * o} ${mx - w} ${yc}Z"/></clipPath><g clip-path="url(#${id}m)"><rect x="${mx - 90}" y="360" width="180" height="140" fill="#3a1016"/><ellipse cx="${mx}" cy="${yc + 17 + 36 * o}" rx="${w * .7}" ry="${6 + 12 * o}" fill="#e0575f"/></g>` + P(`M${mx - w} ${yc} Q${mx} ${yc + 8 * p.smile} ${mx + w} ${yc} C${mx + w} ${yc + 20 + 50 * o} ${mx - w} ${yc + 20 + 50 * o} ${mx - w} ${yc}Z`, 7);
   const strand = `<g transform="rotate(${p.strand} 465 192)">${P('M465 194 C456 146 480 130 496 139 Q504 143 505 151', 6.5)}</g>`;
   const edge = (x, y) => 442 + Math.sign(x) * 141 * Math.sqrt(1 - ((y - 330) / 138) ** 2), hx = 482 + 30 * T;
-  return `<g transform="translate(${ex} 0)">${`<path d="M304 338 Q284 322 276 348 Q274 374 298 377 L345 373 V338Z" fill="#fff"/>` + P('M304 338 Q284 322 276 348 Q274 374 298 377 L330 374', 7, '#fff') + `<path d="M580 338 Q600 322 608 348 Q610 374 586 377 L540 373 V338Z" fill="#fff"/>` + P('M580 338 Q600 322 608 348 Q610 374 586 377 L554 374', 7, '#fff')}</g>`
-    + (p.hat ? '' : strand) + `<ellipse cx="442" cy="330" rx="141" ry="138" fill="#fff" stroke="${K}" stroke-width="9"/>`
+  return `<g transform="translate(${ex} 0)">${`<path d="M304 338 Q284 322 276 348 Q274 374 298 377 L345 373 V338Z" fill="${p.skin}"/>` + P('M304 338 Q284 322 276 348 Q274 374 298 377 L330 374', 7, p.skin) + `<path d="M580 338 Q600 322 608 348 Q610 374 586 377 L540 373 V338Z" fill="${p.skin}"/>` + P('M580 338 Q600 322 608 348 Q610 374 586 377 L554 374', 7, p.skin)}</g>`
+    + (p.hat ? '' : strand) + `<ellipse cx="442" cy="330" rx="141" ry="138" fill="${p.skin}" stroke="${K}" stroke-width="9"/>`
     + P(`M306 294 A141 138 0 0 1 578 294 Q${530 + 12 * T} 262 ${hx} 248 Q${440 + 26 * T} 276 ${362 + 20 * T} 274 Q328 280 306 294Z`, 4, K)
     + P(`M${cl + rl} 341 Q${(cl + rl + cr - rr) / 2} 334 ${cr - rr} 341 M${cl - rl} 341 L${edge(-1, 331)} 331 M${cr + rr} 341 L${edge(1, 333)} 333`, 5.5)
-    + (p.hat ? HATS[p.hat](T, strand, id) : '') + glass(cl, rl, 'a') + glass(cr, rr, 'b') + brow(cl - 3, p.browL) + brow(cr + 2, p.browR) + mouth + star;
+    + (p.hat ? HATS[p.hat](T, strand, id) : '') + glass(cl, rl, 'a') + glass(cr, rr, 'b') + brow(cl - 3, p.browL) + brow(cr + 2, p.browR) + mouth + (p.fang && p.smile > .2 ? P(`M${mx + w * .36} ${o < .04 ? .6 * yc + .4 * (427 + s) + 3 : yc + 5} l7 17 l9 -19Z`, 4.5, '#fff') : '') + star;
 };
 const foot = ([x, y], d, a = 0) => `<g transform="translate(${x} ${y}) rotate(${a}) scale(${(d < 0 ? 1 : -1) * Math.max(.45, Math.abs(d))} 1)">${P('M-7 0 Q-45 8 -46 22 Q-45 30 -29 29 L1 18 Q9 14 8 4Z', 3, K)}</g>`;
 export const mascot = (p) => {
@@ -116,6 +122,17 @@ export const mascot = (p) => {
   return `<g transform="translate(${p.x} ${p.y}) translate(442 1048) scale(${p.sx} ${p.sy}) translate(-442 -1048)">${gl}${gr}${foot(p.fl, p.dl, p.al || 0)}${foot(p.fr, p.dr, p.ar || 0)}<g transform="translate(0 ${p.by}) rotate(${p.lean} 442 760)">${p.fairy ? wings(p.flap) : ''}${p.l.front ? '' : al}${p.r.front ? '' : ar + hr}`
     + `<g transform="translate(0 ${-p.shrug * .35})">${p.fairy ? DRESS : p.coat ? COAT : BODY}</g><g transform="translate(${p.hx} ${p.hy}) rotate(${p.tilt} 442 470)">${ear}${head(p)}</g>${p.r.front ? ar + hr : ''}${p.l.front ? al : ''}${note}${c}${hl}</g></g>`;
 };
+// little spirit: same head, no legs, a tail that waves (p.wav, radians). Origin of the group = head centre
+export const spirit = (p) => {
+  const arm = (k, s) => { const q = p[k], [d, e] = joint([s[0], s[1] - p.shrug], q.at, 232, q.bend, 23, 13, .4, q.e, q.ew); return [d, hand(q.h, e, q.a, k === 'l' ? 0 : 1, q.h === 'scale' ? p.bal : null)]; };
+  const [al, hl] = arm('l', [376, 560]), [ar, hr] = arm('r', [508, 560]), a = 20 * Math.sin(p.wav), b = 14 * Math.sin(p.wav + 1.2), d = p.kind === 'malin' ? 1 : -1;
+  const body = `<g transform="translate(442 0) scale(${d} 1) translate(-442 0)">${P(`M384 456 Q346 520 348 604 Q350 690 ${402 + b} 752 Q${446 + b} 806 ${540 + a} ${812 + b} Q${494 + a} 782 ${500 + b} 730 Q538 680 536 600 Q538 520 500 456Z`, 9, p.skin)}${P(`M372 600 Q374 680 ${416 + b} 736`, 7, 'none', p.kind === 'malin' ? '#a98be0' : '#b9e0f0')}</g>`;
+  const tie = p.kind === 'malin' ? P('M430 500 H456 L449 522 L466 590 L440 616 L421 588 L437 522Z', 5, '#86233a') : P('M442 512 L404 492 V534Z M442 512 L480 492 V534Z', 6, '#86233a') + `<circle cx="442" cy="513" r="8" fill="#86233a" stroke="${K}" stroke-width="5"/>`;
+  return `<g transform="rotate(${p.lean} 442 560)" opacity=".95">${p.l.front ? '' : al}${p.r.front ? '' : ar}${body}${tie}<g transform="translate(${p.hx} ${p.hy}) rotate(${p.tilt} 442 470)">${head(p)}</g>${p.l.front ? al : ''}${p.r.front ? ar : ''}${hl}${hr}</g>`;
+};
+export const ruse = {lid: .26, lidA: 8, browL: [6, 15], browR: [-4, -8], smile: 1.35, mw: 42, mx: 4, tilt: -5}, ferme = {lid: .12, browL: [4, 8], browR: [4, -8], smile: .3, mw: 28};
+const SP = {book: 0, l: {at: [262, 640], a: -60, h: 'open', bend: -.7}, r: {at: [622, 640], a: 60, h: 'open', bend: .7}};
+export const MALIN = {...SP, kind: 'malin', hat: 'horns', skin: '#cdb6f2', fang: 1}, JUSTE = {...SP, kind: 'juste', hat: 'halo', skin: '#e2f5fc', r: {at: [612, 610], a: 0, h: 'scale', bend: .7}};
 // expressions (face only) and gestures (arms), to mix freely
 export const FACE = {
   content: {}, parle: {open: .55, smile: .8, mw: 30}, rire: {open: 1, smile: 1.25, mw: 46, blink: 1, browL: [-3, -3], browR: [-3, 3], tilt: -4},

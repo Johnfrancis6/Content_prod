@@ -1,0 +1,10 @@
+// Board of the two little spirits. node sheet_spirits.mjs OUT.png
+import {createRequire} from 'module'; import {mascot, spirit, pose, FACE, GESTE, MALIN, JUSTE, ruse, ferme} from './rig.mjs';
+const {chromium} = createRequire('/')('playwright');
+const mk = (K, o = {}) => pose({...K, ...o, l: {...K.l, ...o.l}, r: {...K.r, ...o.r}});
+const A = [['Malin : il prépare un coup', mk(MALIN, ruse)], ['Malin : pris sur le fait', mk(MALIN, {...FACE.surpris, look: [9, 2]})], ['Juste : calme', mk(JUSTE, {smile: 1.1})], ['Juste : pas d\'accord', mk(JUSTE, {...ferme, smile: -.5})]];
+const B = [['Esprit malin', mk(MALIN, ruse)], ['Il prend sa part', mk(MALIN, {...FACE.rire, wav: 2, r: {at: [640, 500], a: 30, h: 'part'}})], ['Esprit juste', mk(JUSTE, {smile: 1.1, wav: 1})], ['Il montre l\'injustice', mk(JUSTE, {...ferme, wav: 3, bal: 17, l: {at: [236, 500], a: -40, h: 'point', bend: -.5}})]];
+const cell = (t, h, vb, w, q) => `<div style="width:${w}px;text-align:center"><svg viewBox="${vb}" width="${w}" height="${q}">${h}</svg><div>${t}</div></div>`;
+const duo = `<g transform="translate(-170 190) rotate(-6) scale(.5)">${spirit(mk(MALIN, {...ruse, turn: .8, look: [10, 2], r: {at: [640, 520], a: 50, h: 'open'}}))}</g><g transform="translate(500 210) scale(.5)">${spirit(mk(JUSTE, {...ferme, turn: -.8, look: [-10, 2], l: {at: [240, 520], a: -50, h: 'point', bend: -.5}}))}</g>` + mascot(pose({...FACE.pense, ...GESTE.menton, look: [-10, -2], turn: -.2}));
+const html = `<body style="margin:0;background:#ebecee;font:700 22px sans-serif"><div style="display:flex;gap:20px;padding:20px 40px 0">${A.map(([t, p]) => cell(t, spirit(p), '217 75 450 420', 365, 341)).join('')}</div><div style="display:flex;padding:30px 30px;align-items:flex-end">${B.map(([t, p]) => cell(t, spirit(p), '150 90 620 760', 262, 321)).join('')}${cell('Autour du détective', duo, '-110 50 1030 1010', 536, 526)}</div></body>`;
+const b = await chromium.launch(), p = await b.newPage({viewport: {width: 1620, height: 1040}, deviceScaleFactor: 1.5}); await p.setContent(html); await p.screenshot({path: process.argv[2]}); await b.close();

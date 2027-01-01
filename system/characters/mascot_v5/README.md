@@ -8,4 +8,6 @@ Drawing approved by Franco on 2027-01-01 (D-158): `mascot_D.svg`, made by `masco
 
 Fairy trial (D-161): `pose({...FAIRY, ...FLY})`, `flap: 0..1` = wings; `sheet_fairy.mjs OUT.png`, `test_fairy.mjs OUTDIR` (11 s: the detective turns into a fairy).
 
+Spirits trial (D-162): `spirit(pose({...MALIN, ...ruse}))`, `JUSTE`, `ferme`; `wav` = tail, `bal` = tilt of the scales; drawn around the head centre, scale .52 beside the mascot. `sheet_spirits.mjs OUT.png`, `test_spirits.mjs OUTDIR` (12 s).
+
 Limits: front view with a small head turn only (no profile, no back); no lip-sync yet.
