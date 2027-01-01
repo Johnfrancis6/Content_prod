@@ -51,3 +51,6 @@ export const FACES = {
 const blend = (a, b, t) => Object.fromEntries(Object.keys(a).map((k) => [k, mix(a[k], b[k], t)]));
 // faces: [[t, name or {...}, seconds?], ...]
 export const face = (k, t) => { const g = (f) => typeof f === 'string' ? FACES[f] : {...FACES[f.from || 'calm'], ...f}; let f = g(k[0][1]); for (let i = 1; i < k.length; i++) if (t > k[i][0]) { const u = act(t, k[i][0], k[i][2] || .3, 0, .1); f = blend(f, g(k[i][1]), u); } return f; };
+
+// seated: spread over a state. k 0 (standing) to 1 (sitting), h = height of the seat in metres, reach = how far the feet are, lift = the floor under them (.27 in a car). pos stays the place on the floor under the hips.
+export const sit = (k = 1, {h = .44, reach = .36, lift = 0, H = 1} = {}) => ({sit: k, pelvis: {dy: (h / H + .06 - .645) * k}, feet: {l: [.1, reach * k, lift * k], r: [-.1, reach * k, lift * k]}});

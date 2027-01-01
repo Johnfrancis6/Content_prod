@@ -1,5 +1,6 @@
 // Hands that really hold. Each grip is a small 3D hand written in the frame of the object: the object belongs to the hand, the wrist follows, the arm finds its elbow.
 // Object frame: X right, Y up, Z out of the side that is looked at (screen, page). s = 1 left hand, -1 right hand; its thumb is on the side X = -s.
+import {umbrellaPaint} from './props.mjs';
 import {D, add, cross, dot, mix, mul, norm, out, sub, turn} from './vec.mjs';
 const INK = '#0b0b10', FR = .0088, TAU = Math.PI * 2;   // hands like twigs (D-157 to D-163): thin, and finer toward the tips
 const row = [1.5, .5, -.5, -1.5];
@@ -24,7 +25,7 @@ const SK = {
 };
 export const OBJ = {
   phone: {k: 'card', w: .15, h: .29, d: .018, y: -.035, wrap: 1}, paper: {k: 'card', w: .24, h: .16, d: .001, y: -.01, wrap: 0}, coupon: {k: 'card', w: .2, h: .095, d: .001, y: 0, wrap: 0},
-  apple: {k: 'ball', r: .055}, book: {k: 'card', w: .36, h: .26, d: .03, y: -.02, wrap: 1}, napkin: {k: 'card', w: .2, h: .2, d: .001, y: -.02, wrap: 0}, letter: {k: 'card', w: .2, h: .13, d: .001, y: 0, wrap: 0}, pen: {k: 'pen'}, handle: {k: 'bar', r: .014}, wheel: {k: 'bar', r: .018}, mop: {k: 'bar', r: .015}, wrench: {k: 'bar', r: .014}, torch: {k: 'bar', r: .022}, umbrella: {k: 'bar', r: .012}, keys: {k: 'bar', r: .012},
+  apple: {k: 'ball', r: .055}, book: {k: 'card', w: .36, h: .26, d: .03, y: -.02, wrap: 1}, napkin: {k: 'card', w: .2, h: .2, d: .001, y: -.02, wrap: 0}, letter: {k: 'card', w: .2, h: .13, d: .001, y: 0, wrap: 0}, pen: {k: 'pen'}, handle: {k: 'bar', r: .014}, wheel: {k: 'bar', r: .018}, mop: {k: 'bar', r: .015}, wrench: {k: 'bar', r: .014}, torch: {k: 'bar', r: .022}, umbrella: {k: 'bar', r: .012}, keys: {k: 'bar', r: .012}, coupon: {k: 'card', w: .26, h: .13, d: .001, y: -.01, wrap: 0},
 };
 const lineTo = (c, pts) => { c.beginPath(); c.moveTo(pts[0][0], pts[0][1]); if (pts.length === 2) c.lineTo(pts[1][0], pts[1][1]); else for (let i = 1; i < pts.length - 1; i++) { const e = i === pts.length - 2 ? pts[i + 1] : [(pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2]; c.quadraticCurveTo(pts[i][0], pts[i][1], e[0], e[1]); } };
 const st = (c, w, col) => { c.lineWidth = w; c.strokeStyle = col; c.lineJoin = c.lineCap = 'round'; c.stroke(); };
@@ -50,6 +51,7 @@ const TOOL = {
   mop: (c, q, k) => { seg(c, [q(-.72), q(.45)], .018, '#c98a4e', k); const a = q(-.7), b = q(-.89); for (let i = -3; i <= 3; i++) { const e = q(-.91 - .02 * (i % 2), i * .034); c.beginPath(); c.moveTo(a[0], a[1]); c.quadraticCurveTo(...q(-.79, i * .03).slice(0, 2), e[0], e[1]); st(c, .05 * k, INK); } for (let i = -3; i <= 3; i++) { const e = q(-.91 - .02 * (i % 2), i * .034); c.beginPath(); c.moveTo(a[0], a[1]); c.quadraticCurveTo(...q(-.79, i * .03).slice(0, 2), e[0], e[1]); st(c, .034 * k, i % 2 ? '#dfe7f2' : '#f7f9ff'); } },
   wrench: (c, q, k) => { seg(c, [q(-.07), q(.17)], .024, '#c0c6d4', k); const o = q(.2), r = .042 * k; c.beginPath(); c.arc(o[0], o[1], r, 0, TAU); c.fillStyle = '#c0c6d4'; c.fill(); st(c, .009 * k, INK); const a = q(.19), b = q(.262); c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); st(c, .03 * k, INK); },
   torch: (c, q, k) => { seg(c, [q(-.06), q(.09)], .034, '#3d4660', k); seg(c, [q(.1), q(.135)], .062, '#fdb528', k); const o = q(.15); c.beginPath(); c.arc(o[0], o[1], .024 * k, 0, TAU); c.fillStyle = '#fff6cf'; c.fill(); st(c, .007 * k, INK); },
+  umbrella: (c, q, k, h) => umbrellaPaint(c, ([x, y, z]) => q(y, x, z), k, h),
   keys: (c, q, k) => { const o = q(0, -.035), g = (x0, y0, x1, y1, w, col) => seg(c, [q(x0, y0), q(x1, y1)], w, col, k); c.beginPath(); c.arc(o[0], o[1], .026 * k, 0, TAU); st(c, .015 * k, INK); st(c, .007 * k, '#c0c6d4'); for (const e of [-1, 1]) { g(e * .012, -.062, e * .026, -.1, .03, '#3d4046'); g(e * .028, -.108, e * .044, -.165, .008, '#c0c6d4'); } },
 };
 /* h: {at: [x,y,z], space: 'chest' (default) or 'world', obj: name in OBJ or null, hand: 'relax'|'open'|'point'|'fist'|'flat',

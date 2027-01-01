@@ -44,7 +44,7 @@ const secAt = (secs, v) => { let i = 0; while (i < secs.length - 2 && v > secs[i
 const torso = (c, cam, look, p, L) => {
   const secs = look.torso, sw = p.hang?.skirt || [0, 0], ctr = (v) => { const q = spine(p, v); return v < 0 ? add(q, out(p.base, [sw[0] * -v * 1.6, 0, sw[1] * -v * 1.6])) : q; };
   const sx = p.H / Math.sqrt(p.squash), at = (v) => { const [a, b] = secAt(secs, v), m = frameAt(p, v); return {c: ctr(v), A: mul(m[0], a * sx), B: mul(m[2], b * sx), m, a, b}; };
-  const v0 = secs[0][0], v1 = secs.at(-1)[0], N = 18, lft = [], rgt = [];
+  const v0 = secs[0][0] * (1 - .8 * (p.sit || 0)), v1 = secs.at(-1)[0], N = 18, lft = [], rgt = [];
   const S = cam.p(p.C), k = cam.F / S[2], lw = .024 * k * p.H;
   for (let i = 0; i <= N; i++) {
     const v = mix(v0, v1, i / N), o = at(v), q = cam.p(o.c), e = cam.p(ctr(v + .02)), t = Math.hypot(e[0] - q[0], e[1] - q[1]) || 1, n = [-(e[1] - q[1]) / t, (e[0] - q[0]) / t];
