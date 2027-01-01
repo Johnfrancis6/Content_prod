@@ -100,3 +100,20 @@ Write only this word, spelled exactly, once: "UBER". No other text: no street na
 
 # Images reçues (01/01/2027)
 Sur Drive `07_publish/gemini/` : A, B, C (1344 x 756, netteté bonne, mots et prix exacts). A : le chapeau couvre le bas du B et du E, à retoucher si elle est choisie. B : les cheveux touchent le bord du U, lisible. C : rien à corriger. D : pas reçue.
+
+E et F reçues le 01/01/2027 : mot exact, netteté bonne. E : rien à corriger. F (gardée sous `F_v1.png`) : la route bleue sort de l'écran.
+
+## F2. Correction de F
+Franco : « pour la  2eme miniature  , montrer un poit de  localisation sur la voiture   et   reparer le debordement de route. Le fondateur tenant une paire de cle  en main ». Lecture de l'agent : la voiture noire ; la route bleue reste dans l'écran.
+Fichier : `F.png` · Joindre l'image F reçue (`F_v1.png`)
+```
+Edit the attached image. Keep the same drawing style, the same man with the same face and clothes, the same city, the same yellow taxis, the same phone and the same word "UBER". Change only these three things:
+
+1. ROUTE: remove completely the wide blue ribbon that comes out of the phone and runs over the street, and also the part of it inside the screen that goes up to the top edge. Redraw the street, the crosswalk, the sidewalk, the lamp post and the left edge of the phone cleanly where it was. On the phone map, keep only one blue route line, from the green dot to the red location pin, following the white streets of the map. Nothing comes out of the screen.
+
+2. CAR: above the roof of the black car on the avenue, add one big red location pin with a white round centre, the same design as the pin on the phone map. It floats just above the car with its tip pointing down at the middle of the roof, as tall as the car itself, with a thin white outline so that it is seen at a glance. Only the black car has a pin, no taxi has one.
+
+3. KEYS: the man's raised hand no longer points. It now holds up two metal car keys hanging from one ring, clearly visible, large, silver, with black plastic heads, at the height of his chest. Normal hand with five fingers. The keys stand out against the background and do not touch the phone or the car. His other arm does not change.
+
+The word "UBER" stays exactly as it is: same place, same size, black letters with a white outline, nothing in front of it. No other text, no logo on the keys, no watermark. 16:9, high resolution. Clearly a drawing, no photo, no 3D.
+```
