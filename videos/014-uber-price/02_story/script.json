@@ -1,6 +1,6 @@
 {
  "video": "014-uber-price",
- "version": 6,
+ "version": 7,
  "locked": false,
  "sections": [
   {
@@ -510,12 +510,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "You may be thinking: fine for Halloween, but not in a real storm. In October 2012, after Hurricane Sandy, Uber doubles its prices in New York. Then, the same day, it puts riders back on the usual price, and keeps paying drivers double.",
+       "text": "You may be thinking: fine for Halloween, but not in a real storm. October 2012, New York, just after Hurricane Sandy. Uber makes three decisions.",
        "facts": [
         "F040"
        ],
        "keywords": [],
-       "words": 43
+       "words": 25
       },
       {
        "id": "L03.03.02",
@@ -523,12 +523,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The day after, higher prices return, but this time Uber drops its own fee, and all of the money goes to the drivers.",
+       "text": "First, it doubles its prices. Then, the same day, riders go back to the usual price, and drivers are still paid double. And the next day, higher prices return, but Uber drops its own fee: all of the money goes to the drivers.",
        "facts": [
+        "F040",
         "F074"
        ],
        "keywords": [],
-       "words": 23
+       "words": 43
       },
       {
        "id": "L03.03.03",
@@ -690,10 +691,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Subscribe, and he turns the page.",
+       "text": "Subscribe, and our detective turns the page.",
        "facts": [],
        "keywords": [],
-       "words": 6
+       "words": 7
       },
       {
        "id": "L04.02.03",
@@ -1024,13 +1025,13 @@
      "silence_s": 0.8,
      "show": [
       {
-       "text": "two invented riders: on the left, $82.08 crossed out, $65.95, and a little dance; on the right, $65.95 alone, and a shrug",
+       "text": "on the left, a third rider, invented: $82.08 crossed out, $65.95, and a little dance; on the right, Nina: $65.95 alone, and a shrug",
        "facts": [
         "F032"
        ]
       },
       {
-       "text": "label: Uber: a comparison with usual fares, not a discount",
+       "text": "close on the third rider's screen only, a banner: \"Fares lower than usual\"; label: Uber: a comparison, not a discount",
        "facts": [
         "F032"
        ]
@@ -1046,12 +1047,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "In the same test, also in Florida, one rider saw eighty-two dollars cut to sixty-six. Another just saw sixty-six. No discount at all.",
+       "text": "Remember Nina's sixty-six dollars, with no discount at all? In the same test, a third rider saw that same sixty-six, but with eighty-two crossed out above it.",
        "facts": [
+        "F059",
         "F032"
        ],
        "keywords": [],
-       "words": 23
+       "words": 27
       },
       {
        "id": "L06.02.02",
@@ -1070,12 +1072,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Uber says that label was a comparison with its usual fares, not a discount. Either way, it tells you about the crossed-out price. It tells you nothing about your neighbor.",
+       "text": "On this third rider's screen, a banner said \"Fares lower than usual\". Uber says that's a comparison, not a discount. Either way, a crossed-out price tells you nothing about your neighbor.",
        "facts": [
         "F032"
        ],
        "keywords": [],
-       "words": 30
+       "words": 31
       }
      ]
     },
@@ -1319,12 +1321,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "But it doesn't all stay there. Insurance has to come out of it, and insurance is heavy. In California, Uber says, it ate almost a third of an average fare at the end of 2025. So when somebody tells you Uber's share, ask if insurance is in or out.",
+       "text": "But it doesn't all stay there. Insurance has to come out of it, and insurance is heavy. In California, Uber says, it ate almost a third of an average fare at the end of 2025.",
        "facts": [
         "F048"
        ],
        "keywords": [],
-       "words": 49
+       "words": 35
       }
      ]
     },
@@ -1342,13 +1344,13 @@
      "hook": false,
      "show": [
       {
-       "text": "first calculator, label \"one driver, six test rides, Portland, insurance in, city and airport fees apart\": $66.73 driver, $58.41 Uber",
+       "text": "first calculator, label \"one driver, six test rides, Portland, insurance counted in Uber's share, city and airport fees apart\": $66.73 driver, $58.41 Uber",
        "facts": [
         "F049"
        ]
       },
       {
-       "text": "second calculator, label \"Uber, US average, insurance out\": around 20 %",
+       "text": "second calculator, label \"Uber says, US average, insurance taken out first\": around 20 %",
        "facts": [
         "F046"
        ]
@@ -1364,12 +1366,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Here it is with insurance in. During that test, a real driver in Portland did six rides. About sixty-seven dollars went to the driver, and fifty-eight to Uber. That's one example, not an average.",
+       "text": "So this is where Leo's eighty-nine dollars would go next: to a driver, to the insurance, to Uber. And there are two ways to count Uber's share.",
        "facts": [
-        "F049"
+        "F058"
        ],
        "keywords": [],
-       "words": 34
+       "words": 27
       },
       {
        "id": "L07.02.02",
@@ -1377,15 +1379,28 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And here it is with insurance out. Counted that way, Uber says it keeps around twenty percent in the United States.",
+       "text": "You can count the insurance as part of it. In that same test, a real driver in Portland did six rides. Between the two of them, the driver got a bit more than half, and Uber a bit less than half. That's one example, not an average.",
+       "facts": [
+        "F049"
+       ],
+       "keywords": [],
+       "words": 47
+      },
+      {
+       "id": "L07.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Or you can take the insurance out first. Then Uber says it keeps around twenty percent, in the United States.",
        "facts": [
         "F046"
        ],
        "keywords": [],
-       "words": 21
+       "words": 20
       },
       {
-       "id": "L07.02.03",
+       "id": "L07.02.04",
        "speaker": "CH02",
        "tone": "irony",
        "thought": false,
@@ -1616,9 +1631,9 @@
   }
  ],
  "stats": {
-  "words": 1601,
-  "dialogue_share": 0.061,
-  "est_duration_s": 607.975,
+  "words": 1634,
+  "dialogue_share": 0.059,
+  "est_duration_s": 620.35,
   "wpm_used": 160
  }
 }

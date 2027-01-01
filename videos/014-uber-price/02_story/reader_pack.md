@@ -48,11 +48,11 @@ But cars aren't umbrellas. When the price goes up, Uber says, more drivers come 
 And back then, you see it happen. The app tells you that the price has gone up, and you have to say yes before the car comes.
 *(on screen: a big wall switch, UP and USUAL; a hand we do not see flips it up, down, then up again, and the riders' coins follow)*
 *(on screen: on the last flip, a pipe marked "Uber's fee" is closed and everything runs to the drivers)*
-You may be thinking: fine for Halloween, but not in a real storm. In October 2012, after Hurricane Sandy, Uber doubles its prices in New York. Then, the same day, it puts riders back on the usual price, and keeps paying drivers double.
-The day after, higher prices return, but this time Uber drops its own fee, and all of the money goes to the drivers.
+You may be thinking: fine for Halloween, but not in a real storm. October 2012, New York, just after Hurricane Sandy. Uber makes three decisions.
+First, it doubles its prices. Then, the same day, riders go back to the usual price, and drivers are still paid double. And the next day, higher prices return, but Uber drops its own fee: all of the money goes to the drivers.
 So surge isn't like the weather. Somebody has a hand on the switch. And for now, when it moves, you can see it.
 
-## 3:21
+## 3:22
 *(on screen: the "2x", the lightning bolt and the pop-up are carried out like old furniture; one clean price is left on the wall)*
 *(on screen: behind the wall, through a crack, the crowd and the cars still push the price up and down)*
 *(on screen: Kalanick puts down a bunch of keys and walks out of the picture, captions 2017 and 2019; then nobody, and only then the light of today)*
@@ -62,10 +62,10 @@ But the crowd is still inside that price. If ten people want five cars, it still
 Kalanick stops running Uber in 2017, and leaves its board at the end of 2019. What comes next happens without him.
 *(on screen: left page: napkin, 2011, the sum; right page: phone, one price, nothing around it)*
 So that's the turn in this story. In 2011, you had the rule. Since 2016, you get the result.
-Subscribe, and he turns the page.
+Subscribe, and our detective turns the page.
 Because what's on the next one, Uber has confirmed itself.
 
-## 4:08
+## 4:09
 *(on screen: Leo and Nina still hold their phones side by side; the street opens on a wall of phones; the lowest and the highest light up: 42.4 %)*
 *(on screen: one row of phones, New York: most of them show the same price)*
 *(on screen: label: not measured by the test: drivers, traffic, exact position of the phone; beside it, same size: Uber: its market can change within seconds)*
@@ -83,7 +83,7 @@ At random, it says, and not because of who you are or what you did before. The d
 And it's a small die. One unnamed source says ten percent at most, normally, on a small part of all trips. On its own, that's not enough for Leo's twenty-three dollars.
 Leo doesn't mind. Leo has a discount.
 
-## 5:51
+## 5:52
 *(on screen: two customers, the same lamp; Leo already hugs his, the other one has a hand on the door; the merchant runs to the door with the bigger coupon)*
 *(on screen: a paper file with a winged horse on it, half in shadow, label: internal documents, seen by one news outlet; beside it, same size: Uber's answer)*
 CH05: Almost ten dollars off!
@@ -91,11 +91,11 @@ Off what, Leo? Watch the merchant. He sells the same lamp to everybody, forty do
 The one who's leaving. He gets a quarter off, and pays thirty dollars. The one who hugs the lamp gets a tenth off, pays thirty-six, and goes home delighted.
 Internal documents seen by one news outlet describe an Uber program like that. They say it aims discounts at the riders most likely to give up if the price is higher.
 Uber's answer: a discount always lowers what you'd pay, never raises it. And that program doesn't raise prices based on personal information.
-*(on screen: two invented riders: on the left, $82.08 crossed out, $65.95, and a little dance; on the right, $65.95 alone, and a shrug)*
-*(on screen: label: Uber: a comparison with usual fares, not a discount)*
-In the same test, also in Florida, one rider saw eighty-two dollars cut to sixty-six. Another just saw sixty-six. No discount at all.
+*(on screen: on the left, a third rider, invented: $82.08 crossed out, $65.95, and a little dance; on the right, Nina: $65.95 alone, and a shrug)*
+*(on screen: close on the third rider's screen only, a banner: "Fares lower than usual"; label: Uber: a comparison, not a discount)*
+Remember Nina's sixty-six dollars, with no discount at all? In the same test, a third rider saw that same sixty-six, but with eighty-two crossed out above it.
 Same price. Only one of them felt clever.
-Uber says that label was a comparison with its usual fares, not a discount. Either way, it tells you about the crossed-out price. It tells you nothing about your neighbor.
+On this third rider's screen, a banner said "Fares lower than usual". Uber says that's a comparison, not a discount. Either way, a crossed-out price tells you nothing about your neighbor.
 *(on screen: the cunning spirit waves a phone with a nearly empty battery; the fair one puts the second half of the same interview on its scales)*
 *(on screen: the page: two lines; BASE PRICE: Uber says never personal, no proof against it; DISCOUNTS: may be personal, Uber says so)*
 So does Uber know who it's talking to?
@@ -107,7 +107,7 @@ CH01: Two lines, then. Base price: never personal, says Uber, and I have no proo
 For those discounts, its new privacy notice even mentions estimates of your age and your income. You can turn the personal ones off: in the app, under Privacy. Just don't expect a lower price every time.
 So much for the riders. But somebody's been sitting in that car since the start of this film.
 
-## 7:43
+## 7:46
 *(on screen: Sam puts two envelopes on the dashboard: RIDER PAYS, twenty; DRIVER EARNS, twelve; the word "example" on both)*
 *(on screen: TIME STOP: the gap between the envelopes glows, eight small notes in the air)*
 *(on screen: the scene restarts: the notes land in two little trays: insurance, Uber)*
@@ -115,14 +115,15 @@ This is Sam. He's invented too, and he's very patient.
 CH02: I had the heating on.
 Picture two envelopes. In the first one, what the rider pays. Say twenty dollars. In the second, what Sam earns. Say twelve.
 CH01: Stop. Look between the two. Eight dollars. In many markets, that gap is Uber's share.
-But it doesn't all stay there. Insurance has to come out of it, and insurance is heavy. In California, Uber says, it ate almost a third of an average fare at the end of 2025. So when somebody tells you Uber's share, ask if insurance is in or out.
-*(on screen: first calculator, label "one driver, six test rides, Portland, insurance in, city and airport fees apart": $66.73 driver, $58.41 Uber)*
-*(on screen: second calculator, label "Uber, US average, insurance out": around 20 %)*
-Here it is with insurance in. During that test, a real driver in Portland did six rides. About sixty-seven dollars went to the driver, and fifty-eight to Uber. That's one example, not an average.
-And here it is with insurance out. Counted that way, Uber says it keeps around twenty percent in the United States.
+But it doesn't all stay there. Insurance has to come out of it, and insurance is heavy. In California, Uber says, it ate almost a third of an average fare at the end of 2025.
+*(on screen: first calculator, label "one driver, six test rides, Portland, insurance counted in Uber's share, city and airport fees apart": $66.73 driver, $58.41 Uber)*
+*(on screen: second calculator, label "Uber says, US average, insurance taken out first": around 20 %)*
+So this is where Leo's eighty-nine dollars would go next: to a driver, to the insurance, to Uber. And there are two ways to count Uber's share.
+You can count the insurance as part of it. In that same test, a real driver in Portland did six rides. Between the two of them, the driver got a bit more than half, and Uber a bit less than half. That's one example, not an average.
+Or you can take the insurance out first. Then Uber says it keeps around twenty percent, in the United States.
 CH02: So even my share has two prices.
 
-## 8:44
+## 8:57
 *(on screen: $89.05 and $65.95 again; umbrella, die and coupon land one by one above the two phones)*
 *(on screen: the phone is turned over: nothing is written on the back)*
 *(on screen: nine closed folders on an official desk, one marked UBER, label: a study, no accusation)*

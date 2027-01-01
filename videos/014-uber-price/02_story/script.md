@@ -1,4 +1,4 @@
-# 014-uber-price — Script v1, corrected after central's reading (2027-01-01)
+# 014-uber-price — Script v2 (2027-01-01): v1 approved by Franco (D-173), four passages corrected after the reading
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. French version for Franco: script_fr.md. -->
 <!-- Title: "How Uber Decides What You Pay", thumbnail F (D-170). One question: why does your neighbor pay a different price than you for the same ride? -->
 <!-- Voices (D-111, D-138): NARRATOR says everything else. CH05 = Leo only, CH02 = Sam, CH01 = the detective, CH03 and CH04 = the spirits: narrator's voice, a little higher. Nina never speaks: she acts (a woman's line would need a female voice). -->
@@ -108,8 +108,8 @@ NARRATOR (calm): And back then, you see it happen. The app tells you that the pr
 > show: on the last flip, a pipe marked "Uber's fee" is closed and everything runs to the drivers [F074]
 > sound: wind, a heavy switch, three times
 
-NARRATOR (tension): You may be thinking: fine for Halloween, but not in a real storm. In October 2012, after Hurricane Sandy, Uber doubles its prices in New York [F040]. Then, the same day, it puts riders back on the usual price, and keeps paying drivers double [F040].
-NARRATOR (calm): The day after, higher prices return, but this time Uber drops its own fee, and all of the money goes to the drivers [F074].
+NARRATOR (tension): You may be thinking: fine for Halloween, but not in a real storm. October 2012, New York, just after Hurricane Sandy [F040]. Uber makes three decisions.
+NARRATOR (calm): First, it doubles its prices. Then, the same day, riders go back to the usual price, and drivers are still paid double [F040]. And the next day, higher prices return, but Uber drops its own fee: all of the money goes to the drivers [F074].
 NARRATOR (reveal, relaunch): So surge isn't like the weather. Somebody has a hand on the switch. And for now, when it moves, you can see it.
 
 ## S04 · One price
@@ -142,7 +142,7 @@ NARRATOR (calm): Kalanick stops running Uber in 2017, and leaves its board at th
 > sound: two pins, a page half turned
 
 NARRATOR (reveal): So that's the turn in this story. In 2011, you had the rule [F069]. Since 2016, you get the result [F041].
-NARRATOR (irony): Subscribe, and he turns the page.
+NARRATOR (irony): Subscribe, and our detective turns the page.
 NARRATOR (tension, relaunch): Because what's on the next one, Uber has confirmed itself.
 
 ## S05 · The die
@@ -207,13 +207,13 @@ NARRATOR (calm): Uber's answer: a discount always lowers what you'd pay, never r
 > recon: yes
 > hook: no
 > silence: 0.8
-> show: two invented riders: on the left, $82.08 crossed out, $65.95, and a little dance; on the right, $65.95 alone, and a shrug [F032]
-> show: label: Uber: a comparison with usual fares, not a discount [F032]
+> show: on the left, a third rider, invented: $82.08 crossed out, $65.95, and a little dance; on the right, Nina: $65.95 alone, and a shrug [F032]
+> show: close on the third rider's screen only, a banner: "Fares lower than usual"; label: Uber: a comparison, not a discount [F032]
 > sound: a tiny party horn on the left, nothing on the right
 
-NARRATOR (calm): In the same test, also in Florida, one rider saw eighty-two dollars cut to sixty-six. Another just saw sixty-six. No discount at all [F032].
+NARRATOR (calm): Remember Nina's sixty-six dollars, with no discount at all [F059]? In the same test, a third rider saw that same sixty-six, but with eighty-two crossed out above it [F032].
 NARRATOR (irony): Same price. Only one of them felt clever.
-NARRATOR (calm): Uber says that label was a comparison with its usual fares, not a discount [F032]. Either way, it tells you about the crossed-out price. It tells you nothing about your neighbor.
+NARRATOR (calm): On this third rider's screen, a banner said "Fares lower than usual". Uber says that's a comparison, not a discount [F032]. Either way, a crossed-out price tells you nothing about your neighbor.
 
 ### B06.03 · The two spirits
 > where: the detective's desk at night, one lamp; a spirit on each side
@@ -262,7 +262,7 @@ NARRATOR (calm): This is Sam. He's invented too, and he's very patient.
 CH02 (irony): I had the heating on.
 NARRATOR (calm): Picture two envelopes. In the first one, what the rider pays. Say twenty dollars. In the second, what Sam earns. Say twelve.
 CH01 (reveal): Stop. Look between the two. Eight dollars. In many markets, that gap is Uber's share [F045].
-NARRATOR (calm): But it doesn't all stay there. Insurance has to come out of it, and insurance is heavy. In California, Uber says, it ate almost a third of an average fare at the end of 2025 [F048]. So when somebody tells you Uber's share, ask if insurance is in or out.
+NARRATOR (calm): But it doesn't all stay there. Insurance has to come out of it, and insurance is heavy. In California, Uber says, it ate almost a third of an average fare at the end of 2025 [F048].
 
 ### B07.02 · Two ways to count
 > where: the same dashboard; two calculators
@@ -270,12 +270,13 @@ NARRATOR (calm): But it doesn't all stay there. Insurance has to come out of it,
 > intent: changes: one share, two honest counts | feel: fair, a little bitter | next: then who can explain Leo's price? | mascot: air freshener in the shape of a detective hanging from the mirror, turns from one calculator to the other
 > recon: yes
 > hook: no
-> show: first calculator, label "one driver, six test rides, Portland, insurance in, city and airport fees apart": $66.73 driver, $58.41 Uber [F049]
-> show: second calculator, label "Uber, US average, insurance out": around 20 % [F046]
+> show: first calculator, label "one driver, six test rides, Portland, insurance counted in Uber's share, city and airport fees apart": $66.73 driver, $58.41 Uber [F049]
+> show: second calculator, label "Uber says, US average, insurance taken out first": around 20 % [F046]
 > sound: two calculators, two different clicks
 
-NARRATOR (calm): Here it is with insurance in. During that test, a real driver in Portland did six rides. About sixty-seven dollars went to the driver, and fifty-eight to Uber [F049]. That's one example, not an average.
-NARRATOR (calm): And here it is with insurance out. Counted that way, Uber says it keeps around twenty percent in the United States [F046].
+NARRATOR (calm): So this is where Leo's eighty-nine dollars would go next: to a driver, to the insurance, to Uber [F058]. And there are two ways to count Uber's share.
+NARRATOR (calm): You can count the insurance as part of it. In that same test, a real driver in Portland did six rides. Between the two of them, the driver got a bit more than half, and Uber a bit less than half [F049]. That's one example, not an average.
+NARRATOR (calm): Or you can take the insurance out first. Then Uber says it keeps around twenty percent, in the United States [F046].
 CH02 (irony): So even my share has two prices.
 
 ## S08 · One car

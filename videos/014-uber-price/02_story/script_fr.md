@@ -1,4 +1,4 @@
-# 014 · Uber : le script en français (v1, corrigée)
+# 014 · Uber : le script en français (v2)
 
 *Titre : « How Uber Decides What You Pay ». Environ 10 à 11 minutes. C'est le même texte que la voix anglaise. En italique : ce qu'on voit. Les prix de Leo et de Nina sont vrais ; les deux voisins, Sam et le marchand sont inventés.*
 
@@ -46,8 +46,8 @@ Et à l'époque, vous le voyez. L'application vous dit que le prix a monté, et 
 
 *New York, fenêtres éteintes. Un gros interrupteur au mur.*
 
-Vous pensez peut-être : d'accord pour Halloween, mais pas pendant une vraie tempête. En octobre 2012, après l'ouragan Sandy, Uber double ses prix à New York. Puis, le même jour, il remet les passagers au prix habituel, et continue de payer les chauffeurs le double.
-Le lendemain, les prix hauts reviennent. Mais cette fois, Uber renonce à sa propre part, et tout l'argent va aux chauffeurs.
+Vous pensez peut-être : d'accord pour Halloween, mais pas pendant une vraie tempête. Octobre 2012, New York, juste après l'ouragan Sandy. Uber prend trois décisions.
+D'abord, il double ses prix. Puis, le même jour, les passagers reviennent au prix habituel, et les chauffeurs sont toujours payés le double. Et le lendemain, les prix hauts reviennent, mais Uber renonce à sa propre part : tout l'argent va aux chauffeurs.
 Le « surge » n'est donc pas comme la météo. Quelqu'un a la main sur l'interrupteur. Et pour l'instant, quand il bouge, vous le voyez.
 
 ## 4. Un seul prix
@@ -62,7 +62,7 @@ Kalanick cesse de diriger Uber en 2017, et quitte son conseil à la fin de 2019.
 *Le carnet : à gauche la serviette, à droite le téléphone.*
 
 Voilà le tournant de cette histoire. En 2011, vous aviez la règle. Depuis 2016, vous avez le résultat.
-Abonnez-vous, et il tourne la page.
+Abonnez-vous, et notre détective tourne la page.
 Parce que ce qu'il y a sur la suivante, Uber l'a confirmé lui-même.
 
 ## 5. Le dé
@@ -94,9 +94,9 @@ La réponse d'Uber : une remise baisse toujours ce que vous auriez payé, elle n
 
 *Deux salons, séparés par un mur. Au milieu, un poisson rouge à lunettes rondes.*
 
-Dans le même test, en Floride aussi, un passager a vu quatre-vingt-deux dollars baisser à soixante-six. Un autre a vu soixante-six, tout simplement. Sans aucune remise.
+Vous vous souvenez des soixante-six dollars de Nina, sans aucune remise ? Dans le même test, un troisième passager a vu ces mêmes soixante-six dollars, mais avec quatre-vingt-deux barré au-dessus.
 Le même prix. Un seul des deux s'est senti malin.
-Uber dit que c'était une comparaison avec ses tarifs habituels, pas une remise. Dans les deux cas, ça vous parle du prix barré. Ça ne vous dit rien sur votre voisin.
+Sur l'écran de ce troisième passager, un bandeau disait « Tarifs plus bas que d'habitude ». Uber dit que c'est une comparaison, pas une remise. Dans les deux cas, un prix barré ne vous dit rien sur votre voisin.
 
 *Le bureau du détective, la nuit. Un petit esprit de chaque côté.*
 
@@ -124,9 +124,10 @@ Imaginez deux enveloppes. Dans la première, ce que paie le passager. Disons vin
 
 *Tout repart.*
 
-Mais tout ne reste pas là. Il faut en sortir l'assurance, et l'assurance pèse lourd. En Californie, dit Uber, elle mangeait presque un tiers d'une course moyenne à la fin de 2025. Alors, quand on vous donne la part d'Uber, demandez si l'assurance est dedans ou dehors.
-La voici avec l'assurance dedans. Pendant ce test, un vrai chauffeur de Portland a fait six courses. Environ soixante-sept dollars sont allés au chauffeur, et cinquante-huit à Uber. C'est un exemple, pas une moyenne.
-Et la voici avec l'assurance dehors. Comptée comme ça, Uber dit qu'il garde environ vingt pour cent aux États-Unis.
+Mais tout ne reste pas là. Il faut en sortir l'assurance, et l'assurance pèse lourd. En Californie, dit Uber, elle mangeait presque un tiers d'une course moyenne à la fin de 2025.
+Voilà donc où iraient ensuite les quatre-vingt-neuf dollars de Leo : à un chauffeur, à l'assurance, à Uber. Et il y a deux façons de compter la part d'Uber.
+Vous pouvez compter l'assurance dans sa part. Dans ce même test, un vrai chauffeur de Portland a fait six courses. Entre eux deux, le chauffeur a reçu un peu plus de la moitié, et Uber un peu moins de la moitié. C'est un exemple, pas une moyenne.
+Ou vous pouvez d'abord enlever l'assurance. Alors Uber dit qu'il garde environ vingt pour cent, aux États-Unis.
 **Sam :** Donc même ma part a deux prix.
 
 ## 8. Une seule voiture
