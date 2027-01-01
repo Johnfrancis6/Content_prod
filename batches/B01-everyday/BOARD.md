@@ -10,7 +10,7 @@ Now: step 3 for 014, session 2 Script. Franco's go-ahead: « F, lance le script 
 | 1 Subjects | set-up session | accepted: Franco chose 2, 3, 7 | D-157 | |
 | Characters | set-up session | approved by Franco | D-158 to D-165 | |
 | 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | accepted; **P approved by Franco** (D-170): title How Uber Decides What You Pay, thumbnail F; 11 facts on Uber's beginnings added (F062 to F072) | fd91f8c | |
-| 3 Script (014) | https://claude.ai/code/session_01Cw13Lf2L4zNQdpGYN33H5E | running; facts checked by central: `counter_check.md`, facts v2, 74 facts | | |
+| 3 Script (014) | https://claude.ai/code/session_01Cw13Lf2L4zNQdpGYN33H5E | script v1 delivered to central, not yet read by Franco; facts checked before by central: `counter_check.md`, facts v2, 74 facts | see git log | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
@@ -68,13 +68,18 @@ Numbers in "Do it in your head" are examples, not facts.
 - This history is the turn of the film: from a price with a rule to a price without a visible rule.
 
 ## Last hand-off (overwrite)
-From / to: 1 Subject / 0 Central
-Done: `videos/014-uber-price/01_research/facts.json`, 61 facts, 29 saved pages of which 15 cited, commit fd91f8c; every quote found by machine in the saved page (`wd-research verify`: clean). `07_publish/packaging_fr.md`: story card, 4 pairs, proof and limit of each. `07_publish/reader_pack_packaging.md`: the pairs alone, for the reader.
-Not done or uncertain: independent check of the facts (`counter_check` empty everywhere, so `wd-validate` K1 fails until central does it). Sources read by search and by useful passages, not in full. Uber's March 2026 Medium post and ftc.gov refused automated reading: replaced by Uber's pricing page and law firms. No thumbnail drawn. `03_cast/cast.json` and the prompts come after Franco's choice.
+From / to: 2 Script / 0 Central
+Done: script v1 of 014 in `videos/014-uber-price/02_story/`: `script.md`, `script.json`, `script_fr.md`, and `reader_pack.md` (made by `wd-reading`, for 2b). 1,595 words, 8 chapters, 18 scenes: about 10 min at 160 words a minute, 10:45 at 150. `convert`, `wd-reading` and `wd-validate ci` green. Not read by Franco, not approved.
+Not done or uncertain:
+1. **The merchant** carries all five principles but is not in `cast.json`: silent, invented, never played by the mascot (he stands for the company). To add and draw before the animatic.
+2. Nina never speaks: a woman's line needs a female voice (D-111). Only Leo speaks for the neighbours.
+3. Consumer Reports is named once in the voice, because its figures need their source (D-154 limits such names); The Capitol Forum is not named in the voice.
+4. Old v3 measure S2 (share of dialogue, 10 to 25 %) fails: 6 %. Not a rule of the v4 card, left as it is.
+5. Weakest scenes, by my own reading: B05.01 (three careful sentences in a row about the test) and B07.02 (two ways to count the share, four figures).
 The next session must know:
-1. New and central: Uber confirmed in November 2026 that it tests higher and lower prices on trips picked at random (F023).
-2. 42.4 percent is right, for Uber and Lyft together, discounts included; 49.8 or "about 50" is the old figure, before correction (F003).
-3. Base price: Uber denies any personal data. Discounts: Uber says it may use it. Never mix the two. Pegasus comes from documents seen by one outlet: always attributed, with Uber's answer (F029).
-4. Uber's share: around 20 percent (Uber, insurance out) against 43 to 49.5 percent (Consumer Reports, insurance in, Portland test). Say what is counted.
-5. Uber's new privacy notice starts on 2027-01-01; personal offers can be turned off (F033 to F036).
-Choices that must not change: subjects, characters, hat A, one craft per session, no script before he chooses the packaging.
+1. Example numbers (apple, umbrellas, die, lamp, envelopes) are invented and carry the word "example" on screen. 22.70 is F069 applied to three miles.
+2. Uber's answer stands beside each claim: B01.02, B05.01, B05.02, B06.01, B06.02, B07.02. Do not separate them in a cut.
+3. Time stop: B07.01 only. Spirits: B06.03 only. Subscribe: B04.02 only. Kalanick: B03.01 and B04.01 only, silent, gone before anything of 2026.
+4. Left out on purpose: F028, F031, F025, F050, F051, F052 to F054.
+5. Planted for the end: Sam waiting in the first shot, and the same destination on both maps (they share one car in B08.02).
+Choices that must not change: title and thumbnail F (D-170), subjects, characters, hat A, one craft per session.
