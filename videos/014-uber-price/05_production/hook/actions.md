@@ -1,5 +1,5 @@
 # 014, hook A: exact time of each action in the picture (for the sound session)
-Film `014_hook_v2.mp4`, 0:00 to 37.64 s, 30 frames a second, 1129 frames, scene `system/cinema/scenes/hook.mjs`, voice `voice.flac` of commit 1c25983. Times in seconds of the film; frame = time x 30. They come from the code that draws the action. **Bold**: differs from `06_sound/hook_plan.md` by more than 0.1 s.
+Film `014_hook_v3.mp4`, 0:00 to 39.20 s, 30 frames a second, 1176 frames, scene `system/cinema/scenes/hook.mjs`, voice `voice.flac` of commit 4b1dd9f (D-176). Times in seconds of the film; frame = time x 30. They come from the code that draws the action. **Bold**: differs from `06_sound/hook_plan.md` by more than 0.1 s.
 
 | Time | Frame | Action |
 |---|---|---|
@@ -44,9 +44,15 @@ Film `014_hook_v2.mp4`, 0:00 to 37.64 s, 30 frames a second, 1129 frames, scene 
 | **33.04 / 33.19 / 33.34** | 991 / 996 / 1000 | it touches the three cars: arrow up, down, up (on "random", 33.04 to 33.34) |
 | 33.62 | 1009 | the die stops on the map |
 | 33.80 | 1014 | the notebook slams down on it |
-| 34.02 to 34.57 | 1021 to 1037 | glint on his glass |
-| 34.68 to 36.00 | 1040 to 1080 | he writes the question |
-| 36.26 to 37.11 | 1088 to 1113 | the page turns |
-| 36.95 to 37.35 | 1109 to 1121 | the merchant of the stall lifts his hat |
+| **34.00 to 34.50** | 1020 to 1035 | he slowly raises his head and looks at us; the camera comes closer, still from 34.48 |
+| **34.50 to 35.10** | 1035 to 1053 | glint on his left glass (right side of the picture); the small star 34.72 to 35.10 |
+| **35.12** | 1054 | he lowers his eyes (voice 35.20) |
+| **35.38 to 36.04** | 1061 to 1081 | he writes "How does Uber": his face and his hand in one picture |
+| **36.20** | 1086 | over his shoulder (the only cut of the passage) |
+| **36.20 to 37.22** | 1086 to 1117 | he writes "decide what you pay?"; the camera goes down to the page, still from 37.22 |
+| **37.25 to 37.53** | 1118 to 1126 | his hands leave the page |
+| **37.56 to 38.65** | 1127 to 1160 | the page turns (soft start and end; fastest about 38.10) |
+| **38.30 to 38.75** | 1149 to 1163 | the merchant of the stall lifts his hat |
+| **39.20** | 1176 | end of the hook (next voice 39.19) |
 
-Version 2 moves no time of version 1; its two new rows are in italics.
+Version 3: nothing changes before 33.77; the end is new (D-176), its times are in bold.

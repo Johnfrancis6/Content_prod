@@ -784,20 +784,6 @@
   "by": "session 3, hook A v2"
  },
  {
-  "path": "05_production/hook/camera/camera_track.json",
-  "sha256": "46bc12272930f5fdec1a7b6d86cbe82646275647e721f63086714a3ac7f12200",
-  "drive_id": "1zlk4BxY-EHhpZhj2uz-rBZasS2CkUDZq",
-  "added": "2027-01-01",
-  "by": "session 3, hook A v2"
- },
- {
-  "path": "05_production/hook/camera/plan.json",
-  "sha256": "6386c7ceaad7f0af237919981a6e7eea47de3020c97e22fa8dd198c94ac1c696",
-  "drive_id": "10n6gMiq3UwcpFRvVScskFky8BK0wxrzK",
-  "added": "2027-01-01",
-  "by": "session 3, hook A v2"
- },
- {
   "path": "05_production/hook/stills_v2/shot_14.jpg",
   "sha256": "7ff6e417fe8a002ac6349a427318dc5e63dd3047fd59ee74a5f2ee1bd0b3c3bb",
   "drive_id": "1dyMzZ567H17aPksso2FuwVyskshVXC9Y",
@@ -992,5 +978,152 @@
   "drive_id": "1StDKCKwdIrcL73AwtN_OvDJNs3VyNebo",
   "added": "2027-01-01",
   "by": "session 5 Sound, hook mix v1"
+ },
+ {
+  "path": "05_production/hook/014_hook_v3_stills.jpg",
+  "sha256": "d670a39bb013d0dbbbf5d257153179c5e89e3f5ab418358597fa01e829b91aa5",
+  "drive_id": "11VDI4KUbNeHHwq3CHukJW_6cL4cKhae1",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/014_hook_v3.mp4",
+  "sha256": "b4563ba29bf47561c8fa9a2cbcdfbd00cc642f529a8bfae2b66b576358474361",
+  "drive_id": "1hlgJsGF705iGosea7PSuZBP0nekuKPMQ",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/014_hook_v3_silent.mp4",
+  "sha256": "f00b3e00b3ecac96840e063596f3fa68fe6652ee171e1ad0a30bd44e0735839f",
+  "drive_id": "1CNOnwNk489o4PxKaTEcLd_dkYlw37oYE",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/camera/camera_track.json",
+  "sha256": "8e1c4ff33a1f1fb6a772127eeb92e9e21a25a454ac4f53d4fb5b264cacc9da30",
+  "drive_id": "1zlk4BxY-EHhpZhj2uz-rBZasS2CkUDZq",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/camera/plan.json",
+  "sha256": "8e701c7203cd12dd2c8dec49a9e978022d3e8a0fd2eaf97983649b33d8bd96cb",
+  "drive_id": "10n6gMiq3UwcpFRvVScskFky8BK0wxrzK",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_14a.jpg",
+  "sha256": "e37c4fc1c361bb801cc4d68b8ede0ca304fb84ae6bfcdeeec49749ef1d29058e",
+  "drive_id": "1gb7yF9RAi0d39IKew6clo-Z2NQCQiiE0",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_13b.jpg",
+  "sha256": "26afbf382d7a11cec39d930078ea434ae7460e1852006d56a5c045662240dc07",
+  "drive_id": "1l4k1Lj7bQeOwjIP9etvHbGAJeb4MtYEu",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_14.jpg",
+  "sha256": "2f5ac0cb60c23fe68130ed31987c8f56099abb5b391989abc7211695efc3bb7c",
+  "drive_id": "1mHlLIYEetyTJgXjRBE5JqQGSnkQ17yOp",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_13.jpg",
+  "sha256": "794aecac9d1d276371a4a7ecb0115350edd5bc254d012ff6ea2abd7cd3da14c6",
+  "drive_id": "1aMe6-y9-hHhlLUW4upfZQcCFB9FofTqc",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_12.jpg",
+  "sha256": "9db00787473f8611f3fa834f97a58a3f2c8561acdf1c974de8af590738bc07bb",
+  "drive_id": "1AVy9tIKAMhI18tlYZN9wSyanWp5x8SUf",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_11.jpg",
+  "sha256": "aec77b8bac37c551e22848243d3b6920159e2db574c20fc81dba731804d442f9",
+  "drive_id": "1XDTKF5GBg2xfLyYfK7-XzUlMM9AGOtX6",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_10.jpg",
+  "sha256": "906616324d7482e12d6223f3667f54eb8818e7356cdc8491770fefde6fb37212",
+  "drive_id": "15BRj-4vbDAoyhZfsmHiUewLQvLdq0N-_",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_09.jpg",
+  "sha256": "70a4ac3a3cbcd6436371a51f7c667fce9b73992f4fdb195f63dc8385d68cc141",
+  "drive_id": "1D4yLeHRNzttEAhqkbuLq8SZHTRY3rXxU",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_08.jpg",
+  "sha256": "59331b99aedcef430dd5e719fe26afe035f6dc38adf81e5c82845abc80972159",
+  "drive_id": "10arXfb85WUQZeHY84AJOjGiyztTnIyEu",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_07.jpg",
+  "sha256": "dd69a020cada1b203e9ce845e018d43929bcbb973be7bd2f944e6d09a3a49eb0",
+  "drive_id": "1qlY7Xa7Ws7gHyYyN-9onTJba-PONoyBb",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_06.jpg",
+  "sha256": "4babd0401f2a9eb519c42dd46975b89ac9cdfdd483565ad9b7993c5f91ecd76c",
+  "drive_id": "1CKbULmiHJ2ruMnOSRy4_zH_O2Z99cxXy",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_05.jpg",
+  "sha256": "0edc0fc21a2572d4d1e92ac8845590f343fb6e7ec68d1d48c9ce3f996c814f5c",
+  "drive_id": "1xcUSRfqO5NvtI8L-Gf6hQyivCQW6TXRN",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_04.jpg",
+  "sha256": "a24546d9fe4980d3a1f306c782c78c55a4e6227508730c1a52351eb68bed58a3",
+  "drive_id": "1z0lkbJqipR5Od3s0Hvg1qvNy9GItcRQx",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_03.jpg",
+  "sha256": "51983820720a21a19bbbe20cc8c007ecde7e77bf2f11b63a571458c700c32d43",
+  "drive_id": "1lrIN-5Lao9jbxeUjhGYuvLbnvnBEHYKD",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_02.jpg",
+  "sha256": "e890b12a7463aedd1a7418f0b3ca7d88cdd85599d765a65e0acd516b98f18ae0",
+  "drive_id": "1QcKfaKW3h8n7x5fO9nkv1PPZwD9YFfLN",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
+ },
+ {
+  "path": "05_production/hook/stills_v3/shot_01.jpg",
+  "sha256": "e441ad2807312787339292926e9e9c070662ba0771821c7c58802a5d6153ba77",
+  "drive_id": "1elMg1qHE2AF39hikhe2uV60XYuJcLRHB",
+  "added": "2027-01-01",
+  "by": "session 3, hook A v3"
  }
 ]
