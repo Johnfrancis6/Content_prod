@@ -11,8 +11,8 @@
 | 3. Scripts, faits vérifiés | Script, Centrale | **tu approuves les scripts** |
 | 4. Lecture à la place du public, corrections | Lecteur, Script | tu relis seulement les lignes changées |
 | 5. Voix | Son | rien, sauf si une voix manque |
-| 6. Hook fini, puis le film bloc par bloc : mise en scène, caméra de cinéma, jeu des personnages | Animatique | **tu approuves** |
-| 7. Animation : d'abord 60 secondes, puis le reste | Animation | premier lot : tu regardes les 60 secondes |
+| 6. Hook fini : mise en scène, caméra de cinéma, jeu des personnages | Hook | **tu approuves le hook** |
+| 7. Les blocs du film, deux à la fois, une session par bloc | Blocs | **tu approuves** chaque bloc |
 | 8. Musique, bruitages, mixage | Son | tu donnes une musique si tu en veux une nouvelle |
 | 9. Films finaux, dossiers de publication | Centrale | **tu notes les films et tu publies** |
 
