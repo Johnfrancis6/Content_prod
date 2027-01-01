@@ -139,7 +139,7 @@ const head = (c, cam, look, p, L, {w, k, lw, hcS}) => {
   K.brows = []; face(K);
   // hair: everything above a hairline drawn on the skull, with its own outline
   if (hr?.line) {
-    const loop = ring((a) => { const y = hr.line(Math.abs(a > Math.PI ? a - TAU : a) / D, (a > Math.PI ? a - TAU : a) / D), s = Math.sqrt(Math.max(0, 1 - y * y)); return mul([Math.sin(a) * s, y, Math.cos(a) * s], 1.03); }, 120), vis = loop.map((v) => view(v)[2] > 0), n = loop.length, st = vis.findIndex((b, i) => b && !vis[(i + n - 1) % n]);
+    const loop = ring((a) => { const y = hr.line(Math.abs(a > Math.PI ? a - TAU : a) / D, (a > Math.PI ? a - TAU : a) / D, K), s = Math.sqrt(Math.max(0, 1 - y * y)); return mul([Math.sin(a) * s, y, Math.cos(a) * s], 1.03); }, 120), vis = loop.map((v) => view(v)[2] > 0), n = loop.length, st = vis.findIndex((b, i) => b && !vis[(i + n - 1) % n]);
     const arc = []; if (st >= 0) for (let i = 0; i < n && vis[(st + i) % n]; i++) arc.push(loop[(st + i) % n]);
     const limbPt = (a) => { const x = Math.cos(a), y = Math.sin(a), r = rho(back2(x, y, 0)); return P2(x * r, y * r); };
     let pts = null;

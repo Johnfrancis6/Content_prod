@@ -1239,16 +1239,16 @@
   "by": "session 3, hook v3b + accepted v3 mix"
  },
  {
-  "path": "05_production/common_parts/room_sheet.jpg",
-  "sha256": "d976284f7fe9022e39832d80e8b9ed1c4b35363ab2d0eaf4ceb1a4d7d310adf8",
-  "drive_id": "1OEQ8XirLiUoHyHA-rLNgVFsjZWpXTt7J",
+  "path": "05_production/common_parts/shop_sheet.jpg",
+  "sha256": "24cc44c78fd11d111445ef4dc6b5c15616015f89c31d014df4b0b3f7caaf9c3a",
+  "drive_id": "101GVUe8_1hFoGputsYJg0YCLXFmwBdj5",
   "added": "2027-01-01",
   "by": "session 3, common parts"
  },
  {
-  "path": "05_production/common_parts/shop_sheet.jpg",
-  "sha256": "24cc44c78fd11d111445ef4dc6b5c15616015f89c31d014df4b0b3f7caaf9c3a",
-  "drive_id": "101GVUe8_1hFoGputsYJg0YCLXFmwBdj5",
+  "path": "05_production/common_parts/room_sheet.jpg",
+  "sha256": "c6195eb83ac63928770339377f7663c7ddedf648fb30444528e6a91f77bbfda3",
+  "drive_id": "1OEQ8XirLiUoHyHA-rLNgVFsjZWpXTt7J",
   "added": "2027-01-01",
   "by": "session 3, common parts"
  }

@@ -49,11 +49,14 @@ const felt = (K, col, band) => {
   const O = Array.from({length: 120}, (_, i) => { const a = i / 120 * 2 * Math.PI, r = Math.max(hit(A[0], a), hit(A[1], a)); return [ctr[0] + Math.cos(a) * r, ctr[1] + Math.sin(a) * r]; }), f = (keep) => { if (!keep) K.c.beginPath(); O.forEach((z, i) => i ? K.c.lineTo(z[0], z[1]) : K.c.moveTo(z[0], z[1])); K.c.closePath(); };
   K.shaded(K.c, f, col, K.L, K.k * .8); K.c.save(); f(); K.c.clip(); K.poly(K.c, K.hull([...ringY(K, .96, .58), ...ringY(K, .95, .86)])); K.fill(K.c, band); K.ink(K.c, K.lw * .75); K.c.restore(); f(); K.ink(K.c, K.lw);
 };
-const strand = (K) => { const h = K.p.hang?.hair || [0, 0], d = (K.p.hatDown || 0) * .62, a = [[.16, 1.36, 0], [.09, 1.72, 0], [.27, 1.86 + h[1], 0], [.4 + h[0], 1.82 + h[1], 0], [.47 + h[0], 1.72 + h[1], 0]].map(([x, y, z]) => K.P([x, y - d, z])); K.curve(K.c, a); K.ink(K.c, K.lw * .8); };
+// seen from behind with the head bent, the strand grows a little so that it still shows above the crown
+const strand = (K) => { const h = K.p.hang?.hair || [0, 0], bk = K.clamp(-K.view([0, 0, 1])[2] * 3), up = K.view([0, 1, 0]), lift = 1 + 1.7 * bk * (1 - Math.hypot(up[0], up[1])), d = (K.p.hatDown || 0) * .62, a = [[.16, 1.36, 0], [.09, 1.72, 0], [.27, 1.86 + h[1], 0], [.4 + h[0], 1.82 + h[1], 0], [.47 + h[0], 1.72 + h[1], 0]].map(([x, y, z]) => K.P([x, 1.36 + (y - 1.36) * lift - d, z])); K.curve(K.c, a); K.ink(K.c, K.lw * .8); };
+// hair on the nape: lower when he is seen from behind, gradually
+const NAPE0 = line([[0, .47], [35, .46], [60, .34], [80, .2], [92, .1], [115, -.15], [180, -.3]]), NAPE1 = line([[0, .47], [35, .46], [60, .34], [80, .2], [92, .1], [115, -.2], [180, -.47]]);
 export const DETECTIVE = {
   skin: '#ffffff', skin2: '#ffffff', neckC: '#ffffff', top: '#d9ab6a', torso: [[-.5, .225, .19], [-.1, .2, .168], [.3, .178, .148], [.85, .17, .13], [1, .125, .1], [1.05, .08, .075]], brow: 1.45, pupil: .3, pupilTall: 1.48, lid: '#fff',
   eye: {u: .405, v: -.12, a: .32, b: .325}, glasses: {r: 1}, nose: {r: 0, out: 1, v: 0}, mouthV: -.64, open: .34,
-  hair: {c: '#121018', r: 1.0, line: line([[0, .47], [35, .46], [60, .34], [80, .2], [92, .1], [115, -.15], [180, -.3]])},
+  hair: {c: '#121018', r: 1.0, line: (a, s, K) => { const k = K ? K.clamp((-K.view([0, 0, 1])[2] - .3) * 3) : 0; return mix(NAPE0(a), NAPE1(a), k); }},
   hat: {back: (K) => brim(K, 1, '#7a5234', 1.34, .4, .2), front: (K) => { strand(K); under(K, .96, .58, () => felt(K, '#7a5234', '#86233a')); brim(K, 0, '#7a5234', 1.34, .4, .2, .22, .93); }},
   cloth: (K) => { K.patch([[-24, 1.06], [0, .62], [24, 1.06]], '#fff', .5); K.patch([[-7, .98], [-5, .86], [-9, .68], [0, .6], [9, .68], [5, .86], [7, .98]], '#86233a', .5); K.line([[2, .6], [4, .2], [4, -.48]], .6); for (const s of [1, -1]) K.patch([[s * 22, 1.06], [s * 2, .6], [s * 30, .68], [s * 24, .78], [s * 44, .82], [s * 46, 1.06]], '#e7c38d', .6); K.patch([[-180, .26], [180, .26], [180, .37], [-180, .37]], '#7a5234', .5); K.patch([[-10, .24], [-10, .39], [12, .39], [12, .24]], '#fdb528', .6); for (const v of [.5, .1]) for (const a of [-16, 20]) K.dot(a, v, .009, INK); for (const s of [1, -1]) K.line([[s * 34, -.06], [s * 62, -.02]], .5); },
 };
