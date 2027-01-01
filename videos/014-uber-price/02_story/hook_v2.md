@@ -13,15 +13,15 @@ Times are estimates at the pace of the approved voice (the present hook: 86 word
 ---
 
 ## Version A · The pumpkin
-**Idea:** one man runs through time. In 2011 the app warns him before he pays double; today he gets a price and no warning. Same man, same gesture, one thing missing.
-**Chain:** double, BUT he is warned → today no warning, SO he trusts the discount → BUT next door it is cheaper → SO where does the gap come from → not from his face, says Uber, BUT chance can play → SO how is it decided?
+**Idea:** one man runs through time. In 2011 the app warns him before he pays double; today he gets one price and nothing to accept. Same man, same gesture, one thing missing.
+**Chain:** double, BUT he is warned → today nothing to accept, SO he trusts the discount → BUT next door it is cheaper → SO where does the gap come from → not from his face, says Uber, BUT chance can play → SO how is it decided?
 88 words, about 38 s. Two questions, the first before 30 s.
 
 | Time | Line | What we see, second by second | Camera: what it reveals | Sound |
 |---|---|---|---|---|
 | 0:00–0:05 | NARRATOR (hook): Halloween night, 2011. This pumpkin could pay double to get home [F070]. | 0 s: rain; a man with a pumpkin for a head runs straight at us, Nina (witch hat) one step behind, both phones lit, same dot on both maps. 2 s: he slips, catches a lamp post; a car passes, full. 4 s: another one, full; its water hits him. Far off, Sam's headlights | Runs backwards in front of him at knee height; at 4 s he stops, the camera does not: it slides past his shoulder and finds the whole street full of costumes with an arm up | rain, running shoes, one splash; no crowd noise |
 | 0:05–0:09 | NARRATOR (tension): But the app warns him first. And he has to say yes [F038]. | 5 s: his screen fills with a large "2x" and a button YES. 6 s: he looks at Nina; she is already shivering. 7 s: water runs out of the pumpkin's eye. 8 s: his thumb comes down | From his face down to the screen, in one move: we learn why he stopped. Closer and closer to the button, until it fills the picture | rain goes dull, one heartbeat of silence, a heavy click |
-| 0:09–0:14 | NARRATOR (reveal): Today, no warning. Just one price [F041]. Leo sees eighty-nine dollars [F058]. | 9 s: on the click the button becomes a front-door bell, same round shape, same place. 10 s: the same thumb leaves it; the pumpkin comes off: it is Leo, today, dry. 12 s: his phone: no "2x", only UBER and $89.05, $98.95 crossed out | Match on the round shape, then backs away from the thumb: another place, another time, same man. It stops when the price can be read | click becomes a doorbell; the rain is cut dead |
+| 0:09–0:14 | NARRATOR (reveal): Today, no 2x to accept. Just one price [F041]. Leo sees eighty-nine dollars [F058]. | 9 s: on the click the button becomes a front-door bell, same round shape, same place. 10 s: the same thumb leaves it; the pumpkin comes off: it is Leo, today, dry. 12 s: his phone: no "2x", only UBER and $89.05, $98.95 crossed out | Match on the round shape, then backs away from the thumb: another place, another time, same man. It stops when the price can be read | click becomes a doorbell; the rain is cut dead |
 | 0:14–0:17 | CH05 (irony): Ha! I got almost ten dollars off [F058]! *(voice already approved, L01.01.03)* | 14 s: he kisses his phone. 15 s: dances down one step, misses the next. 16 s: grabs the door frame between the two houses | Follows the dance sideways, and by going too far finds the next door: open, Nina in it | shoe on a step, a small bump |
 | 0:17–0:20 | NARRATOR (irony): And Nina, next door, no discount, sees sixty-six [F059]. | 17 s: Nina eats an apple, turns her phone with one finger: $65.95. 18 s: Leo looks at hers, at his, at hers. 19 s: his party smile falls, then the pumpkin under his arm falls too | Stays behind Leo's shoulder: we discover her price when he does; slow push between the two phones | a bite of apple; the pumpkin, hollow |
 | 0:20–0:24 | NARRATOR (calm): Invented neighbors, real prices. Two different trips, Uber says [F013]. | 20 s: Leo and Nina turn into pencil lines, the two prices keep their colour. 21 s: first label. 23 s: second label, same size. Leo's pencil hand still shakes his phone, as if the price would drop | Still: the only rest of the hook, it is a sentence to read | pencil on paper, two soft stamps |
@@ -31,6 +31,7 @@ Times are estimates at the pace of the approved voice (the present hook: 86 word
 
 **Into B02.01:** the merchant lifts his hat in the daylight of the next page: "Picture a merchant with no price tags."
 **Answers later:** the twenty-three dollars: B08.01 (three causes, and nobody outside can say which one); how Uber decides: the whole film, closed in B08.01.
+**Central, 2027-01-01:** "no warning" was refused: Uber says its app still tells riders when prices are higher than usual ([help page](https://help.uber.com/h/34212e8b-d69a-4d8a-a923-095d3075b487)). What left the screen in 2016 is the multiplier and its pop-up [F041].
 **To record:** 7 new lines; 2 existing ones are kept.
 
 ---
@@ -66,4 +67,4 @@ Times are estimates at the pace of the approved voice (the present hook: 86 word
 | Shown early, told later | Halloween (B03.02), the hat, the die | the die (B05.02), the smile: B05.02 loses part of its surprise |
 | Risk | two times in 12 s: the match on the button must be perfect | the viewer may think the die made Leo's price; 0:13 must show that it passes him by |
 
-**Preference: A.** It opens on a real event, the missing warning is the turn of the whole film (rule in 2011, result since 2016), and the button that becomes a doorbell is a film idea, not a drawing. To strengthen it: "UBER" readable on the phone from the first second.
+**Preference: A.** It opens on a real event, the missing button is the turn of the whole film (rule in 2011, result since 2016), and the button that becomes a doorbell is a film idea, not a drawing. To strengthen it: "UBER" readable on the phone from the first second.

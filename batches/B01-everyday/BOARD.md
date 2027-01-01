@@ -3,7 +3,7 @@ Subject and everyday moment: three things people did this week: ask for a ride, 
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
-Now: new hook for 014 (two texts, script session) and, at the same time, the cinema kit in style A (animatic session). Then Franco chooses the text.
+Now: Franco chooses the new hook of 014, A the pumpkin or B the die (`02_story/hook_v2_fr.md`). At the same time: cinema kit and proof scene (animatic session).
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
