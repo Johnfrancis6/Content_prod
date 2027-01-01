@@ -9,8 +9,8 @@ Now: step 3 for 014, session 2 Script. Franco's go-ahead: « F, lance le script 
 |---|---|---|---|---|
 | 1 Subjects | set-up session | accepted: Franco chose 2, 3, 7 | D-157 | |
 | Characters | set-up session | approved by Franco | D-158 to D-165 | |
-| 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | accepted; **P approved by Franco** (D-170): title How Uber Decides What You Pay, thumbnail F; last: facts on Uber's beginnings | fd91f8c | |
-| 3 Script (014) | | opens when the history facts are in | | |
+| 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | accepted; **P approved by Franco** (D-170): title How Uber Decides What You Pay, thumbnail F; 11 facts on Uber's beginnings added (F062 to F072) | fd91f8c | |
+| 3 Script (014) | to open by central | facts checked by central: `counter_check.md`, facts v2, 74 facts | | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
@@ -60,7 +60,12 @@ Numbers in "Do it in your head" are examples, not facts.
 - F023 rests on one outlet (The Capitol Forum) that quotes Uber's spokesperson; one web search found no second source. Say "Uber told The Capitol Forum" in the source list, not "everyone knows".
 - Accepted: pairs A, C, D. **Refused: the thumbnail of pair B.** One phone with the old price crossed out and "10% OFF. $23 MORE." reads as "the discount raised the price", which our facts deny (F022) and packaging_fr.md forbids. Expected: both prices visible, two phones, so that "$23 more" is clearly "than the other rider". **Corrected and accepted** (0cb3f31).
 - Asked next: one sketch per thumbnail, 1280x720, from the code rig, so that Franco chooses on pictures. Sketches, not final thumbnails.
-- Independent check of the other facts (`counter_check`): at step 3, before Franco reads the script.
+- **Independent check done by central (facts v2):** 61 facts with a verdict in `counter_check.md`. Nothing false. Added: F073, Uber's own page says it tests price changes on randomly selected riders and drivers (F023 no longer rests on one outlet); F074, the end of the Sandy story (never F040 alone).
+
+## For the script, from central (2027-01-01)
+- Title and thumbnail: F shows Kalanick, the city, a map. So: both prices in the first seconds, and the title's question answered at the end.
+- Kalanick appears before 2:00, in a short history part: 2010, a black car, dearer than a taxi (F066, F067); in 2011 a price you could work out yourself, $8 then $4.90 a mile (F069); Halloween 2011, up to double (F070); 2016, one price on the screen, no reasons (F041). He left in 2017 and 2019 (F071, F072): never beside a 2026 price, test or accusation. He does not speak.
+- This history is the turn of the film: from a price with a rule to a price without a visible rule.
 
 ## Last hand-off (overwrite)
 From / to: 1 Subject / 0 Central

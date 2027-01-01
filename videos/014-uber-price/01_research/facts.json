@@ -1,6 +1,6 @@
 {
  "video": "014-uber-price",
- "version": 1,
+ "version": 2,
  "sources": [
   {
    "id": "SRC01",
@@ -408,6 +408,28 @@
    "file": "sources/SRC38_a_peek_under_the_hood_at_uber.html",
    "sha256": "47a69dd578a85e59cba9ef6fdb41c588799d1ef768358b512eb96419bac64181",
    "read_in_full": false
+  },
+  {
+   "id": "SRC39",
+   "kind": "primary",
+   "title": "New product pilots",
+   "publisher": "Uber",
+   "url": "https://www.uber.com/us/en/marketplace/open-marketplace/new-product-pilots",
+   "accessed": "2027-01-01",
+   "file": "sources/SRC39_new_product_pilots.html",
+   "sha256": "ef00be058323b5c4e41cb99d8f1b3d59277707ef2450509aeec0705225601b78",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC40",
+   "kind": "primary",
+   "title": "Hurricane Sandy pricing update",
+   "publisher": "Uber",
+   "url": "https://www.uber.com/us/en/blog/hurricane-sandy-pricing-update/",
+   "accessed": "2027-01-01",
+   "file": "sources/SRC40_hurricane_sandy_pricing_update.html",
+   "sha256": "86403df6a471c62d09e851ce10d2534f77b9957b12f63a237985eb709fefd9f5",
+   "read_in_full": false
   }
  ],
  "facts": [
@@ -441,7 +463,7 @@
    "risk": "sensitive",
    "wording": "'In a Consumer Reports test...'. Uber AND Lyft together, discounts included; not 'everyone pays 42 percent more'. Uber disputes the method: for Uber these are not the same trips (F013)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F003",
@@ -457,7 +479,7 @@
    "risk": "sensitive",
    "wording": "June press articles that say 'about 50 percent' use the old figure; never use it",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F004",
@@ -489,7 +511,7 @@
    "risk": "sensitive",
    "wording": "Uber: the time of a screenshot is not the time of the request (F014)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F006",
@@ -505,7 +527,7 @@
    "risk": "sensitive",
    "wording": "Say 'before any discount'",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F007",
@@ -521,7 +543,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F008",
@@ -537,7 +559,7 @@
    "risk": "sensitive",
    "wording": "Uber disputes the method: for Uber these are not the same trips (F013)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F009",
@@ -553,7 +575,7 @@
    "risk": "sensitive",
    "wording": "Uber disputes the method: for Uber these are not the same trips (F013)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F010",
@@ -569,7 +591,7 @@
    "risk": "sensitive",
    "wording": "Useful against exaggeration: most riders on this route saw the same price",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F011",
@@ -585,7 +607,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F012",
@@ -601,7 +623,7 @@
    "risk": "sensitive",
    "wording": "Its volunteers 'not representative of the U.S. population', same paragraph. The limit must be said or shown in the film",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F013",
@@ -617,7 +639,7 @@
    "risk": "sensitive",
    "wording": "Uber says",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F014",
@@ -633,7 +655,7 @@
    "risk": "sensitive",
    "wording": "Uber says",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F015",
@@ -649,7 +671,7 @@
    "risk": "sensitive",
    "wording": "Uber says. Never write that Uber watches the viewer",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F016",
@@ -665,7 +687,7 @@
    "risk": "sensitive",
    "wording": "Uber says; partial data, before discounts",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F017",
@@ -697,7 +719,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F019",
@@ -713,7 +735,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F020",
@@ -729,7 +751,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F021",
@@ -745,7 +767,7 @@
    "risk": "sensitive",
    "wording": "Personal data and discounts: acknowledged by Uber. Personal data and base price: denied by Uber",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F022",
@@ -761,7 +783,7 @@
    "risk": "sensitive",
    "wording": "Uber says",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F023",
@@ -777,7 +799,7 @@
    "risk": "sensitive",
    "wording": "Uber's own statement to The Capitol Forum: the strongest fact of the film, admitted by the company",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F024",
@@ -793,7 +815,7 @@
    "risk": "sensitive",
    "wording": "Uber says; always beside F023",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F025",
@@ -809,7 +831,7 @@
    "risk": "sensitive",
    "wording": "According to internal documents obtained by The Capitol Forum",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F026",
@@ -825,7 +847,7 @@
    "risk": "sensitive",
    "wording": "One unnamed source of The Capitol Forum. So the tests alone do not explain a 42 percent gap",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F027",
@@ -841,7 +863,7 @@
    "risk": "sensitive",
    "wording": "According to internal documents obtained by The Capitol Forum",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F028",
@@ -857,7 +879,7 @@
    "risk": "sensitive",
    "wording": "According to an internal document seen by The Capitol Forum; Uber answers F029. Routes, not persons",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F029",
@@ -873,7 +895,7 @@
    "risk": "sensitive",
    "wording": "Uber says; always beside F027 and F028. It answers about personal information, not about the routes",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F030",
@@ -889,7 +911,7 @@
    "risk": "sensitive",
    "wording": "Uber: some are only comparisons with usual prices",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F031",
@@ -905,7 +927,7 @@
    "risk": "sensitive",
    "wording": "Consumer Reports believes; Uber denies. 87.6 percent were not in this group",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F032",
@@ -921,7 +943,7 @@
    "risk": "sensitive",
    "wording": "Uber: 'Fares lower than usual' is a comparison, not a discount",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F033",
@@ -953,7 +975,7 @@
    "risk": "sensitive",
    "wording": "Offers, not base prices. Uber says its practice has not changed",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F035",
@@ -1047,9 +1069,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "Only with F074: the next day higher prices came back, all for the drivers",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F041",
@@ -1065,7 +1087,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F042",
@@ -1097,7 +1119,7 @@
    "risk": "sensitive",
    "wording": "Only with F044 in the same breath",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F044",
@@ -1113,7 +1135,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F045",
@@ -1129,7 +1151,7 @@
    "risk": "sensitive",
    "wording": "Depending on the market",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F046",
@@ -1145,7 +1167,7 @@
    "risk": "sensitive",
    "wording": "Uber says; insurance excluded",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F047",
@@ -1161,7 +1183,7 @@
    "risk": "sensitive",
    "wording": "Insurance included; 12 in-person tests in Portland, driver beside the rider. Uber contests",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F048",
@@ -1177,7 +1199,7 @@
    "risk": "sensitive",
    "wording": "Uber says. 15 percent in Texas, 17 in Florida",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F049",
@@ -1193,7 +1215,7 @@
    "risk": "sensitive",
    "wording": "Uber: a lot of its part goes to insurance. Do not name the driver",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F050",
@@ -1209,7 +1231,7 @@
    "risk": "sensitive",
    "wording": "UK. The mean stayed at 25 percent, which supports Uber's claim: say both",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F051",
@@ -1225,7 +1247,7 @@
    "risk": "sensitive",
    "wording": "UK",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F052",
@@ -1289,7 +1311,7 @@
    "risk": "sensitive",
    "wording": "A study: say it accuses nobody",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F056",
@@ -1305,7 +1327,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F057",
@@ -1321,7 +1343,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F058",
@@ -1337,7 +1359,7 @@
    "risk": "sensitive",
    "wording": "'On one Florida route tested by Consumer Reports...'. Same route, 'nearly the same time'. Uber disputes the method: for Uber these are not the same trips (F013)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F059",
@@ -1353,7 +1375,7 @@
    "risk": "sensitive",
    "wording": "'On one Florida route tested by Consumer Reports...'. Same route, 'nearly the same time'. Uber disputes the method: for Uber these are not the same trips (F013)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F060",
@@ -1376,7 +1398,7 @@
     ],
     "code": "calc/F060.py"
    },
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F061",
@@ -1399,7 +1421,7 @@
     ],
     "code": "calc/F061.py"
    },
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F062",
@@ -1415,7 +1437,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F063",
@@ -1431,7 +1453,7 @@
    "risk": "normal",
    "wording": "Say 'co-founder', never 'the founder'. Same filing: 'Mr. Camp co-founded Uber'. TechCrunch in 2010 (SRC36) also counts Oscar Salazar, who helped build the prototype: do not say 'the two founders'.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F064",
@@ -1447,7 +1469,7 @@
    "risk": "normal",
    "wording": "The company's own version, written by Kalanick in December 2010. Attribute it ('the way Kalanick tells it'). A 2011 article (SRC38) tells another origin: Camp had spent $800 on three cab rides on a New Year's Eve. By every version the idea is Camp's, not Kalanick's.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F065",
@@ -1463,7 +1485,7 @@
    "risk": "normal",
    "wording": "Company's own version; a 2011 article says June 2010 (SRC38). Safe wording: 'in the spring of 2010' or 'around the start of June 2010'. A test with 3 cars had run in New York in January 2010 (SRC33).",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F066",
@@ -1479,7 +1501,7 @@
    "risk": "normal",
    "wording": "'a nice black limo' in the same article. Not taxis, and not private drivers in their own cars: that came later.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F067",
@@ -1495,7 +1517,7 @@
    "risk": "normal",
    "wording": "Press estimate at launch. In July 2011 the company itself estimated about 40 percent more than a cab (F068). Say 'more expensive than a taxi'; give a figure only with its date.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F068",
@@ -1511,7 +1533,7 @@
    "risk": "normal",
    "wording": "The company's estimate, San Francisco. Other estimate: F067.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F069",
@@ -1527,7 +1549,7 @@
    "risk": "normal",
    "wording": "Trips around town; time fee of $1.25 a minute when the car is not going above 11 mph. Good contrast with the upfront price of 2016 (F041).",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F070",
@@ -1543,7 +1565,7 @@
    "risk": "normal",
    "wording": "Company's own post; it gives no year, but Friday 10/28 falls in 2011. Uber's reason: 95 percent of requests found no car the Halloween before. Do not say 'the first time': not proven. Links the early days to F037 to F040.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F071",
@@ -1559,7 +1581,7 @@
    "risk": "normal",
    "wording": "He was not the first: Ryan Graves was, and the change was announced on December 22, 2010 (SRC36). He resigned on June 20, 2017 after large investors asked him to (SRC37).",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F072",
@@ -1575,7 +1597,39 @@
    "risk": "normal",
    "wording": "So the price tests of 2026 (F023) came long after him: never link them to him. The filing says there was no disagreement with the company.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F073",
+   "type": "fact",
+   "claim": "Uber's own website says it regularly measures how pricing changes perform on randomly selected groups of drivers and riders",
+   "value": null,
+   "unit": null,
+   "as_of": null,
+   "quote": "We periodically measure how new features, pricing changes, or special offers perform for randomly selected groups of drivers and riders",
+   "source": "SRC39",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Uber says it itself: best source beside F023. The page has no date: give none",
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F074",
+   "type": "fact",
+   "claim": "The day after, Uber put higher prices back in New York and gave up its own fee: the whole fare went to the drivers",
+   "value": null,
+   "unit": null,
+   "as_of": "2012-11-01",
+   "quote": "Uber will waive all of its own fees with 100% of the fare going directly to the drivers",
+   "source": "SRC40",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Always with F040. Paying drivers double for one day had cost Uber over $100,000, by its own account",
+   "calc": null,
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],
