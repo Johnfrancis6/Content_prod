@@ -11,15 +11,21 @@ For every block session of 014 and after. Rules of staging: `docs/v4/camera.md`.
 | `sets/street.mjs` | the street of Leo (12) and Nina (14), evening, usable in both directions |
 | `scenes/two_prices.mjs` | the proof: read it first, it is the example |
 
-## Use
+## From zero to a 5 s scene (tested 2027-01-01 from a clean clone: set-up 6 s, 5 s of film 18 s)
+Give **full paths** for OUT and the voice (`clip.sh` changes folder). `S` = your scratch folder.
 ```
-cd system/cinema
-node render.mjs scenes/my_scene.mjs OUT --at 7.2,9.5        # a few pictures (jpg, 1920x1080)
-./clip.sh scenes/my_scene.mjs OUT voice.flac out.mp4 6.9 14.1   # whole scene with the voice; also writes OUT.cam.json
-../bin/wd-camera OUT.cam.json                               # speeds that hurt
-node sheets_cli.mjs OUT                                     # sheets: every angle, face, hand
+bash docs/v3/setup.sh                                                       # once, from the root of the repo (brings the handwriting font)
+rclone copyto wddrive:videos/014-uber-price/04_audio/voice.flac $S/voice.flac   # sha256 in videos/014-uber-price/media.json
+cd system/cinema && cp scenes/starter.mjs scenes/b02.mjs                    # 5 s, one character, one cut, 3 rests, its plan
+node render.mjs scenes/b02.mjs $S/look --at 39.2,41.5,42.4,43.5             # a few pictures: look at them first
+./clip.sh scenes/b02.mjs $S/b02 $S/voice.flac $S/b02.mp4 39.2 5             # all frames + voice; last numbers: start, seconds. Writes $S/b02.cam.json
+node plan.mjs scenes/b02.mjs $S/b02.plan.json && ../bin/wd-camera $S/b02.cam.json --plan $S/b02.plan.json   # must say 0 to correct
+node sheets_cli.mjs $S/sheets                                               # every angle, face, hand, person
 ```
-Time = seconds of the film, the same as `words.json`. Lips: `characters/lipsync.py`, then keep the scene's part as `[[open, shape], ...]` at 30 a second.
+- Time = seconds of the film, the same as `words.json` and `blocks.json` (`04_audio/`). Lips: `python3 ../characters/lipsync.py part.wav`, then keep `[[open, shape], ...]` at 30 a second beside the scene.
+- Drafts: `--size 960x540`. Part only: `--from s --to s`. OUT is never emptied: delete it when the scene gets shorter, or old pictures enter the film.
+- Full size costs 0.1 to 0.25 s a picture on this machine: 3 to 8 min for one minute of film.
+- Renders go to Drive and `media.json`; plan and track JSON stay out of git (`wd-ci` refuses them).
 
 ## A scene
 ```js
@@ -48,29 +54,91 @@ export const cast = (t, cam) => [{look: LEO, light: {at: [1.9, 2.2, -.4], warm: 
 `rig([[from, to, {pos, to, fov, focus}], ...], t)` in `camera.mjs`: locked between `from` and `to`, travels between two rests. In a place: `geo: [x, y, z]` backs away from a point at an even rate, `lead: 1.6` looks at the goal first, `via` passes by a point.
 Export `SHOTS` (one `rig` list per shot) and `PLAN` (one entry per shot: from, to, type, why, angle, eye_out, eye_in, link); `node plan.mjs scenes/x.mjs plan.json` writes the plan with its `hold`, then `../bin/wd-camera TRACK --plan plan.json`.
 Examples: `scenes/two_prices.mjs` (4 shots), `scenes/hook.mjs` (the whole hook of 014, 14 shots, lips in `hook.lips.json`).
-Water thrown by a wheel: `water(...)` in `weather.mjs` (one liquid: tongues that melt together, drops, `hit` = the round thing it bursts on). A place seen in the picture: `inView` in `hook.mjs` puts a phone where the eye must find it.
+A place seen in the picture: `inView` in `hook.mjs` puts a phone where the eye must find it.
 
-## Parts for hook A (014)
-All of them play in `scenes/hook_parts.mjs`, one second each: copy from there.
-| Part | Where |
-|---|---|
-| run or walk, slip, dance a step | `acting.mjs`: `gait(metres, {run: 1})`, `slip(t, t0)`, `dance(t)`, spread over the state |
-| pumpkin on the head, in the hands, under the arm, on the ground | `cast.mjs` `LEO_PUMPKIN`; `props.mjs` `pumpkinAt(place, radius, rotation)` |
-| Nina as a witch, costumed extras | `NINA_WITCH`, `EXTRA(number, 1)`: the same number is always the same person |
-| costumes that read from behind | `EXTRA(0 to 5, 1)`: ghost, pirate, witch, mummy, pumpkin, green witch; `MUMMY` is the detective, round glasses |
-| a person becomes pencil lines, the phone keeps its colour | `pencil: 0 to 1` beside `look` in the cast |
-| light of each place | `street({mood: 'rain' or 'dusk' or 'night', halloween: 1})`, `shop`, `mapTable`, `notebook`, `stall` in `sets/details.mjs` |
-| rain, water thrown | `weather.mjs`, called in `over` |
-| cars | `street({cars})` lights on us, `street({side})` passing |
-| "2x" and YES, then the doorbell | `hands.mjs` `surge({press})`; `details.mjs` `doorbell({press})` |
-| go through the crack | `details.mjs` `crack(...)` given by `portal` with the scene behind the wall |
-| hat pulled down | `hatDown: 0 to 1` in the state |
-| the die | `props.mjs` `dieAt(place, size, rotation)` |
-| notebook, hand that writes, page that turns on the next place | `notebook({lines, turn, under: cam.hole})`, `penHand`, `portal` without `poly` |
+## What exists
+| | What | Where |
+|---|---|---|
+| Places | street of Leo and Nina, both directions, `mood` rain, dusk, night, `halloween` | `sets/street.mjs` `street` |
+| | dark shop; table with the map of little cars; market stall by day; the bell of a door | `sets/details.mjs` `shop` + `shopFront`, `mapTable`, `stall` + `stallFront`, `streetBell`, `doorbell` |
+| | notebook: lines that write themselves, page that turns on the next place | `notebook({lines, turn, under: cam.hole})`, `lineWidth` (where the pen must be) |
+| People | LEO, NINA, SAM, MERCHANT, DETECTIVE | `cast.mjs` |
+| | extras: the same number is always the same person; `EXTRA(n, 1)` in costume, 0 to 5 read from behind (ghost, pirate, witch, mummy, pumpkin, green witch) | `EXTRA` |
+| Costumes | Leo pumpkin, Nina witch, detective as mummy or postman | `LEO_PUMPKIN`, `NINA_WITCH`, `MUMMY`, `POSTMAN` |
+| Props | pumpkin, die | `props.mjs` `pumpkinAt`, `dieAt(place, size, rotation)` |
+| Held | phone, paper, coupon, apple, book, letter, pen, door handle, wheel; free hand: relax, open, flat, point, fist | `hands.mjs` `OBJ`, `hand:` |
+| Screens | price of today, with or without the old one; the 2x of 2011 | `hands.mjs` `ride`, `surge` |
+| Faces | calm, smug, joy, doubt, wonder, worry, sad, stern, dry, amused, think, closed; mix your own with `{from: 'calm', ...}` | `acting.mjs` `FACES` |
+| Body | run, walk, slip, dance; gesture with weight; there and back; cloth that follows; eyes, head, blinks | `gait`, `slip`, `dance`, `act`, `pulse`, `lag`, `look`, `blinks` |
+| State | `hatDown` 0 to 1, `glint: {u, side}`, `wink: [left, right]`; beside `look`: `pencil` 0 to 1, `shadow: false`; `look: {...X, pov: 1}` = arms only | `puppet.mjs`, `stage.mjs` |
+| Weather | rain, small splash, water thrown by a wheel | `weather.mjs` `rain`, `splash`, `water`, called in `over` |
+| Passages | click to bell (same round shape); into pencil; through a crack; the die that leads; page that turns | `hook.mjs` at 8.60, 21.28, 27.06, 32.44, 37.56 |
 
-## Limits today
-- Arms of a person standing behind another never cross in depth with that person: characters are sorted one by one. Two hands on one object, a hug, a seat: to be staged or added.
-- No seated pose, no lying body. Kalanick is not drawn.
+Copy from `scenes/hook.mjs` (finished), `scenes/hook_parts.mjs` (each part alone, one second), `scenes/two_prices.mjs` (dialogue with two phones).
+
+## What Franco and central accepted or refused (times in hook v3)
+Franco's words: D-174, D-175, D-176 in `docs/DECISIONS.md`. The rest was asked by central on hook v1 and v2.
+1. **The camera rests when there is something to see** (Franco). Good: 19.02 to 19.34, she turns her phone. Travels between two rests stay frank. Floating on a face: refused.
+2. **Each shot has its own angle, for visibility and a point of view** (Franco). Good: 32.84, at the height of the little cars; 36.20, over his shoulder. People in a row seen from the front: refused (« du simple theatre »).
+3. **Blocking sheet first**: two small pictures per shot, one line each, seen by central before you draw.
+4. **The detective's look comes in a silence, never under a line; then we see him write** (Franco). Good: 34.00 to 36.20. Not enough silence in your block: ask central before drawing.
+5. **Passages soft at both ends, not hurried** (Franco). Good: the page, 37.56 to 38.65.
+6. **A price is big**: 7 % of the height at least, nothing in front of it. Good: 12.28, and 21.62 to 22.10 where the camera comes closer for it.
+7. **Water is one liquid, not separate strokes.** Good: 4.24 to 4.95.
+8. **A mask slides up in front of the face, never through the head.** Good: 10.80 to 11.30.
+9. **Same size when he runs at us**: the camera goes back with him. Good: 0.00 to 1.90.
+10. **Thin arms and hands, lids on the iris, neutral brows for the merchant, one light per place.** The detective's face is fixed: do not redraw it. The style is settled (Franco: « le style deja fais est bon »).
+
+## Block 2 starts on the last picture of the hook (39.20 s, frame 1176)
+`scenes/starter.mjs` at 39.20 is that picture: begin from it. Hook: frames 0 to 1175. Yours: from 1176.
+- Merchant at (0, 0, 0), yaw 4, lean 6, hat up (`hatDown: 0`), face `amused` with `tilt: 0`, right fist at his hat, eyes to us; he lowers the arm from about 39.45.
+- Place: `stall()` with `stallFront()`. Light from [2, 4, 3], warm .6, shade .22. Shade at the edges .12.
+- Camera: pos [0, 1.3, 2.75], to [0, 1.28, 0], fov 38, focus 2.75, ap .004, locked since 38.60. Keep it until about 40.2.
+- Difference: in frame 1175 a thin orange edge of the notebook is still around the picture, and everything is about 1 % smaller. Look at 1175 and 1176 one after the other.
+- Voice: "Picture a merchant" at 39.19.
+
+## Fragile, or not there
+- **Nobody can sit or lie down.** Two people who hug or hold the same thing: not possible. Two people close together are sorted one by one: an arm never passes behind one and in front of the other.
+- **A head raised under a hat is drawn wrong**: the hat covers the eyes, even with a small raise (merchant, detective). Until corrected, raise only the eyes (starter, 42.6).
+- **The stall is made for the front**: from the side, its painted town ends in the sky. Until it is widened stay within about 6 degrees.
+- **Cars are flat**: front with lights (`street({cars})`) or side passing (`side`). None opens, turns or has an inside.
+- **A hand must be able to reach**: if the arm is too short the hand leaves the object. Bring the body closer, then `lean` and `twist`.
+- **Writing**: take the place of the pen from `lineWidth`, never by eye. `penHand` is the old hand without a body: do not use it.
 - The blur is one per character, the sharpest of head, body and held object.
-- Sets: street, dark shop, map table, notebook, market stall, doorbell. The inside of a car and an office are to be built.
-- Painted backgrounds: the free image allowance of 2027-01-01 was used up, so the street is painted in code. A picture from `wd-image` can be used as `tex` of a far plane.
+- The detective from behind, close: his head is not good; use `pov` and a soft brim (hook, 36.20).
+- `label` (the white tag) lives in `hook.mjs`, not in the kit yet.
+- A figure in a picture is always drawn by code. A picture from `wd-image` can be the `tex` of a far plane.
+
+## What the film still needs (script v3)
+**A. Common: made once, before the blocks.** First = the scene that needs it first.
+| | Part | First | Also |
+|---|---|---|---|
+| 0 | Head raised under a hat: the hat goes behind the face | B02.01, he looks at the sky | every hat |
+| 1 | Stall wide enough for side angles, seen from the customers' side too; `mood` sun or rain; slate for a price | B02.01 | B03.02, B05.02 |
+| 2 | White tag (`label`, source + date, two of the same size) and the word "example" | B02.01 | nearly every scene |
+| 3 | Notebook: one page-turn passage for every chapter, double page, line crossed or circled, object pinned or laid on it, napkin | S02 to S03 | B03.01, B04.02, B05.02, B06.03, B08.01 |
+| 4 | The detective's other forms: small animal with his glasses (mouse, cat, goldfish) and work clothes (electrician, cleaner, plumber) | B02.01 | B03.03, B04.01, B06.01, B06.02, B06.04 |
+| 5 | Kalanick: one drawing from thumbnail F, silent, respectful; **Franco sees his face before it is used** | B03.01 | B04.01 |
+| 6 | Seated pose, inside of a car (back seat, dashboard), car in volume whose door opens | B03.01 | B07.01, B07.02, B08.02 |
+| 7 | Screens: map with the same dot for two phones, screen as big as the picture, back of the phone | B02.01 | B04.01, B05.01, B06.02, B06.04, B08.01, B08.02 |
+| 8 | Umbrella open and closed; big die with a blindfold; coupon drawn | B03.02 | B05.02, B06.01, B08.01 |
+| 9 | Line of customers that moves and leaves one by one | B03.02 | B05.02 |
+
+**B. One scene only: made by its block.**
+| Scene | Parts |
+|---|---|
+| B02.01 | the stall becomes a phone; road, clock, cloud, cars, people that drop into a box |
+| B03.01 | San Francisco hill, wet evening; taxi and its meter |
+| B03.02 | umbrellas that turn into cars (the Halloween street and the 2x exist) |
+| B03.03 | New York in the dark; wall switch UP / USUAL; coins; pipe "Uber's fee"; ladder |
+| B04.01 | the room inside a phone; bolt, 2x and pop-up carried out; keys |
+| B05.01 | wall of phones, lowest and highest lit |
+| B05.02 | tally marks (map and little cars exist) |
+| B06.01 | shop with a door and a bell; lamp hugged with two arms; file with a winged horse |
+| B06.02 | two living rooms side by side; third rider; party horn |
+| B06.03 | desk at night; the two spirits in this kit (model: `MALIN`, `JUSTE` in `../characters/mascot_v5/rig.mjs`); scales; empty battery |
+| B06.04 | kitchen, sink, window on Sam's car; privacy switch |
+| B07.01 | envelopes, eight notes, two trays; time stop (colours fade but him and the gap) |
+| B07.02 | two calculators; the detective as an air freshener |
+| B08.01 | nine folders on an official desk |
+| B08.02 | the two neighbours get into the car (needs A6) |
