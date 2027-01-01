@@ -76,4 +76,4 @@ Film `014_b03_v1.mp4`, 91.50 to 199.27 s of the film, 30 frames a second, 3233 f
 | 195.70 to 196.75 | 5871 to 5902 | the picture becomes a drawing pinned in the notebook |
 | 196.30 to 197.65 | 5889 to 5930 | pen: "when it moves, you can see it"; 196.45 the phone drawing appears |
 | 197.88 to 198.95 | 5936 to 5968 | the page turns (fast part 198.20 to 198.50) |
-| 198.95 to 199.27 | 5968 to 5978 | the plain page "one price, 2016" fills the picture, still |
+| 198.95 to 199.27 | 5968 to 5978 | the first picture of b04 (phone as large as a room) fills the picture, still |
