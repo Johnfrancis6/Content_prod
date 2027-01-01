@@ -22,7 +22,7 @@ export const noise = (t, seed = 0) => { const i = Math.floor(t), u = ease(t - i)
 const at = (p, t) => typeof p === 'function' ? p(t) : p;
 export const look = (looks, t, delay = 0, d = .1) => { let i = 0; while (i + 1 < looks.length && t >= looks[i + 1][0] + delay) i++; const b = at(looks[i][1], t); if (!i) return b; const u = soft((t - looks[i][0] - delay) / d); return u >= 1 ? b : mix(at(looks[i - 1][1], t), b, u); };
 // blinks: on each change of look, and every 2.5 to 4.5 s
-export const blinks = (looks, t, seed = 1) => { const one = (b) => { const u = t - b; return u < 0 || u > .22 ? 0 : u < .07 ? u / .07 : u < .1 ? 1 : 1 - (u - .1) / .12; }; let m = 0; looks.slice(1).forEach(([b], i) => { if (i % 2 === 0) m = Math.max(m, one(b)); }); const k = Math.floor(t / 3.4); return Math.max(m, one(k * 3.4 + 2.4 * hash(k + seed * 31))); };
+export const blinks = (looks, t, seed = 1) => { const one = (b) => { const u = t - b; return u < 0 || u > .22 ? 0 : u < .07 ? u / .07 : u < .1 ? 1 : 1 - (u - .1) / .12; }; let m = 0; looks.slice(1).forEach(([b], i) => { if (i % 2 === 0) m = Math.max(m, one(b)); }); const k = Math.floor(t / 3.4); const own = k * 3.4 + 2.4 * hash(k + seed * 31); return looks.slice(1).some(([b]) => Math.abs(b - own) < .7) ? m : Math.max(m, one(own)); };
 
 // Faces. lid: how much of the eye the upper lid covers (0 wide, 1 closed); low: lower lid; tilt: lid slope, + = stern, - = sad; brow: [height, slope]; L = their left.
 export const FACES = {

@@ -32,7 +32,7 @@ export const pose = (look, st) => {
   const neck = add(C, out(ch, [0, .055 * H, .01])), hc = add(neck, out(turn(ch, [0, -s.lean * .5, -s.side * .4]), [0, .285 * H, .03 + (s.head?.out || 0)]));
   let hy = s.head?.yaw || 0, hp = s.head?.pitch || 0;
   const aimed = (pt, m = ch) => { const d = into(m, norm(sub(pt, hc))); return [Math.atan2(d[0], d[2]) / D, -Math.asin(clamp(d[1], -1, 1)) / D]; };
-  if (s.aim) { const [a, b] = aimed(s.aim); const k = s.aimK ?? .8; hy += clamp(a * k, -78, 78); hp += clamp(b * k, -38, 38); }
+  if (s.aim) { const [a, b] = aimed(s.aim); const k = s.aimK ?? .8; hy += clamp(a * k, -78, 78); hp += clamp(b * k, -34, 24); }
   const head = turn(ch, [hy, hp, s.head?.roll || 0]);
   return {...s, H, base, pel, ch, P0, P1, C, T, neck, hc, headF: head, chestAt: (v) => add(C, out(ch, mul(v, H)))};
 };
@@ -88,7 +88,7 @@ const legs = (c, cam, look, p, L, which) => {
 
 export const draw = (c, cam, look, state, light = {}) => {
   const p = state.hc ? state : pose(look, state), H = p.H, hcS = cam.p(p.hc), R = look.hr || HR, k = cam.F / hcS[2] * R * H, lw = k * .062;
-  if (hcS[2] < .15) return p;
+  if (hcS[2] < .15 && !look.pov) return p;
   const toL = light.at ? norm(sub(light.at, p.hc)) : [0, 1, 0], L = Object.assign([dot(toL, cam.R), -dot(toL, cam.U)], {shade: light.shade || 'rgba(16,12,74,.3)', warm: light.warm, edge: light.edge});
   const w = norm(sub(cam.pos, p.hc)), back = dot(p.ch[2], w) < 0;
   const depth = (q) => cam.p(q)[2], arm = (which) => {
@@ -97,6 +97,8 @@ export const draw = (c, cam, look, state, light = {}) => {
     const near = h.over ?? (depth(mix(el, w2, .5)) < depth(add(p.C, mul(p.ch[1], -.2))) - .02 || (s > 0) === (dot(p.ch[0], w) > 0) && Math.abs(dot(p.ch[0], w)) > .55);
     return {near, draw: () => { g.back?.(c, cam, L); limb(c, cam, sh, el, w2, .034 * H, look.arm || INK, L.edge); g.front(c, cam, L, w2); }};
   };
+  // pov: we are this person, only the arms are seen
+  if (look.pov) { [arm('l'), arm('r')].forEach((a, i) => state[i ? 'r' : 'l']?.obj && a.draw()); return p; }
   const A = [arm('l'), arm('r')], order = depth(add(p.P0, p.pel[0])) > depth(sub(p.P0, p.pel[0])) ? ['l', 'r'] : ['r', 'l'];
   order.forEach((x) => legs(c, cam, look, p, L, x));
   A.filter((a) => !a.near).forEach((a) => a.draw());
@@ -168,7 +170,7 @@ const face = (K) => {
     c.restore();
     if (!nn) { outl(); ink(c, lw * .72); }
     const e = 1.06, xs = (v) => Math.sqrt(Math.max(0, 1 - clamp(v, -1, 1) ** 2)) * e + .02, a = xs(top(-.9)), b = xs(top(.9)), q = Array.from({length: 9}, (_, j) => { const u = mix(-a, b, j / 8); return E(u, top(u)); });
-    if (!(nn && f.lid[i] < .2 && cl < .05)) { curve(c, q); ink(c, lw * .95); }
+    if (!(f.lid[i] < (nn ? .2 : .1) && cl < .05)) { curve(c, q); ink(c, lw * .95); }
     if (look.lash) { const o = s > 0 ? b : -a, r = E(o, top(o)), r2 = E(o * 1.28, top(o) + .22); c.beginPath(); c.moveTo(r[0], r[1]); c.lineTo(r2[0], r2[1]); ink(c, lw * .8); }
     if (nn) { poly(c, K.ring((a) => E(Math.cos(a) * nn.r, Math.sin(a) * nn.r, 1.03), 40)); ink(c, lw * .95); }
     // brow: drawn over the hair
