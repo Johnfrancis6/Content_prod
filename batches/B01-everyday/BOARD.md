@@ -9,7 +9,7 @@ Now: step 2 for 014 only: facts and 4 pairs written, waiting for central's check
 |---|---|---|---|---|
 | 1 Subjects | set-up session | accepted: Franco chose 2, 3, 7 | D-157 | |
 | Characters | set-up session | approved by Franco | D-158 to D-165 | |
-| 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | facts accepted for the titles; 4 pairs and sketches accepted by central (B after 1 refusal); **waiting for Franco's choice (P)**; reader test not done | fd91f8c | |
+| 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | facts accepted for the titles; 4 pairs accepted by central; Franco: thumbnails made in Gemini, some inspired by those that work (D-167); **running: proven thumbnails, then Gemini prompts**; no choice made yet | fd91f8c | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)

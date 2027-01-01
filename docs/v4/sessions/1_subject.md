@@ -11,8 +11,9 @@
 1. One **story card** per video.
 2. **4 titles and 4 thumbnails [F]**, as 4 pairs. Easy to understand, consistent, brand explicit, no mystery, proof of the problem treated [F]. Each thumbnail: one character with a clear emotion, one real object, the brand; 0 to 4 words that do not repeat the title.
 3. The reader tests the pairs (central arranges it) before Franco sees them. YouTube tests 3 at most: the 4th stays in reserve.
-4. After Franco's choice, the Gemini prompts for him: first **one sheet per character** (front, three-quarter, profile, 6 expressions, hands, plain background; none for a real person without asking Franco), then the thumbnail pictures, using the sheet as the model. One prompt per message block, with file name and Drive folder. At most 2 pictures per video: the other pairs are made by the agent by changing words, crop or expression.
-5. Check what he gives: `wd-image import`, then `check`; glance at 160 px.
+4. **Thumbnails are always made by Franco in Gemini, some of them inspired by thumbnails that work [F]** (D-167). Look at the pictures of videos far above their channel's median (link, views, multiple), write the pattern that works (layout, emotion, object, number of words), and use the pattern only, never the picture (D-103). Code sketches show an idea, they are never the thumbnail.
+5. One Gemini prompt per pair, before his choice [A]: he chooses on real pictures. A character not yet drawn: first **one sheet per character** (front, three-quarter, profile, 6 expressions, hands, plain background; none for a real person without asking Franco), then the thumbnail pictures, using the sheet as the model. One prompt per message block, with file name and Drive folder. The mascot and the people drawn in code: give a clean PNG of them to attach in Gemini.
+6. Check what he gives: `wd-image import`, then `check`; glance at 160 px.
 
 **Output** (current video only [F], D-166): facts, principle cards, word list, 1 story card, 4 pairs, prompts, character sheets on Drive (`media.json`), `03_cast/cast.json` (model: 010; the script converter needs it).
 
