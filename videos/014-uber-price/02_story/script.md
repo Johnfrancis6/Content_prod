@@ -1,4 +1,4 @@
-# 014-uber-price — Script v2 (2027-01-01): v1 approved by Franco (D-173), four passages corrected after the reading
+# 014-uber-price — Script v3 (2027-01-01): v2 approved by Franco and recorded; chapter 1 replaced by hook A, the pumpkin, his choice (hook_v2.md)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. French version for Franco: script_fr.md. -->
 <!-- Title: "How Uber Decides What You Pay", thumbnail F (D-170). One question: why does your neighbor pay a different price than you for the same ride? -->
 <!-- Voices (D-111, D-138): NARRATOR says everything else. CH05 = Leo only, CH02 = Sam, CH01 = the detective, CH03 and CH04 = the spirits: narrator's voice, a little higher. Nina never speaks: she acts (a woman's line would need a female voice). -->
@@ -7,39 +7,83 @@
 <!-- Prices are rounded in the voice, exact on the phones. Consumer Reports volunteers and the Portland driver are never named. Outlet of F023 to F029: source list only, the voice says "one news outlet". -->
 <!-- Left out on purpose: F028 (one document, contested), F031 (fake discounts, a belief), F025 (nickname), F050 and F051 (UK), F052 to F054 (size). -->
 <!-- Time stop: B07.01 only. Spirits: B06.03 only. Subscribe: B04.02 only. -->
+<!-- Planted in B01.01, needed by recorded lines: Leo and Nina going to the same place (B08.02), Sam's car (B06.04). Never draw that the app announces nothing today: what left the screen in 2016 is the 2x and its pop-up [F041]. -->
 
-## S01 · Two phones
+## S01 · The pumpkin
 
-### B01.01 · Same ride, two prices
-> where: a quiet street at dusk, two front doors side by side, one car waiting at the far corner
+### B01.01 · Yes to double
+> where: a city street on Halloween night, 2011, heavy rain [F070]
 > who: NARRATOR, CH05, CH01, CH02
-> intent: changes: a proud man finds out he has the higher price | feel: surprise, a smile | next: how can the one with the discount see more? | mascot: postman between the two doors, looks from one phone to the other, wink
+> intent: changes: a soaked man is asked to accept a double price | feel: cold, funny, urgent | next: will he press? | mascot: a mummy in round glasses in the crowd, arm up for a car like everybody else; no wink yet
 > recon: yes
 > hook: yes
-> show: two thumbs tap at once; two phones fill the picture side by side, UBER on both: $89.05 [F058] and $65.95 [F059]
-> show: Leo turns his phone to us, $98.95 crossed out [F058]; Nina leans over and simply shows hers; his smile slides off
-> show: far behind, Sam waits in his parked car; we will meet him near the end
-> sound: two taps, two different soft tones; evening street
+> silence: 0.5
+> show: from the first picture: Leo with a pumpkin for a head runs straight at us, Nina in a witch hat one step behind; UBER readable on both phones, the same dot on both maps; far off, the headlights of Sam's parked car
+> show: he slips and catches a lamp post; a car passes, full; a second one, full, splashes him
+> show: his screen fills with a large "2x" and a round button YES [F038] [F070]; he looks at Nina, who shivers; water runs out of the pumpkin's eye; his thumb comes down
+> show: CAMERA runs backwards in front of him at knee height; he stops, it does not: it slides past his shoulder and finds a whole street of costumes with an arm up; then one move from his face down to the button, until it fills the picture
+> sound: rain, running shoes, one splash, no crowd noise; then the rain goes dull, one heartbeat of silence, a heavy click
 
-NARRATOR (hook): Two neighbors. Same street, same destination, almost the same moment. They both open Uber.
-NARRATOR (reveal): Leo sees eighty-nine dollars [F058]. Nina sees sixty-six [F059].
+NARRATOR (hook): Halloween night, 2011 [F070]. This pumpkin could pay double to get home [F070].
+NARRATOR (tension): But the app warns him first. And he has to say yes [F038].
+
+### B01.02 · One price
+> where: the two front doors, side by side, today, at dusk, dry
+> who: NARRATOR, CH05, CH01, CH02
+> intent: changes: the man with the discount finds out that next door is cheaper | feel: relief, pride, then the fall | next: where does the gap come from? | mascot: postman at the edge, a letter in his hand, looks from one phone to the other, wink when the pumpkin falls
+> recon: yes
+> hook: yes
+> show: LINK on the click, the round button becomes a round doorbell, same size, same place in the picture; the same thumb leaves it; the pumpkin comes off: it is Leo, today
+> show: his phone: no "2x" [F041], only UBER and one price, $89.05, with $98.95 crossed out [F058]
+> show: he kisses his phone, dances down a step, misses the next one, grabs the door frame between the two houses
+> show: Nina bites an apple and turns her phone with one finger: $65.95, nothing crossed out [F059]; Leo looks at hers, at his, at hers; his smile falls, then the pumpkin under his arm falls too
+> show: label as soon as the prices are seen: Consumer Reports test, one Florida route, 2026 [F058] [F059]; Sam's car is parked at the corner, lights on
+> show: CAMERA backs away from the thumb and stops when the price can be read; follows the dance sideways, goes too far and finds the next door; then stays behind Leo's shoulder, a slow push between the two phones
+> sound: the click becomes a doorbell, the rain is cut dead; a shoe on a step, a small bump; a bite of apple; the hollow pumpkin on stone
+
+NARRATOR (reveal): Today, no 2x to accept [F041]. Just one price [F041]. Leo sees eighty-nine dollars [F058].
 CH05 (irony): Ha! I got almost ten dollars off [F058]!
-NARRATOR (irony): He did. Leo's the one with the discount. And his price is twenty-three dollars higher [F060].
+NARRATOR (irony): And Nina, next door, no discount, sees sixty-six [F059].
 
-### B01.02 · The question
-> where: same street; then the notebook, full screen
-> who: NARRATOR, CH01, CH05
-> intent: changes: we learn what is invented and what is real | feel: trust, curiosity | next: who makes this price? | mascot: detective again, glint on one lens, notebook: "How does Uber decide what you pay?"; the page turns
+### B01.03 · The crack
+> where: the same two doors, turned into a drawing; then the wall between them
+> who: NARRATOR, CH05
+> intent: changes: we learn what is invented and what is real, and the gap becomes a place to enter | feel: trust, then curiosity | next: what is behind the wall? | mascot: none
+> recon: yes
+> hook: yes
+> show: Leo and Nina turn into pencil lines, the two prices keep their colour; two labels of the same size: "Consumer Reports test, one Florida route, 2026" [F058] [F059] and "Uber: different trips" [F013]; Leo's pencil hand still shakes his phone, as if the price would drop
+> show: the gap between the two prices opens like a crack in the wall: $23 [F060]; Leo puts his eye to it; light comes through
+> show: CAMERA still while the two labels are read, the only rest of the hook; then it dives through the crack, past his eye, to the other side
+> sound: pencil on paper, two soft stamps; a dry crack, then air
+
+NARRATOR (calm): Invented neighbors, real prices. Two different trips, Uber says [F013].
+NARRATOR (question, relaunch): So where do those twenty-three dollars come from [F060]?
+
+### B01.04 · Behind the wall
+> where: a dark shop on the other side of the wall; then a table with a map full of little cars
+> who: NARRATOR, CH05, CH07
+> intent: changes: not his face, but perhaps chance | feel: a secret seen through a hole | next: so who decides, and how? | mascot: none
+> recon: yes
+> hook: yes
+> show: the merchant turns towards Leo's eye, and pulls his hat down over his own: he cannot see who is there [F029]
+> show: his hand opens on a die; he throws it at us; it bounces over the map and touches three cars only: one arrow up, one arrow down [F023]; no price of Leo or Nina is in this picture
+> show: CAMERA comes round him to see his face, and the hat shuts it; then it goes with the die, low, at the height of the cars
+> sound: cloth, wood, the die on glass
+
+NARRATOR (tension): Uber says its base price is never personal [F029]. But some prices, it tests at random [F023].
+
+### B01.05 · The notebook
+> where: the same table; then the notebook, full screen
+> who: NARRATOR, CH01, CH07
+> intent: changes: the chase becomes one question, written down | feel: ready to follow him | next: the merchant, in daylight | mascot: detective; stops the die under his notebook, glint on one lens, writes "How does Uber decide what you pay?"; the page turns
 > recon: yes
 > hook: yes
 > silence: 0.8
-> show: Leo and Nina become pencil outlines, the two prices stay in full colour; small label: Consumer Reports test, one Florida route, 2026 [F058] [F059]
-> show: a second label, as large as the first: Uber: "different trips" [F013]
-> show: LINK the sentence is written while the voice says it; the page turns; on the next page a market stall is already drawn
-> sound: pen on paper, page turn
+> show: a hand in a trench-coat sleeve stops the die under a notebook: it is the detective; he writes the question while the voice says it
+> show: LINK the page turns on the market stall in daylight; the merchant lifts his hat: the first picture of the next chapter
+> show: CAMERA rises from the die to the page, arrives before he writes, then lets the page turn across the whole picture
+> sound: notebook slammed down, pen, page
 
-NARRATOR (calm): Leo and Nina are invented. Their prices aren't. Two volunteers saw them on one Florida route, in a Consumer Reports test [F058] [F059].
-NARRATOR (calm): Uber says those were two different trips, because its market had moved in between [F013].
 NARRATOR (question): So how does Uber decide what you pay?
 
 ## S02 · No price tag
@@ -121,7 +165,7 @@ NARRATOR (reveal, relaunch): So surge isn't like the weather. Somebody has a han
 > recon: yes
 > hook: no
 > silence: 1.0
-> show: the "2x", the lightning bolt and the pop-up are carried out like old furniture; one clean price is left on the wall [F041]
+> show: the "2x", the lightning bolt and the pop-up are carried out like old furniture; one price is left on the wall, without the 2x [F041]
 > show: behind the wall, through a crack, the crowd and the cars still push the price up and down [F042]
 > show: Kalanick puts down a bunch of keys and walks out of the picture, captions 2017 and 2019 [F071] [F072]; then nobody, and only then the light of today
 > sound: furniture moved, then quiet
@@ -137,7 +181,7 @@ NARRATOR (calm): Kalanick stops running Uber in 2017, and leaves its board at th
 > intent: changes: first answer, and the door to the second half | feel: satisfied, then hungry again | next: what did Uber confirm? | mascot: detective, pins the napkin on the left page and a phone on the right; pulls the corner of the next page; points at the button
 > recon: yes
 > hook: no
-> show: left page: napkin, 2011, the sum [F069]; right page: phone, one price, nothing around it [F041]
+> show: left page: napkin, 2011, the sum [F069]; right page: phone, one price, no 2x [F041]
 > beat L04.02.02: the only call to subscribe, 5 s at most, he holds the corner of the page
 > sound: two pins, a page half turned
 

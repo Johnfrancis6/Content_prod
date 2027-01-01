@@ -1,20 +1,31 @@
-# 014 · Uber : le script en français (v2)
+# 014 · Uber : le script en français (v3, nouveau début)
 
 *Titre : « How Uber Decides What You Pay ». Environ 10 à 11 minutes. C'est le même texte que la voix anglaise. En italique : ce qu'on voit. Les prix de Leo et de Nina sont vrais ; les deux voisins, Sam et le marchand sont inventés.*
 
-## 1. Deux téléphones
+## 1. La citrouille
 
-*Le soir, deux portes côte à côte. Le détective est déguisé en facteur. Une voiture attend au bout de la rue.*
+*Une rue sous la pluie, la nuit d'Halloween. Un homme avec une tête de citrouille court vers nous, Nina derrière lui. Deux voitures passent, pleines. Sur son téléphone : un énorme « 2x » et un bouton OUI.*
 
-Deux voisins. Même rue, même destination, presque au même moment. Ils ouvrent tous les deux Uber.
-Leo voit quatre-vingt-neuf dollars. Nina en voit soixante-six.
+Nuit d'Halloween, 2011. Cette citrouille pourrait payer le double pour rentrer chez elle.
+Mais l'application le prévient d'abord. Et il doit dire oui.
+
+*Son pouce appuie. Le bouton devient une sonnette de porte. Il enlève la citrouille : c'est Leo, aujourd'hui.*
+
+Aujourd'hui, plus de « 2x » à accepter. Juste un prix. Leo voit quatre-vingt-neuf dollars.
 **Leo :** Ha ! J'ai eu presque dix dollars de remise !
-C'est vrai. C'est Leo qui a la remise. Et son prix est plus haut de vingt-trois dollars.
+Et Nina, à côté, sans remise, voit soixante-six.
 
-*Le détective ouvre son carnet et écrit la question.*
+*Leo et Nina deviennent des traits de crayon ; les prix restent en couleur. Une fissure s'ouvre dans le mur entre les deux maisons.*
 
-Leo et Nina sont inventés. Leurs prix, non. Deux volontaires les ont vus sur un trajet en Floride, dans un test de Consumer Reports.
-Uber répond que c'étaient deux courses différentes, parce que son marché avait bougé entre les deux.
+Des voisins inventés, de vrais prix. Deux courses différentes, dit Uber.
+Alors, d'où viennent ces vingt-trois dollars ?
+
+*De l'autre côté du mur, un marchand baisse son chapeau sur ses yeux, puis lance un dé.*
+
+Uber dit que son prix de base n'est jamais personnel. Mais certains prix, il les teste au hasard.
+
+*Un carnet arrête le dé : c'est le détective. Il écrit la question, et la page tourne.*
+
 Alors, comment Uber décide-t-il ce que vous payez ?
 
 ## 2. Pas d'étiquette

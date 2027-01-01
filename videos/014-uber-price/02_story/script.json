@@ -1,46 +1,49 @@
 {
  "video": "014-uber-price",
- "version": 7,
+ "version": 8,
  "locked": false,
  "sections": [
   {
    "id": "S01",
-   "title": "Two phones",
+   "title": "The pumpkin",
    "blocks": [
     {
      "id": "B01.01",
-     "context": "Same ride, two prices",
-     "where": "a quiet street at dusk, two front doors side by side, one car waiting at the far corner",
+     "context": "Yes to double",
+     "where": "a city street on Halloween night, 2011, heavy rain [F070]",
      "who": [
       "NARRATOR",
       "CH05",
       "CH01",
       "CH02"
      ],
-     "intent": "changes: a proud man finds out he has the higher price | feel: surprise, a smile | next: how can the one with the discount see more? | mascot: postman between the two doors, looks from one phone to the other, wink",
+     "intent": "changes: a soaked man is asked to accept a double price | feel: cold, funny, urgent | next: will he press? | mascot: a mummy in round glasses in the crowd, arm up for a car like everybody else; no wink yet",
      "recon": true,
      "hook": true,
+     "silence_s": 0.5,
      "show": [
       {
-       "text": "two thumbs tap at once; two phones fill the picture side by side, UBER on both: $89.05 and $65.95",
+       "text": "from the first picture: Leo with a pumpkin for a head runs straight at us, Nina in a witch hat one step behind; UBER readable on both phones, the same dot on both maps; far off, the headlights of Sam's parked car",
+       "facts": []
+      },
+      {
+       "text": "he slips and catches a lamp post; a car passes, full; a second one, full, splashes him",
+       "facts": []
+      },
+      {
+       "text": "his screen fills with a large \"2x\" and a round button YES; he looks at Nina, who shivers; water runs out of the pumpkin's eye; his thumb comes down",
        "facts": [
-        "F058",
-        "F059"
+        "F038",
+        "F070"
        ]
       },
       {
-       "text": "Leo turns his phone to us, $98.95 crossed out; Nina leans over and simply shows hers; his smile slides off",
-       "facts": [
-        "F058"
-       ]
-      },
-      {
-       "text": "far behind, Sam waits in his parked car; we will meet him near the end",
+       "text": "CAMERA runs backwards in front of him at knee height; he stops, it does not: it slides past his shoulder and finds a whole street of costumes with an arm up; then one move from his face down to the button, until it fills the picture",
        "facts": []
       }
      ],
      "sound": [
-      "two taps, two different soft tones; evening street"
+      "rain, running shoes, one splash, no crowd noise; then the rain goes dull, one heartbeat of silence, a heavy click"
      ],
      "lines": [
       {
@@ -49,27 +52,95 @@
        "tone": "hook",
        "thought": false,
        "relaunch": false,
-       "text": "Two neighbors. Same street, same destination, almost the same moment. They both open Uber.",
-       "facts": [],
+       "text": "Halloween night, 2011. This pumpkin could pay double to get home.",
+       "facts": [
+        "F070"
+       ],
        "keywords": [],
-       "words": 14
+       "words": 11
       },
       {
        "id": "L01.01.02",
        "speaker": "NARRATOR",
-       "tone": "reveal",
+       "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Leo sees eighty-nine dollars. Nina sees sixty-six.",
+       "text": "But the app warns him first. And he has to say yes.",
+       "facts": [
+        "F038"
+       ],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    },
+    {
+     "id": "B01.02",
+     "context": "One price",
+     "where": "the two front doors, side by side, today, at dusk, dry",
+     "who": [
+      "NARRATOR",
+      "CH05",
+      "CH01",
+      "CH02"
+     ],
+     "intent": "changes: the man with the discount finds out that next door is cheaper | feel: relief, pride, then the fall | next: where does the gap come from? | mascot: postman at the edge, a letter in his hand, looks from one phone to the other, wink when the pumpkin falls",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "LINK on the click, the round button becomes a round doorbell, same size, same place in the picture; the same thumb leaves it; the pumpkin comes off: it is Leo, today",
+       "facts": []
+      },
+      {
+       "text": "his phone: no \"2x\", only UBER and one price, $89.05, with $98.95 crossed out",
+       "facts": [
+        "F041",
+        "F058"
+       ]
+      },
+      {
+       "text": "he kisses his phone, dances down a step, misses the next one, grabs the door frame between the two houses",
+       "facts": []
+      },
+      {
+       "text": "Nina bites an apple and turns her phone with one finger: $65.95, nothing crossed out; Leo looks at hers, at his, at hers; his smile falls, then the pumpkin under his arm falls too",
+       "facts": [
+        "F059"
+       ]
+      },
+      {
+       "text": "label as soon as the prices are seen: Consumer Reports test, one Florida route, 2026; Sam's car is parked at the corner, lights on",
        "facts": [
         "F058",
         "F059"
-       ],
-       "keywords": [],
-       "words": 7
+       ]
       },
       {
-       "id": "L01.01.03",
+       "text": "CAMERA backs away from the thumb and stops when the price can be read; follows the dance sideways, goes too far and finds the next door; then stays behind Leo's shoulder, a slow push between the two phones",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "the click becomes a doorbell, the rain is cut dead; a shoe on a step, a small bump; a bite of apple; the hollow pumpkin on stone"
+     ],
+     "lines": [
+      {
+       "id": "L01.02.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Today, no 2x to accept. Just one price. Leo sees eighty-nine dollars.",
+       "facts": [
+        "F041",
+        "F058"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L01.02.02",
        "speaker": "CH05",
        "tone": "irony",
        "thought": false,
@@ -82,14 +153,127 @@
        "words": 7
       },
       {
-       "id": "L01.01.04",
+       "id": "L01.02.03",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "He did. Leo's the one with the discount. And his price is twenty-three dollars higher.",
+       "text": "And Nina, next door, no discount, sees sixty-six.",
+       "facts": [
+        "F059"
+       ],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    },
+    {
+     "id": "B01.03",
+     "context": "The crack",
+     "where": "the same two doors, turned into a drawing; then the wall between them",
+     "who": [
+      "NARRATOR",
+      "CH05"
+     ],
+     "intent": "changes: we learn what is invented and what is real, and the gap becomes a place to enter | feel: trust, then curiosity | next: what is behind the wall? | mascot: none",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "Leo and Nina turn into pencil lines, the two prices keep their colour; two labels of the same size: \"Consumer Reports test, one Florida route, 2026\" and \"Uber: different trips\"; Leo's pencil hand still shakes his phone, as if the price would drop",
+       "facts": [
+        "F058",
+        "F059",
+        "F013"
+       ]
+      },
+      {
+       "text": "the gap between the two prices opens like a crack in the wall: $23; Leo puts his eye to it; light comes through",
        "facts": [
         "F060"
+       ]
+      },
+      {
+       "text": "CAMERA still while the two labels are read, the only rest of the hook; then it dives through the crack, past his eye, to the other side",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "pencil on paper, two soft stamps; a dry crack, then air"
+     ],
+     "lines": [
+      {
+       "id": "L01.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Invented neighbors, real prices. Two different trips, Uber says.",
+       "facts": [
+        "F013"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L01.03.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So where do those twenty-three dollars come from?",
+       "facts": [
+        "F060"
+       ],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    },
+    {
+     "id": "B01.04",
+     "context": "Behind the wall",
+     "where": "a dark shop on the other side of the wall; then a table with a map full of little cars",
+     "who": [
+      "NARRATOR",
+      "CH05",
+      "CH07"
+     ],
+     "intent": "changes: not his face, but perhaps chance | feel: a secret seen through a hole | next: so who decides, and how? | mascot: none",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "the merchant turns towards Leo's eye, and pulls his hat down over his own: he cannot see who is there",
+       "facts": [
+        "F029"
+       ]
+      },
+      {
+       "text": "his hand opens on a die; he throws it at us; it bounces over the map and touches three cars only: one arrow up, one arrow down; no price of Leo or Nina is in this picture",
+       "facts": [
+        "F023"
+       ]
+      },
+      {
+       "text": "CAMERA comes round him to see his face, and the hat shuts it; then it goes with the die, low, at the height of the cars",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "cloth, wood, the die on glass"
+     ],
+     "lines": [
+      {
+       "id": "L01.04.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Uber says its base price is never personal. But some prices, it tests at random.",
+       "facts": [
+        "F029",
+        "F023"
        ],
        "keywords": [],
        "words": 15
@@ -97,70 +281,38 @@
      ]
     },
     {
-     "id": "B01.02",
-     "context": "The question",
-     "where": "same street; then the notebook, full screen",
+     "id": "B01.05",
+     "context": "The notebook",
+     "where": "the same table; then the notebook, full screen",
      "who": [
       "NARRATOR",
       "CH01",
-      "CH05"
+      "CH07"
      ],
-     "intent": "changes: we learn what is invented and what is real | feel: trust, curiosity | next: who makes this price? | mascot: detective again, glint on one lens, notebook: \"How does Uber decide what you pay?\"; the page turns",
+     "intent": "changes: the chase becomes one question, written down | feel: ready to follow him | next: the merchant, in daylight | mascot: detective; stops the die under his notebook, glint on one lens, writes \"How does Uber decide what you pay?\"; the page turns",
      "recon": true,
      "hook": true,
      "silence_s": 0.8,
      "show": [
       {
-       "text": "Leo and Nina become pencil outlines, the two prices stay in full colour; small label: Consumer Reports test, one Florida route, 2026",
-       "facts": [
-        "F058",
-        "F059"
-       ]
+       "text": "a hand in a trench-coat sleeve stops the die under a notebook: it is the detective; he writes the question while the voice says it",
+       "facts": []
       },
       {
-       "text": "a second label, as large as the first: Uber: \"different trips\"",
-       "facts": [
-        "F013"
-       ]
+       "text": "LINK the page turns on the market stall in daylight; the merchant lifts his hat: the first picture of the next chapter",
+       "facts": []
       },
       {
-       "text": "LINK the sentence is written while the voice says it; the page turns; on the next page a market stall is already drawn",
+       "text": "CAMERA rises from the die to the page, arrives before he writes, then lets the page turn across the whole picture",
        "facts": []
       }
      ],
      "sound": [
-      "pen on paper, page turn"
+      "notebook slammed down, pen, page"
      ],
      "lines": [
       {
-       "id": "L01.02.01",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "Leo and Nina are invented. Their prices aren't. Two volunteers saw them on one Florida route, in a Consumer Reports test.",
-       "facts": [
-        "F058",
-        "F059"
-       ],
-       "keywords": [],
-       "words": 21
-      },
-      {
-       "id": "L01.02.02",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "Uber says those were two different trips, because its market had moved in between.",
-       "facts": [
-        "F013"
-       ],
-       "keywords": [],
-       "words": 14
-      },
-      {
-       "id": "L01.02.03",
+       "id": "L01.05.01",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -565,7 +717,7 @@
      "silence_s": 1.0,
      "show": [
       {
-       "text": "the \"2x\", the lightning bolt and the pop-up are carried out like old furniture; one clean price is left on the wall",
+       "text": "the \"2x\", the lightning bolt and the pop-up are carried out like old furniture; one price is left on the wall, without the 2x",
        "facts": [
         "F041"
        ]
@@ -654,7 +806,7 @@
      "hook": false,
      "show": [
       {
-       "text": "left page: napkin, 2011, the sum; right page: phone, one price, nothing around it",
+       "text": "left page: napkin, 2011, the sum; right page: phone, one price, no 2x",
        "facts": [
         "F069",
         "F041"
@@ -1631,9 +1783,9 @@
   }
  ],
  "stats": {
-  "words": 1634,
+  "words": 1638,
   "dialogue_share": 0.059,
-  "est_duration_s": 620.35,
+  "est_duration_s": 622.35,
   "wpm_used": 160
  }
 }
