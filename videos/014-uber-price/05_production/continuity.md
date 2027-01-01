@@ -1,5 +1,5 @@
 # 014, continuity between blocks (kept by central)
-**Level to hold**: hook v3, approved by Franco on 2027-01-01 (« Les deux sont validés »). With sound: Drive file `11zEu2frwvS9k6k-vLb8D65Oth9hRstUt`; scene `system/cinema/scenes/hook.mjs`.
+**Level to hold**: hook v3, approved by Franco on 2027-01-01 (« Les deux sont validés »). Film now: **v3b** = v3 with the new stall once the page has turned (pictures 1138 to 1175 only, from 37.93 s; change decided by central, Franco can ask for v3 back), same sound: Drive file `1TWW-pU5XZe9SW2z6m3A6i2KlJPqduJrL`. v3 as approved: `11zEu2frwvS9k6k-vLb8D65Oth9hRstUt`; scene `system/cinema/scenes/hook.mjs`.
 Film: 1920x1080, 30 pictures a second, times counted from the first sample of `04_audio/voice.flac` (601.86 s).
 
 | Block | Scenes | From | To | Neighbours |

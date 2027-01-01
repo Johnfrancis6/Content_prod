@@ -1223,5 +1223,19 @@
   "drive_id": "1TP2E-e0bpsxeVtyomojsFa2ogzzcxCy5",
   "added": "2027-01-01",
   "by": "session 3, common parts"
+ },
+ {
+  "path": "05_production/hook/014_hook_v3b_silent.mp4",
+  "sha256": "7c809728d1c321230c5dc18d2416ec24b657856191c29acd1c75e1c366bad7d3",
+  "drive_id": "1v65bSVtWYDcTvyFXAlkZ8Ua-uVGDyPKj",
+  "added": "2027-01-01",
+  "by": "session 3, hook v3b (new stall, last 1.27 s)"
+ },
+ {
+  "path": "06_sound/hook/final_v3b/014_hook_v3b_sound.mp4",
+  "sha256": "f6c4b890bdfeea72ebe8cb096155af5906db9f676e259f87432fcef2425c2de9",
+  "drive_id": "1TWW-pU5XZe9SW2z6m3A6i2KlJPqduJrL",
+  "added": "2027-01-01",
+  "by": "session 3, hook v3b + accepted v3 mix"
  }
 ]
