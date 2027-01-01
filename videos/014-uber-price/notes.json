@@ -131,12 +131,26 @@
   "author": "franco",
   "to": "producer",
   "severity": "minor",
-  "status": "open",
+  "status": "closed",
   "evidence": "central session, 2027-01-01, hook v2 with sound",
   "reason": null,
-  "closed_by": null,
+  "closed_by": "producer",
   "target": "hook of video 014, 33.5 s to the end",
   "problem": "Franco, 2027-01-01: « le hook est tres bon. Mais il faut  ralentir un peu  vers le dective  vers la fin pour qu'on remarque mieux son geste.  Son oeil gauche brille un peut vers le spectateur  et  onle vois  ercrire . Puis la transistion immersive  un tout petit peu redui en vitesse( juste legerement) »",
-  "resolution": null
+  "resolution": "Hook v3 (picture 71319b7, sound cc44b38). Franco, 2027-01-01: « Les deux sont validés »"
+ },
+ {
+  "id": "N0011",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "note",
+  "status": "closed",
+  "evidence": "central session, 2027-01-01",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "hook v3 with sound, and the drawing of Travis Kalanick (commit 234c6dd)",
+  "problem": "Asked: « Est-ce que tu valides le hook final et le dessin de Kalanick ? » Franco, 2027-01-01: « Les deux sont validés »",
+  "resolution": "Block sessions opened: b02 and b03."
  }
 ]
