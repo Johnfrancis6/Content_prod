@@ -8,7 +8,7 @@
 - A film genre the public knows per sequence (investigation, heist, trial, kitchen) [A].
 - A place is understood in one second: a real place, three depths, one light. No metaphor to decode [F].
 - Someone acts in every shot: wants something, reacts (D-148). The camera is not the only thing moving.
-- Mascot: its role is readable by one prop or garment; to camera only where the script marks it.
+- Mascot (`docs/v4/mascot.md` [F]): role readable by one garment or prop; to camera (wink, time stop) where the script marks it.
 - **3D [A]**: objects and mechanisms only, 3 shots of 4 s at most per video, each marked with its reason.
 - No subscribe pop-up outside the line of the script.
 - Leave the last 10 to 20 s free for the end screen.

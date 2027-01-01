@@ -41,7 +41,7 @@ Do it in your head: · Where the image stops being true: · Facts:
 `| Word we use | Means only | Never say | Image |` One word = one thing; one image = one mechanism.
 
 ## Scene card: one line in `> intent:` of `script.md`
-`changes: … | feel: … | next: what the viewer wants to know | mascot: role or none`
+`changes: … | feel: … | next: what the viewer wants to know | mascot: role, place, reaction, wink / notebook / time stop, or none`
 What is seen goes in `> show:`. The scene must be understood without sound.
 
 ## Reading: `02_story/reading_fr.md`

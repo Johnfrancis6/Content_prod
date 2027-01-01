@@ -8,6 +8,8 @@
 - Route 2: redraw it in code from the sheet, with the 013 kit.
 - **Not proven here.** Before batch 1: one character, one 10 s scene, both routes; Franco picks. No other work starts before.
 
+**Mascot [F]**: `docs/v4/mascot.md`; rig, passers-by and notebook in `system/characters/mascot_v5/`.
+
 **Steps**
 1. **Pilot**: the first 60 s of the "reach" video in final quality, with voice. Central accepts it; in batch 1 Franco sees it too. The rest starts after.
 2. Scene by scene, reach video first. Commit after each scene.
@@ -21,6 +23,6 @@
 **Refused if**
 - a picture was enlarged, blurred or has broken lines at full size;
 - a character's face, clothes or proportions change between scenes without a reason;
-- a character stands still more than 3 s, or moves without a cause;
+- a character stands still more than 3 s (except in a time stop, `mascot.md`), or moves without a cause;
 - a frame shows a text or figure absent from `facts.json`;
 - a shot differs from the approved animatic.

@@ -10,4 +10,6 @@ Fairy trial (D-161): `pose({...FAIRY, ...FLY})`, `flap: 0..1` = wings; `sheet_fa
 
 Spirits trial (D-162): `spirit(pose({...MALIN, ...ruse}))`, `JUSTE`, `ferme`; `wav` = tail, `bal` = tilt of the scales; drawn around the head centre, scale .52 beside the mascot. `sheet_spirits.mjs OUT.png`, `test_spirits.mjs OUTDIR` (12 s).
 
+Part in the films (D-163, rules in `docs/v4/mascot.md`): `ROLE.post`, `ROLE.plumb`, `MOUSE` with `mouse()`, `walk(d)`, `winkA` / `winkB`; `extras.mjs` = passers-by (`person({...ANNA})`, no glasses); `notebook.mjs` = handwriting, drawn lines and page turn in time; `test_roles.mjs OUTDIR` = 38 s demo with the time stop.
+
 Limits: front view with a small head turn only (no profile, no back); no lip-sync yet.

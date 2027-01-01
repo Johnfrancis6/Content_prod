@@ -14,7 +14,7 @@
 - One strong figure per scene at most; no newspaper names in the voice (D-154).
 - One word for one thing (word list).
 - One request to subscribe, inside the story, after a first answer, near the middle (D-154) [A].
-- The mascot: write its role in each scene; speech to camera is marked.
+- The mascot (`docs/v4/mascot.md` [F]): role in each scene, notebook for the question that opens chapter 1, winks, time stops; speech to camera is marked.
 - Sentences of 20 words at most on average; about 150 words per minute.
 
 **Steps**
