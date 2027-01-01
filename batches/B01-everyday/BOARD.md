@@ -3,7 +3,7 @@ Subject and everyday moment: three things people did this week: ask for a ride, 
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
-Now: step 6, the animatic of 014, on the locked voice.
+Now: step 6, the animatic of 014: staging refused, to be rethought by central.
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ Now: step 6, the animatic of 014, on the locked voice.
 | 3 Script (014) | https://claude.ai/code/session_01Cw13Lf2L4zNQdpGYN33H5E | script v1 read by central, five corrections made and accepted by central, **approved by Franco (V2)**, D-173; facts checked before by central: `counter_check.md`, facts v2, 74 facts | see git log | |
 | 4 Reader (014) | https://claude.ai/code/session_01Cw13Lfj7zYzoBm8tKYKXwe | accepted by the reader, 3 remarks (`reading_fr.md`); four passages corrected in script v2 and accepted by central; changed lines shown to Franco (`script_changes_fr.md`), **approved by Franco** (« Oui, lance la voix ») | 31fc7d0 | |
 | 5 Sound, pass 1: voice (014) | https://claude.ai/code/session_01Cw13Lf2BPrNFehKUh1B3GU | checked by central (73 lines identical to script v2, length, levels, silences); **approved by Franco** (« Voix validée, continue ») | 9dc3c78 | |
-| 6 Animatic (014) | https://claude.ai/code/session_01Cw13LfzvGjdaASEASVKTXm | running; sample of chapters 1 and 2 seen by central and shown to Franco (no word from him yet); central asked for a less frozen camera (77 fixed shots of 94) | 850308f | |
+| 6 Animatic (014) | https://claude.ai/code/session_01Cw13LfzvGjdaASEASVKTXm | **staging refused by Franco** on the sample of chapters 1 and 2 (his words: last hand-off); stopped, v1 of the 8 chapters kept on Drive, waiting for central | see git log | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
@@ -81,15 +81,14 @@ Numbers in "Do it in your head" are examples, not facts.
 - Order of work: shot list and transitions for the whole film first; then chapters 1 and 2 (0:00 to 1:30) drawn and sent to central as a sample; then the rest without waiting.
 
 ## Last hand-off (overwrite)
-From / to: 5 Sound, pass 1 / 0 Central, then 3 Animatic
-Done: the final English voice of 014, script v2 (31fc7d0) word for word, 73 lines, 1,634 words. **9:58**, 164 words a minute with the silences. S01 0:38, S02 0:52, S03 1:48, S04 0:48, S05 1:33, S06 1:51, S07 1:07, S08 1:21.
-Files: Drive `videos/014-uber-price/04_audio/` (`voice.flac`, `S01.flac` to `S08.flac`, `014_voice_franco.mp3`, `takes.tar`, `verify.json`), ids in `media.json`. Git `04_audio/`: `lines.json`, `words.json` (each word), `blocks.json` (each scene), and **`README.md`: times of each scene, the 7 page turns, the time stop, the words that carry a picture**. Scripts: `system/thumbs/film_014/`.
-Measured: 70 lines of 73 without one word wrong when the finished file is read again; the other three differ only by words that sound alike (hear / here, riders / writers). Fastest line 3.9 words per second (limit 4.5). No sound at all between the lines, every ending kept whole. Every line is recognised as the same narrator (0.98 to 1 against his own clips). -16.1 LUFS.
-Pauses: 1.4 s between two chapters (page), 1.1 s between two scenes, 0.95 s after a reveal, a question or a joke, 0.7 s otherwise, plus small silences inside the long lines (`choices.json`). Longer than central's starting values, because the first placing ran at 171 words a minute and Franco chose 160 (D-56).
-Not done or uncertain:
-1. **Nobody has listened.** For Franco, first: 0:07 to 0:20 (the two prices, Leo's "Ha!"); 1:47 to 2:02 (the sum on the napkin); 6:50 to 7:11 (the two spirits, then the detective: same voice, do we tell them apart?); 7:24 to 7:40 ("riders", then Sam's joke); 7:46 to 8:00 (the time stop).
-2. Weak lines: L06.02.03 (6:36) and L06.04.02 (7:24), "riders" is heard "writers" by the checking tool, error 3.1 % and 5.6 %, over the 3 % limit. Same result on every take (3 and 7), even with another spelling; the two words sound alike in American speech. A bigger model heard "rider's" right in the first line, "writers" still in the second. If Franco hears "writers", a proposal for central: "So much for the passengers." L02.01.06 (1:22): its last word stops a little short, softened by the 90 ms tail.
-3. Target was about 11 min; the voice reads faster than the estimate. More air is possible without a new take: `choices.json`, then `place.py` (one minute), but before the animatic, since every time would move.
+From / to: 3 Animatic / 0 Central. **Stopped on central's order, 2027-01-01: Franco refuses the staging.** Nothing more is drawn or rendered until central writes.
+Franco's words on the sample, as relayed by central: « Les mouvements de camera  ne sont pas efficient .  Vise  a realiser des mouvement fluide immersifs , et qui s'inspiree de  regles de cinema.  de plus l'animatique est  molle et  ne captive pas le lecteur.  et les mains sont mal  agencee.  Beaucoup  de temps mort . La transision est corrects(  mais ercrivant puis secon  traffic).  le camera  est trop  monotone et ne captive pas le viewer , les personnages sont sans vie , des gros yeux ouvert .  C'est un  cinema  qu'on met  en place  pas du simple theatre. Revois les style des personnages . » He saw chapters 1 and 2 only. Central keeps page turns and passages in principle.
+State: the order arrived after all 8 chapters were drawn and rendered. First version, 95 shots, 597.83 s with the voice, 960x540: Drive `05_production/014_animatic_v1_refused.mp4`, `014_passages_v1.jpg`, `014_contact_v1.jpg` (one picture every 4 s). Not approved, not to be animated as it is.
+Files: `system/thumbs/film_014/` (`plan.mjs` is the only master; README says how), `05_production/shot_list.md`, `transitions.json`, `sound_events.md`, `drawings.md` (all four follow the refused version and will change with the staging).
+Measured: `wd-camera` 0 to correct, 50 shots of 95 move. **These numbers passed and the film is still flat: the tool sees speed, not cinema.** Most of the moves are slow zooms on a flat drawing.
+Not done: `views/animatic_fr.md` (nothing to show Franco). Known faults of v1: top labels cut by the slow zooms (4:40, 9:08), price labels over hands (5:56), long notebook passages (1:50 to 2:00, 4:48 to 4:58, 7:01 to 7:11).
+Waits for: central.
+Voice facts that still hold (session 5; earlier full text in git, 9dc3c78):
 The next session must know:
 1. Every time is counted from the first sample of `voice.flac`; use it whole, or the chapter files end to end (same samples).
 2. Time stop: freeze at 466.05, "Stop." at 466.85, speech ends 473.30, restart before 474.25.
