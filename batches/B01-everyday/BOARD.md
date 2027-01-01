@@ -3,7 +3,7 @@ Subject and everyday moment: three things people did this week: ask for a ride, 
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
-Now: hook v2 « tres bon » (Franco), with one change: slower on the detective and the page turn (D-176). Voice silences lengthened by central; picture v3, then sound v3, running.
+Now: hook v3 with final sound (picture 71319b7, sound cc44b38) checked by central, waiting for Franco's word. Kit ready for block sessions (c8437cb); common parts being made by the animatic session. Blocks open two at a time after his approval: B02, then B03.
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
