@@ -1,6 +1,6 @@
 {
  "video": "014-uber-price",
- "version": 2,
+ "version": 3,
  "sources": [
   {
    "id": "SRC01",
@@ -430,6 +430,17 @@
    "file": "sources/SRC40_hurricane_sandy_pricing_update.html",
    "sha256": "86403df6a471c62d09e851ce10d2534f77b9957b12f63a237985eb709fefd9f5",
    "read_in_full": false
+  },
+  {
+   "id": "SRC41",
+   "kind": "primary",
+   "title": "Why are prices higher than normal?",
+   "publisher": "Uber Help",
+   "url": "https://help.uber.com/riders/article/why-are-prices-higher-than-normal?nodeId=34212e8b-d69a-4d8a-a923-095d3075b487",
+   "accessed": "2027-01-01",
+   "file": "sources/SRC41_why_are_prices_higher_than_normal.html",
+   "sha256": "85e32259321dcb80ccf7490b0657712bc6161264dedf831141dda512e2cecdc5",
+   "read_in_full": true
   }
  ],
  "facts": [
@@ -1630,6 +1641,22 @@
    "wording": "Always with F040. Paying drivers double for one day had cost Uber over $100,000, by its own account",
    "calc": null,
    "counter_check": "confirmed"
+  },
+  {
+   "id": "F075",
+   "type": "fact",
+   "claim": "Uber says messages in its app still tell riders when prices are higher than usual",
+   "value": null,
+   "unit": null,
+   "as_of": "2027-01-01",
+   "quote": "In-app messaging noting higher than normal pricing will help you know when dynamic pricing is in effect.",
+   "source": "SRC41",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Uber says. The page has no date; read in a browser on 2027-01-01. It does not say that the app gives the multiplier: what left the screen in 2016 is the multiplier and its pop-up (F041, F042). Never say or draw that riders are told nothing",
+   "calc": null,
+   "counter_check": null
   }
  ],
  "colour": [],

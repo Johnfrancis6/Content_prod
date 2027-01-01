@@ -7,7 +7,7 @@
 <!-- Prices are rounded in the voice, exact on the phones. Consumer Reports volunteers and the Portland driver are never named. Outlet of F023 to F029: source list only, the voice says "one news outlet". -->
 <!-- Left out on purpose: F028 (one document, contested), F031 (fake discounts, a belief), F025 (nickname), F050 and F051 (UK), F052 to F054 (size). -->
 <!-- Time stop: B07.01 only. Spirits: B06.03 only. Subscribe: B04.02 only. -->
-<!-- Planted in B01.01, needed by recorded lines: Leo and Nina going to the same place (B08.02), Sam's car (B06.04). Never draw that the app announces nothing today: what left the screen in 2016 is the 2x and its pop-up [F041]. -->
+<!-- Planted in B01.01, needed by recorded lines: Leo and Nina going to the same place (B08.02), Sam's car (B06.04). Never draw that the app announces nothing today: what left the screen in 2016 is the 2x and its pop-up [F041]; Uber says its app still notes higher prices [F075]. -->
 
 ## S01 · The pumpkin
 
@@ -172,7 +172,7 @@ NARRATOR (reveal, relaunch): So surge isn't like the weather. Somebody has a han
 
 NARRATOR (calm): Then, in 2016, Uber tidies the screen [F041]. No more lightning bolt, no more pop-up, just one price, before you get in [F041].
 NARRATOR (irony): And honestly, it's nicer. You know what you'll pay before the car even arrives, and nobody has to do math in the rain.
-NARRATOR (reveal): But the crowd is still inside that price [F042]. If ten people want five cars, it still goes up [F042]. It just doesn't tell you why anymore.
+NARRATOR (reveal): But the crowd is still inside that price [F042]. If ten people want five cars, it still goes up [F042]. It just doesn't show you by how much anymore [F041] [F075].
 NARRATOR (calm): Kalanick stops running Uber in 2017, and leaves its board at the end of 2019 [F071] [F072]. What comes next happens without him.
 
 ### B04.02 · First answer
@@ -202,7 +202,7 @@ NARRATOR (tension, relaunch): Because what's on the next one, Uber has confirmed
 > show: label: not measured by the test: drivers, traffic, exact position of the phone [F012]; beside it, same size: Uber: its market can change within seconds [F014]
 > sound: small clicks as the phones light up
 
-NARRATOR (calm): Back to Leo and Nina, because they're not alone. In that test, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about forty-two percent [F002].
+NARRATOR (calm): Back to Leo and Nina, because they're not alone. Their prices come from a Consumer Reports test. In it, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about forty-two percent [F002].
 NARRATOR (tension): But on one New York trip, most riders saw the same price, within two cents [F010], and the test didn't follow the drivers or the traffic [F012]. So we have a gap, and no cause. To find one, we need the merchant again. And a die.
 
 ### B05.02 · He rolls it

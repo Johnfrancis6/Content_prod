@@ -33,3 +33,23 @@
 **Après :** « Octobre 2012, New York, juste après l'ouragan Sandy. Uber prend trois décisions. D'abord, il double ses prix. Puis, le même jour, les passagers reviennent au prix habituel, et les chauffeurs sont toujours payés le double. Et le lendemain, les prix hauts reviennent, mais Uber renonce à sa propre part : tout l'argent va aux chauffeurs. »
 
 **Pourquoi :** l'ordre des trois décisions s'entend mieux.
+
+---
+
+# Ce qui change avec le nouveau début (v2 → v3)
+
+*Le chapitre 1 est remplacé par « La citrouille », que tu as choisie (`hook_v2_fr.md`). À cause de ce nouveau début et d'une vérification, deux autres phrases changent. Tout le reste est le texte que tu as approuvé.*
+
+## 5. Le prix depuis 2016 (chapitre 4)
+**Avant :** « Simplement, il ne vous dit plus pourquoi. »
+
+**Après :** « Simplement, il ne vous montre plus de combien. »
+
+**Pourquoi :** la première phrase était trop forte. Uber dit que son application prévient encore quand les prix sont plus hauts que d'habitude. Ce qui a disparu en 2016, c'est le « 2x ».
+
+## 6. Le test (chapitre 5)
+**Avant :** « Revenons à Leo et Nina, car ils ne sont pas seuls. Dans ce test, Uber et Lyft comptés ensemble… »
+
+**Après :** « Revenons à Leo et Nina, car ils ne sont pas seuls. Leurs prix viennent d'un test de Consumer Reports. Dans ce test, Uber et Lyft comptés ensemble… »
+
+**Pourquoi :** le nouveau début ne dit plus le nom du test, il l'écrit seulement à l'écran. Il faut donc le dire ici, une seule fois.

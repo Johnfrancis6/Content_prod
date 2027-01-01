@@ -73,18 +73,18 @@ So surge isn't like the weather. Somebody has a hand on the switch. And for now,
 *(on screen: Kalanick puts down a bunch of keys and walks out of the picture, captions 2017 and 2019; then nobody, and only then the light of today)*
 Then, in 2016, Uber tidies the screen. No more lightning bolt, no more pop-up, just one price, before you get in.
 And honestly, it's nicer. You know what you'll pay before the car even arrives, and nobody has to do math in the rain.
-But the crowd is still inside that price. If ten people want five cars, it still goes up. It just doesn't tell you why anymore.
+But the crowd is still inside that price. If ten people want five cars, it still goes up. It just doesn't show you by how much anymore.
 Kalanick stops running Uber in 2017, and leaves its board at the end of 2019. What comes next happens without him.
 *(on screen: left page: napkin, 2011, the sum; right page: phone, one price, no 2x)*
 So that's the turn in this story. In 2011, you had the rule. Since 2016, you get the result.
 Subscribe, and our detective turns the page.
 Because what's on the next one, Uber has confirmed itself.
 
-## 4:10
+## 4:11
 *(on screen: Leo and Nina still hold their phones side by side; the street opens on a wall of phones; the lowest and the highest light up: 42.4 %)*
 *(on screen: one row of phones, New York: most of them show the same price)*
 *(on screen: label: not measured by the test: drivers, traffic, exact position of the phone; beside it, same size: Uber: its market can change within seconds)*
-Back to Leo and Nina, because they're not alone. In that test, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about forty-two percent.
+Back to Leo and Nina, because they're not alone. Their prices come from a Consumer Reports test. In it, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about forty-two percent.
 But on one New York trip, most riders saw the same price, within two cents, and the test didn't follow the drivers or the traffic. So we have a gap, and no cause. To find one, we need the merchant again. And a die.
 *(on screen: the merchant scratches his head in front of an umbrella; he takes out a big die; customers split into two lines, and he makes a mark for each one who buys)*
 *(on screen: the page, with the word "example": fifty times ten, then forty-six times eleven; the second total is circled)*
@@ -98,7 +98,7 @@ At random, it says, and not because of who you are or what you did before. The d
 And it's a small die. One unnamed source says ten percent at most, normally, on a small part of all trips. On its own, that's not enough for Leo's twenty-three dollars.
 Leo doesn't mind. Leo has a discount.
 
-## 5:54
+## 5:57
 *(on screen: two customers, the same lamp; Leo already hugs his, the other one has a hand on the door; the merchant runs to the door with the bigger coupon)*
 *(on screen: a paper file with a winged horse on it, half in shadow, label: internal documents, seen by one news outlet; beside it, same size: Uber's answer)*
 CH05: Almost ten dollars off!
@@ -122,7 +122,7 @@ CH01: Two lines, then. Base price: never personal, says Uber, and I have no proo
 For those discounts, its new privacy notice even mentions estimates of your age and your income. You can turn the personal ones off: in the app, under Privacy. Just don't expect a lower price every time.
 So much for the riders. But somebody's been sitting in that car since the start of this film.
 
-## 7:48
+## 7:51
 *(on screen: Sam puts two envelopes on the dashboard: RIDER PAYS, twenty; DRIVER EARNS, twelve; the word "example" on both)*
 *(on screen: TIME STOP: the gap between the envelopes glows, eight small notes in the air)*
 *(on screen: the scene restarts: the notes land in two little trays: insurance, Uber)*
@@ -138,7 +138,7 @@ You can count the insurance as part of it. In that same test, a real driver in P
 Or you can take the insurance out first. Then Uber says it keeps around twenty percent, in the United States.
 CH02: So even my share has two prices.
 
-## 8:58
+## 9:01
 *(on screen: $89.05 and $65.95 again; umbrella, die and coupon land one by one above the two phones)*
 *(on screen: the phone is turned over: nothing is written on the back)*
 *(on screen: nine closed folders on an official desk, one marked UBER, label: a study, no accusation)*

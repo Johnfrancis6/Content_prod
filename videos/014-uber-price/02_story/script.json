@@ -1,6 +1,6 @@
 {
  "video": "014-uber-price",
- "version": 8,
+ "version": 9,
  "locked": false,
  "sections": [
   {
@@ -770,12 +770,14 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "But the crowd is still inside that price. If ten people want five cars, it still goes up. It just doesn't tell you why anymore.",
+       "text": "But the crowd is still inside that price. If ten people want five cars, it still goes up. It just doesn't show you by how much anymore.",
        "facts": [
-        "F042"
+        "F042",
+        "F041",
+        "F075"
        ],
        "keywords": [],
-       "words": 25
+       "words": 27
       },
       {
        "id": "L04.01.04",
@@ -910,12 +912,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Back to Leo and Nina, because they're not alone. In that test, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about forty-two percent.",
+       "text": "Back to Leo and Nina, because they're not alone. Their prices come from a Consumer Reports test. In it, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about forty-two percent.",
        "facts": [
         "F002"
        ],
        "keywords": [],
-       "words": 36
+       "words": 43
       },
       {
        "id": "L05.01.02",
@@ -1783,9 +1785,9 @@
   }
  ],
  "stats": {
-  "words": 1638,
+  "words": 1647,
   "dialogue_share": 0.059,
-  "est_duration_s": 622.35,
+  "est_duration_s": 625.725,
   "wpm_used": 160
  }
 }

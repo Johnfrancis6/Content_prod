@@ -67,7 +67,7 @@ Le « surge » n'est donc pas comme la météo. Quelqu'un a la main sur l'interr
 
 Puis, en 2016, Uber range son écran. Plus d'éclair, plus de message, juste un prix, avant de monter.
 Et honnêtement, c'est mieux. Vous savez ce que vous allez payer avant même que la voiture arrive, et personne ne fait de calcul sous la pluie.
-Mais la foule est toujours dans ce prix. Si dix personnes veulent cinq voitures, il monte encore. Simplement, il ne vous dit plus pourquoi.
+Mais la foule est toujours dans ce prix. Si dix personnes veulent cinq voitures, il monte encore. Simplement, il ne vous montre plus de combien.
 Kalanick cesse de diriger Uber en 2017, et quitte son conseil à la fin de 2019. La suite se passe sans lui.
 
 *Le carnet : à gauche la serviette, à droite le téléphone.*
@@ -80,7 +80,7 @@ Parce que ce qu'il y a sur la suivante, Uber l'a confirmé lui-même.
 
 *La rue du début, puis un mur de téléphones.*
 
-Revenons à Leo et Nina, car ils ne sont pas seuls. Dans ce test, Uber et Lyft comptés ensemble, remises comprises, l'écart entre les prix les plus bas et les plus hauts, sur un trajet typique, était d'environ quarante-deux pour cent.
+Revenons à Leo et Nina, car ils ne sont pas seuls. Leurs prix viennent d'un test de Consumer Reports. Dans ce test, Uber et Lyft comptés ensemble, remises comprises, l'écart entre les prix les plus bas et les plus hauts, sur un trajet typique, était d'environ quarante-deux pour cent.
 Mais sur un trajet à New York, la plupart des passagers ont vu le même prix, à deux centimes près, et le test ne suivait ni les chauffeurs ni la circulation. Nous avons donc un écart, et pas de cause. Pour en trouver une, il nous faut de nouveau le marchand. Et un dé.
 
 *Le marchand lance un gros dé. Le détective fait le calcul à la main, avec le mot « exemple ».*
