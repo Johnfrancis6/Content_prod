@@ -3,7 +3,7 @@ Subject and everyday moment: three things people did this week: ask for a ride, 
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
-Now: step 5, pass 1, for 014: voice made, to be checked by central, then heard by Franco.
+Now: Franco listens to the voice of 014 (9:58). After his word: step 6, the animatic.
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ Now: step 5, pass 1, for 014: voice made, to be checked by central, then heard b
 | 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | accepted; **P approved by Franco** (D-170): title How Uber Decides What You Pay, thumbnail F; 11 facts on Uber's beginnings added (F062 to F072) | fd91f8c | |
 | 3 Script (014) | https://claude.ai/code/session_01Cw13Lf2L4zNQdpGYN33H5E | script v1 read by central, five corrections made and accepted by central, **approved by Franco (V2)**, D-173; facts checked before by central: `counter_check.md`, facts v2, 74 facts | see git log | |
 | 4 Reader (014) | https://claude.ai/code/session_01Cw13Lfj7zYzoBm8tKYKXwe | accepted by the reader, 3 remarks (`reading_fr.md`); four passages corrected in script v2 and accepted by central; changed lines shown to Franco (`script_changes_fr.md`), **approved by Franco** (« Oui, lance la voix ») | 31fc7d0 | |
-| 5 Sound, pass 1: voice (014) | https://claude.ai/code/session_01Cw13Lf2BPrNFehKUh1B3GU | given to central, not yet accepted; not yet heard by Franco | see git log | **9:58** (597.8 s) |
+| 5 Sound, pass 1: voice (014) | https://claude.ai/code/session_01Cw13Lf2BPrNFehKUh1B3GU | checked by central (73 lines identical to script v2, length, levels, silences); **given to Franco, not yet heard** | 9dc3c78 | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
