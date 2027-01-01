@@ -1,5 +1,5 @@
 # 04_audio, 014: the English voice with hook A (session 5, 2027-01-01)
-Script v3, word for word. **10:00.30** (600.30 s), 1,647 words, 165 words a minute with the silences. Franco approved the voice of script v2 (« Voix validée, continue »); **the new hook and the two corrected lines are not yet heard by him**.
+Script v3, word for word. **10:00.30** (600.30 s), 1,647 words, 165 words a minute with the silences. Franco approved the voice of script v2 (« Voix validée, continue »); the new hook and the two corrected lines too (« Hook et phrases validés », 2027-01-01).
 
 | File | Where | What |
 |---|---|---|

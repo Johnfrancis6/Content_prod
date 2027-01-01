@@ -82,5 +82,19 @@
   "target": "new hook of video 014 (02_story/hook_v2.md, versions A and B)",
   "problem": "Asked: « Quel hook choisis-tu pour le film Uber ? » Franco, 2027-01-01: « Hook A, la citrouille »",
   "resolution": "Version A, with central's correction (\"Today, no 2x to accept. Just one price.\"), replaces B01.01 and B01.02. Script and voice of the other scenes unchanged."
+ },
+ {
+  "id": "N0007",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "central session, 2027-01-01",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "voice of hook A and lines L04.01.03 and L05.01.01 (commit 1c25983), script v3",
+  "problem": "Asked: « Après écoute, est-ce que tu valides la voix du hook et les deux phrases corrigées ? » Franco, 2027-01-01: « Hook et phrases validés »",
+  "resolution": "Script v3 and its voice, 10:00, are the reference for the picture."
  }
 ]

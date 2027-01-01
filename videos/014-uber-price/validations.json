@@ -45,5 +45,23 @@
    "N0003"
   ],
   "scores": []
+ },
+ {
+  "gate": "V2",
+  "date": "2027-01-01",
+  "verdict": "approved",
+  "versions": {
+   "facts": 3,
+   "script": 3
+  },
+  "franco_notes": [
+   "Hook A, la citrouille",
+   "Hook et phrases validés"
+  ],
+  "notes_decided": [
+   "N0006",
+   "N0007"
+  ],
+  "scores": []
  }
 ]
