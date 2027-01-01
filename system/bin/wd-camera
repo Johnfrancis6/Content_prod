@@ -12,6 +12,8 @@ import math
 import sys
 
 FPS, W = 30, 1920
+ALIVE = 0.40   # share of shots with one camera move, a slow push-in included
+FROZEN_ROW = 3 # fixed shots in a row
 STILL = 0.03            # screens per second + zoom per second under which the camera looks still (a slow push-in is below it)
 PAN, ZOOM = 0.5, 0.7    # usual top speeds: half a screen per second; twice as close in one second
 PAN_S, ZOOM_S = 1.2, 1.5  # top speeds of a move marked strong
@@ -58,7 +60,8 @@ def measure(track):
         tail = move[-round(SETTLE * FPS):]
         out.append({"shot": i + 1, "at": a / FPS, "len": len(t) / FPS, "pan": max(pan), "zoom": max(map(abs, vz)), "turns": turns(vz),
                     "rest": sum(m < STILL for m in move) / len(move), "settled": max(tail) < 2 * STILL, "move": move,
-                    "k_in": t[0][0], "k_out": t[-1][0]})
+                    "k_in": t[0][0], "k_out": t[-1][0],
+                    "moves": max(x[0] for x in t) / min(x[0] for x in t) > 1.05 or sum(pan) / FPS > 0.05})
     return out
 
 
@@ -91,6 +94,19 @@ def check_shots(shots, plan=None):
                 bad.append(f"{name}: reading time {t0}-{t1} is outside the shot")
             elif max(s["move"][a:b], default=0) > 2 * STILL:
                 bad.append(f"{name}: the camera moves while a figure is read ({t0}-{t1})")
+    return bad + check_frozen(shots)
+
+
+def check_frozen(shots):
+    """Calm is not frozen: a film of fixed pictures looks like slides."""
+    bad, row = [], 0
+    for s in shots:
+        row = 0 if s["moves"] else row + 1
+        if row == FROZEN_ROW + 1:
+            bad.append(f"shot {s['shot']} at {s['at']:.1f} s: more than {FROZEN_ROW} fixed shots in a row; give one a reason to move")
+    alive = sum(s["moves"] for s in shots) / len(shots) if shots else 1
+    if len(shots) >= 12 and alive < ALIVE:
+        bad.append(f"film: the camera moves in {alive:.0%} of the shots (at least {ALIVE:.0%})")
     return bad
 
 

@@ -33,6 +33,7 @@ Each passage is written in `05_production/transitions.json` before it is drawn: 
 - Still while a figure or a sentence is being read: list it in `hold`.
 - Soft start and soft arrival, never linear. It starts just after its cause: a look, a gesture, a word.
 - Two shots of one place: sizes at least 1.25 apart, or a clearly different angle.
+- **Calm is not frozen**: at least 40 % of the shots have one camera move, a slow push-in included, and never more than 3 fixed shots in a row. A shot over 8 s moves once, or is cut. (Added 2027-01-01: the first plan of 014 had 77 fixed shots of 94.)
 - Still camera does not mean still picture: people keep acting (D-148).
 
 ## Control

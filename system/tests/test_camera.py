@@ -94,6 +94,12 @@ class Camera(unittest.TestCase):
         self.has(self.points(track(CALM, shot([1.5] * 150)), [OPEN, entry(6)]), "nearly the same size")
         self.assertEqual(self.points(track(CALM, shot([1.5] * 150)), [OPEN, entry(6, angle="from behind Leo")]), [])
 
+    def test_calm_is_not_frozen(self):
+        fixed, slow = shot([1.5] * 90), shot(ease(1, 1.1, 0, 5, 150))
+        self.assertEqual(self.points(track(fixed, fixed, fixed, slow)), [])
+        self.has(self.points(track(fixed, fixed, fixed, fixed)), "in a row")
+        self.has(self.points(track(*([fixed, fixed, fixed, slow] * 3))), "moves in 25%")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -13,7 +13,7 @@ Now: step 6, the animatic of 014, on the locked voice.
 | 3 Script (014) | https://claude.ai/code/session_01Cw13Lf2L4zNQdpGYN33H5E | script v1 read by central, five corrections made and accepted by central, **approved by Franco (V2)**, D-173; facts checked before by central: `counter_check.md`, facts v2, 74 facts | see git log | |
 | 4 Reader (014) | https://claude.ai/code/session_01Cw13Lfj7zYzoBm8tKYKXwe | accepted by the reader, 3 remarks (`reading_fr.md`); four passages corrected in script v2 and accepted by central; changed lines shown to Franco (`script_changes_fr.md`), **approved by Franco** (« Oui, lance la voix ») | 31fc7d0 | |
 | 5 Sound, pass 1: voice (014) | https://claude.ai/code/session_01Cw13Lf2BPrNFehKUh1B3GU | checked by central (73 lines identical to script v2, length, levels, silences); **approved by Franco** (« Voix validée, continue ») | 9dc3c78 | |
-| 6 Animatic (014) | https://claude.ai/code/session_01Cw13LfzvGjdaASEASVKTXm | running | | |
+| 6 Animatic (014) | https://claude.ai/code/session_01Cw13LfzvGjdaASEASVKTXm | running; sample of chapters 1 and 2 seen by central and shown to Franco (no word from him yet); central asked for a less frozen camera (77 fixed shots of 94) | 850308f | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
