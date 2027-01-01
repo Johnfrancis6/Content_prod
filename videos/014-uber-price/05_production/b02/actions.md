@@ -1,5 +1,5 @@
 # 014, b02 (B02.01 "The merchant"): exact time of each action in the picture (for the sound session)
-Film `014_b02_v2.mp4` (only the line of Leo's hand, 80.00 to 83.25, differs from v1), 39.20 to 91.49 s of the film, 30 frames a second, 1569 pictures (frames 1176 to 2744), scene `system/cinema/scenes/b02.mjs`. Times in seconds **of the whole film**: take away 39.20 for the time inside this file; frame = time x 30. They come from the code that draws the action. They were not checked by ear.
+Film `014_b02_v3.mp4` (differs from v1: Leo's hand, 79.95 to 83.25; the cloud stays up until 74.10), 39.20 to 91.49 s of the film, 30 frames a second, 1569 pictures (frames 1176 to 2744), scene `system/cinema/scenes/b02.mjs`. Times in seconds **of the whole film**: take away 39.20 for the time inside this file; frame = time x 30. They come from the code that draws the action. They were not checked by ear.
 
 | Time | Frame | Action |
 |---|---|---|
@@ -51,7 +51,6 @@ Film `014_b02_v2.mp4` (only the line of Leo's hand, 80.00 to 83.25, differs from
 | 71.30 to 71.80 | 2139 to 2154 | the cloud rises |
 | 71.62 to 72.07 | 2149 to 2162 | it turns dark, rain starts (small, until 84.00) |
 | 72.72 to 72.94 | 2182 to 2188 | the price flips from $20 to $25, on its edge at 72.83 |
-| 73.72 to 74.05 | 2212 to 2222 | the cloud goes back down, still dark |
 | 74.10 | 2223 | **cut**: profile; he leans out of the phone until 74.55, nose to nose with Nina |
 | 76.62 | 2299 | **cut**: his eyes, Nina's face |
 | 76.72 to 77.42 | 2302 to 2323 | she waves |
