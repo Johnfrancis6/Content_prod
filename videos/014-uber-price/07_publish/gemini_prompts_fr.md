@@ -64,3 +64,39 @@ TEXT: on the left side, aligned to the left, "UBER" in huge, heavy, plain white 
 
 Write only these words and numbers, spelled exactly, each one once: "UBER", "PICKED BY CHANCE". No other text, no logo, no watermark. No real person, no photo, no 3D.
 ```
+
+# Deux variantes demandées par Franco (01/01/2027)
+Franco, avec une miniature « COCA-COLA 1886 – 2026 » comme modèle : « veux  veux deux autres miniatures suivant le 4 eme style mais chez nous le titre est uber , le fondateur de coter  et au milieur la ville est quelque taxis. dans l'autres variante  , on prend celui que j'ai decrit et on ajoute  une map avec un  telephone . »
+
+Repris du modèle : la composition seulement (D-103). Fondateur : Travis Kalanick, cofondateur avec Garrett Camp (2009), PDG de 2010 à 2017, sorti du conseil fin 2019 ([Wikipedia](https://en.wikipedia.org/wiki/Travis_Kalanick), lu par recherche le 01/01/2027). Dessin, caricature permise (D-106). **Limite : il ne dirige plus Uber ; les tests de prix de 2026 (F023) ne sont pas de lui. Ne jamais poser un prix ou une accusation à côté de lui.** Si Gemini refuse le nom, remplacer « Travis Kalanick, co-founder of Uber, as he looked around 2012 » par « a tech company founder ».
+
+## E. Le fondateur et la ville
+Fichier : `E.png` · Ne rien joindre · Titre conseillé : How Uber Decides What You Pay
+```
+YouTube thumbnail, 16:9, high resolution. Detailed 2D cartoon illustration in full colour, clean dark outlines, soft shading, bright daylight, rich and busy but easy to read.
+
+CHARACTER: on the left, very large, from the top of the image down to the thighs, a friendly cartoon caricature of Travis Kalanick, co-founder of Uber, as he looked around 2012: a man in his mid-thirties, square face, strong jaw, short dark hair slightly grey at the sides, thick dark eyebrows, light stubble, confident half-smile. Dark blazer, open-collar light blue shirt, jeans. Natural skin, normal hands. His arms are crossed and he looks at us. A thin orange-red outline runs around him so that he stands out from the background. Clearly a drawing, never a photo. Respectful, not ridiculous.
+
+SCENE: in the centre and on the right, a lively American city seen from slightly above: a wide avenue with a crossroads, brick buildings in front, tall glass towers behind, small people on the sidewalks. Five or six yellow taxis drive on the avenue, large enough to be recognised at a glance, with two plain black cars among them. The avenue leads the eye from the front of the image to the towers.
+
+TEXT: at the top, to the right of the man's head, "UBER" in huge, heavy, black capital letters with a thick white outline, on a clear pale sky. It is the biggest element after the man. Nothing covers any letter: not his head, not a building.
+
+Write only this word, spelled exactly, once: "UBER". No other text: nothing on the taxis, the shops, the signs or the licence plates. No logo, no watermark. Keep the bottom right corner free of anything important. No photo, no 3D.
+```
+
+## F. Le fondateur, la ville, la carte et le téléphone
+Fichier : `F.png` · Ne rien joindre · Titre conseillé : How Uber Decides What You Pay
+```
+YouTube thumbnail, 16:9, high resolution. Detailed 2D cartoon illustration in full colour, clean dark outlines, soft shading, bright daylight, rich and busy but easy to read.
+
+CHARACTER: on the left, very large, from the top of the image down to the thighs, a friendly cartoon caricature of Travis Kalanick, co-founder of Uber, as he looked around 2012: a man in his mid-thirties, square face, strong jaw, short dark hair slightly grey at the sides, thick dark eyebrows, light stubble, confident half-smile. Dark blazer, open-collar light blue shirt, jeans. Natural skin, normal hands. One arm hangs down, the other hand points to the giant phone. A thin orange-red outline runs around him so that he stands out from the background. Clearly a drawing, never a photo. Respectful, not ridiculous.
+
+SCENE: in the centre, a lively American city seen from slightly above: an avenue, brick buildings in front, tall glass towers behind. Four yellow taxis drive on the avenue, large enough to be recognised at a glance, with one plain black car among them. On the right, standing in the city like a building, one giant black smartphone, slightly tilted, as tall as two thirds of the image. Its screen shows a simple city map: pale streets, green parks, one thick blue route line from a round green dot to a big red location pin, and three tiny yellow cars on the streets. The route line leaves the top of the screen and becomes the real avenue where the taxis drive.
+
+TEXT: at the top, to the right of the man's head, "UBER" in huge, heavy, black capital letters with a thick white outline, on a clear pale sky. It is the biggest element after the man. Nothing covers any letter: not his head, not a building, not the phone.
+
+Write only this word, spelled exactly, once: "UBER". No other text: no street names on the map, nothing on the phone, the taxis, the shops, the signs or the licence plates. No logo, no watermark. Keep the bottom right corner free of anything important. No photo, no 3D.
+```
+
+# Images reçues (01/01/2027)
+Sur Drive `07_publish/gemini/` : A, B, C (1344 x 756, netteté bonne, mots et prix exacts). A : le chapeau couvre le bas du B et du E, à retoucher si elle est choisie. B : les cheveux touchent le bord du U, lisible. C : rien à corriger. D : pas reçue.
