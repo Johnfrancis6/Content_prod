@@ -18,6 +18,8 @@ Même style pour les quatre : décor sombre, personnage autocollant au premier p
 | **C** | How Uber Decides What You Pay | La mascotte, sourcils levés, retourne une énorme étiquette de prix accrochée à une voiture Uber : elle est vide. | NO FIXED PRICE |
 | **D** | Uber Tests Its Prices on Random Rides | La mascotte, inquiète, à l'arrière d'une voiture Uber ; son téléphone montre une flèche qui monte et une qui descend. | PICKED BY CHANCE |
 
+**Croquis (pas les miniatures finales) :** `sketches/A.png` à `D.png`, et les quatre ensemble avec leurs titres dans `sketches/board.png`. Dessinés en code avec la mascotte validée (`system/thumbs/film_014/sketches.mjs`), vérifiés à 160 px de large. Ils servent à choisir ; le décor et la finition viennent après.
+
 ## Ce que chaque paire promet, et ce qui le prouve
 | Paire | Promesse | Faits | Limite à respecter dans le film |
 |---|---|---|---|

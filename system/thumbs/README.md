@@ -12,3 +12,5 @@ Last step for every picture: `name.mjs JOB.json` (giant name behind the head, li
 `schw.mjs`: Steve Schwarzman in the thumbnail style, animated; `schw_models.mjs OUT`: his models for Gemini; `street_013.mjs OUT [frames]`: 8 s style test of the films (D-154), 240 frames in about 10 s.
 
 `scenes/`: film look drawn by hand (2026-12-30, not approved yet): `kit.mjs` (line, light, faces, props), `rosa_hook.mjs OUT [1,2,..]` (six scenes of the hook of 013).
+
+`film_014/sketches.mjs OUTDIR [CHECK.png]`: 014 Uber, one sketch per thumbnail pair with the v5 mascot, `board.png`, and a 160 px check; then reduce the PNG to 256 colours.
