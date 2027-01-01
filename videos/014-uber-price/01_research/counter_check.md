@@ -301,3 +301,6 @@
 - sources/SRC38_a_peek_under_the_hood_at_uber.html
 - sources/SRC39_new_product_pilots.html
 - sources/SRC40_hurricane_sandy_pricing_update.html
+
+## F075, added 2027-01-01
+Confirmed: the search engine's reading of the same Uber help page, asked separately, gives the same sentence. Limits: one source, Uber itself; page without a date; wording "Uber says".
