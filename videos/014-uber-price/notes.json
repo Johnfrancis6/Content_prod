@@ -152,5 +152,19 @@
   "target": "hook v3 with sound, and the drawing of Travis Kalanick (commit 234c6dd)",
   "problem": "Asked: « Est-ce que tu valides le hook final et le dessin de Kalanick ? » Franco, 2027-01-01: « Les deux sont validés »",
   "resolution": "Block sessions opened: b02 and b03."
+ },
+ {
+  "id": "N0012",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "central session, 2027-01-01",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "block b02, the merchant, watched as v2 (commit 9e3f0f8)",
+  "problem": "Asked: « Est-ce que tu valides le bloc du marchand ? » Franco, 2027-01-01: « Marchand validé »",
+  "resolution": "v3 (commit b854d1f) goes into the film: v2 with the rain cloud kept up until 74.10 (11 pictures), announced to Franco before he answered. Left: 89.20 to 91.49 again when the phone in b03/first.jpg is corrected. Block b04 opened."
  }
 ]
