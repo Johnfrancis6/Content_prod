@@ -1,5 +1,6 @@
 import importlib.machinery
 import importlib.util
+import math
 import unittest
 from pathlib import Path
 
@@ -76,8 +77,15 @@ class Camera(unittest.TestCase):
         self.has(self.points(track(fast, fast), [entry(0, type="open", strong=True), entry(6, strong=True)]), "after the last one")
 
     def test_reading_time(self):
-        self.has(self.points(track(CALM), [entry(0, type="open", hold=[[1.5, 2.5]])]), "while a figure is read")
+        self.has(self.points(track(CALM), [entry(0, type="open", hold=[[1.5, 2.5]])]), "something to notice")
         self.assertEqual(self.points(track(CALM), [entry(0, type="open", hold=[[3.2, 5.5]])]), [])
+
+    def test_no_floating_during_a_hold(self):
+        hold = [entry(0, type="open", hold=[[2, 4]])]
+        self.assertEqual(self.points(track(shot([1.5] * 180)), hold), [])
+        float_ = [960 + 12 * math.sin(i / 20) for i in range(180)]
+        self.has(self.points(track(shot([1.5] * 180, float_)), hold), "something to notice")
+        self.has(self.points(track(shot([1.5 * 1.01 ** (i / 30) for i in range(180)])), hold), "something to notice")
 
     def test_transitions(self):
         tr = track(CALM, CLOSE)

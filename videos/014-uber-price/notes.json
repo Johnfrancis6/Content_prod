@@ -96,5 +96,19 @@
   "target": "voice of hook A and lines L04.01.03 and L05.01.01 (commit 1c25983), script v3",
   "problem": "Asked: « Après écoute, est-ce que tu valides la voix du hook et les deux phrases corrigées ? » Franco, 2027-01-01: « Hook et phrases validés »",
   "resolution": "Script v3 and its voice, 10:00, are the reference for the picture."
+ },
+ {
+  "id": "N0008",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "major",
+  "status": "open",
+  "evidence": "central session, 2027-01-01, corrected proof scene (commit 724405b)",
+  "reason": null,
+  "closed_by": null,
+  "target": "style of the cinema kit, and go for the hook of video 014",
+  "problem": "Asked: « Est-ce que le style de la scène de preuve corrigée te plaît, et je lance l'animation du hook ? » Franco, 2027-01-01: « Oui mais avant la commera  est trop  flottante  sur les visages .  reduit la mobilite quant le spectateur doit remarquer quelque  chose. »",
+  "resolution": null
  }
 ]

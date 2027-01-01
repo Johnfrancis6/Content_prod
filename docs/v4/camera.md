@@ -19,11 +19,13 @@ Then, per shot: what the viewer learns or feels, which he did not before. Two sh
 
 ## 3. Camera: a person who is there
 - It starts because of something (look, gesture, word), goes with it, and lands on new information. Soft start, soft landing.
-- **Vocabulary**: follow someone walking; travel sideways with a foreground passing; push in when someone understands; pull out to reveal; move around a shoulder; go through (window, phone, page); tilt from a hand to a face; focus from one plane to another; slight breathing of a hand-held camera in tension only.
-- Most shots live by a real move in depth. A plain enlargement of a flat picture does not count as one. Fixed shots are a choice: a joke, a shock, a figure to read.
+- **It rests when there is something to notice [F]** (D-175: « reduit la mobilite quant le spectateur doit remarquer quelque  chose »): a change of face, a price, a clue, an object in a hand, a joke. The camera arrives, **locks** (no drift, no breathing, no roll, no focus change) 0.2 s before the thing happens, and stays until it is understood: 0.8 s at least for a look, 1.2 s for a price. The face moves, not the camera. Each of these moments is written in `hold`.
+- Move, rest, move: the travel is frank and has a goal; between two travels, rest. No floating on a face, ever.
+- **Vocabulary**: follow someone walking; travel sideways with a foreground passing; push in when someone understands; pull out to reveal; move around a shoulder; go through (window, phone, page); tilt from a hand to a face; focus from one plane to another; hand-held only in a run or a shock, never on a face that acts.
+- Most shots live by a real move in depth. A plain enlargement of a flat picture does not count as one. Inside them, the rests of the rule above.
 - One movement may carry several pictures (move inside the shot rather than cut). At least one long, fluid take per chapter.
 - Vary: two neighbouring shots never use the same move at the same speed.
-- While a figure is read: still or very slow. Zoom never goes back and forth.
+- Zoom never goes back and forth.
 
 ## 4. Acting
 - Order of a reaction: eyes, then head, then shoulders, then hand; before a gesture a small move the other way, after it a small overshoot and a settle.

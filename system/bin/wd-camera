@@ -3,7 +3,7 @@
   wd-camera TRACK.json [--plan transitions.json]
 TRACK: written by the film engine with CAM=path: {"cuts": [s], "end": s, "track": [[zoom, x, y] per frame, 30/s]}, world px, 1920 wide.
 PLAN: [{"at", "chapter", "from", "to", "type", "link", "eye_out", "eye_in", "why", "strong", "hold"}], one entry per shot,
-      the first at 0 with type "open". eye_* = [x, y] in the picture, 0 to 1. hold = [[t0, t1]] when a figure is being read.
+      the first at 0 with type "open". eye_* = [x, y] in the picture, 0 to 1. hold = [[t0, t1]] when there is something to notice: a face, a price, a clue.
 Prints each point to correct; exit 1 if there is one. It only removes faults: 0 to correct says nothing about cinema, beauty or meaning (camera.md, 8).
 """
 import argparse
@@ -18,6 +18,7 @@ STILL = 0.03            # screens per second + zoom per second under which the c
 PAN, ZOOM = 0.8, 1.0    # usual top speeds, screens per second and zoom (natural log) per second
 PAN_S, ZOOM_S = 2.0, 2.0  # top speeds of a move marked strong
 SETTLE = 0.3            # stillness before the cut, in seconds, when the next shot does not carry the move on
+HOLD_PAN, HOLD_ZOOM = 0.004, 0.006  # drift allowed in a whole hold: picture widths, and zoom (natural log)
 SIZE = 1.25             # smallest change of size between two shots of one place
 EYE = 0.25              # largest jump of the eye, in picture widths
 STRONG_EVERY, WHIP_EVERY = 20, 60
@@ -42,6 +43,15 @@ def speeds(t):
     return [math.hypot(a, b) for a, b in zip(vx, vy)], vz
 
 
+def drift(t):
+    """True if the camera wanders during a hold, a slow float or a small shake included."""
+    if not t:
+        return False
+    ks, xs, ys = zip(*t)
+    k = max(ks)
+    return max(max(xs) - min(xs), max(ys) - min(ys)) * k / W > HOLD_PAN or math.log(k / min(ks)) > HOLD_ZOOM
+
+
 def turns(vz, eps=0.04):
     sign = [1 if v > eps else -1 for v in vz if abs(v) > eps]
     return sum(a != b for a, b in zip(sign, sign[1:]))
@@ -60,7 +70,7 @@ def measure(track):
         tail = move[-round(SETTLE * FPS):]
         out.append({"shot": i + 1, "at": a / FPS, "len": len(t) / FPS, "pan": max(pan), "zoom": max(map(abs, vz)), "turns": turns(vz),
                     "rest": sum(m < STILL for m in move) / len(move), "settled": max(tail) < 2 * STILL, "move": move,
-                    "k_in": t[0][0], "k_out": t[-1][0],
+                    "frames": t, "k_in": t[0][0], "k_out": t[-1][0],
                     "moves": max(x[0] for x in t) / min(x[0] for x in t) > 1.05 or sum(pan) / FPS > 0.05})
     return out
 
@@ -90,8 +100,8 @@ def check_shots(shots, plan=None):
             a, b = round((t0 - s["at"]) * FPS), round((t1 - s["at"]) * FPS)
             if a < 0 or b > len(s["move"]) + 1:
                 bad.append(f"{name}: reading time {t0}-{t1} is outside the shot")
-            elif max(s["move"][a:b], default=0) > 2 * STILL:
-                bad.append(f"{name}: the camera moves while a figure is read ({t0}-{t1})")
+            elif drift(s["frames"][max(a, 0):b]):
+                bad.append(f"{name}: the camera moves while there is something to notice ({t0}-{t1})")
     return bad + check_frozen(shots)
 
 
