@@ -1,7 +1,7 @@
 // Style A puppet: a real 3D skeleton drawn as a flat cartoon with thick outlines, for any camera angle.
 // draw(ctx, cam, look, state): cam from system/cinema/stage.mjs (cam.p(point) -> [x, y, depth], cam.pos, cam.R, cam.U, cam.F).
 import {D, ID, add, clamp, cross, dot, into, joint, len, mix, mul, norm, out, sub, turn} from './vec.mjs';
-import {grip} from './hands.mjs';
+import {grip, ribbon} from './hands.mjs';
 export const INK = '#0b0b10', HR = .3;          // outline colour, head radius in metres
 const TAU = Math.PI * 2;
 const poly = (c, pts, close = true) => { c.beginPath(); pts.forEach((p, i) => i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1])); if (close) c.closePath(); };
@@ -77,12 +77,14 @@ const limb = (c, cam, a, j, b, r, col, rimCol) => {
   const A = cam.p(a), J = cam.p(j), B = cam.p(b), w = 2 * r * cam.F / J[2], go = () => { c.beginPath(); c.moveTo(A[0], A[1]); const m = (p, q, t) => [mix(p[0], q[0], t), mix(p[1], q[1], t)]; c.lineTo(...m(A, J, .55)); c.quadraticCurveTo(J[0], J[1], ...m(J, B, .45)); c.lineTo(B[0], B[1]); };
   if (rimCol) { go(); ink(c, w * 1.16, rimCol); } go(); ink(c, w, col);
 };
+// arms: as thin as the legs, finer from the elbow to the wrist
+const armLimb = (c, cam, a, j, b, H, col, edge) => { const A = cam.p(a), J = cam.p(j), B = cam.p(b), m = (p, q, t) => [mix(p[0], q[0], t), mix(p[1], q[1], t), mix(p[2], q[2], t)], P = [A, m(A, J, .6), J, m(J, B, .35), m(J, B, .7), B], R = [.025, .024, .0215, .018, .014, .011].map((r, i) => r * H * cam.F / P[i][2]); if (edge) ribbon(c, P, R, edge, .0028 * H * cam.F / J[2]); ribbon(c, P, R, col); };
 const legs = (c, cam, look, p, L, which) => {
   const s = which === 'l' ? 1 : -1, ft = {...p.feet}[which] || [s * .1, 0], yaw = (p.feet?.yaw || 0) + s * 14;
   const hip = add(p.P0, out(p.pel, [s * .09 * p.H, 0, 0])), ank = add(p.pos, out(p.base, [ft[0] * p.H, .05 + (ft[2] || 0), ft[1] * p.H])), m = turn(p.base, [yaw, 0, 0]);
   const [kn, an] = joint(hip, ank, .303 * p.H, .3 * p.H, add(m[2], mul(p.base[1], .1)));
-  limb(c, cam, hip, kn, an, .036 * p.H, look.leg || INK, L.edge);
-  const toe = cam.p(add(an, out(m, [0, -.02, .12 * p.H]))), heel = cam.p(add(an, out(m, [0, -.02, -.02]))), w = .07 * p.H * cam.F / toe[2];
+  limb(c, cam, hip, kn, an, .0265 * p.H, look.leg || INK, L.edge);
+  const toe = cam.p(add(an, out(m, [0, -.02, .12 * p.H]))), heel = cam.p(add(an, out(m, [0, -.02, -.02]))), w = .06 * p.H * cam.F / toe[2];
   c.beginPath(); c.moveTo(heel[0], heel[1]); c.lineTo(toe[0], toe[1]); ink(c, w * 1.14, L.edge || INK); c.beginPath(); c.moveTo(heel[0], heel[1]); c.lineTo(toe[0], toe[1]); ink(c, w, look.shoe || INK);
 };
 
@@ -95,10 +97,10 @@ export const draw = (c, cam, look, state, light = {}) => {
     const s = which === 'l' ? 1 : -1, h = {...(p[which] || {at: [s * .24, -.5, .04]})}, sh = add(p.C, out(p.ch, [s * .15 * H, -.05 * H + (h.shrug || 0), 0]));
     const g = grip(h, p, s), wr = g.wrist, [el, w2] = joint(sh, wr, .27 * H, .26 * H, out(p.ch, h.pole || [s * .7, -1, -.5]));
     const near = h.over ?? (depth(mix(el, w2, .5)) < depth(add(p.C, mul(p.ch[1], -.2))) - .02 || (s > 0) === (dot(p.ch[0], w) > 0) && Math.abs(dot(p.ch[0], w)) > .55);
-    return {near, draw: () => { g.back?.(c, cam, L); limb(c, cam, sh, el, w2, .034 * H, look.arm || INK, L.edge); g.front(c, cam, L, w2); }};
+    return {near, draw: () => { g.back?.(c, cam, L); armLimb(c, cam, sh, el, w2, H, look.arm || INK, L.edge); g.front(c, cam, L, w2); }};
   };
   // pov: we are this person, only the arms are seen
-  if (look.pov) { [arm('l'), arm('r')].forEach((a, i) => state[i ? 'r' : 'l']?.obj && a.draw()); return p; }
+  if (look.pov) { [arm('l'), arm('r')].forEach((a, i) => (state[i ? 'r' : 'l']?.obj || state[i ? 'r' : 'l']?.space === 'world') && a.draw()); return p; }
   const A = [arm('l'), arm('r')], order = depth(add(p.P0, p.pel[0])) > depth(sub(p.P0, p.pel[0])) ? ['l', 'r'] : ['r', 'l'];
   order.forEach((x) => legs(c, cam, look, p, L, x));
   A.filter((a) => !a.near).forEach((a) => a.draw());
@@ -125,7 +127,8 @@ const head = (c, cam, look, p, L, {w, k, lw, hcS}) => {
   const ring = (f, n = 72) => Array.from({length: n}, (_, i) => f(i / n * TAU));
   const jaw = (x, y) => { const d = back2(x, y, 0); return 1 + (look.jaw || 0) * Math.max(0, -d[1]) * Math.max(0, d[2]); };
   const skull = (keep) => { const q = ring((a) => { const x = Math.cos(a), y = Math.sin(a), r = jaw(x, y); return P2(x * r, y * r * (look.tall || 1)); }); if (!keep) c.beginPath(); q.forEach((z, i) => i ? c.lineTo(...z) : c.moveTo(...z)); c.closePath(); };
-  const K = {c, P, P2, on, view, back2, ring, k, lw, L, look, p, w, hull, poly, curve, ink, fill, shaded, clamp, mix};
+  const K = {hcS, cam, c, P, P2, on, view, back2, ring, k, lw, L, look, p, w, hull, poly, curve, ink, fill, shaded, clamp, mix};
+  if (look.mask) return look.mask(K);
   const hr = look.hair, rho = (d) => hr.r + (hr.bump ? hr.bump(d) : 0);
   // ears
   const ear = (s, front) => { const v = view([s * 1.0, -.02, -.04]); if ((v[2] > .12) !== front) return; const q = P2(v[0] * 1.03, v[1]), rx = k * .13 * (front ? .85 : 1), ry = k * .19; const f = (keep) => { if (!keep) c.beginPath(); c.ellipse(q[0], q[1], rx, ry, ro, 0, TAU); }; shaded(c, f, look.skin, L, k * .2); f(); ink(c, lw * .9); if (front) { c.beginPath(); c.arc(q[0], q[1], rx * .5, 1, 4.4); ink(c, lw * .5); } look.ring && (c.beginPath(), c.arc(q[0], q[1] + ry * 1.15, k * .045, 0, TAU), fill(c, '#fdb528'), ink(c, lw * .5)); };
@@ -148,7 +151,7 @@ const head = (c, cam, look, p, L, {w, k, lw, hcS}) => {
 };
 
 const face = (K) => {
-  const {c, P, P2, on, view, k, lw, look, p, back2} = K, f = p.f, blink = p.blink || 0;
+  const {c, P, P2, on, view, k, lw, look, p, back2} = K, f = look.open ? {...p.f, lid: p.f.lid.map((v) => v >= .97 ? v : Math.max(0, v - look.open) * 1.2), w: p.f.w * 1.3} : p.f, blink = p.blink || 0;
   if (view([0, 0, 1])[2] < -.55) return;
   const ey = look.eye || {u: .33, v: .06, a: .25, b: .27};
   c.save();
@@ -191,9 +194,9 @@ const face = (K) => {
   }
   c.restore();
   // nose: a bump that turns with the head and breaks the outline in profile
-  const nz = look.nose || {r: .085, out: 1.2, v: -.13}, bs = P([0, nz.v + .1, .98]), tp = P([0, nz.v, nz.out]);
-  if (view([0, 0, 1])[2] > -.25) { let ox = bs[0] - tp[0], oy = bs[1] - tp[1]; const u0 = P2(0, .1), u1 = P2(0, 0), n = Math.hypot(ox, oy) || 1; ox = ox / k * 2.4 + (u0[0] - u1[0]) / k * .9; oy = oy / k * 2.4 + (u0[1] - u1[1]) / k * .9; const a = Math.atan2(oy, ox), r = nz.r * k, far = clamp(n / k * 3);
-    const g = mix(1.0, 1.35, far), e1 = [tp[0] + r * Math.cos(a + g), tp[1] + r * Math.sin(a + g)], e2 = [tp[0] + r * Math.cos(a - g), tp[1] + r * Math.sin(a - g)], b1 = P([0, nz.v + .16, .97]), b2 = P([0, nz.v - .07, .97]), up = (z, y) => z[1] < y[1], [t1, t2] = up(b1, b2) === up(e1, e2) ? [b1, b2] : [b2, b1], m = far * .95;
+  const nz = look.nose || {r: .085, out: 1.2, v: -.13}, inF = clamp(Math.min(K.hcS[0] + k, K.cam.W - K.hcS[0] + k) / (k * .35)), tipR = 1 + (nz.out - 1) * .42 * inF, bs = P([0, nz.v + .1, .98]), tp = P([0, nz.v, tipR]);
+  if (view([0, 0, 1])[2] > -.25 && inF > .05) { let ox = bs[0] - tp[0], oy = bs[1] - tp[1]; const u0 = P2(0, .1), u1 = P2(0, 0), n = Math.hypot(ox, oy) || 1; ox = ox / k * 2.4 + (u0[0] - u1[0]) / k * .9; oy = oy / k * 2.4 + (u0[1] - u1[1]) / k * .9; const a = Math.atan2(oy, ox), r = nz.r * k * inF, far = clamp(n / k * 5);
+    const g = mix(1.0, 1.35, far), e1 = [tp[0] + r * Math.cos(a + g), tp[1] + r * Math.sin(a + g)], e2 = [tp[0] + r * Math.cos(a - g), tp[1] + r * Math.sin(a - g)], b1 = P([0, nz.v + .24, .95]), b2 = P([0, nz.v - nz.r - .03, .97]), up = (z, y) => z[1] < y[1], [t1, t2] = up(b1, b2) === up(e1, e2) ? [b1, b2] : [b2, b1], m = far * .95;
     const q1 = [mix(e1[0], t1[0], m), mix(e1[1], t1[1], m)], q2 = [mix(e2[0], t2[0], m), mix(e2[1], t2[1], m)];
     const go = () => { c.beginPath(); c.moveTo(q1[0], q1[1]); c.quadraticCurveTo(mix(q1[0], e1[0], .7), mix(q1[1], e1[1], .5), e1[0], e1[1]); c.arc(tp[0], tp[1], r, a + g, a - g + TAU); c.quadraticCurveTo(mix(q2[0], e2[0], .6), mix(q2[1], e2[1], .6), q2[0], q2[1]); };
     if (r) { go(); c.lineTo(mix(q2[0], bs[0], far), mix(q2[1], bs[1], far)); fill(c, look.skin); go(); ink(c, lw * .8); } }

@@ -44,9 +44,25 @@ export const cast = (t, cam) => [{look: LEO, light: {at: [1.9, 2.2, -.4], warm: 
 - New place: a file in `sets/` that returns planes `{q: 4 corners, tex: paint(w, h, draw)}`, from far to near; `add: 1` for light, `near: 1` for what may pass in front of a character.
 - Words and figures on a phone or a sign are drawn by code, never in a generated picture.
 
+## Parts for hook A (014)
+All of them play in `scenes/hook_parts.mjs`, one second each: copy from there.
+| Part | Where |
+|---|---|
+| run or walk, slip, dance a step | `acting.mjs`: `gait(metres, {run: 1})`, `slip(t, t0)`, `dance(t)`, spread over the state |
+| pumpkin on the head, in the hands, under the arm, on the ground | `cast.mjs` `LEO_PUMPKIN`; `props.mjs` `pumpkinAt(place, radius, rotation)` |
+| Nina as a witch, costumed extras | `NINA_WITCH`, `EXTRA(number, 1)`: the same number is always the same person |
+| light of each place | `street({mood: 'rain' or 'dusk' or 'night', halloween: 1})`, `shop`, `mapTable`, `notebook`, `stall` in `sets/details.mjs` |
+| rain, water thrown | `weather.mjs`, called in `over` |
+| cars | `street({cars})` lights on us, `street({side})` passing |
+| "2x" and YES, then the doorbell | `hands.mjs` `surge({press})`; `details.mjs` `doorbell({press})` |
+| go through the crack | `details.mjs` `crack(...)` given by `portal` with the scene behind the wall |
+| hat pulled down | `hatDown: 0 to 1` in the state |
+| the die | `props.mjs` `dieAt(place, size, rotation)` |
+| notebook, hand that writes, page that turns on the next place | `notebook({lines, turn, under: cam.hole})`, `penHand`, `portal` without `poly` |
+
 ## Limits today
 - Arms of a person standing behind another never cross in depth with that person: characters are sorted one by one. Two hands on one object, a hug, a seat: to be staged or added.
-- No walk cycle yet (feet are placed by `feet`), no crowd, no seated pose, no lying body. Kalanick is not drawn.
+- No seated pose, no lying body. Kalanick is not drawn.
 - The blur is one per character, the sharpest of head, body and held object.
-- Sets: one street only. Market, car, shop, desk, notebook are to be built.
+- Sets: street, dark shop, map table, notebook, market stall, doorbell. The inside of a car and an office are to be built.
 - Painted backgrounds: the free image allowance of 2027-01-01 was used up, so the street is painted in code. A picture from `wd-image` can be used as `tex` of a far plane.
