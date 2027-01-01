@@ -23,5 +23,10 @@
 - How [A]: colours fade, he and the object he talks about keep theirs; he walks to it, speaks to camera, goes back to his place, winks, and the scene restarts exactly where it stopped.
 - Use [A]: 1 or 2 per film, 4 to 8 s, at the moment where the money moves or where the viewer would object. He keeps moving the whole time: it is the one exception to "nobody stands still" (D-154).
 
+## 5. The two little spirits [F] (kept: D-165)
+- The cunning one (violet, horns) shows how the company takes its share; the fair one (pale blue, halo, scales) asks if it is right, and gives the company's defence when it has one [A].
+- One short debate per film, 10 to 20 s, around the detective, who looks for the proof and concludes [A]. Never in the same scene as a time stop [A].
+- What they say about a real company traces to `facts.json`, like the rest.
+
 ## Written where
 Script: `mascot:` of each scene card gives role, place, reaction, wink, notebook or time stop. Shot list: same words, with times. Sound: pen on paper, page turn, and a clear stop and restart of the background for the time stop.

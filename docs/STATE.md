@@ -1,5 +1,5 @@
 # State — 2027-01-01
-System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. Subjects chosen (D-157): Uber, Google Maps, tap to pay. Mascot approved (D-158), with notebook, pen and glint (D-159), detective clothes and magnifying glass (D-160), articulated in `system/characters/mascot_v5/`; trials beside it: fairy (D-161), two spirits (D-162). Its part in the films: `docs/v4/mascot.md` (D-163); demo and hat A approved (D-164). Three people drawn (Sam, Rosa, Theo): **next: Franco judges them**, and says if the spirits stay. No script before.
+System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. Subjects chosen (D-157): Uber, Google Maps, tap to pay. Characters approved (D-158 to D-165): detective mascot with hat A, two spirits, Sam, Rosa, Theo, in `system/characters/mascot_v5/`; the mascot's part in the films: `docs/v4/mascot.md`. Batch 1: `batches/B01-everyday/BOARD.md`; **next: step 2, facts then packaging, when Franco gives the go-ahead**. No script before.
 
 ## Where we are
 - **001-nvidia** published 2026-12-06 (https://youtu.be/wxtdeFH8ETw); **002-anthropic** published 2026-12-14 (https://youtu.be/xZJdzIk9I0A).
@@ -7,7 +7,7 @@ System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. Subje
 - **004-buffett**: block C (session C 2, `videos/004-buffett/HANDOVER.md`). v3.2 applies to its thumbnail, block D and complex images. Test set made 2026-12-20: 3 generated T1 thumbnails (`07_publish/thumbnails/T1_gen_A/B/C.png`) + scene `bg_L2_annual_meeting.png`, all past the gate; Franco to pick.
 
 ## Open points
-- **Franco to answer**: one batch with one video per subject, or three batches. New name Economics Ground: he renames on YouTube; profile, banner and description to redo with the new mascot.
+- Batch 1 = one video per subject [A], Franco did not object. New name Economics Ground: he renames on YouTube; profile, banner and description to redo with the new mascot.
 - **013-blackstone**: film and 3 Shorts online since 2026-12-30.
 - **012-nintendo** and **010-sony-sensor**: online since 2026-12-29 (YouTube API, 2026-12-31).
 - **011-china-nvidia**: online since 2026-12-30 (YouTube API).
