@@ -88,9 +88,10 @@ Copy from `scenes/hook.mjs` (finished), `scenes/hook_parts.mjs` (each part alone
 | 7, 8 | mouse, cat (sitting), goldfish in its bowl | `cast.mjs` `MOUSE`, `CAT`, `FISH`; `pos: headAt(MOUSE, [x, y, z])` = middle of the head; tail: `hang: {skirt: [x, 0]}` | `shadow: false` for mouse and fish |
 | 9 | electrician, cleaner, plumber | `ELECTRICIAN`, `CLEANER`, `PLUMBER`; `obj: 'torch'`, `'mop'`, `'wrench'`, `'keys'`, `roll: -90` = upright | |
 | 10 | same dot on two maps; phone as big as a wall, its back | `screens.mjs`: `mapScreen({start})`, `requestScreen` (Sam), `bigPhone({draw, at, H, back, id})`; back of a held phone: `yaw: 180` | `DEST` is the place of both: never change it for one of them |
-| 11 | Travis Kalanick (waits for Franco's approval, block 3 must not use him before) | `KALANICK`; sheet: `scenes/kalanick_sheet.mjs` | silent, calm face; no figure of 2026, no accusation beside him |
+| market_sheet | the day square from three angles and in the rain, people included | `scenes/market_sheet.mjs` | start from these cameras |
+| 11 | Travis Kalanick (approved by Franco, 2027-01-01) | `KALANICK`; sheet: `scenes/kalanick_sheet.mjs` | silent, calm face; no figure of 2026, no accusation beside him |
 | 12 | inside of the car: back seat from the front, dashboard from the back seat | `sets/car_inside.mjs`: `inside({cam, drive, mood})`, places `REAR`, `FRONT`, hands `WHEELS`; pose `...sit(1, {lift: .05})` | `drive` = metres done: the town passes by |
-| car_test | car in volume from any side, doors open, someone sits | `sets/car.mjs`: `car({at, yaw, col, doors: {rr: 0 to 1}, taxi})`; people: `depth: K.inside(cam)` or `K.outside(cam)`; pose `...sit(k, {lift: .27})` | copy `scenes/car_test.mjs`; keep the camera lower than 2 m and outside the car |
+| car_test | car in volume from any side, doors open, someone sits | `sets/car.mjs`: `car({at, yaw, col, doors: {rr: 0 to 1}, taxi})`; gets in: `K.getIn`; people: `depth: K.inside(cam)` or `K.outside(cam)`; pose `...sit(k, {lift: .27})` | copy `scenes/car_test.mjs`; keep the camera lower than 2 m and outside the car |
 | 13 | umbrella open, half, closed; die with a blindfold; coupon | held: `obj: 'umbrella', open, col, roll: -90`; alone: `umbrellaAt`; `dieAt(at, size, rot, {blind: 1})`; `obj: 'coupon', draw: coupon({text, sub}), scale` | the words of the coupon come from the script |
 | 14 | a line of customers that moves up when one leaves | `crowd.mjs`: `line({t, n, leave: [{i, t, to}], look, st})` | leaving person i: `st(i, {left})` opens an umbrella |
 
@@ -116,10 +117,12 @@ Franco's words: D-174, D-175, D-176 in `docs/DECISIONS.md`. The rest was asked b
 - Voice: "Picture a merchant" at 39.19.
 
 ## Fragile, or not there
-- **Nobody can sit or lie down.** Two people who hug or hold the same thing: not possible. Two people close together are sorted one by one: an arm never passes behind one and in front of the other.
+- People can sit (`sit()` in `acting.mjs`, seats of the car). **Nobody can lie down.** Two people who hug or hold the same thing: not possible. Two people close together are sorted one by one: an arm never passes behind one and in front of the other.
 - `stall()` is the flat front view of the hook, kept as it was: use `market()` (`sets/market.mjs`). The two do not match at a cut: see the last second of the hook.
 - No price or number on a default phone or slate: the script gives it.
-- **Cars are flat**: front with lights (`street({cars})`) or side passing (`side`). None opens, turns or has an inside.
+- Cars: `sets/car.mjs` is the car in volume (doors, seats, people inside). The cars of `street({cars, side})` are flat: far traffic only. The car in volume does not bend its wheels; keep the camera lower than 2 m and outside. Filmed from inside: `sets/car_inside.mjs`.
+- **Getting in**: `K.getIn('rr', u, cam, {f, l, r})` gives place, pose, order and shadow (u 0 to 1 in about .9 s, door open): never do it by hand, the feet would show under the car. Get out = u from 1 to 0.
+- On the market, a hand or a fruit never goes behind one apple and in front of another: the crates are in front of the people who stand behind them, always.
 - **A hand must be able to reach**: if the arm is too short the hand leaves the object. Bring the body closer, then `lean` and `twist`.
 - **Writing**: take the place of the pen from `lineWidth`, never by eye. `penHand` is the old hand without a body: do not use it.
 - The blur is one per character, the sharpest of head, body and held object.
@@ -127,7 +130,7 @@ Franco's words: D-174, D-175, D-176 in `docs/DECISIONS.md`. The rest was asked b
 - A figure in a picture is always drawn by code. A picture from `wd-image` can be the `tex` of a far plane.
 
 ## What the film still needs (script v3)
-**A. Common: made once, before the blocks.** First = the scene that needs it first. **All ten are drawn** (table above); 5, Kalanick, waits for Franco.
+**A. Common: made once, before the blocks.** First = the scene that needs it first. **All ten are drawn** (table above); Kalanick approved by Franco on 2027-01-01.
 | | Part | First | Also |
 |---|---|---|---|
 | 0 | Head raised under a hat: the hat goes behind the face | B02.01, he looks at the sky | every hat |

@@ -1,7 +1,7 @@
 // A car in volume, drawn like the people (flat colours, thick outline), right from any side, with an inside and doors that open. It is two props: back (far side, seats) and front (near side, glass, open door); people inside are drawn between them.
 //   const K = car({at: [x, 0, z], yaw, col, doors: {rl: 0 to 1, rr, fl, fr}}); props: (t, cam) => K.props(cam); cast: [{look, depth: K.inside(cam), st: {pos: K.seat('rl'), yaw: K.yaw, ...sit(1, {lift: .27})}}]
 // yaw like a person: 0 = it drives toward +z. Places: fl = driver, fr, rl, rr (l = the car's own left). Outside by a door: K.beside('rl', metres), depth: K.outside(cam).
-import {D, add, clamp, dot, mix, mul, sub} from '../../characters/cinema_v6/vec.mjs'; import {shapes} from '../../characters/cinema_v6/puppet.mjs';
+import {ease, soft as gentle} from '../../characters/cinema_v6/acting.mjs'; import {D, add, clamp, dot, mix, mul, sub} from '../../characters/cinema_v6/vec.mjs'; import {shapes} from '../../characters/cinema_v6/puppet.mjs';
 const INK = '#0b0b10', W = .84, {poly, hull} = shapes;       // half width
 const SIL = [[-2.1, .34], [-2.12, .84], [-1.98, .98], [-1.46, 1.02], [-1.06, 1.76], [.5, 1.78], [1.12, 1.04], [1.92, .92], [2.08, .76], [2.05, .34]];
 const WIN = {r: [[-1.2, 1.08], [-.92, 1.64], [-.16, 1.66], [-.16, 1.08]], f: [[-.02, 1.08], [-.02, 1.66], [.44, 1.66], [.93, 1.08]]}, DOOR = {r: [[-1.02, .44], [-1.26, .9], [-1.26, 1.02], [-.97, 1.7], [-.1, 1.71], [-.1, .44]], f: [[-.08, .44], [-.08, 1.71], [.47, 1.71], [1.0, 1.04], [.98, .44]]};
@@ -35,7 +35,10 @@ export const car = ({at = [0, 0, 0], yaw = 0, col = '#e9e4d8', doors = {}, taxi 
     if (Math.abs(al) > 2.25) nose(c, cam, T, al > 0); for (const x of WHEEL) { const arc = Array.from({length: 17}, (_, i) => [x + Math.cos(i / 16 * Math.PI) * .41, .34 + Math.sin(i / 16 * Math.PI) * .41]); T.fill(T.P(arc, s * W), '#1c1a28', .8); T.wheel(x, s * (W - .02)); } for (const wh of ['f', 'r']) open(c, cam, T, wh, s, dk(wh));
     if (taxi) T.box(-.5, -.1, 1.8, 1.98, -.28, .28, '#fff8e2', .03); };
   const X = {fl: [.22, .38], fr: [.22, -.38], rl: [-.84, .38], rr: [-.84, -.38]};
-  return {at, yaw, w, seat: (k) => w(X[k][0], 0, X[k][1]), beside: (k, d = .5) => w(X[k][0] + .1, 0, Math.sign(X[k][1]) * (W + d)), handle: (k) => w(HINGE[k[0]] - .8, .95, Math.sign(X[k][1]) * (W + .03)),
+  // someone gets in by the rear or front door of its own seat: u 0 (standing beside the door, open) to 1 (sitting). Spread the result over the person: {look, ...K.getIn('rr', u, cam, {f, blink, ...})}. About .9 s; backwards (1 to 0) = gets out.
+  // the feet leave the ground and pass over the sill before the body is inside: they never show under the car
+  const getIn = (key, u, cam, st = {}) => { const sg = Math.sign(X[key][1]), out = w(X[key][0] + .1, 0, sg * (W + .42)), a = gentle(clamp(u / .8)), up = ease(clamp((u - .06) / .2)), down = gentle(clamp((u - .05) / .6)), turn = gentle(clamp((u - .35) / .65)), inn = u >= .31, face = sg > 0 ? -90 : 90, lift = .3 * up - .03 * clamp((u - .8) / .2), reach = mix(0, .36, ease(clamp((u - .05) / .3))); return {depth: inn ? base(cam) + .09 : base(cam) - .5, shadow: !inn, st: {pos: mix(out, w(X[key][0], 0, X[key][1]), a), yaw: yaw + face * (1 - turn), lean: 3 + 20 * Math.sin(Math.PI * clamp(u / .9)), sit: Math.max(up, down), pelvis: {dy: (.5 - .645) * down}, feet: {l: [.1, reach, lift], r: [-.1, reach, lift]}, ...st}}; };
+  return {getIn, at, yaw, w, seat: (k) => w(X[k][0], 0, X[k][1]), beside: (k, d = .5) => w(X[k][0] + .1, 0, Math.sign(X[k][1]) * (W + d)), handle: (k) => w(HINGE[k[0]] - .8, .95, Math.sign(X[k][1]) * (W + .03)),
     back: (cam) => base(cam) + .3, inside: (cam, k = 0) => base(cam) + .1 - .01 * k, front: (cam) => base(cam) - .3, outside: (cam) => base(cam) - .5,
     props: (cam) => [{at: w(0, .9, 0), depth: base(cam) + .3, draw: back}, {at: w(0, .9, 0), depth: base(cam) - .3, draw: front}]}; };
 // its soft shadow on the ground: a plane for the set
