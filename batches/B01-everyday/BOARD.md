@@ -12,7 +12,7 @@ Now: step 5, pass 1, for 014: the real voice of script v2.
 | 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | accepted; **P approved by Franco** (D-170): title How Uber Decides What You Pay, thumbnail F; 11 facts on Uber's beginnings added (F062 to F072) | fd91f8c | |
 | 3 Script (014) | https://claude.ai/code/session_01Cw13Lf2L4zNQdpGYN33H5E | script v1 read by central, five corrections made and accepted by central, **approved by Franco (V2)**, D-173; facts checked before by central: `counter_check.md`, facts v2, 74 facts | see git log | |
 | 4 Reader (014) | https://claude.ai/code/session_01Cw13Lfj7zYzoBm8tKYKXwe | accepted by the reader, 3 remarks (`reading_fr.md`); four passages corrected in script v2 and accepted by central; changed lines shown to Franco (`script_changes_fr.md`), **approved by Franco** (« Oui, lance la voix ») | 31fc7d0 | |
-| 5 Sound, pass 1: voice (014) | to open by central | | | |
+| 5 Sound, pass 1: voice (014) | https://claude.ai/code/session_01Cw13Lf2BPrNFehKUh1B3GU | running | | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
