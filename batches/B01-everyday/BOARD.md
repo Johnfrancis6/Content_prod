@@ -16,6 +16,7 @@ Now: Franco accepted the style and started the hook, with one correction: the ca
 | 5 Sound, pass 1 bis: hook A (014) | same session | script v3 recorded: 7 new lines of the hook, and the 2 later lines v3 corrects (L04.01.03, L05.01.01); every other line keeps its approved take. Given to central, **not yet accepted, not yet heard by Franco** | see git log | **10:00** (600.3 s), hook 0:37 with its page |
 | 5 Sound, hook effects (014) | same session | prepared, **not mixed, not listened to**: 34 cues, rain, one music track (`3_playful`) in three passages, licences, files on Drive; plan in `videos/014-uber-price/06_sound/hook_plan.md`. Missing: a die on glass (substitute named). Waits for the picture of the hook | see git log | hook 0:37 |
 | 6 Animatic (014) | https://claude.ai/code/session_01Cw13LfzvGjdaASEASVKTXm | **staging refused by Franco** on the sample of chapters 1 and 2 (his words: last hand-off); v1 of the 8 chapters kept on Drive. **Cinema kit built** (`system/cinema/README.md`) and proof scene ready (14 s), to be judged by central, then Franco | see git log | |
+| 6 bis Hook A in pictures (014) | same session | **v1 complete, 37.6 s, 14 shots, 1920x1080, on the locked voice**; blocking accepted by central, its six points applied; `wd-camera` 0 to correct; **not yet seen by Franco**. Film, silent picture, stills: Drive `05_production/hook/`; times for the sound: `videos/014-uber-price/05_production/hook/actions.md` | see git log | hook 0:37 |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
