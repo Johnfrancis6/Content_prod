@@ -17,6 +17,8 @@ Now: **hook v3 and Kalanick's drawing approved by Franco** (« Les deux sont val
 | 5 Sound, hook (014) | same session | **final mix on picture v3**, version B: Drive `06_sound/hook/final_v3/`, −14 LUFS, every word recognised; the slower end (D-176) is measured, **not listened to**. Plan in `videos/014-uber-price/06_sound/hook_plan.md` | see git log | hook 0:39.2 |
 | 6 Animatic (014) | https://claude.ai/code/session_01Cw13LfzvGjdaASEASVKTXm | **staging refused by Franco** on the sample of chapters 1 and 2 (his words: last hand-off); v1 of the 8 chapters kept on Drive. **Cinema kit built** (`system/cinema/README.md`) and proof scene ready (14 s), to be judged by central, then Franco | see git log | |
 | 6 bis Hook A in pictures (014) | same session | **v3 complete (D-176: slower ending from 33.8 s; before it, same frames as v2), 39.2 s, 14 shots, 1920x1080, on the locked voice**; blocking accepted by central, its six points applied; `wd-camera` 0 to correct; **approved by Franco** (« Les deux sont validés »). Film, silent picture, stills: Drive `05_production/hook/`; times for the sound: `videos/014-uber-price/05_production/hook/actions.md` | see git log | hook 0:37 |
+| 7 Block b02, the merchant (014) | https://claude.ai/code/session_01Cw13LfB3wAz7UWJ8u4AJwg | running | | 0:52 |
+| 7 Block b03, the napkin and the storm (014) | https://claude.ai/code/session_01Cw13LfrocWVwdhFrYEnDEb | running | | 1:48 |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
