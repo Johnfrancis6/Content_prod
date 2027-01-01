@@ -1,84 +1,176 @@
 {
- "status": "prepared, not placed on a picture, not mixed, not listened to",
+ "status": "mix v1 on picture v1 (commit f06da94); measured, not listened to",
  "voice": "04_audio/voice.flac, commit 1c25983",
- "music_track": "3_playful.mp3 (LIC-MUS-0003)",
+ "frames": 1129,
+ "music_track": "3_playful.mp3",
+ "music_licence": "LIC-MUS-0003",
+ "dull": [
+  7.95,
+  8.6
+ ],
  "music": [
   {
-   "id": "music_1",
    "t": 0.0,
    "start": 3.64,
    "end": 12.24,
-   "lufs": -24
+   "lufs": -24,
+   "lowpass": 2500,
+   "dull": 1
   },
   {
-   "id": "music_2",
    "t": 12.47,
    "start": 31.25,
    "end": 39.21,
    "lufs": -24
   },
   {
-   "id": "music_3",
    "t": 21.55,
    "start": 17.15,
    "end": 29.4,
    "lufs": -24
   }
  ],
+ "music_gain": [
+  [
+   0,
+   0
+  ],
+  [
+   26.95,
+   0
+  ],
+  [
+   27.1,
+   -3
+  ],
+  [
+   28.2,
+   -3
+  ],
+  [
+   28.5,
+   0
+  ]
+ ],
  "ambience": [
   {
-   "id": "rain_street",
    "t": 0.0,
    "until": 8.6,
    "file": "435221",
    "start": 5.0,
-   "under_voice_lu": -25
+   "lufs": -39,
+   "fade": [
+    0.03,
+    0.006
+   ],
+   "licence": "LIC-FS-0138"
   },
   {
-   "id": "rain_pumpkin",
    "t": 4.9,
    "until": 7.95,
    "file": "787950",
    "start": 2.0,
-   "under_voice_lu": -27
+   "lufs": -41,
+   "fade": [
+    0.4,
+    0.2
+   ],
+   "licence": "LIC-FS-0139"
   }
  ],
+ "windows": [
+  [
+   0,
+   7.9
+  ],
+  [
+   7.95,
+   8.58
+  ],
+  [
+   8.7,
+   12.4
+  ],
+  [
+   12.5,
+   20.4
+  ],
+  [
+   20.45,
+   20.68
+  ],
+  [
+   21.6,
+   26.9
+  ],
+  [
+   28.5,
+   33.7
+  ],
+  [
+   34.1,
+   36.2
+  ]
+ ],
  "cues": [
-  {
-   "id": "run_leo",
-   "t": 0.25,
-   "file": "770085",
-   "start": 16.02,
-   "len": 1.65,
-   "peak": -20,
-   "what": "wet running shoes, Leo",
-   "note": "running part of the file (a step every 0.41 s, clean, no background)",
-   "rings": 2.88,
-   "licence": "LIC-FS-0140"
-  },
-  {
-   "id": "run_nina",
-   "t": 0.45,
-   "file": "565708",
-   "start": 0.94,
-   "len": 1.45,
-   "peak": -26,
-   "what": "running shoes, Nina one step behind",
-   "note": "other pace (0.35 s), lower",
-   "rings": 2.54,
-   "licence": "LIC-FS-0141"
-  },
   {
    "id": "car_1",
    "t": 0.0,
    "file": "462862",
    "start": 0.45,
-   "len": 4.6,
+   "len": 4.4,
    "peak": -22,
    "what": "first car passes, full",
    "note": "closest point of the file (2.5 s) falls at 2.05",
-   "rings": 4.59,
-   "licence": "LIC-FS-0142"
+   "hold": 1,
+   "pan": -0.25,
+   "licence": "LIC-FS-0142",
+   "low": true,
+   "vary": false
+  },
+  {
+   "id": "car_2",
+   "t": 0.0,
+   "file": "708840",
+   "start": 0.79,
+   "len": 5.5,
+   "peak": -22,
+   "what": "second car passes, full",
+   "note": "closest point of the file (5.03 s) falls at 4.35, with the splash",
+   "hold": 1,
+   "pan": -0.15,
+   "licence": "LIC-FS-0145",
+   "low": true,
+   "vary": false
+  },
+  {
+   "id": "run_leo",
+   "t": 0.02,
+   "file": "770085",
+   "start": 16.02,
+   "len": 1.8,
+   "peak": -20,
+   "what": "wet running shoes, Leo",
+   "note": "running part of the file (a step every 0.41 s, clean, no background)",
+   "hold": 1,
+   "licence": "LIC-FS-0140",
+   "low": true,
+   "vary": false
+  },
+  {
+   "id": "run_nina",
+   "t": 0.2,
+   "file": "565708",
+   "start": 0.94,
+   "len": 1.6,
+   "peak": -26,
+   "what": "running shoes, Nina one step behind",
+   "note": "other pace (0.35 s), lower",
+   "hold": 1,
+   "pan": 0.3,
+   "licence": "LIC-FS-0141",
+   "low": true,
+   "vary": false
   },
   {
    "id": "slip",
@@ -89,44 +181,37 @@
    "peak": -18,
    "what": "he slips: rubber sole squeaks",
    "note": "between \"2011\" and \"This\"",
-   "rings": 0.33,
-   "licence": "LIC-FS-0143"
+   "licence": "LIC-FS-0143",
+   "low": false,
+   "vary": false
   },
   {
    "id": "post",
-   "t": 2.22,
+   "t": 2.24,
    "file": "667282",
    "start": 0.01,
    "len": 0.32,
    "peak": -17,
    "what": "his hand catches the lamp post",
    "note": "between \"2011\" and \"This\"",
-   "rings": 0.26,
-   "licence": "LIC-FS-0144"
-  },
-  {
-   "id": "car_2",
-   "t": 0.0,
-   "file": "708840",
-   "start": 0.68,
-   "len": 6.0,
-   "peak": -22,
-   "what": "second car passes, full",
-   "note": "closest point of the file (5.03 s) falls at 4.35, with the splash",
-   "rings": 6.38,
-   "licence": "LIC-FS-0145"
+   "dip": 6,
+   "licence": "LIC-FS-0144",
+   "low": false,
+   "vary": false
   },
   {
    "id": "splash",
-   "t": 4.34,
+   "t": 4.33,
    "file": "506526",
    "start": 0.25,
    "len": 1.1,
    "peak": -13,
    "what": "its water hits him",
-   "note": "gap between the two lines (4.31 to 4.88)",
-   "rings": 1.61,
-   "licence": "LIC-FS-0146"
+   "note": "leaves the wheel 4.24, hits the mask 4.50; placed in the gap between the two lines",
+   "dip": 5,
+   "licence": "LIC-FS-0146",
+   "low": false,
+   "vary": false
   },
   {
    "id": "pop_2x",
@@ -137,8 +222,26 @@
    "peak": -20,
    "what": "\"2x\" and YES fill his screen",
    "note": "sound already used by the channel",
-   "rings": 0.41,
-   "licence": "LIC-CTA-0005"
+   "cap": -14,
+   "licence": "LIC-CTA-0005",
+   "low": false,
+   "vary": true
+  },
+  {
+   "id": "eye_water",
+   "t": 6.46,
+   "file": "163731",
+   "start": 0.36,
+   "len": 0.55,
+   "peak": -20,
+   "what": "water runs out of the pumpkin's eye",
+   "note": "gap 6.51 to 6.95",
+   "hold": 1,
+   "dip": 3,
+   "cap": -16,
+   "licence": "LIC-FS-0172",
+   "low": false,
+   "vary": false
   },
   {
    "id": "click",
@@ -149,8 +252,9 @@
    "peak": -10,
    "what": "heavy click: his thumb comes down",
    "note": "the one strong hit of the scene; rain and music stop on this sample",
-   "rings": 0.29,
-   "licence": "LIC-FS-0147"
+   "licence": "LIC-FS-0147",
+   "low": false,
+   "vary": false
   },
   {
    "id": "doorbell",
@@ -161,32 +265,36 @@
    "peak": -14,
    "what": "the click becomes a round doorbell",
    "note": "two strokes, 8.62 and 8.95, both before \"Today\" (9.10); rings out under the voice, not cut",
-   "rings": 1.9,
-   "licence": "LIC-FS-0148"
+   "licence": "LIC-FS-0148",
+   "low": false,
+   "vary": false
   },
   {
    "id": "pumpkin_off",
-   "t": 10.83,
+   "t": 10.8,
    "file": "641387",
    "start": 3.25,
    "len": 0.6,
    "peak": -20,
    "what": "the pumpkin comes off his head (cloth)",
    "note": "gap 10.80 to 11.06",
-   "rings": 0.65,
-   "licence": "LIC-FS-0149"
+   "licence": "LIC-FS-0149",
+   "low": false,
+   "vary": false
   },
   {
    "id": "pop_89",
-   "t": 12.25,
+   "t": 12.28,
    "file": "879790",
    "start": 0.0,
    "len": 0.3,
    "peak": -20,
    "what": "$89.05 appears on his phone",
    "note": "gap 12.02 to 12.72, before the number is said",
-   "rings": 0.39,
-   "licence": "LIC-CTA-0005"
+   "cap": -14,
+   "licence": "LIC-CTA-0005",
+   "low": false,
+   "vary": true
   },
   {
    "id": "kiss",
@@ -197,32 +305,39 @@
    "peak": -15,
    "what": "he kisses his phone",
    "note": "gap 13.72 to 14.66",
-   "rings": 0.17,
-   "licence": "LIC-FS-0150"
+   "dip": 8,
+   "highpass": 250,
+   "licence": "LIC-FS-0150",
+   "low": false,
+   "vary": false
   },
   {
    "id": "dance_step",
-   "t": 15.1,
+   "t": 15.06,
    "file": "390763",
    "start": 0.02,
    "len": 0.2,
    "peak": -15,
    "what": "dance, one step down",
    "note": "gap 14.88 to 15.45; the step he misses stays silent",
-   "rings": 0.3,
-   "licence": "LIC-FS-0151"
+   "dip": 6,
+   "licence": "LIC-FS-0151",
+   "low": false,
+   "vary": false
   },
   {
    "id": "bump",
-   "t": 17.02,
+   "t": 17.06,
    "file": "816469",
    "start": 0.36,
    "len": 0.35,
    "peak": -13,
    "what": "he bumps into the door frame",
    "note": "gap 16.96 to 17.49",
-   "rings": 0.34,
-   "licence": "LIC-FS-0152"
+   "dip": 7,
+   "licence": "LIC-FS-0152",
+   "low": false,
+   "vary": false
   },
   {
    "id": "apple",
@@ -233,20 +348,24 @@
    "peak": -16,
    "what": "Nina bites her apple",
    "note": "gap 18.57 to 18.79",
-   "rings": 0.41,
-   "licence": "LIC-FS-0153"
+   "dip": 5,
+   "licence": "LIC-FS-0153",
+   "low": false,
+   "vary": false
   },
   {
    "id": "pop_65",
-   "t": 19.58,
+   "t": 19.42,
    "file": "879790",
    "start": 0.0,
    "len": 0.3,
    "peak": -20,
    "what": "$65.95 on her phone",
-   "note": "gap 19.41 to 19.77",
-   "rings": 0.4,
-   "licence": "LIC-CTA-0005"
+   "note": "price turned to us 19.02 to 19.34; gap 19.41 to 19.77",
+   "cap": -14,
+   "licence": "LIC-CTA-0005",
+   "low": false,
+   "vary": true
   },
   {
    "id": "pumpkin_falls",
@@ -257,8 +376,9 @@
    "peak": -10,
    "what": "the hollow pumpkin hits the step",
    "note": "real pumpkin, struck; alone in the silence after \"sixty-six\"",
-   "rings": 0.96,
-   "licence": "LIC-FS-0154"
+   "licence": "LIC-FS-0154",
+   "low": false,
+   "vary": false
   },
   {
    "id": "pumpkin_bounce",
@@ -269,20 +389,23 @@
    "peak": -19,
    "what": "small second bounce",
    "note": "other hit of the same file",
-   "rings": 0.25,
-   "licence": "LIC-FS-0154"
+   "licence": "LIC-FS-0154",
+   "low": false,
+   "vary": false
   },
   {
    "id": "pencil",
    "t": 21.28,
    "file": "594508",
    "start": 0.85,
-   "len": 1.9,
+   "len": 0.6,
    "peak": -20,
    "what": "Leo and Nina become pencil lines",
    "note": "as long as the drawing lasts",
-   "rings": 3.35,
-   "licence": "LIC-FS-0155"
+   "hold": 1,
+   "licence": "LIC-FS-0155",
+   "low": true,
+   "vary": false
   },
   {
    "id": "stamp_1",
@@ -293,8 +416,10 @@
    "peak": -16,
    "what": "first label",
    "note": "gap 22.10 to 22.43",
-   "rings": 0.47,
-   "licence": "LIC-FS-0156"
+   "dip": 5,
+   "licence": "LIC-FS-0156",
+   "low": false,
+   "vary": false
   },
   {
    "id": "stamp_2",
@@ -305,116 +430,180 @@
    "peak": -16,
    "what": "second label",
    "note": "gap 23.12 to 23.70; other file of the same series",
-   "rings": 0.59,
-   "licence": "LIC-FS-0157"
+   "dip": 7,
+   "licence": "LIC-FS-0157",
+   "low": false,
+   "vary": false
+  },
+  {
+   "id": "pop_23",
+   "t": 25.58,
+   "file": "879790",
+   "start": 0.0,
+   "len": 0.3,
+   "peak": -18,
+   "what": "$23 appears between the two prices",
+   "note": "gap 25.22 to 25.72",
+   "cap": -14,
+   "licence": "LIC-CTA-0005",
+   "low": false,
+   "vary": true
   },
   {
    "id": "crack_run",
-   "t": 25.24,
+   "t": 27.05,
    "file": "489905",
    "start": 0.88,
-   "len": 1.6,
+   "len": 1.3,
    "peak": -17,
    "what": "dry crack runs along the wall",
-   "note": "real rock cracking; gap 25.22 to 25.72, then goes on under \"So where\"; high-pass 250 Hz, noise lowered",
-   "rings": 2.69,
-   "licence": "LIC-FS-0158"
+   "note": "the crack opens 27.06, we go through until 28.30",
+   "hold": 1,
+   "highpass": 250,
+   "licence": "LIC-FS-0158",
+   "low": true,
+   "vary": false
   },
   {
    "id": "crack_snap",
-   "t": 25.56,
+   "t": 27.05,
    "file": "121193",
    "start": 0.65,
    "len": 0.2,
    "peak": -12,
    "what": "it gives way (mark 25.72)",
-   "note": "dry snap of a walnut shell, for the attack the rock does not have",
-   "rings": 0.16,
-   "licence": "LIC-FS-0159"
+   "note": "attack of the crack, between \"dollars\" and \"come\"",
+   "dip": 4,
+   "licence": "LIC-FS-0159",
+   "low": false,
+   "vary": false
   },
   {
    "id": "air",
-   "t": 26.95,
-   "file": "503677",
-   "start": 1.0,
-   "len": 2.0,
+   "t": 27.25,
+   "file": "256862",
+   "start": 2.0,
+   "len": 1.35,
    "peak": -26,
    "what": "air through the crack",
-   "note": "draught through the cracks of a door; fades in after \"dollars\", leaves with the dark shop",
-   "rings": 3.5,
-   "licence": "LIC-FS-0160"
+   "note": "howling wind already used by the channel; the door draught planned first was too faint",
+   "hold": 1,
+   "in": 0.4,
+   "highpass": 200,
+   "licence": "LIC-FS-0047",
+   "low": true,
+   "vary": false
   },
   {
    "id": "hat",
    "t": 29.18,
    "file": "399586",
    "start": 0.3,
-   "len": 0.85,
+   "len": 0.5,
    "peak": -20,
    "what": "cloth: the merchant pulls his hat down",
    "note": "jacket cloth",
-   "rings": 0.97,
-   "licence": "LIC-FS-0161"
+   "hold": 1,
+   "cap": -17,
+   "licence": "LIC-FS-0161",
+   "low": true,
+   "vary": false
+  },
+  {
+   "id": "die_palm",
+   "t": 31.85,
+   "file": "596041",
+   "start": 0.14,
+   "len": 0.5,
+   "peak": -22,
+   "what": "the die rolls in his palm",
+   "note": "plastic die on soft leather; under ordinary words, low",
+   "licence": "LIC-FS-0173",
+   "low": true,
+   "vary": false
   },
   {
    "id": "die_wood",
-   "t": 32.45,
+   "t": 32.84,
    "file": "558204",
    "start": 0.27,
    "len": 0.13,
-   "peak": -16,
-   "what": "the wooden die leaves the hand, first contact",
-   "note": "one die, wood",
-   "rings": 0.38,
-   "licence": "LIC-FS-0162"
+   "peak": -20,
+   "what": "the wooden die lands on the map: wood",
+   "note": "together with the glass tap: one contact",
+   "licence": "LIC-FS-0162",
+   "low": true,
+   "vary": false
   },
   {
    "id": "die_glass",
    "t": 32.84,
    "file": "725663",
    "start": 0.04,
-   "len": 0.22,
+   "len": 0.15,
    "peak": -16,
-   "what": "the die on the glass of the map",
+   "what": "the die lands on the map: glass",
    "note": "real tap on a window pane, NOT a die: see What is missing",
-   "rings": 0.33,
-   "licence": "LIC-FS-0163"
+   "dip": 5,
+   "licence": "LIC-FS-0163",
+   "low": false,
+   "vary": false
   },
   {
    "id": "die_car_1",
-   "t": 33.36,
+   "t": 33.04,
    "file": "497545",
    "start": 0.14,
-   "len": 0.3,
-   "peak": -17,
+   "len": 0.15,
+   "peak": -22,
    "what": "first car roof",
-   "note": "die on a metal stand, gap 33.34 to 33.80",
-   "rings": 0.44,
-   "licence": "LIC-FS-0164"
+   "note": "on \"random\": kept low",
+   "licence": "LIC-FS-0164",
+   "low": true,
+   "vary": false
   },
   {
    "id": "die_car_2",
-   "t": 33.5,
+   "t": 33.19,
    "file": "497545",
    "start": 1.25,
-   "len": 0.3,
-   "peak": -19,
+   "len": 0.15,
+   "peak": -22,
    "what": "second car roof",
-   "note": "other hit of the file",
-   "rings": 0.44,
-   "licence": "LIC-FS-0164"
+   "note": "same",
+   "licence": "LIC-FS-0164",
+   "low": true,
+   "vary": false
   },
   {
    "id": "die_car_3",
-   "t": 33.64,
+   "t": 33.34,
    "file": "497545",
    "start": 3.84,
    "len": 0.3,
-   "peak": -21,
+   "peak": -17,
    "what": "third car roof",
-   "note": "other hit of the file",
-   "rings": 0.41,
-   "licence": "LIC-FS-0164"
+   "note": "first free instant after \"random\"",
+   "dip": 5,
+   "cap": -14,
+   "licence": "LIC-FS-0164",
+   "low": false,
+   "vary": false
+  },
+  {
+   "id": "die_stop",
+   "t": 33.6,
+   "file": "558204",
+   "start": 0.7,
+   "len": 0.12,
+   "peak": -22,
+   "what": "the die stops on the map",
+   "note": "last small bounces of the wooden die",
+   "dip": 7,
+   "cap": -14,
+   "licence": "LIC-FS-0162",
+   "low": false,
+   "vary": false
   },
   {
    "id": "notebook",
@@ -425,32 +614,36 @@
    "peak": -10,
    "what": "the notebook slams down on the die",
    "note": "heavy leather book on a wooden table; music stops here",
-   "rings": 0.43,
-   "licence": "LIC-FS-0165"
+   "licence": "LIC-FS-0165",
+   "low": false,
+   "vary": false
   },
   {
    "id": "pen",
-   "t": 34.08,
+   "t": 34.68,
    "file": "551691",
    "start": 0.85,
-   "len": 1.84,
-   "peak": -22,
+   "len": 1.32,
+   "peak": -17,
    "what": "he writes the question",
    "note": "as long as the hand writes; under the words, so low",
-   "rings": 3.13,
-   "licence": "LIC-FS-0166"
+   "hold": 1,
+   "licence": "LIC-FS-0166",
+   "low": true,
+   "vary": false
   },
   {
    "id": "page",
-   "t": 36.24,
+   "t": 36.26,
    "file": "484954",
    "start": 0.55,
    "len": 1.6,
    "peak": -15,
    "what": "the page turns over the whole picture",
    "note": "after \"pay?\"; leads into B02.01",
-   "rings": 1.45,
-   "licence": "LIC-FS-0167"
+   "licence": "LIC-FS-0167",
+   "low": false,
+   "vary": false
   }
  ]
 }

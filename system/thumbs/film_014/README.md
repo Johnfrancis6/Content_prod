@@ -23,3 +23,5 @@ Measured here (4 CPU): `bf16` 1.4 to 2.3 s of computing per second of voice, `f3
 `base.mjs` helpers and props · `cast.mjs` people and roles · `sets.mjs` places used twice · `s01.mjs` (chapters 1, 2), `s03.mjs` (3), `s04.mjs` (4, 5), `s06.mjs`, `s07.mjs`, `s08.mjs` · `worlds.mjs` the list of places, the page turn and the fade. Camera: `[zoom, x, y]` still, `[[t, zoom, x, y], …]` moving, `drift` a slow push-in (1.2 % a second) towards `to`. Lips follow `words.json` (`talk`). To draw: `05_production/drawings.md`.
 
 `hook_cues.json`: sound of the hook, same data as `videos/014-uber-price/06_sound/hook_plan.md`, for the mix (times in seconds of the voice, file = Freesound id on Drive).
+
+`hook_mix.py SOUNDS_DIR VOICE.wav SILENT.mp4 OUT`: voice, music, rain and effects of the hook on its picture (about 17 s); `hook_cues.json` is its only table.
