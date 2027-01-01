@@ -47,7 +47,9 @@ export class Stage {
   actor(a, cam) {
     const {W, H, c, x} = this; if (a.prop) { const b = a.blur === false ? 0 : Math.min(40, (cam.ap ?? .02) * cam.F * Math.abs(1 / a.d - 1 / (cam.focus || 3))); c.save(); if (b > .8) c.filter = `blur(${(b * .55).toFixed(2)}px)`; if (b > .8) { x.setTransform(1, 0, 0, 1, 0, 0); x.globalCompositeOperation = 'source-over'; x.clearRect(0, 0, W, H); a.draw(x, cam); c.drawImage(this.tmp, 0, 0); } else a.draw(c, cam); c.restore(); return; }
     const ds = [a.look.pov ? 0 : a.d, a.look.pov ? 0 : cam.p(a.p.hc)[2], ...['l', 'r'].map((k) => (a.p[k]?.obj || a.look.pov) && a.p[k]?.space === 'world' ? cam.p(a.p[k].at)[2] : 0)].filter((d) => d > .15), blur = Math.min(40, (cam.ap ?? .02) * cam.F * Math.min(...ds.map((d) => Math.abs(1 / d - 1 / (cam.focus || 3))))); x.setTransform(1, 0, 0, 1, 0, 0); x.globalCompositeOperation = 'source-over'; x.clearRect(0, 0, W, H);
+    const behind = a.hold && dot(a.p.ch[2], sub(cam.pos, a.p.hc)) < 0; if (behind) a.hold.draw(x, cam);
     x.lens = null; draw(x, cam, a.look, a.p, a.light);
+    if (a.hold && !behind) { a.hold.draw(x, cam); draw(x, cam, {...a.look, pov: 1}, a.p, a.light); }   // something held against the chest: body, thing, arms
     if (a.table) { const q = a.table(cam); x.globalCompositeOperation = 'destination-out'; x.beginPath(); q.forEach((z, i) => i ? x.lineTo(z[0], z[1]) : x.moveTo(z[0], z[1])); x.closePath(); x.fill(); x.globalCompositeOperation = 'source-over'; draw(x, cam, {...a.look, pov: 1}, a.p, a.light); }
     if (a.glow?.length) { this.mk ||= Object.assign(document.createElement('canvas'), {width: W, height: H}); this.m2 ||= this.mk.getContext('2d'); this.m2.globalCompositeOperation = 'copy'; this.m2.drawImage(this.tmp, 0, 0); }
     x.globalCompositeOperation = 'source-atop'; if (a.tint) { x.fillStyle = a.tint; x.fillRect(0, 0, W, H); }

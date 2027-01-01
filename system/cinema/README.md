@@ -99,6 +99,10 @@ Copy from `scenes/hook.mjs` (finished), `scenes/hook_parts.mjs` (each part alone
 | room_sheet 3 | kitchen, real hole in the wall | `pal: 'kitchen', deco: 'tiles', floor: 'tiles'` | the sink is for the block |
 | room_sheet 4 | magnifying glass that really enlarges | `r: lensOver(point, cam.pos, {gap, roll, size, zoom})` (`hands.mjs`) | roll -50 handle down left, -105 down right; who holds it must be drawn last (`depth`) |
 | room_sheet 5 | wall of phones, each with its state | `sets/phones.mjs`: `phoneWall({n, at, state: (i) => ({on, draw, glow, col})})`, `.planes`, `.place(i)` | no figure by default; 17 of 29 (F010) |
+| shop_sheet 0, 1 | **the shop by day**: door with its leaf and its bell, shelves, counter, stool for the cat, lamp for sale | `room({pal: 'shop', windows: [{door: 1, leaf: 0 to 1, ring: degrees}]})`, `R.handle(0)`; `shelf, counter, stool, goodLamp` (`furniture.mjs`) | merchant: `table: behindTable(...)`, or his legs show in front of the counter; amounts carry "example" |
+| shop_sheet 0, 1 | a thing hugged with two arms | `H = hug(pos, yaw, {y, r, k})` (`acting.mjs`), `hold: goodLamp(H.at)`, `l: H.l, r: H.r` | `hold` is drawn between the body and the arms; two people who hug: no |
+| shop_sheet 2 | the two spirits, approved drawings unchanged | `characters/cinema_v6/spirits.mjs`: `spiritAt(at, 'malin' or 'juste', pose, {s, a, wave, extra})` in `props` | flat drawings that always face the camera; `a` = arrival |
+| shop_sheet 3 | panels | `screens.mjs`: `privacyScreen({on, press, line})`, `withBanner(screen, k, lines)`, `batteryScreen(level)` | words of the script, no copy of the real app |
 | 14 | a line of customers that moves up when one leaves | `crowd.mjs`: `line({t, n, leave: [{i, t, to}], look, st})` | leaving person i: `st(i, {left})` opens an umbrella |
 
 ## What Franco and central accepted or refused (times in hook v3)
