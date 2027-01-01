@@ -9,7 +9,7 @@ Now: step 2 for 014 only, session 1 Subject (pass B facts, then pass C packaging
 |---|---|---|---|---|
 | 1 Subjects | set-up session | accepted: Franco chose 2, 3, 7 | D-157 | |
 | Characters | set-up session | approved by Franco | D-158 to D-165 | |
-| 2 Facts, packaging (014) | | running | | |
+| 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | running | | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
