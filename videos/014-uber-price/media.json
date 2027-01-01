@@ -152,5 +152,26 @@
   "drive_id": "19nPzUSU9reiM5e9IiPXeZtmLjKkHDg6f",
   "added": "2027-01-01",
   "by": "session 3 Animatic"
+ },
+ {
+  "path": "03_cast/style/C.png",
+  "sha256": "fbf98e3cd790c36dbc54da79b101ecddbd000c7d1647aa26e0ac21f34ff70d92",
+  "drive_id": "1ZSh4ZlDTRyYpe6rShFBxpTgSzrGBU1WB",
+  "added": "2027-01-01",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/014-uber-price/03_cast/style/C.txt)"
+ },
+ {
+  "path": "03_cast/style/A.png",
+  "sha256": "949fe81df8ee15812779b2bf904168a1bcecebe7062e35659689fe492417a45b",
+  "drive_id": "1zSmfJifdr-1zSM-dSV_InCcySzXG-kdu",
+  "added": "2027-01-01",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/014-uber-price/03_cast/style/A.txt)"
+ },
+ {
+  "path": "03_cast/style/B2.png",
+  "sha256": "29e0d9c8763efaa73801c28fdc3a062b998b4b458ca37c897e31770ca96822d0",
+  "drive_id": "1_Im3IA7dW2Im6bdIkxa5QbkrPvztP9nj",
+  "added": "2027-01-01",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/014-uber-price/03_cast/style/B.txt)"
  }
 ]

@@ -54,5 +54,19 @@
   "target": "English voice of video 014, 9:58 (commit 9dc3c78)",
   "problem": "Asked: « Après écoute, est-ce que la voix et son rythme te vont ? » Franco, 2027-01-01: « Voix validée, continue »",
   "resolution": "Voice, pauses and word times are locked. Step 6, animatic, opened."
+ },
+ {
+  "id": "N0005",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "major",
+  "status": "open",
+  "evidence": "central session, 2027-01-01, sample of chapters 1 and 2 (commit 850308f)",
+  "reason": null,
+  "closed_by": null,
+  "target": "animatic sample of video 014, 0:00 to 1:29",
+  "problem": "Franco, 2027-01-01: « Les mouvements de camera  ne sont pas efficient .  Vise  a realiser des mouvement fluide immersifs , et qui s'inspiree de  regles de cinema.  de plus l'animatique est  molle et  ne captive pas le lecteur.  et les mains sont mal  agencee.  Beaucoup  de temps mort . La transision est corrects(  mais ercrivant puis secon  traffic).  le camera  est trop  monotone et ne captive pas le viewer , les personnages sont sans vie , des gros yeux ouvert .  C'est un  cinema  qu'on met  en place  pas du simple theatre. Revois les style des personnages .  J'avais dis pour la conception diviser les scene par block attriber a  differentes sessions pour garantir la qualiter et une gestion fines des details , du sens de la narration.  Je n'est toujours pas vue le hook. tu peux aussi me poser toutes les questions dont tu as besoin pour  accomplir au mieux ta mission. »",
+  "resolution": null
  }
 ]
