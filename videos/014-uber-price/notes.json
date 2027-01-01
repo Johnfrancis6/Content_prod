@@ -40,5 +40,19 @@
   "target": "script v2 of video 014, four passages changed after the reading (commit 31fc7d0)",
   "problem": "Asked: « Est-ce que ces quatre changements te vont, et je lance la voix ? » Franco, 2027-01-01: « Oui, lance la voix »",
   "resolution": "Script v2 is the text to record. Step 5, pass 1 opened."
+ },
+ {
+  "id": "N0004",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "central session, 2027-01-01",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "English voice of video 014, 9:58 (commit 9dc3c78)",
+  "problem": "Asked: « Après écoute, est-ce que la voix et son rythme te vont ? » Franco, 2027-01-01: « Voix validée, continue »",
+  "resolution": "Voice, pauses and word times are locked. Step 6, animatic, opened."
  }
 ]
