@@ -226,7 +226,7 @@ NARRATOR (calm): Uber says that label was a comparison with its usual fares, not
 > show: the page: two lines; BASE PRICE: Uber says never personal, no proof against it [F029]; DISCOUNTS: may be personal, Uber says so [F021]
 > sound: two small, distinct whooshes; pen
 
-NARRATOR (question): So does Uber know who it's talking to?
+NARRATOR (question, relaunch): So does Uber know who it's talking to?
 CH03 (irony): Of course! In 2016, its own economist said it: low battery, and you'll accept a higher price [F043]!
 CH04 (calm): Same man, same interview: Uber doesn't use that to raise it [F044].
 CH01 (reveal): Two lines, then. Base price: never personal, says Uber, and I have no proof against it [F029]. Discounts: Uber itself says they may use personal data [F021].

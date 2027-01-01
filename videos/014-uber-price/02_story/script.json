@@ -1,6 +1,6 @@
 {
  "video": "014-uber-price",
- "version": 4,
+ "version": 5,
  "locked": false,
  "sections": [
   {
@@ -1124,7 +1124,7 @@
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "So does Uber know who it's talking to?",
        "facts": [],
        "keywords": [],
