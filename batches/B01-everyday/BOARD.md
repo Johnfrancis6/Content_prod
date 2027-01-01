@@ -3,7 +3,7 @@ Subject and everyday moment: three things people did this week: ask for a ride, 
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
-Now: Franco accepted the style and started the hook, with one correction: the camera rests when there is something to notice (D-175). Hook being animated (animatic session), then its sound.
+Now: hook v1 complete (f06da94), seen by central and shown to Franco with its defects; v2 corrections (six points, same times) and the sound mix are running. Next: Franco's word on the hook.
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
