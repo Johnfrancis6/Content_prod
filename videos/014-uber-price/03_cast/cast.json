@@ -1,0 +1,163 @@
+{
+ "video": "014-uber-price",
+ "system": "v3",
+ "base_version": "mascot_v5",
+ "base_commit": "d801f26",
+ "characters": [
+  {
+   "id": "CH00",
+   "label": "narrator",
+   "base_id": null,
+   "status": "base",
+   "story": {
+    "archetype": "the storyteller (voice only)",
+    "temperament": "curious, playful, explains",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "voice_group": "NARRATOR",
+   "voice": {
+    "brief": "channel narrator (channel/narrator/narrator.json, D-96), fixed",
+    "status": "draft"
+   },
+   "look": {
+    "style": "voice only",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH01",
+   "label": "The detective",
+   "base_id": null,
+   "status": "franco_ok",
+   "story": {
+    "archetype": "the mascot: looks for the proof, writes the question in his notebook, plays several roles",
+    "temperament": "curious, sharp, kind",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "voice_group": null,
+   "voice": {
+    "brief": "narrator's voice, a little higher, its own take (D-138)",
+    "status": "draft"
+   },
+   "look": {
+    "style": "Felt hat, round glasses, trench coat (D-158 to D-164). Rules: docs/v4/mascot.md. Code: system/characters/mascot_v5/rig.mjs",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH02",
+   "label": "Sam",
+   "base_id": null,
+   "status": "franco_ok",
+   "story": {
+    "archetype": "the driver; shows his share of the ride",
+    "temperament": "hard-working, warm, worried by the numbers",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "voice_group": null,
+   "voice": {
+    "brief": "narrator's voice, a little higher, its own take (D-138)",
+    "status": "draft"
+   },
+   "look": {
+    "style": "Curly hair, beard, green jacket (D-165). Code: SAM in system/characters/mascot_v5/extras.mjs",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH03",
+   "label": "The cunning spirit",
+   "base_id": null,
+   "status": "franco_ok",
+   "story": {
+    "archetype": "shows how the company takes its share",
+    "temperament": "sly, funny, bad loser",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "voice_group": null,
+   "voice": {
+    "brief": "narrator's voice, a little higher, its own take (D-138)",
+    "status": "draft"
+   },
+   "look": {
+    "style": "Small violet ghost, horns, tie (D-165). Code: MALIN in system/characters/mascot_v5/rig.mjs",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH04",
+   "label": "The fair spirit",
+   "base_id": null,
+   "status": "franco_ok",
+   "story": {
+    "archetype": "asks if it is right, gives the company's defence",
+    "temperament": "calm, firm",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "voice_group": null,
+   "voice": {
+    "brief": "narrator's voice, a little higher, its own take (D-138)",
+    "status": "draft"
+   },
+   "look": {
+    "style": "Small pale blue ghost, halo, scales (D-165). Code: JUSTE in system/characters/mascot_v5/rig.mjs",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH05",
+   "label": "The two neighbours",
+   "base_id": null,
+   "status": "franco_ok",
+   "story": {
+    "archetype": "same ride, two prices; the film opens on them and comes back to them",
+    "temperament": "ordinary people, one proud of the discount",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "voice_group": null,
+   "voice": {
+    "brief": "narrator's voice, a little higher, its own take (D-138)",
+    "status": "draft"
+   },
+   "look": {
+    "style": "Invented passers-by without glasses. Code: person() in system/characters/mascot_v5/extras.mjs; to choose in the animatic",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH06",
+   "label": "Travis Kalanick",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "co-founder of Uber, in the short history part only",
+    "temperament": "confident",
+    "real_person": true,
+    "tier": "key",
+    "speech": "none",
+    "identified_by": "caption with his name and his role at the time"
+   },
+   "voice_group": null,
+   "voice": {
+    "brief": "silent",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Respectful drawn caricature (D-106), as on thumbnail F: dark blazer, light blue shirt. Left the board at the end of 2019: never beside a 2026 price or an accusation",
+    "status": "draft"
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+[
+ {
+  "id": "N0001",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "central session, 2027-01-01",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "gate P: title and main thumbnail of video 014",
+  "problem": "Asked: « On part avec la miniature F et le titre \"How Uber Decides What You Pay\" ? » Franco, 2027-01-01: « F, lance le script ». Before, on the corrected picture F: « C'est bon »",
+  "resolution": "Title: How Uber Decides What You Pay. Main thumbnail: 07_publish/gemini/F.png. The YouTube test F, A, C is the agent's advice: he has not answered on it. The script step is opened by the same words."
+ }
+]
