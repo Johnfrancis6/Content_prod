@@ -1,5 +1,5 @@
 # 014, b02 (B02.01 "The merchant"): exact time of each action in the picture (for the sound session)
-Film `014_b02_v3.mp4` (differs from v1: Leo's hand, 79.95 to 83.25; the cloud stays up until 74.10), 39.20 to 91.49 s of the film, 30 frames a second, 1569 pictures (frames 1176 to 2744), scene `system/cinema/scenes/b02.mjs`. Times in seconds **of the whole film**: take away 39.20 for the time inside this file; frame = time x 30. They come from the code that draws the action. They were not checked by ear.
+Film `014_b02_v4.mp4` (differs from v1: Leo's hand, 79.95 to 83.25; the cloud stays up until 74.10), 39.20 to 91.49 s of the film, 30 frames a second, 1569 pictures (frames 1176 to 2744), scene `system/cinema/scenes/b02.mjs`. Times in seconds **of the whole film**: take away 39.20 for the time inside this file; frame = time x 30. They come from the code that draws the action. They were not checked by ear.
 
 | Time | Frame | Action |
 |---|---|---|

@@ -5,7 +5,7 @@ Film: 1920x1080, 30 pictures a second, times counted from the first sample of `0
 | Block | Scenes | From | To | Neighbours |
 |---|---|---|---|---|
 | hook | B01 | 0 | 39.20 | done |
-| b02 | B02.01 | 39.20 | 91.49 | **approved by Franco**, v3, Drive `1igj5pbrEpvMTz5gsfmO5mpitpIgUwXbd`; starts on `starter.mjs`; ends with the page turning on the first picture of b03 |
+| b02 | B02.01 | 39.20 | 91.49 | **approved by Franco** on v3; in the film: v4 (same, last 29 pictures on the corrected first picture of b03), Drive `14EQTRHZMy5tnaQCBbus31SJWmtXCW-EV`; starts on `starter.mjs`; ends with the page turning on the first picture of b03 |
 | b03 | B03.01 to B03.03 | 91.49 | 199.26 | ends with the page turning on the first picture of b04 |
 | b04 | B04, B05 | 199.26 | 343.84 | |
 | b06 | B06 | 343.84 | 454.71 | |

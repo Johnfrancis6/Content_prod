@@ -1601,5 +1601,19 @@
   "drive_id": "1YDnn5qosuJoWUYSmcnMrpgQv-IXFKD0i",
   "added": "2027-01-01",
   "by": "session 4b, block b03"
+ },
+ {
+  "path": "05_production/b02/014_b02_v4.mp4",
+  "sha256": "a1ec128cc019c4072a6d4cb3198ce506ab4557d336307bcf6c8987f71c40a94f",
+  "drive_id": "14EQTRHZMy5tnaQCBbus31SJWmtXCW-EV",
+  "added": "2027-01-01",
+  "by": "block b02, v4"
+ },
+ {
+  "path": "05_production/b02/014_b02_v4_silent.mp4",
+  "sha256": "d424ed3929b967eb7c1d8d5e970986e18b2acf29e822626bd74c339267b104e9",
+  "drive_id": "1GwOUgP1qt6ed7p9Z4PHoP3NX7nGKnPF_",
+  "added": "2027-01-01",
+  "by": "block b02, v4"
  }
 ]
