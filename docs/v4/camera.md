@@ -17,6 +17,10 @@ Then, per shot: what the viewer learns or feels, which he did not before. Two sh
 - One main light with a direction; light shows what matters. Colour says the mood of the chapter.
 - Reveal: hide, then let see (behind a passer-by, by a turn of the head, by a step back).
 
+- **Blocking sheet before drawing [F: « la gestion  des differents  angles  pour  une meilleurs visibilite et une narration immersive »]**: two small stills per shot (key moment, landing), one line each: angle, what must be seen, whose eyes, move, landing. Central looks at it first.
+  - Visibility: what must be seen is what the eye finds first; nothing in front of it; subject at least a third of the height, a price at least 7 %; clear against its background. If not, move the camera, not the actor.
+  - Immersion: each shot is lived through someone. No two shots in a row from the same height and side; a cut changes the angle by 30° or more, or clearly the size; one wide per place.
+
 ## 3. Camera: a person who is there
 - It starts because of something (look, gesture, word), goes with it, and lands on new information. Soft start, soft landing.
 - **It rests when there is something to notice [F]** (D-175: « reduit la mobilite quant le spectateur doit remarquer quelque  chose »): a change of face, a price, a clue, an object in a hand, a joke. The camera arrives, **locks** (no drift, no breathing, no roll, no focus change) 0.2 s before the thing happens, and stays until it is understood: 0.8 s at least for a look, 1.2 s for a price. The face moves, not the camera. Each of these moments is written in `hold`.
