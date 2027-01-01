@@ -29,5 +29,21 @@
    "N0002"
   ],
   "scores": []
+ },
+ {
+  "gate": "V2",
+  "date": "2027-01-01",
+  "verdict": "approved",
+  "versions": {
+   "facts": 2,
+   "script": 2
+  },
+  "franco_notes": [
+   "Oui, lance la voix"
+  ],
+  "notes_decided": [
+   "N0003"
+  ],
+  "scores": []
  }
 ]

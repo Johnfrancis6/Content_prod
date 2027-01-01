@@ -26,5 +26,19 @@
   "target": "gate V2: script v1 of video 014 (commit 932dc25)",
   "problem": "Franco, 2027-01-01, after reading the French script: « J'approuve le script  . En plus du  systeme mis en place pour la production , veille a  une meilleure coherence des transitions.  Des transitions claires  et bien  places.  Un controle bien calibre des  mouvements de camera »",
   "resolution": "Script approved as written. His wish on transitions and camera becomes a rule for every video: D-173, docs/v4/camera.md."
+ },
+ {
+  "id": "N0003",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "central session, 2027-01-01",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "script v2 of video 014, four passages changed after the reading (commit 31fc7d0)",
+  "problem": "Asked: « Est-ce que ces quatre changements te vont, et je lance la voix ? » Franco, 2027-01-01: « Oui, lance la voix »",
+  "resolution": "Script v2 is the text to record. Step 5, pass 1 opened."
  }
 ]

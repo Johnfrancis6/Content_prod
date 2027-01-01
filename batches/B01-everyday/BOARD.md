@@ -3,7 +3,7 @@ Subject and everyday moment: three things people did this week: ask for a ride, 
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
-Now: Franco reads the changed lines of script v2. Then the real voice of 014 (5 Sound, pass 1), in its own session.
+Now: step 5, pass 1, for 014: the real voice of script v2.
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
@@ -11,7 +11,8 @@ Now: Franco reads the changed lines of script v2. Then the real voice of 014 (5 
 | Characters | set-up session | approved by Franco | D-158 to D-165 | |
 | 2 Facts, packaging (014) | https://claude.ai/code/session_01Cw13LenwusYxNZMMvB74ec | accepted; **P approved by Franco** (D-170): title How Uber Decides What You Pay, thumbnail F; 11 facts on Uber's beginnings added (F062 to F072) | fd91f8c | |
 | 3 Script (014) | https://claude.ai/code/session_01Cw13Lf2L4zNQdpGYN33H5E | script v1 read by central, five corrections made and accepted by central, **approved by Franco (V2)**, D-173; facts checked before by central: `counter_check.md`, facts v2, 74 facts | see git log | |
-| 4 Reader (014) | https://claude.ai/code/session_01Cw13Lfj7zYzoBm8tKYKXwe | accepted by the reader, 3 remarks (`reading_fr.md`); four passages corrected in script v2 and accepted by central; changed lines shown to Franco (`script_changes_fr.md`), **waiting for his word** | 31fc7d0 | |
+| 4 Reader (014) | https://claude.ai/code/session_01Cw13Lfj7zYzoBm8tKYKXwe | accepted by the reader, 3 remarks (`reading_fr.md`); four passages corrected in script v2 and accepted by central; changed lines shown to Franco (`script_changes_fr.md`), **approved by Franco** (« Oui, lance la voix ») | 31fc7d0 | |
+| 5 Sound, pass 1: voice (014) | to open by central | | | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
@@ -68,6 +69,13 @@ Numbers in "Do it in your head" are examples, not facts.
 - Title and thumbnail: F shows Kalanick, the city, a map. So: both prices in the first seconds, and the title's question answered at the end.
 - Kalanick appears before 2:00, in a short history part: 2010, a black car, dearer than a taxi (F066, F067); in 2011 a price you could work out yourself, $8 then $4.90 a mile (F069); Halloween 2011, up to double (F070); 2016, one price on the screen, no reasons (F041). He left in 2017 and 2019 (F071, F072): never beside a 2026 price, test or accusation. He does not speak.
 - This history is the turn of the film: from a price with a rule to a price without a visible rule.
+
+## For the voice, from central (2027-01-01)
+- Text: `videos/014-uber-price/02_story/script.md` v2, commit 31fc7d0, approved word for word. 1,634 words, about 11 min.
+- Voices: narrator for everything; Leo (CH05) 2 lines, Sam (CH02) 3, detective (CH01) 2, cunning spirit (CH03) 1, fair spirit (CH04) 1: the narrator's voice, a little higher, each reply its own take (D-138). No female line.
+- Pauses serve the passages (D-173, `docs/v4/camera.md`): about 1.2 s between two chapters, for the page of the notebook; 0.8 s or more at a change of place; the `> silence:` marks of the script kept; about 0.5 s of calm before and after the detective's time stop (B07.01). Starting values, to adjust by the measure.
+- Numbers to hear exactly: eighty-nine, sixty-six, twenty-three, twenty-two dollars and seventy cents, five hundred and six, forty-two percent, thirty-three. Names: Uber, Nina, Leo, Kalanick, Consumer Reports, Hurricane Sandy.
+- Kit: `system/thumbs/film_013/` copied to `film_014/`. To adapt there: `lines.py` (path of the script, keeps B01, all the speakers), `takes.py` (chapter pairs), `choices.json` (empty at the start). Clips: Drive `channel/narrator/`, texts in `channel/narrator/narrator.json`. 013's engine now also writes the camera (`CAM=`).
 
 ## Last hand-off (overwrite)
 From / to: 2 Script / 0 Central
