@@ -1,0 +1,86 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://whosedime.invalid/schemas/transitions.schema.json",
+ "title": "transitions.json: every passage of a film (docs/v4/camera.md), read by wd-camera",
+ "type": "array",
+ "minItems": 1,
+ "items": {
+  "type": "object",
+  "required": [
+   "at",
+   "chapter",
+   "from",
+   "to",
+   "type"
+  ],
+  "additionalProperties": false,
+  "properties": {
+   "at": {
+    "type": "number",
+    "minimum": 0
+   },
+   "chapter": {
+    "type": "string"
+   },
+   "from": {
+    "type": [
+     "string",
+     "null"
+    ]
+   },
+   "to": {
+    "type": "string"
+   },
+   "type": {
+    "enum": [
+     "open",
+     "cut",
+     "follow",
+     "match",
+     "page",
+     "whip",
+     "fade"
+    ]
+   },
+   "link": {
+    "type": "string"
+   },
+   "why": {
+    "type": "string"
+   },
+   "strong": {
+    "type": "boolean"
+   },
+   "angle": {
+    "type": "string"
+   },
+   "hold": {
+    "type": "array",
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    }
+   },
+   "eye_out": {
+    "type": "array",
+    "items": {
+     "type": "number"
+    },
+    "minItems": 2,
+    "maxItems": 2
+   },
+   "eye_in": {
+    "type": "array",
+    "items": {
+     "type": "number"
+    },
+    "minItems": 2,
+    "maxItems": 2
+   }
+  }
+ }
+}
