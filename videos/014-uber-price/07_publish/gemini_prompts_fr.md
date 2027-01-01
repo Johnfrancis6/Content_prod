@@ -117,3 +117,5 @@ Edit the attached image. Keep the same drawing style, the same man with the same
 
 The word "UBER" stays exactly as it is: same place, same size, black letters with a white outline, nothing in front of it. No other text, no logo on the keys, no watermark. 16:9, high resolution. Clearly a drawing, no photo, no 3D.
 ```
+
+F corrigée reçue le 01/01/2027 (`F.png`) : point sur la voiture noire, route dans l'écran, clés en main, mot exact. Franco : « C'est bon ». Il valide l'image ; choix final de la miniature et du titre à confirmer avec lui.
