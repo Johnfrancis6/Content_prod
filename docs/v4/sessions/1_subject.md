@@ -14,7 +14,7 @@
 4. After Franco's choice, the Gemini prompts for him: first **one sheet per character** (front, three-quarter, profile, 6 expressions, hands, plain background; none for a real person without asking Franco), then the thumbnail pictures, using the sheet as the model. One prompt per message block, with file name and Drive folder. At most 2 pictures per video: the other pairs are made by the agent by changing words, crop or expression.
 5. Check what he gives: `wd-image import`, then `check`; glance at 160 px.
 
-**Output**: facts, principle cards, word list, 3 story cards, 12 pairs, prompts, character sheets on Drive (`media.json`), `03_cast/cast.json` (model: 010; the script converter needs it).
+**Output** (current video only [F], D-166): facts, principle cards, word list, 1 story card, 4 pairs, prompts, character sheets on Drive (`media.json`), `03_cast/cast.json` (model: 010; the script converter needs it).
 
 **Refused if**
 - a figure or date has no source that opens;

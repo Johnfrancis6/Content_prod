@@ -1,5 +1,5 @@
 # Session 2: Script
-**Mission**: write, and only write, the three scripts of the batch.
+**Mission**: write, and only write, the script of the current video (one video at a time [F], D-166).
 
 **Inputs**: the board (story cards, principle cards, word list, chosen titles), `facts.json`, `cast.json`, `docs/v4/templates.md` § Scene. Read one model before writing: `videos/013-blackstone/02_story/script_v3.md`.
 
@@ -23,7 +23,7 @@
 3. `script_fr.md`: the same script in readable French for Franco.
 4. After the reading report: correct, and write `script_changes_fr.md` (before, after, why; changed lines only). A remark may be refused with a reason. A change that touches a choice of Franco's goes to him before it is made.
 
-**Output**: `script.md`, `script.json`, `script_fr.md` for the three videos; later `script_changes_fr.md`.
+**Output**: `script.md`, `script.json`, `script_fr.md` for the current video; later `script_changes_fr.md`.
 
 **Refused if**
 - the converter or `wd-reading` fails;

@@ -1,7 +1,8 @@
 # Le nouveau système sur un écran (31/12/2026)
 
 **Promesse :** on part d'un geste de ta journée et on remonte jusqu'à l'entreprise technologique derrière, et à qui paie.
-**Un lot :** 3 vidéos sur un même sujet, publiées ensemble. Une pour toucher plus de monde, une pour les curieux, une au format fixe pour les habitués (« The Bill » : où va l'argent).
+**Une vidéo à la fois :** on finit une vidéo avant de passer à une autre (ton choix du 01/01/2027). Le tableau ci-dessous se fait donc en entier pour une vidéo, puis pour la suivante.
+**Un lot :** une liste de 3 vidéos. Une pour toucher plus de monde, une pour les curieux, une au format fixe pour les habitués (« The Bill » : où va l'argent).
 
 | Étape | Qui travaille | Ce que tu fais |
 |---|---|---|
@@ -27,4 +28,4 @@ La session centrale contrôle chaque étape et refuse avec une raison. Deux corr
 ## Pas encore prouvé
 - Animer un personnage dessiné dans Gemini : jamais fait ici. Un essai de 10 secondes passe avant le premier lot.
 - Le système n'a été essayé que sur le papier, avec la vidéo Sony (`dry_run_010.md`) : il aurait refusé son script (6 questions dans la première minute, 3 au plus). Aucune vraie vidéo n'est encore passée dedans.
-- Publier 3 vidéos ensemble : aucun effet prouvé dans nos mesures. C'est ton choix, il est gardé.
+- Publier 3 vidéos ensemble : aucun effet prouvé dans nos mesures. Par défaut, chaque vidéo sort dès qu'elle est finie.

@@ -3,7 +3,9 @@
 
 **Inputs**: `overview.md`, `templates.md`, `batches/<id>/BOARD.md`.
 
-**Start of a batch**: create `batches/<id>/BOARD.md` from the template (id `B01-company`), and three folders from `videos/_template/` (next free numbers; order: reach, curious, regulars).
+**One video at a time [F]** (`overview.md`): never open a step for the next video before the current one is finished.
+
+**Start of a batch**: create `batches/<id>/BOARD.md` from the template (id `B01-company`). Start of a video: its folder from `videos/_template/`.
 
 **At each step**
 1. Open the next session (`create_session`, title `B01 · 2 Script`, this repo and branch). Prompt: "Read `CLAUDE.md`, then your card `docs/v4/sessions/<card>.md`, then `batches/<id>/BOARD.md`. Do step N." Nothing else: if a prompt needs more, the board is incomplete. If the same craft already has a session in this batch, message it instead. **Reader: never pass it the board; give it only the path of its pack.**

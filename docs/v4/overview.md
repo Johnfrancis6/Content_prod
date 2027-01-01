@@ -5,7 +5,10 @@ Applies from video 014. Older videos finish on `docs/v3/`. **[F]** = Franco's ch
 ## Promise [F]
 Technology companies. Start from what people live, move to the company: how it works, its history, its business model, applied to daily life. Playful. One-month test, quality first.
 
-## Batch [F]: 3 videos published together, one shared subject [A]
+## One video at a time [F] (D-166)
+« on fini une video  avant  de passer a une autre ». **One video goes through steps 2 to 9 before the next one starts.** Where a card says "the three videos" or "the batch", read "the current video". A batch is only the list of 3 videos with its common characters and board. Finished = final film accepted by Franco and publishing folder ready [A]. Publishing: as soon as it is finished, unless Franco prefers to wait for the three [A].
+
+## Batch: 3 videos, made one after the other
 | Role [F] | Video [A] | Target length [A] (the story decides, D-94) |
 |---|---|---|
 | reach more people | the contradiction everyone has lived | 8–10 min |
@@ -19,7 +22,7 @@ Each video stands alone: its title and first minute never need the other two.
 |---|---|---|---|
 | 1 | 1 Subject | ranked subjects | **chooses the subject** |
 | 2 | 1 Subject, then 2b Reader (packaging) | facts, story cards, 4 titles + 4 thumbnails per video, Gemini prompts | **chooses the packaging**, generates the images |
-| 3 | 2 Script; 0 Central checks the facts | 3 scripts, English and French | **approves the scripts** |
+| 3 | 2 Script; 0 Central checks the facts | the script, English and French | **approves the script** |
 | 4 | 2b Reader (script), 2 Script corrects | reading report, changes | sees the changed lines only |
 | 5 | 5 Sound, pass 1 | real voice and its times | supplies a voice clip only if one is missing |
 | 6 | 3 Animatic | full-length animatics with the voice | **approves the animatics** |
@@ -35,6 +38,6 @@ Cards: `sessions/`. Templates: `templates.md`. State of a batch: `batches/<id>/B
 3. **Facts**: what is stated as true traces to `facts.json`; central checks it without the researcher's reasoning. Invented scenes look invented; the mascot never plays a real person [A].
 4. **Two rounds of correction at most** per step, then Franco decides.
 5. **Frozen during a batch [A]**: cards change between batches only, except for an error of fact, rights or sound.
-6. After batch 1, central gives Franco its measured duration and asks: 3 batches in the month, or 2. Quality is never what gives way.
+6. After the first video, central gives Franco its measured duration and what it means for the month. Quality is never what gives way.
 7. During the test [A, until Franco answers]: Shorts and the 22-day experiment (D-150) are paused.
 8. Still valid from v3: languages, licences, Drive and `media.json`, copy patterns never drawings (D-103), sound (`docs/v3/channel/sound.md`), D-148, D-149, D-154.

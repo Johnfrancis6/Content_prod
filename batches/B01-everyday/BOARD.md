@@ -1,8 +1,9 @@
 # B01-everyday
 Subject and everyday moment: three things people did this week: ask for a ride, follow a map, tap a card. Each time: who takes a share?
 Videos (numbers and order [A], folders not created yet): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
-**One batch, one video per subject [A]**: announced to Franco twice, he did not object; he has not said yes in words.
-Now: step 2, session 1 Subject (pass B facts, then pass C packaging), waiting for Franco's go-ahead to open it.
+**One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
+**Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
+Now: step 2 for 014 only, session 1 Subject (pass B facts, then pass C packaging), waiting for Franco's go-ahead to open it.
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
@@ -13,6 +14,7 @@ Now: step 2, session 1 Subject (pass B facts, then pass C packaging), waiting fo
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
 - 2027-01-01, mascot: « Mascotte validée » (D-158); « Démo validée, chapeau A » (D-164); people and spirits: « Validés, avec esprits » (D-165)
+- 2027-01-01, order of work: « on fini une video  avant  de passer a une autre » (D-166)
 
 ## Characters (fixed, drawn in code: no Gemini sheet needed for them)
 | Who | Video | Code |
@@ -34,5 +36,5 @@ The next session must know:
 2. Google Maps: no public revenue for Maps; Google declined to say if businesses could pay to appear in Ask Maps (March 2026). One strong money figure is still missing.
 3. Tap to pay: the Visa-Mastercard settlement has preliminary approval only (June 2026).
 4. Each video stands alone; the mascot's notebook writes the question that opens chapter 1.
-5. Packaging for Franco: 4 titles and 4 thumbnails per video, brand explicit, no mystery.
+5. Packaging for Franco: 4 titles and 4 thumbnails for 014 only, brand explicit, no mystery.
 Choices that must not change: subjects, characters, hat A, one craft per session, no script before he chooses the packaging.

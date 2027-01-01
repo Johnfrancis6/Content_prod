@@ -12,7 +12,7 @@
 
 **Steps**
 1. **Pilot**: the first 60 s of the "reach" video in final quality, with voice. Central accepts it; in batch 1 Franco sees it too. The rest starts after.
-2. Scene by scene, reach video first. Commit after each scene.
+2. Scene by scene, current video only. Commit after each scene.
 3. 3D: compute at 1920x1080, never enlarge. Measured 2026-12-31: 21 s per image at 8 samples, about 35 min for 4 s, 4 CPUs. Run it in the background.
 4. Check each scene: `check_reel` or `motion.py` (nothing frozen), one still every 2 s, full-size stills of faces and hands.
 5. Update the sound event list where a gesture moved.
