@@ -3,7 +3,7 @@ Subject and everyday moment: three things people did this week: ask for a ride, 
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
-Now: hook A, the pumpkin, chosen by Franco. Script session puts it in the script (v3), sound session records it, animatic session finishes the cinema kit and its proof. Then the hook is animated.
+Now: Franco listens to the voice of hook A (37 s) and the two corrected lines. The cinema kit and its proof scene go on (animatic session), then the hook is animated.
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
