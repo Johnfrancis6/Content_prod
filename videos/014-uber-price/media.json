@@ -35,90 +35,6 @@
   "by": "Franco, Gemini app, 2027-01-01"
  },
  {
-  "path": "04_audio/014_voice_franco.mp3",
-  "sha256": "6357e412cecb1107f2638afe51f745517946283f60784a0a011fb7cae587d2bf",
-  "drive_id": "1bGYzu5vsxffoecxAC1_8Lln7DS17vCe7",
-  "added": "2027-01-01",
-  "by": "session 5 Sound, pass 1"
- },
- {
-  "path": "04_audio/S01.flac",
-  "sha256": "c6aeb90f23cecc698b6d8a40e149fe553c6d64082950ffe2bda76cb36edf3a1f",
-  "drive_id": "1YmAzYnrQv4OsFt3Xoz2s1_AcM-cLqFlX",
-  "added": "2027-01-01",
-  "by": "session 5 Sound, pass 1"
- },
- {
-  "path": "04_audio/S02.flac",
-  "sha256": "b1b91b3d514babac4c1c0ca1a27fc78491d705f66d04c008ada32d262b3b8fdf",
-  "drive_id": "1XX4Ax8E5VqLOcBxP6AVvXk9TDH_l7bZw",
-  "added": "2027-01-01",
-  "by": "session 5 Sound, pass 1"
- },
- {
-  "path": "04_audio/S03.flac",
-  "sha256": "ea3e9568d0f2c6649fc4fb4894ff318e3a8dcc67a90c7a0ca08af8abf5bd4d42",
-  "drive_id": "1tXz9WKyNErq9snB2JboM20Wgpdbjec4e",
-  "added": "2027-01-01",
-  "by": "session 5 Sound, pass 1"
- },
- {
-  "path": "04_audio/S04.flac",
-  "sha256": "98d39c53eaecb12d3fbb59a6a23deee75c239bdc4042f9da0afcfe132cd21ca7",
-  "drive_id": "12-t0LwqFHLuOVz0z-1Z2UT4A6tCpXypa",
-  "added": "2027-01-01",
-  "by": "session 5 Sound, pass 1"
- },
- {
-  "path": "04_audio/S05.flac",
-  "sha256": "71577cebb09fb6a53c35b9f80f7db95e783bdeae7c1aa1c28cccae21fd343f22",
-  "drive_id": "1jjtiPJJRXj68UzXt3rRvoUZFvkC4wQ8R",
-  "added": "2027-01-01",
-  "by": "session 5 Sound, pass 1"
- },
- {
-  "path": "04_audio/S06.flac",
-  "sha256": "a84e6ca17eed2d56ea84291a65b4fd9894df3ea352545a0132f928ef15d002d1",
-  "drive_id": "1zOaO4hNYIaaJckNqFxcn5p2N5ab8ghsA",
-  "added": "2027-01-01",
-  "by": "session 5 Sound, pass 1"
- },
- {
-  "path": "04_audio/S07.flac",
-  "sha256": "0ffec74cafcfa02581ce6c2e9da83ca2309997dbbd32b14f1df36830c57ebe2c",
-  "drive_id": "1AnhBZw6RcKAoe336LqmgNT_WrEuGbCQl",
-  "added": "2027-01-01",
-  "by": "session 5 Sound, pass 1"
- },
- {
-  "path": "04_audio/S08.flac",
-  "sha256": "13fc52becda14cc6ccc053ac293f63dfaade4eb06692f20a66e879a876984192",
-  "drive_id": "1ORo4zyqZM9ciWfV6i6WqTksHnk3GmbC1",
-  "added": "2027-01-01",
-  "by": "session 5 Sound, pass 1"
- },
- {
-  "path": "04_audio/takes.tar",
-  "sha256": "c8f8a345fab946e4612644b998d4f1a5c3119d37dee7dc606410debf1b02f598",
-  "drive_id": "1nG6EUiTBu7It50lwXRI35_Ur7TnppQHv",
-  "added": "2027-01-01",
-  "by": "session 5 Sound, pass 1"
- },
- {
-  "path": "04_audio/verify.json",
-  "sha256": "58f1ba21c8d4c80b0e6ef809857a2afb8756946469e93b1ad204f570e2bddfc8",
-  "drive_id": "11QMdY8oEesqn7TMHni65Jn_WJ_fgY_6O",
-  "added": "2027-01-01",
-  "by": "session 5 Sound, pass 1"
- },
- {
-  "path": "04_audio/voice.flac",
-  "sha256": "e256d651f85296dcda533f8bec8a0c3b194a9f0cc58a81e2f3c6f135257a338f",
-  "drive_id": "1vScoysGYfkHQYpZjvCuDvb6Rslt8yCW6",
-  "added": "2027-01-01",
-  "by": "session 5 Sound, pass 1"
- },
- {
   "path": "05_production/014_animatic_ch1-2.mp4",
   "sha256": "88553ec9631233ecbca243dfc1c54a85620517cca551cfcf9b9b84c5e068098b",
   "drive_id": "1qQB_4DGnhtbl9Tdb4QOTtCzj3KBZ28uO",
@@ -173,5 +89,208 @@
   "drive_id": "1_Im3IA7dW2Im6bdIkxa5QbkrPvztP9nj",
   "added": "2027-01-01",
   "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/014-uber-price/03_cast/style/B.txt)"
+ },
+ {
+  "path": "04_audio/014_hook_A_franco.mp3",
+  "sha256": "fb30dabde2aaa7fdcf1ac7cb409fe3c25006dee0beecbd8d6eb65d173ec4210f",
+  "drive_id": "1jZj9tFh3b8LrwFKprocQbKQTVlC777yi",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/014_voice_v3_franco.mp3",
+  "sha256": "5dd9a3ac96410e9f528df4129fa42b5d0be705b5d90f49fc6f51a89d952f9c75",
+  "drive_id": "1MoOLrpsQw6Fupsyzyv56LsGq6ic33AQ5",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/S01.flac",
+  "sha256": "7c321881c33d27c83d7fc34c4203c63874fef566cb449a0f2062912e7556ac2a",
+  "drive_id": "18f2dcS1IxiZ28_oE8yQLAi9KwBmxNwoO",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/S02.flac",
+  "sha256": "5d9be3e39e1478a9e1fad6351495caf643f2268b382175613bd1871440b396d3",
+  "drive_id": "1FVO3MUbI_Z8mHbfJyuvxnaza8xy8ThVB",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/S03.flac",
+  "sha256": "27aaecadfff59059de8cab0fb928716699f6cc35d2f8d43e4aa7a91117eef3c2",
+  "drive_id": "15TPGFlJ6fPdTPwlyIJFwFiVCaznzQdCY",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/S04.flac",
+  "sha256": "a57eb8e28027b28177fddd612a2650fa8d26b108a8d5634e2fef912b56cc49f2",
+  "drive_id": "1kMDSKu_t3AJlZVKlhTJrvEJduflauz6i",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/S05.flac",
+  "sha256": "b45ce5e6eea616d92d4773d5368c4d8de2b2047457ef6b944b018d6a3b743d0f",
+  "drive_id": "1P85WnwwwKezmAkaQuCCZsW6o7dC4pQID",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/S06.flac",
+  "sha256": "05a6cab501c65edc9f0f02f6e5710b9da76e50209fc7fa07cfb9a9cb32b2de84",
+  "drive_id": "1VuyLGGYOncpT-pn9JhDQ5XVpd0cH6q5F",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/S07.flac",
+  "sha256": "d73b59beff28aea704b5d48899cbb3dd8a8c33dac11eb47da57105aca52cfa46",
+  "drive_id": "1i7fvtS-QPmGDW2_gFOvdiBiip6Fb-mZw",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/S08.flac",
+  "sha256": "b0e7e7bb1cbd74c48b2116615d5e177b37e3b6bd67031f4657b70f96e3436dff",
+  "drive_id": "1e566K5iwPpqUIST8-1DU4NL14F5exkOu",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/approved_v2/014_voice_franco.mp3",
+  "sha256": "6357e412cecb1107f2638afe51f745517946283f60784a0a011fb7cae587d2bf",
+  "drive_id": "1bGYzu5vsxffoecxAC1_8Lln7DS17vCe7",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, pass 1"
+ },
+ {
+  "path": "04_audio/approved_v2/README.md",
+  "sha256": "b6499dc086390bf16aedb1badc1dbc1ddf23abc3de3430f439e2813c3f9bcbdd",
+  "drive_id": "1Fzt0-X9Ix71LV-JBwpaCSAn2sn5pHloY",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/approved_v2/S01.flac",
+  "sha256": "c6aeb90f23cecc698b6d8a40e149fe553c6d64082950ffe2bda76cb36edf3a1f",
+  "drive_id": "1YmAzYnrQv4OsFt3Xoz2s1_AcM-cLqFlX",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, pass 1"
+ },
+ {
+  "path": "04_audio/approved_v2/S02.flac",
+  "sha256": "b1b91b3d514babac4c1c0ca1a27fc78491d705f66d04c008ada32d262b3b8fdf",
+  "drive_id": "1XX4Ax8E5VqLOcBxP6AVvXk9TDH_l7bZw",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, pass 1"
+ },
+ {
+  "path": "04_audio/approved_v2/S03.flac",
+  "sha256": "ea3e9568d0f2c6649fc4fb4894ff318e3a8dcc67a90c7a0ca08af8abf5bd4d42",
+  "drive_id": "1tXz9WKyNErq9snB2JboM20Wgpdbjec4e",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, pass 1"
+ },
+ {
+  "path": "04_audio/approved_v2/S04.flac",
+  "sha256": "98d39c53eaecb12d3fbb59a6a23deee75c239bdc4042f9da0afcfe132cd21ca7",
+  "drive_id": "12-t0LwqFHLuOVz0z-1Z2UT4A6tCpXypa",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, pass 1"
+ },
+ {
+  "path": "04_audio/approved_v2/S05.flac",
+  "sha256": "71577cebb09fb6a53c35b9f80f7db95e783bdeae7c1aa1c28cccae21fd343f22",
+  "drive_id": "1jjtiPJJRXj68UzXt3rRvoUZFvkC4wQ8R",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, pass 1"
+ },
+ {
+  "path": "04_audio/approved_v2/S06.flac",
+  "sha256": "a84e6ca17eed2d56ea84291a65b4fd9894df3ea352545a0132f928ef15d002d1",
+  "drive_id": "1zOaO4hNYIaaJckNqFxcn5p2N5ab8ghsA",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, pass 1"
+ },
+ {
+  "path": "04_audio/approved_v2/S07.flac",
+  "sha256": "0ffec74cafcfa02581ce6c2e9da83ca2309997dbbd32b14f1df36830c57ebe2c",
+  "drive_id": "1AnhBZw6RcKAoe336LqmgNT_WrEuGbCQl",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, pass 1"
+ },
+ {
+  "path": "04_audio/approved_v2/S08.flac",
+  "sha256": "13fc52becda14cc6ccc053ac293f63dfaade4eb06692f20a66e879a876984192",
+  "drive_id": "1ORo4zyqZM9ciWfV6i6WqTksHnk3GmbC1",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, pass 1"
+ },
+ {
+  "path": "04_audio/approved_v2/blocks.json",
+  "sha256": "b7a9f56604f6e621a0a380b4aacf340649d483a061927082ab43a21645bc27b9",
+  "drive_id": "1uoO0D4sJx8laOyo-RO6jjYiquGXe_8Bg",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/approved_v2/lines.json",
+  "sha256": "be75868f63bfebe6529896870bc35c1093a2cac39b6721b2f31912255750b760",
+  "drive_id": "1iXNdrAiByFrY5NsL3HhgsMwckZxAViyo",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/approved_v2/takes.tar",
+  "sha256": "c8f8a345fab946e4612644b998d4f1a5c3119d37dee7dc606410debf1b02f598",
+  "drive_id": "1nG6EUiTBu7It50lwXRI35_Ur7TnppQHv",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, pass 1"
+ },
+ {
+  "path": "04_audio/approved_v2/verify.json",
+  "sha256": "58f1ba21c8d4c80b0e6ef809857a2afb8756946469e93b1ad204f570e2bddfc8",
+  "drive_id": "11QMdY8oEesqn7TMHni65Jn_WJ_fgY_6O",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, pass 1"
+ },
+ {
+  "path": "04_audio/approved_v2/voice.flac",
+  "sha256": "e256d651f85296dcda533f8bec8a0c3b194a9f0cc58a81e2f3c6f135257a338f",
+  "drive_id": "1vScoysGYfkHQYpZjvCuDvb6Rslt8yCW6",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, pass 1"
+ },
+ {
+  "path": "04_audio/approved_v2/words.json",
+  "sha256": "3b4dad7bfc0fe6e126d945bcbf01b348ee8d30f5300df04cf64ab1a767ca6e11",
+  "drive_id": "1H4vO52Ac-rGtNSjyI1aXwJR6hsBXdyns",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/takes.tar",
+  "sha256": "0f6ae2f4c9c841771b8e3f53791c8ebc034515b527af05278c7c9a999644559e",
+  "drive_id": "150SAgGjsVj6L-JGhqckNJ04pnrMSwR0A",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/verify.json",
+  "sha256": "226d8bdf32cad59a0aa3f798144509671be2b3958b9384b2243f1493b0eca89f",
+  "drive_id": "19uY9TlovTVHieGSshO0r7Zr8EOd8xgPL",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
+ },
+ {
+  "path": "04_audio/voice.flac",
+  "sha256": "71761425478383f686b71b6f5e7fbe5f0b5ab733465107185d634f5b587aca4b",
+  "drive_id": "1yUdvq6A_ZHEO6J-7iYdM_0lJH8a8TFHN",
+  "added": "2027-01-01",
+  "by": "session 5 Sound, hook A"
  }
 ]

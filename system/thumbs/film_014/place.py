@@ -30,11 +30,11 @@ def line(i):
     l, s = L[i], TAKE[i]; c = K[i][s]; y, sr = sf.read(D / f'{i}_{s}.wav'); up = l['speaker'] != 'NARRATOR'; f = Fraction(SR, sr) / (RAISE if up else 1); y = resample_poly(y, f.numerator, f.denominator); k = float(1 / RAISE) if up else 1.
     w = [[x, p * k, q * k] for x, p, q in align(l['text'], c['words'])]; e = np.sqrt(np.convolve(y ** 2, np.ones(480) / 480, 'same')); on = np.nonzero(e > e.max() * 10 ** (-46 / 20))[0]; a, b = max(0, on[0] - int(.03 * SR)), min(len(y), on[-1] + int(.16 * SR))
     y, e = y[a:b], e[a:b]; w = [[x, max(0., p - a / SR), min((b - a) / SR, q - a / SR)] for x, p, q in w]; w[0][1] = min(w[0][1], .05); loud = e > e.max() * 10 ** (-34 / 20); cuts = []
-    for x in w:                                                                       # Whisper often starts a word inside the silence before it: a word begins and ends where there is sound
+    for n_, x in enumerate(w):                                                        # Whisper often starts a word inside the silence before it: a word begins and ends where there is sound
         p, q = int(x[1] * SR), int(x[2] * SR); z = np.nonzero(loud[p:q])[0]
         if len(z): x[1], x[2] = (p + max(0, z[0] - int(.02 * SR))) / SR, (p + min(q - p, z[-1] + int(.04 * SR))) / SR
         r = np.flatnonzero(np.diff(np.concatenate([[0], (e[int(x[1] * SR):int(x[2] * SR)] < e.max() * 10 ** (-38 / 20)).astype(int), [0]]))).reshape(-1, 2); r = [u for u in r if u[1] - u[0] > .14 * SR]      # a silence inside a word: what comes before it is the tail of the last word
-        if r and x is not w[0] and r[-1][0] < .17 * SR and x[2] - x[1] - r[-1][1] / SR > .05: x[1] += r[-1][1] / SR - .01
+        if r and x is not w[0] and r[-1][0] < (.35 if w[n_ - 1][0][-1] in '.?!' else .17) * SR and x[2] - x[1] - r[-1][1] / SR > .05: x[1] += r[-1][1] / SR - .01
     for word, sec in C['pause'].get(i, {}).items():
         j = next(j for j, x in enumerate(w[:-1]) if x[0].strip('"') == word); lo, hi = int(max(0, w[j][2] - .2) * SR), int((w[j + 1][1] + .2) * SR); m = np.convolve(e[lo:hi], np.ones(960) / 960, 'same'); z = lo + 480 + int(np.argmin(m[480:-480])); q = 20 * np.log10(e[z] / e.max() + 1e-9)
         if q > -32: print('  ', i, 'after', word, f'{q:.0f} dB: not silent, skipped'); continue
@@ -47,14 +47,14 @@ def line(i):
     y = y * 10 ** ((-16 - pyloudnorm.Meter(SR).integrated_loudness(pad)) / 20); pk = np.abs(y).max(); lim = 10 ** (-1.5 / 20)
     if pk > lim: th = .6; y = np.where(np.abs(y) > th, np.sign(y) * (th + (lim - th) * np.tanh((np.abs(y) - th) / (lim - th))), y)      # rare peaks rounded, never cut
     return y, w
-B = [b | {'sec': s['id']} for s in S['sections'] for b in s['blocks']]; seq = [(l, b) for b in B for l in b['lines']]; t = .4; parts = []; words = {}; span = {}; blocks = []; lj = []
+B = [b | {'sec': s['id']} for s in S['sections'] for b in s['blocks']]; seq = [(l, b) for b in B for l in b['lines']]; t = C.get('lead', .4); parts = []; words = {}; span = {}; blocks = []; lj = []
 for n, (l, b) in enumerate(seq):
     i = l['id'][1:]; y, w = line(i); s = TAKE[i]; c = K[i][s]; nx = seq[n + 1] if n + 1 < len(seq) else None; e = t + len(y) / SR; span[i] = (t, e); parts.append((t, y)); words[l['id']] = [[x, round(t + p, 3), round(t + max(p + .02, q), 3)] for x, p, q in w]
     last = nx is None or nx[1]['id'] != b['id']; g = GAP['punch'] if l['tone'] in ('reveal', 'question', 'irony') else GAP['line']
     if not last and nx[0]['speaker'] != l['speaker'] and nx[0]['speaker'] != 'NARRATOR': g = GAP['reply']
     if last: g = max(0 if nx is None else GAP['chapter'] if nx[1]['sec'] != b['sec'] else GAP['place'], b.get('silence_s', 0))
     g = C['gap'].get(i, g); seeds = sorted(K[i]); sc = {k: v for k, v in K[i].items()}
-    lj.append(dict(id=l['id'], speaker=l['speaker'], tone=l['tone'], text=l['text'], spoken=L[i]['spoken'], ref_clip=f"NARRATOR_{l['tone']}.mp3", file=f"takes/{i}_{s}.wav", take=seeds.index(s) + 1, seed=s, candidates=[dict(seed=k, wer=v['wer']) for k, v in sorted(sc.items())], duration_s=round(len(y) / SR, 3), words_per_s=round(len(l['text'].split()) / (len(y) / SR), 2), heard=c['heard'], wer=c['wer'], end_db=c['end'], retake=bool(why(K[i][min(K[i])])), status='ok' if not why(c) else 'flagged') | (dict(pitch_semitones=.68) if l['speaker'] != 'NARRATOR' else {}) | (dict(verdict=C['verdict'][i]) if i in C.get('verdict', {}) else {}))
+    lj.append(dict(id=l['id'], speaker=l['speaker'], tone=l['tone'], text=l['text'], spoken=L[i]['spoken'], ref_clip=f"NARRATOR_{C.get('clip', {}).get(i, l['tone'])}.mp3", file=f"takes/{i}_{s}.wav", take=seeds.index(s) + 1, seed=s, candidates=[dict(seed=k, wer=v['wer']) for k, v in sorted(sc.items())], duration_s=round(len(y) / SR, 3), words_per_s=round(len(l['text'].split()) / (len(y) / SR), 2), heard=c['heard'], wer=c['wer'], end_db=c['end'], retake=bool(why(K[i][min(K[i])])), status='ok' if not why(c) else 'flagged') | (dict(pitch_semitones=.68) if l['speaker'] != 'NARRATOR' else {}) | (dict(verdict=C['verdict'][i]) if i in C.get('verdict', {}) else {}))
     if not blocks or blocks[-1]['id'] != b['id']: blocks.append(dict(id=b['id'], file=f"{b['sec']}.flac", start=round(t, 3), end=0, lines=[], gap_after_s=0))
     blocks[-1]['lines'].append(dict(id=l['id'], start=round(t, 3), end=round(e, 3))); blocks[-1]['end'] = round(e, 3); blocks[-1]['gap_after_s'] = round(g, 2); t = e + g
 v = np.zeros(int(round(t * SR)) + 1)

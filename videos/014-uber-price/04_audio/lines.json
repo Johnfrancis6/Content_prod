@@ -1,16 +1,16 @@
 {
  "video": "014-uber-price",
- "script_version": 7,
+ "script_version": 9,
  "date": "2027-01-01",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
  "mode": "ICL voice clone with ref_text (ref_clip per line)",
  "vo1_max_wer": 0.03,
  "first_seed": 22,
  "throughput": {
-  "takes": 144,
-  "compute_s": 1453.2,
-  "audio_s": 894.1,
-  "x_real_time": 1.63,
+  "takes": 190,
+  "compute_s": 1922.2,
+  "audio_s": 1115.6,
+  "x_real_time": 1.72,
   "where": "cloud container, 4 CPU with amx_bf16"
  },
  "lines": [
@@ -18,73 +18,153 @@
    "id": "L01.01.01",
    "speaker": "NARRATOR",
    "tone": "hook",
-   "text": "Two neighbors. Same street, same destination, almost the same moment. They both open Uber.",
-   "spoken": "Two neighbors. Same street, same destination, almost the same moment. They both open Uber.",
-   "ref_clip": "NARRATOR_hook.mp3",
-   "file": "takes/01.01.01_23.wav",
-   "take": 2,
-   "seed": 23,
+   "text": "Halloween night, 2011. This pumpkin could pay double to get home.",
+   "spoken": "Halloween night, twenty eleven. This pumpkin could pay double to get home.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/01.01.01_143.wav",
+   "take": 7,
+   "seed": 143,
    "candidates": [
     {
-     "seed": 22,
+     "seed": 41,
      "wer": 0.0
     },
     {
-     "seed": 23,
+     "seed": 42,
+     "wer": 0.0
+    },
+    {
+     "seed": 43,
+     "wer": 0.0
+    },
+    {
+     "seed": 44,
+     "wer": 0.0
+    },
+    {
+     "seed": 141,
+     "wer": 0.0
+    },
+    {
+     "seed": 142,
+     "wer": 0.0
+    },
+    {
+     "seed": 143,
+     "wer": 0.0
+    },
+    {
+     "seed": 144,
+     "wer": 0.0
+    },
+    {
+     "seed": 241,
+     "wer": 0.0
+    },
+    {
+     "seed": 242,
+     "wer": 0.0
+    },
+    {
+     "seed": 243,
+     "wer": 0.0
+    },
+    {
+     "seed": 244,
      "wer": 0.0
     }
    ],
-   "duration_s": 6.47,
-   "words_per_s": 2.16,
-   "heard": "Two neighbors, same street, same destination, almost the same moment. They both open Uber.",
+   "duration_s": 4.242,
+   "words_per_s": 2.59,
+   "heard": "Halloween night, 2011. This pumpkin could pay double to get home.",
    "wer": 0.0,
-   "end_db": -86.4,
+   "end_db": -40.2,
    "retake": false,
    "status": "ok"
   },
   {
    "id": "L01.01.02",
    "speaker": "NARRATOR",
-   "tone": "reveal",
-   "text": "Leo sees eighty-nine dollars. Nina sees sixty-six.",
-   "spoken": "Leo sees eighty-nine dollars. Nina sees sixty-six.",
-   "ref_clip": "NARRATOR_reveal.mp3",
-   "file": "takes/01.01.02_23.wav",
+   "tone": "tension",
+   "text": "But the app warns him first. And he has to say yes.",
+   "spoken": "But the app warns him first. And he has to say yes.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/01.01.02_42.wav",
    "take": 2,
-   "seed": 23,
+   "seed": 42,
    "candidates": [
     {
-     "seed": 22,
+     "seed": 41,
      "wer": 0.0
     },
     {
-     "seed": 23,
+     "seed": 42,
+     "wer": 0.0
+    },
+    {
+     "seed": 43,
+     "wer": 0.0
+    },
+    {
+     "seed": 44,
      "wer": 0.0
     }
    ],
-   "duration_s": 3.903,
-   "words_per_s": 1.79,
-   "heard": "Leo sees eighty-nine dollars. Nina sees sixty-six.",
+   "duration_s": 3.343,
+   "words_per_s": 3.59,
+   "heard": "But the app warns him first, and he has to say yes.",
    "wer": 0.0,
-   "end_db": -97.0,
+   "end_db": -37.0,
    "retake": false,
    "status": "ok"
   },
   {
-   "id": "L01.01.03",
+   "id": "L01.02.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Today, no 2x to accept. Just one price. Leo sees eighty-nine dollars.",
+   "spoken": "Today, no 2x to accept. Just one price. Leo sees eighty-nine dollars.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/01.02.01_44.wav",
+   "take": 4,
+   "seed": 44,
+   "candidates": [
+    {
+     "seed": 41,
+     "wer": 0.0
+    },
+    {
+     "seed": 42,
+     "wer": 0.0
+    },
+    {
+     "seed": 43,
+     "wer": 0.0
+    },
+    {
+     "seed": 44,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 5.198,
+   "words_per_s": 2.31,
+   "heard": "Today, no 2X to accept, just one price. Leo sees $89.",
+   "wer": 0.0,
+   "end_db": -69.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.02",
    "speaker": "CH05",
    "tone": "irony",
    "text": "Ha! I got almost ten dollars off!",
    "spoken": "Ha! I got almost ten dollars off!",
    "ref_clip": "NARRATOR_irony.mp3",
-   "file": "takes/01.01.03_23.wav",
-   "take": 2,
+   "file": "takes/01.02.02_23.wav",
+   "take": 1,
    "seed": 23,
    "candidates": [
-    {
-     "seed": 22,
-     "wer": 0.0
-    },
     {
      "seed": 23,
      "wer": 0.0
@@ -100,104 +180,176 @@
    "pitch_semitones": 0.68
   },
   {
-   "id": "L01.01.04",
+   "id": "L01.02.03",
    "speaker": "NARRATOR",
    "tone": "irony",
-   "text": "He did. Leo's the one with the discount. And his price is twenty-three dollars higher.",
-   "spoken": "He did. Leo's the one with the discount. And his price is twenty-three dollars higher.",
+   "text": "And Nina, next door, no discount, sees sixty-six.",
+   "spoken": "And Nina, next door, no discount, sees sixty-six.",
    "ref_clip": "NARRATOR_irony.mp3",
-   "file": "takes/01.01.04_22.wav",
-   "take": 1,
-   "seed": 22,
+   "file": "takes/01.02.03_43.wav",
+   "take": 3,
+   "seed": 43,
    "candidates": [
     {
-     "seed": 22,
+     "seed": 41,
+     "wer": 0.111
+    },
+    {
+     "seed": 42,
      "wer": 0.0
     },
     {
-     "seed": 23,
+     "seed": 43,
+     "wer": 0.0
+    },
+    {
+     "seed": 44,
      "wer": 0.0
     }
    ],
-   "duration_s": 5.032,
-   "words_per_s": 2.98,
-   "heard": "He did, Leo's the one with the discount, and his price is $23 higher.",
+   "duration_s": 3.417,
+   "words_per_s": 2.34,
+   "heard": "And Nina next door, no discount, sees 66.",
    "wer": 0.0,
-   "end_db": -52.7,
-   "retake": false,
+   "end_db": -51.3,
+   "retake": true,
    "status": "ok"
   },
   {
-   "id": "L01.02.01",
+   "id": "L01.03.01",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "Leo and Nina are invented. Their prices aren't. Two volunteers saw them on one Florida route, in a Consumer Reports test.",
-   "spoken": "Leo and Nina are invented. Their prices aren't. Two volunteers saw them on one Florida route, in a Consumer Reports test.",
+   "text": "Invented neighbors, real prices. Two different trips, Uber says.",
+   "spoken": "Invented neighbors, real prices. Two different trips, Uber says.",
    "ref_clip": "NARRATOR_calm.mp3",
-   "file": "takes/01.02.01_23.wav",
+   "file": "takes/01.03.01_42.wav",
    "take": 2,
-   "seed": 23,
+   "seed": 42,
    "candidates": [
     {
-     "seed": 22,
+     "seed": 41,
      "wer": 0.0
     },
     {
-     "seed": 23,
+     "seed": 42,
+     "wer": 0.0
+    },
+    {
+     "seed": 43,
+     "wer": 0.0
+    },
+    {
+     "seed": 44,
      "wer": 0.0
     }
    ],
-   "duration_s": 7.374,
-   "words_per_s": 2.85,
-   "heard": "Leo and Nina are invented. Their prices aren't. Two volunteers saw them on one Florida route in a Consumer Reports test.",
+   "duration_s": 4.16,
+   "words_per_s": 2.16,
+   "heard": "Invented neighbors real prices two different trips uber says",
    "wer": 0.0,
-   "end_db": -39.3,
+   "end_db": -34.3,
    "retake": false,
    "status": "ok"
   },
   {
-   "id": "L01.02.02",
+   "id": "L01.03.02",
    "speaker": "NARRATOR",
-   "tone": "calm",
-   "text": "Uber says those were two different trips, because its market had moved in between.",
-   "spoken": "Uber says those were two different trips, because its market had moved in between.",
-   "ref_clip": "NARRATOR_calm.mp3",
-   "file": "takes/01.02.02_22.wav",
-   "take": 1,
-   "seed": 22,
+   "tone": "question",
+   "text": "So where do those twenty-three dollars come from?",
+   "spoken": "So where do those twenty-three dollars come from?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "file": "takes/01.03.02_42.wav",
+   "take": 2,
+   "seed": 42,
    "candidates": [
     {
-     "seed": 22,
+     "seed": 41,
      "wer": 0.0
     },
     {
-     "seed": 23,
+     "seed": 42,
+     "wer": 0.0
+    },
+    {
+     "seed": 43,
+     "wer": 0.0
+    },
+    {
+     "seed": 44,
+     "wer": 0.0
+    },
+    {
+     "seed": 141,
+     "wer": 0.0
+    },
+    {
+     "seed": 142,
+     "wer": 0.0
+    },
+    {
+     "seed": 143,
+     "wer": 0.0
+    },
+    {
+     "seed": 144,
      "wer": 0.0
     }
    ],
-   "duration_s": 4.0,
-   "words_per_s": 3.5,
-   "heard": "Uber says those were two different trips because its market had moved in between.",
+   "duration_s": 2.354,
+   "words_per_s": 3.4,
+   "heard": "So, where do those $23 come from?",
    "wer": 0.0,
-   "end_db": -81.6,
+   "end_db": -56.5,
    "retake": false,
    "status": "ok"
   },
   {
-   "id": "L01.02.03",
+   "id": "L01.04.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Uber says its base price is never personal. But some prices, it tests at random.",
+   "spoken": "Uber says its base price is never personal. But some prices, it tests at random.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/01.04.01_44.wav",
+   "take": 4,
+   "seed": 44,
+   "candidates": [
+    {
+     "seed": 41,
+     "wer": 0.0
+    },
+    {
+     "seed": 42,
+     "wer": 0.0
+    },
+    {
+     "seed": 43,
+     "wer": 0.0
+    },
+    {
+     "seed": 44,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 5.044,
+   "words_per_s": 2.97,
+   "heard": "Uber says its base price is never personal, but some prices it tests at random.",
+   "wer": 0.0,
+   "end_db": -54.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.05.01",
    "speaker": "NARRATOR",
    "tone": "question",
    "text": "So how does Uber decide what you pay?",
    "spoken": "So how does Uber decide what you pay?",
    "ref_clip": "NARRATOR_question.mp3",
-   "file": "takes/01.02.03_23.wav",
-   "take": 2,
+   "file": "takes/01.05.01_23.wav",
+   "take": 1,
    "seed": 23,
    "candidates": [
-    {
-     "seed": 22,
-     "wer": 0.0
-    },
     {
      "seed": 23,
      "wer": 0.0
@@ -715,27 +867,31 @@
    "id": "L04.01.03",
    "speaker": "NARRATOR",
    "tone": "reveal",
-   "text": "But the crowd is still inside that price. If ten people want five cars, it still goes up. It just doesn't tell you why anymore.",
-   "spoken": "But the crowd is still inside that price. If ten people want five cars, it still goes up. It just doesn't tell you why anymore.",
+   "text": "But the crowd is still inside that price. If ten people want five cars, it still goes up. It just doesn't show you by how much anymore.",
+   "spoken": "But the crowd is still inside that price. If ten people want five cars, it still goes up. It just doesn't show you by how much anymore.",
    "ref_clip": "NARRATOR_reveal.mp3",
-   "file": "takes/04.01.03_23.wav",
-   "take": 2,
-   "seed": 23,
+   "file": "takes/04.01.03_43.wav",
+   "take": 3,
+   "seed": 43,
    "candidates": [
     {
-     "seed": 22,
+     "seed": 41,
      "wer": 0.0
     },
     {
-     "seed": 23,
+     "seed": 42,
+     "wer": 0.0
+    },
+    {
+     "seed": 43,
      "wer": 0.0
     }
    ],
-   "duration_s": 7.34,
-   "words_per_s": 3.41,
-   "heard": "But the crowd is still inside that price. If 10 people want five cars, it still goes up. It just doesn't tell you why anymore.",
+   "duration_s": 7.883,
+   "words_per_s": 3.43,
+   "heard": "But the crowd is still inside that price. If 10 people want five cars, it still goes up. It just doesn't show you by how much anymore.",
    "wer": 0.0,
-   "end_db": -97.3,
+   "end_db": -33.5,
    "retake": false,
    "status": "ok"
   },
@@ -851,23 +1007,31 @@
    "id": "L05.01.01",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "Back to Leo and Nina, because they're not alone. In that test, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about forty-two percent.",
-   "spoken": "Back to Leo and Nina, because they're not alone. In that test, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about forty-two percent.",
+   "text": "Back to Leo and Nina, because they're not alone. Their prices come from a Consumer Reports test. In it, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about forty-two percent.",
+   "spoken": "Back to Leo and Nina, because they're not alone. Their prices come from a Consumer Reports test. In it, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about forty-two percent.",
    "ref_clip": "NARRATOR_calm.mp3",
-   "file": "takes/05.01.01_22.wav",
-   "take": 1,
-   "seed": 22,
+   "file": "takes/05.01.01_43.wav",
+   "take": 3,
+   "seed": 43,
    "candidates": [
     {
-     "seed": 22,
+     "seed": 41,
+     "wer": 0.0
+    },
+    {
+     "seed": 42,
+     "wer": 0.0
+    },
+    {
+     "seed": 43,
      "wer": 0.0
     }
    ],
-   "duration_s": 11.52,
-   "words_per_s": 3.12,
-   "heard": "Back to Leo and Nina, because they're not alone. In that test, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about 42%.",
+   "duration_s": 13.92,
+   "words_per_s": 3.09,
+   "heard": "Back to Leo and Nina, because they're not alone. Their prices come from a Consumer Reports test. In it, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about 42%.",
    "wer": 0.0,
-   "end_db": -53.8,
+   "end_db": -70.5,
    "retake": false,
    "status": "ok"
   },
