@@ -24,7 +24,7 @@ const SK = {
 };
 export const OBJ = {
   phone: {k: 'card', w: .15, h: .29, d: .018, y: -.035, wrap: 1}, paper: {k: 'card', w: .24, h: .16, d: .001, y: -.01, wrap: 0}, coupon: {k: 'card', w: .2, h: .095, d: .001, y: 0, wrap: 0},
-  apple: {k: 'ball', r: .055}, pen: {k: 'pen'}, handle: {k: 'bar', r: .014}, wheel: {k: 'bar', r: .018},
+  apple: {k: 'ball', r: .055}, book: {k: 'card', w: .36, h: .26, d: .03, y: -.02, wrap: 1}, letter: {k: 'card', w: .2, h: .13, d: .001, y: 0, wrap: 0}, pen: {k: 'pen'}, handle: {k: 'bar', r: .014}, wheel: {k: 'bar', r: .018},
 };
 const lineTo = (c, pts) => { c.beginPath(); c.moveTo(pts[0][0], pts[0][1]); if (pts.length === 2) c.lineTo(pts[1][0], pts[1][1]); else for (let i = 1; i < pts.length - 1; i++) { const e = i === pts.length - 2 ? pts[i + 1] : [(pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2]; c.quadraticCurveTo(pts[i][0], pts[i][1], e[0], e[1]); } };
 const st = (c, w, col) => { c.lineWidth = w; c.strokeStyle = col; c.lineJoin = c.lineCap = 'round'; c.stroke(); };
@@ -77,10 +77,10 @@ export const penHand = (at, {sleeve = '#d9ab6a', size = 4, s = 1, col = INK} = {
   ribbon(c, [pt(-.02), pt(1)], [.012 * f, .024 * f], col); ribbon(c, [pt(.3), pt(1.2)], [.041 * f, .06 * f], INK, .006 * f); ribbon(c, [pt(.3), pt(1.2)], [.041 * f, .06 * f], sleeve); ribbon(c, [pt(.3), pt(.36)], [.044 * f, .045 * f], '#b98a4b'); g.back(c, cam, L); g.front(c, cam, L); }});
 const phoneBack = (col) => (c, w, h) => { c.fillStyle = col; c.fillRect(0, 0, w, h); c.fillStyle = 'rgba(0,0,0,.35)'; c.beginPath(); c.roundRect(w - 52, 14, 38, 62, 12); c.fill(); c.fillStyle = INK; for (const y of [30, 58]) { c.beginPath(); c.arc(w - 33, y, 11, 0, TAU); c.fill(); c.fillStyle = '#7fb4e6'; c.beginPath(); c.arc(w - 36, y - 3, 3.5, 0, TAU); c.fill(); c.fillStyle = INK; } };
 // the ride app on a phone: price, and the old price when there is one (millimetres, 150 x 290)
-export const ride = ({price, old, color, font = 'Inter', tag, pop = 1, strike = 1}) => (c, w, h) => {
-  c.fillStyle = '#f7fbff'; c.fillRect(0, 0, w, h); c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = '#16161c'; c.font = `800 25px ${font}`; c.fillText('UBER', w / 2, 30);
-  if (old) { c.fillStyle = '#7c7c88'; c.font = `700 25px ${font}`; c.fillText(old, w / 2, 64); const n = c.measureText(old).width / 2 + 5; c.beginPath(); c.moveTo(w / 2 - n, 66); c.lineTo(w / 2 - n + 2 * n * strike, 62); st(c, 4, '#d23b30'); }
-  c.save(); c.translate(w / 2, old ? 104 : 88); c.scale(pop, pop); c.fillStyle = color; c.font = `800 ${old ? 32 : 33}px ${font}`; c.fillText(price, 0, 0); c.restore();
+export const ride = ({price, old, color, font = 'Inter', tag, pop = 1, strike = 1, big = 0}) => (c, w, h) => {
+  c.fillStyle = '#f7fbff'; c.fillRect(0, 0, w, h); c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = '#16161c'; c.font = `800 ${big ? 34 : 25}px ${font}`; c.fillText('UBER', w / 2, big ? 31 : 30);
+  if (old) { c.fillStyle = '#7c7c88'; c.font = `700 ${big ? 27 : 25}px ${font}`; c.fillText(old, w / 2, 64); const n = c.measureText(old).width / 2 + 5; c.beginPath(); c.moveTo(w / 2 - n, 66); c.lineTo(w / 2 - n + 2 * n * strike, 62); st(c, 4, '#d23b30'); }
+  c.save(); c.translate(w / 2, big ? 108 : old ? 104 : 88); c.scale(pop, pop); c.fillStyle = color; c.font = `800 ${big ? 34 : old ? 32 : 33}px ${font}`; c.fillText(price, 0, 0); c.restore();
   const y = 140; c.fillStyle = '#dfe9df'; c.fillRect(12, y, w - 24, h - y - 14); c.save(); c.beginPath(); c.rect(12, y, w - 24, h - y - 14); c.clip(); for (const [a, b, d, e] of [[12, y + 40, w, y + 34], [12, y + 88, w, y + 92], [52, y, 48, h], [104, y, 108, h]]) { c.beginPath(); c.moveTo(a, b); c.lineTo(d, e); st(c, 9, '#fff'); } c.beginPath(); c.moveTo(34, y + 100); c.lineTo(50, y + 89); c.lineTo(50, y + 38); c.lineTo(106, y + 36); st(c, 6, '#2f6fd0'); c.beginPath(); c.arc(106, y + 24, 12, 0, TAU); c.fillStyle = '#e03b30'; c.fill(); c.beginPath(); c.moveTo(95, y + 29); c.lineTo(106, y + 48); c.lineTo(117, y + 29); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(106, y + 24, 4.5, 0, TAU); c.fill(); c.restore();
 };
 
