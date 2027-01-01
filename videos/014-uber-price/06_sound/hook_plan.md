@@ -1,6 +1,6 @@
 # 014 · Sound of the hook, mix v1 (2027-01-01, session 5)
-**State: placed and mixed on picture v1** (1129 frames, commit f06da94, times of `05_production/hook/actions.md`), voice of commit 1c25983. Measured, **not listened to by anyone**, not yet heard by Franco. The preparation before the picture is in git, c8f59f9.
-Film with sound: Drive `06_sound/hook/mix_v1/014_hook_v1_sound.mp4`; mix and stems (voice, music, rain, effects) beside it. To redo it: `system/thumbs/film_014/hook_mix.py` + `hook_cues.json` (the only master of times and levels; this page is made from it).
+**State: placed and mixed on picture v2** (1129 frames, commit 810458f, same times as v1; times of `05_production/hook/actions.md`), voice of commit 1c25983. Measured, **not listened to by anyone**, not yet heard by Franco. The preparation before the picture is in git, c8f59f9.
+Film with sound: Drive `06_sound/hook/mix_v1/014_hook_v2_sound.mp4`; the same with the die rattling in the fist at 30.56, for central to choose: `014_hook_v2_sound_rattle.mp4`. The film on picture v1 is kept beside them; mix and stems (voice, music, rain, effects) beside it. To redo it: `system/thumbs/film_014/hook_mix.py` + `hook_cues.json` (the only master of times and levels; this page is made from it).
 
 **Measured on the film file:** -14.1 LUFS, true peak -1.6 dBTP; limiter at most 1.0 dB. Speech recognition on the full mix finds every word of the script.
 
@@ -59,6 +59,7 @@ Peak: real one in the mix, dBFS, before the final gain. None over −10 (D-148).
 | 27.05 | it gives way (mark 25.72) | `121193` crack nut.wav | 0.65 | -10.0 | LIC-FS-0159 | attack of the crack, between "dollars" and "come" |
 | 27.25 | air through the crack | `256862` Howling Wind | 2.00 | -14.0 | LIC-FS-0047 | howling wind already used by the channel; the door draught planned first was too faint |
 | 29.18 | cloth: the merchant pulls his hat down | `399586` jacket | 0.30 | -17.0 | LIC-FS-0161 | jacket cloth |
+| 30.56 | the die rattles in his closed fist (OPTION) | `629983` Dice Shaking in Hand | 0.43 | -11.0 | LIC-FS-0174 | central decides; under "personal", so low |
 | 31.85 | the die rolls in his palm | `596041` D12 - Single - 1.wav | 0.14 | -14.0 | LIC-FS-0173 | plastic die on soft leather; under ordinary words, low |
 | 32.84 | the wooden die lands on the map: wood | `558204` GAMEMisc_Dice Roll On Wood_Jaku5.w | 0.27 | -19.1 | LIC-FS-0162 | together with the glass tap: one contact |
 | 32.84 | the die lands on the map: glass | `725663` tap on glass | 0.04 | -10.0 | LIC-FS-0163 | real tap on a window pane, NOT a die: see What is missing |

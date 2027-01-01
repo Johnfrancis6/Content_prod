@@ -1,5 +1,5 @@
 {
- "status": "mix v1 on picture v1 (commit f06da94); measured, not listened to",
+ "status": "mix v1 on picture v2 (commit 810458f); measured, not listened to",
  "voice": "04_audio/voice.flac, commit 1c25983",
  "frames": 1129,
  "music_track": "3_playful.mp3",
@@ -506,6 +506,23 @@
    "cap": -17,
    "licence": "LIC-FS-0161",
    "low": true,
+   "vary": false
+  },
+  {
+   "id": "rattle",
+   "t": 30.56,
+   "file": "629983",
+   "start": 0.43,
+   "len": 0.39,
+   "peak": -20,
+   "cap": -11,
+   "dip": 5,
+   "low": true,
+   "hold": 1,
+   "option": 1,
+   "what": "the die rattles in his closed fist (OPTION)",
+   "note": "central decides; under \"personal\", so low",
+   "licence": "LIC-FS-0174",
    "vary": false
   },
   {

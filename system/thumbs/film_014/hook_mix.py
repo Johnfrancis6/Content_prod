@@ -1,6 +1,6 @@
 """Sound of the hook of 014 on its picture: voice + music + rain + effects (hook_cues.json) -> mix, film, measures.
 
-python hook_mix.py SOUNDS_DIR VOICE.wav SILENT.mp4 OUT_DIR
+python hook_mix.py SOUNDS_DIR VOICE.wav SILENT.mp4 OUT_DIR [OPTION_IDS]
 Times are seconds of the film = seconds of the voice. Recorded sounds only (D-98); levels of docs/v3/channel/sound.md.
 """
 import json, re, subprocess, sys
@@ -43,7 +43,8 @@ def measure(f):
     return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', e)[-1]), float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS', e)[-1])
 
 
-def main(d, voice, film, out):
+def main(d, voice, film, out, options=''):
+    P['cues'] = [c for c in P['cues'] if not c.get('option') or c['id'] in options.split(',')]  # a cue still to be decided plays only if named
     d, out = Path(d), Path(out); out.mkdir(parents=True, exist_ok=True)
     v, sr = sf.read(voice, always_2d=True); assert sr == SR
     v = np.repeat(v[:N, :1], 2, 1) if v.shape[1] == 1 else v[:N]; v = np.pad(v, ((0, N-len(v)), (0, 0)))
@@ -92,7 +93,7 @@ def main(d, voice, film, out):
         lo = np.concatenate([from_[i:i+48000].min(1) for i in range(0, N, 48000)]); lo = np.convolve(np.pad(lo, w, 'edge'), np.hanning(2*w+1)/np.hanning(2*w+1).sum(), 'valid')
         y = x*lo[:, None]; sf.write(out/'mix.wav', y, SR, subtype='PCM_24'); I, tp = measure(out/'mix.wav'); g += -14.-I
     for k, b in {'voice': v, **bus}.items(): sf.write(out/f'stem_{k}.wav', b, SR, subtype='PCM_24')
-    film_out = out/'014_hook_v1_sound.mp4'
+    film_out = out/f"{Path(film).stem.replace('_silent', '')}_sound{'_'+options if options else ''}.mp4"
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(film), '-i', str(out/'mix.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '320k', '-movflags', '+faststart', str(film_out)], check=True)
     I2, tp2 = measure(film_out)
     lv = {k: [round(K(b[int(a*SR):int(e*SR)]), 1) for a, e in P['windows']] for k, b in {'voice': v, **bus}.items()}
@@ -102,4 +103,4 @@ def main(d, voice, film, out):
 
 
 if __name__ == '__main__':
-    main(*sys.argv[1:5])
+    main(*sys.argv[1:6])
