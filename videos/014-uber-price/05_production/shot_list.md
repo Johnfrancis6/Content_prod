@@ -36,8 +36,8 @@ Aim: show, closer, reveal or react. Everything is 2D unless marked 3D.
 |---|---|---|---|---|---|---|---|---|
 | 18 | 1:29.30 | 1:32.67 | 3.4 | sf | wide; still, x1 | Kalanick walks down the wet hill and stops at the kerb, phone in hand | show: chapter 3 |  |
 | 19 | 1:32.67 | 1:36.07 | 3.4 | sf | medium; still, x1.8 | Travis Kalanick looks up, a small confident nod; caption with his name | closer: who is it: on his name |  |
-| 20 | 1:36.07 | 1:40.20 | 4.1 | sf | wide, slides with the car; x1.2 → x1.2, moves 1:37.20 to 1:39.20, then still | he taps his phone; a black car slides in and stops; the detective straightens his tie like a movie star | show: on his tap: the car needs the whole street | detective, passenger |
-| 21 | 1:40.20 | 1:42.77 | 2.6 | sf | medium; still, x1.55 | a yellow taxi passes with a small meter, the black car shows a tall one; Kalanick opens the door, the detective gets in | show: two cars to compare, closer | detective gets in |
+| 20 | 1:36.07 | 1:40.20 | 4.1 | sf | wide, slides with the car; x1.3 → x1.3, moves 1:37.20 to 1:39.20, then still | he taps his phone; a black car slides in and stops; the detective straightens his tie like a movie star | show: on his tap: the car needs the whole street | detective, passenger |
+| 21 | 1:40.20 | 1:42.77 | 2.6 | sf | wide; still, x1 | a yellow taxi pulls up behind with a small meter, the black car shows a tall one; Kalanick opens the door, the detective gets in | show: two cars to compare, side by side | detective gets in |
 | 22 | 1:42.77 | 1:49.87 | 7.1 | carin | medium; still, x1.15 | he turns to the fare card hanging in the car; the two lines of the rule light up as they are said | show: the rule is read from the passenger's seat | detective, passenger |
 | 23 | 1:49.87 | 2:00.30 | 10.4 | carin | insert; still, x1 | his hand writes 3 x 4.90 = 14.70, + 8.00, = 22.70, and circles it | show: the sum is done by hand, line by line | detective, hand |
 | 24 | 2:00.30 | 2:05.30 | 5.0 | carin | medium, slides with the napkin; x1.45 → x1.45, moves 2:02.90 to 2:04.10, then still | the driver checks in the mirror, the detective shows us the napkin, the grandmother takes it and checks with one finger | react: who can check it: three faces | detective |
@@ -90,7 +90,7 @@ Aim: show, closer, reveal or react. Everything is 2D unless marked 3D.
 | # | In | Out | s | Place | Size, camera | Who does what | Aim | Mascot |
 |---|---|---|---|---|---|---|---|---|
 | 49 | 4:31.90 | 4:37.10 | 5.2 | sun | wide; still, x1 | the die lands on the counter; the merchant scratches his head in front of an umbrella at ten dollars | show: we need the merchant again | detective beside the stall |
-| 50 | 4:37.10 | 4:40.27 | 3.2 | sun | medium; still, x1.75 | he looks at the faces, gives up, picks the die and rolls it **3D: the die tumbles: a volume seen from all sides** | closer: on his look at the customers, then the roll |  |
+| 50 | 4:37.10 | 4:40.27 | 3.2 | sun | medium; still, x1.75 | he looks at the faces, gives up, picks the die and rolls it | closer: on his look at the customers, then the roll |  |
 | 51 | 4:40.27 | 4:48.27 | 8.0 | sun | wide; still, x1 | customers split into two lines, $10 on the left, $11 on the right; the merchant makes a mark for each one who buys | show: a hundred customers need the whole square |  |
 | 52 | 4:48.27 | 4:58.60 | 10.3 | sum | insert; still, x1.02 | his hand writes 50 x 10 = 500, 46 x 11 = 506, and circles 506 | reveal: the sum is done by hand | detective, hand |
 | 53 | 4:58.60 | 5:07.00 | 8.4 | map | medium, then the whole map; x1.35 → x1, moves 4:59.30 to 5:01.30, then still | the die rolls among the cars and stops: three trips light up, one arrow up, one down, one up **3D: the die rolls over glass** | reveal: from the merchant to Uber |  |
