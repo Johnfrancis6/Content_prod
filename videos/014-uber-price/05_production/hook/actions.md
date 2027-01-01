@@ -1,5 +1,5 @@
 # 014, hook A: exact time of each action in the picture (for the sound session)
-Film `014_hook_v1.mp4`, 0:00 to 37.64 s, 30 frames a second, 1129 frames, scene `system/cinema/scenes/hook.mjs`, voice `voice.flac` of commit 1c25983. Times in seconds of the film; frame = time x 30. They come from the code that draws the action. **Bold**: differs from `06_sound/hook_plan.md` by more than 0.1 s.
+Film `014_hook_v2.mp4`, 0:00 to 37.64 s, 30 frames a second, 1129 frames, scene `system/cinema/scenes/hook.mjs`, voice `voice.flac` of commit 1c25983. Times in seconds of the film; frame = time x 30. They come from the code that draws the action. **Bold**: differs from `06_sound/hook_plan.md` by more than 0.1 s.
 
 | Time | Frame | Action |
 |---|---|---|
@@ -26,6 +26,7 @@ Film `014_hook_v1.mp4`, 0:00 to 37.64 s, 30 frames a second, 1129 frames, scene 
 | 20.44 | 613 | the pumpkin leaves his arm |
 | 20.70 | 621 | it hits the ground; second contact 21.02 (631) |
 | 20.80 | 624 | the postman winks |
+| *21.62 to 22.10* | 649 to 663 | *new in v2*: the camera goes closer to the two phones |
 | 21.28 to 21.83 | 638 to 655 | Leo and Nina turn into pencil lines |
 | 22.14 | 664 | label "Consumer Reports test, one Florida route, 2026" |
 | 23.56 | 707 | label "Uber: different trips" |
@@ -35,6 +36,7 @@ Film `014_hook_v1.mp4`, 0:00 to 37.64 s, 30 frames a second, 1129 frames, scene 
 | 27.25 to 28.30 | 818 to 849 | we go through it |
 | 28.42 to 28.87 | 853 to 866 | the merchant turns to us |
 | 29.18 to 29.60 | 875 to 888 | he pulls his hat down |
+| *30.56 to 30.95* | 917 to 928 | *new in v2*: the merchant shakes his closed fist at his ear (the die is in it), three small shakes; no sound needed, a light rattle would fit |
 | 31.50 | 945 | his hand opens on the die |
 | 31.85 to 32.35 | 956 to 971 | the die rolls in his palm |
 | 32.44 to 32.62 | 973 to 979 | he throws it at us |
@@ -46,3 +48,5 @@ Film `014_hook_v1.mp4`, 0:00 to 37.64 s, 30 frames a second, 1129 frames, scene 
 | 34.68 to 36.00 | 1040 to 1080 | he writes the question |
 | 36.26 to 37.11 | 1088 to 1113 | the page turns |
 | 36.95 to 37.35 | 1109 to 1121 | the merchant of the stall lifts his hat |
+
+Version 2 moves no time of version 1; its two new rows are in italics.

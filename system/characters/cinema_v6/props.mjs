@@ -4,7 +4,7 @@ const INK = '#0b0b10', TAU = Math.PI * 2;
 const hull = (pts) => { const p = [...pts].sort((a, b) => a[0] - b[0] || a[1] - b[1]), h = (l) => { const o = []; for (const q of l) { while (o.length > 1 && (o.at(-1)[0] - o.at(-2)[0]) * (q[1] - o.at(-2)[1]) - (o.at(-1)[1] - o.at(-2)[1]) * (q[0] - o.at(-2)[0]) <= 0) o.pop(); o.push(q); } o.pop(); return o; }; return [...h(p), ...h(p.reverse())]; };
 const go = (c, q) => { c.beginPath(); q.forEach((z, i) => i ? c.lineTo(z[0], z[1]) : c.moveTo(z[0], z[1])); c.closePath(); }, st = (c, w, col = INK) => { c.lineWidth = w; c.strokeStyle = col; c.lineJoin = c.lineCap = 'round'; c.stroke(); };
 // P(v) -> [x, y, z > 0 when seen], v in head units; drip 0 to 1: water out of the left eye
-export const pumpkin = (c, P, k, lw, L, {col = '#f07f1c', view, drip = 0, blink = 0, calm = 0, glow = 0} = {}) => {
+export const pumpkin = (c, P, k, lw, L, {col = '#f07f1c', view, drip = 0, blink = 0, calm = 0, glow = 0, wet = 0, run = 0} = {}) => {
   const S = (a, e, r = 1) => { const q = (1.17 + .045 * Math.cos(a * 8)) * r; return [Math.sin(a) * Math.cos(e) * q * 1.1, Math.sin(e) * q * .98 - .02, Math.cos(a) * Math.cos(e) * q * 1.06]; };
   const pts = []; for (let i = 0; i < 40; i++) for (let j = -5; j <= 5; j++) pts.push(P(S(i / 40 * TAU, j / 5 * 1.5))); const H = hull(pts);
   const stem = [[-.13, 1.02, 0], [-.1, 1.34, .02], [.02, 1.5, .04], [.2, 1.46, .04], [.1, 1.28, .02], [.15, 1.02, 0]].map((v) => P(v)); go(c, stem); c.fillStyle = '#4c7a3a'; c.fill(); st(c, lw * .9);
@@ -14,7 +14,11 @@ export const pumpkin = (c, P, k, lw, L, {col = '#f07f1c', view, drip = 0, blink 
   const low = calm ? 0 : .08; for (const s of [1, -1]) { F([[s * .16, .1], [s * .62, .06], [s * .42, .5 - low * (s > 0 ? 1 : 0)]]); if (!glow) { const e = P(S(Math.asin(s * .4 / 1.12), .2, 1.0)); if (e.z > .1) { c.beginPath(); c.ellipse(e[0], e[1], k * .085, k * .085 * (1 - .9 * blink), 0, 0, TAU); c.fillStyle = '#fff'; c.fill(); c.beginPath(); c.arc(e[0] + k * .015, e[1] + k * .01, k * .04 * (1 - blink), 0, TAU); c.fillStyle = INK; c.fill(); } } }
   F([[-.09, -.1], [.09, -.1], [0, .06]]); F([[-.62, -.22], [-.36, -.32], [-.3, -.24], [-.18, -.35], [.18, -.35], [.26, -.25], [.36, -.32], [.62, -.22], [.42, -.52], [.2, -.6], [.14, -.5], [-.04, -.62], [-.2, -.6], [-.42, -.5]]);
   if (drip) { const a = P(S(.36, .08, 1.02)), b = P(S(.38, .08 - 1.0 * drip, 1.03)); c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); st(c, lw * 1.5, '#8fd0ff'); c.beginPath(); c.arc(b[0], b[1], lw * 1.3, 0, TAU); c.fillStyle = '#c4e8ff'; c.fill(); }
+  // wet: drops that hang on the skin, slide and grow; then fall from the bottom (run: seconds since the water)
+  const rnd = (n) => { const x = Math.sin(n * 91.7) * 43758.5453; return x - Math.floor(x); }, bead = (q, r) => { c.beginPath(); c.ellipse(q[0], q[1], r, r * 1.35, 0, 0, TAU); c.fillStyle = 'rgba(150,212,255,.85)'; c.fill(); c.beginPath(); c.arc(q[0] - r * .3, q[1] - r * .45, r * .32, 0, TAU); c.fillStyle = '#fff'; c.fill(); };
+  if (wet) for (let i = 0; i < 16; i++) { const a = -1.35 + 2.7 * rnd(i + .2), e = 1.15 - 1.9 * rnd(i + .6) - (i % 2 ? .22 : .04) * run, q = P(S(a, Math.max(-1.3, e), 1.02)); if (q.z < .15) continue; if (i % 2) { const b = P(S(a, Math.min(1.3, e + .1 + .22 * Math.min(1, run)), 1.02)); c.beginPath(); c.moveTo(q[0], q[1]); c.lineTo(b[0], b[1]); st(c, k * .035, 'rgba(170,222,255,.4)'); } bead(q, k * (.035 + .03 * rnd(i + .9))); }
   c.restore(); go(c, H); st(c, lw);
+  if (wet && run > 0) for (let i = 0; i < 5; i++) { const T = .62 + .25 * rnd(i + 3), g = (run + rnd(i + 5) * T) % T, f = Math.max(0, g - T * .45), q = P(S(-1.1 + .55 * i, -1.25, 1.03)), s = Math.min(1, g / (T * .45)); bead([q[0], q[1] + f * f * 9 * k], k * .055 * s); }
 };
 const LIT = {shade: 'rgba(20,12,74,.32)', warm: 'rgba(255,200,110,.6)'};
 // a pumpkin that lies, falls or is carried: at = centre (metres), r = radius, rot = [yaw, pitch, roll]

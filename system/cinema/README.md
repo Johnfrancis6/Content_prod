@@ -48,7 +48,7 @@ export const cast = (t, cam) => [{look: LEO, light: {at: [1.9, 2.2, -.4], warm: 
 `rig([[from, to, {pos, to, fov, focus}], ...], t)` in `camera.mjs`: locked between `from` and `to`, travels between two rests. In a place: `geo: [x, y, z]` backs away from a point at an even rate, `lead: 1.6` looks at the goal first, `via` passes by a point.
 Export `SHOTS` (one `rig` list per shot) and `PLAN` (one entry per shot: from, to, type, why, angle, eye_out, eye_in, link); `node plan.mjs scenes/x.mjs plan.json` writes the plan with its `hold`, then `../bin/wd-camera TRACK --plan plan.json`.
 Examples: `scenes/two_prices.mjs` (4 shots), `scenes/hook.mjs` (the whole hook of 014, 14 shots, lips in `hook.lips.json`).
-Water thrown by a wheel: `sheet(...)` in `weather.mjs`. A place seen in the picture: `inView` in `hook.mjs` puts a phone where the eye must find it.
+Water thrown by a wheel: `water(...)` in `weather.mjs` (one liquid: tongues that melt together, drops, `hit` = the round thing it bursts on). A place seen in the picture: `inView` in `hook.mjs` puts a phone where the eye must find it.
 
 ## Parts for hook A (014)
 All of them play in `scenes/hook_parts.mjs`, one second each: copy from there.
