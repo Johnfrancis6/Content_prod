@@ -28,7 +28,7 @@ for s in seeds:
     todo = [l for l in sorted(L, key=lambda l: -len(l['spoken'])) if not (out / f"{l['id']}_{s}.wav").exists()]      # near length together: a batch costs as much as its longest line
     for i in range(0, len(todo), BATCH):
         b = todo[i:i + BATCH]; torch.manual_seed(s); t0 = time.time(); P = [p for l in b for p in prompt(l['tone'])]; REF[:] = [int(p.ref_code.shape[0]) for p in P]
-        w, sr = tts.generate_voice_clone(text=[l['spoken'] for l in b], language=['English'] * len(b), voice_clone_prompt=P, max_new_tokens=int(max(n(l) for l in b) * 7 + 60))   # a take that never stops is cut, then refused by check.py
+        w, sr = tts.generate_voice_clone(text=[l.get('say', l['spoken']) for l in b], language=['English'] * len(b), voice_clone_prompt=P, max_new_tokens=int(max(n(l) for l in b) * 7 + 60))   # a take that never stops is cut, then refused by check.py
         for l, y in zip(b, w): sf.write(out / f".{l['id']}_{s}.tmp", y, sr, format='WAV', subtype='PCM_16'); os.replace(out / f".{l['id']}_{s}.tmp", out / f"{l['id']}_{s}.wav")
         r = dict(seed=s, lines=[l['id'] for l in b], compute_s=round(time.time() - t0, 1), audio_s=round(sum(len(y) for y in w) / sr, 1), dtype=str(dt)[6:])
         open(out / 'compute.jsonl', 'a').write(json.dumps(r) + '\n'); print(r, flush=True)

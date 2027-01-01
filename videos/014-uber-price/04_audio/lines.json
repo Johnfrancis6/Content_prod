@@ -1,0 +1,2065 @@
+{
+ "video": "014-uber-price",
+ "script_version": 7,
+ "date": "2027-01-01",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+ "mode": "ICL voice clone with ref_text (ref_clip per line)",
+ "vo1_max_wer": 0.03,
+ "first_seed": 22,
+ "throughput": {
+  "takes": 144,
+  "compute_s": 1453.2,
+  "audio_s": 894.1,
+  "x_real_time": 1.63,
+  "where": "cloud container, 4 CPU with amx_bf16"
+ },
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "Two neighbors. Same street, same destination, almost the same moment. They both open Uber.",
+   "spoken": "Two neighbors. Same street, same destination, almost the same moment. They both open Uber.",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "file": "takes/01.01.01_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 6.47,
+   "words_per_s": 2.16,
+   "heard": "Two neighbors, same street, same destination, almost the same moment. They both open Uber.",
+   "wer": 0.0,
+   "end_db": -86.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Leo sees eighty-nine dollars. Nina sees sixty-six.",
+   "spoken": "Leo sees eighty-nine dollars. Nina sees sixty-six.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/01.01.02_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 3.903,
+   "words_per_s": 1.79,
+   "heard": "Leo sees eighty-nine dollars. Nina sees sixty-six.",
+   "wer": 0.0,
+   "end_db": -97.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.03",
+   "speaker": "CH05",
+   "tone": "irony",
+   "text": "Ha! I got almost ten dollars off!",
+   "spoken": "Ha! I got almost ten dollars off!",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/01.01.03_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.538,
+   "words_per_s": 2.76,
+   "heard": "Ha, I got almost $10 off.",
+   "wer": 0.0,
+   "end_db": -76.6,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L01.01.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "He did. Leo's the one with the discount. And his price is twenty-three dollars higher.",
+   "spoken": "He did. Leo's the one with the discount. And his price is twenty-three dollars higher.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/01.01.04_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 5.032,
+   "words_per_s": 2.98,
+   "heard": "He did, Leo's the one with the discount, and his price is $23 higher.",
+   "wer": 0.0,
+   "end_db": -52.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Leo and Nina are invented. Their prices aren't. Two volunteers saw them on one Florida route, in a Consumer Reports test.",
+   "spoken": "Leo and Nina are invented. Their prices aren't. Two volunteers saw them on one Florida route, in a Consumer Reports test.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/01.02.01_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 7.374,
+   "words_per_s": 2.85,
+   "heard": "Leo and Nina are invented. Their prices aren't. Two volunteers saw them on one Florida route in a Consumer Reports test.",
+   "wer": 0.0,
+   "end_db": -39.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Uber says those were two different trips, because its market had moved in between.",
+   "spoken": "Uber says those were two different trips, because its market had moved in between.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/01.02.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 4.0,
+   "words_per_s": 3.5,
+   "heard": "Uber says those were two different trips because its market had moved in between.",
+   "wer": 0.0,
+   "end_db": -81.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So how does Uber decide what you pay?",
+   "spoken": "So how does Uber decide what you pay?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "file": "takes/01.02.03_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.344,
+   "words_per_s": 3.41,
+   "heard": "So how does Uber decide what you pay?",
+   "wer": 0.0,
+   "end_db": -118.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Picture a merchant with no price tags. Nina points at an apple. The merchant looks at the sky, at the line behind her, at what's left in the crate, and says two dollars.",
+   "spoken": "Picture a merchant with no price tags. Nina points at an apple. The merchant looks at the sky, at the line behind her, at what's left in the crate, and says two dollars.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/02.01.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 9.974,
+   "words_per_s": 3.31,
+   "heard": "Picture a merchant with no price tags. Nina points at an apple. The merchant looks at the sky, at the line behind her, at what's left in the crate, and says $2.",
+   "wer": 0.0,
+   "end_db": -68.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "A few minutes later, Leo wants the same apple. The merchant looks again. Three dollars.",
+   "spoken": "A few minutes later, Leo wants the same apple. The merchant looks again. Three dollars.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/02.01.02_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 4.888,
+   "words_per_s": 3.07,
+   "heard": "A few minutes later, Leo wants the same apple. The merchant looks again, three dollars.",
+   "wer": 0.0,
+   "end_db": -43.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "He isn't hiding the price from them. Until somebody asks, there isn't one.",
+   "spoken": "He isn't hiding the price from them. Until somebody asks, there isn't one.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/02.01.03_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 4.16,
+   "words_per_s": 3.12,
+   "heard": "He isn't hiding the price from them until somebody asks, there isn't one.",
+   "wer": 0.0,
+   "end_db": -50.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "An Uber price works like that. It's made for one request, with the length of the trip, the traffic, the weather, how many drivers are around, and how many people want a car. Change one of them, and the price can change too.",
+   "spoken": "An Uber price works like that. It's made for one request, with the length of the trip, the traffic, the weather, how many drivers are around, and how many people want a car. Change one of them, and the price can change too.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/02.01.04_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 12.77,
+   "words_per_s": 3.37,
+   "heard": "An Uber price works like that. It's made for one request, with the length of the trip, the traffic, the weather, how many drivers are around, and how many people want a car. Change one of them, and the price can change too.",
+   "wer": 0.0,
+   "end_db": -58.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "But here the picture stops being true. A merchant sees your face. Uber says its base price, the one before any discount, is never personal.",
+   "spoken": "But here the picture stops being true. A merchant sees your face. Uber says its base price, the one before any discount, is never personal.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/02.01.05_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 9.29,
+   "words_per_s": 2.69,
+   "heard": "But here the picture stops being true. A merchant sees your face. Uber says it's base price. The one before any discount is never personal.",
+   "wer": 0.0,
+   "end_db": -75.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.06",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Now here's the strange part. There was a time when you could work out that price yourself. On a napkin.",
+   "spoken": "Now here's the strange part. There was a time when you could work out that price yourself. On a napkin.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/02.01.06_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 5.818,
+   "words_per_s": 3.44,
+   "heard": "Now, here's the strange part. There was a time when you could work out that price yourself on a napkin.",
+   "wer": 0.0,
+   "end_db": -28.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "San Francisco, 2010. This is Travis Kalanick, one of Uber's co-founders. You tap your phone, and a black car comes to get you, like a movie star. It also costs more than a taxi.",
+   "spoken": "San Francisco, twenty ten. This is Travis Kalanick, one of Uber's co-founders. You tap your phone, and a black car comes to get you, like a movie star. It also costs more than a taxi.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/03.01.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 11.79,
+   "words_per_s": 2.88,
+   "heard": "San Francisco, 2010. This is Travis Kalanick, one of Uber's co-founders. You tap your phone and a black car comes to get you, like a movie star. It also costs more than a taxi.",
+   "wer": 0.0,
+   "end_db": -66.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "But a year later, the price follows a rule anyone can read. Eight dollars to start, then four dollars ninety a mile.",
+   "spoken": "But a year later, the price follows a rule anyone can read. Eight dollars to start, then four dollars ninety a mile.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/03.01.02_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 6.4,
+   "words_per_s": 3.44,
+   "heard": "But a year later, the price follows a rule anyone can read. Eight dollars to start, then four dollars ninety a mile.",
+   "wer": 0.0,
+   "end_db": -69.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Try it with three miles, and no traffic jam. Three times four ninety is fourteen seventy. Add the eight, and you get twenty-two dollars and seventy cents.",
+   "spoken": "Try it with three miles, and no traffic jam. Three times four ninety is fourteen seventy. Add the eight, and you get twenty-two dollars and seventy cents.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/03.01.03_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    },
+    {
+     "seed": 25,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 9.821,
+   "words_per_s": 2.75,
+   "heard": "Try it with three miles and no traffic jam. Three times four ninety is fourteen seventy. Add the eight and you get twenty two dollars and seventy cents.",
+   "wer": 0.0,
+   "end_db": -101.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "The driver could check it. You could check it. Your grandmother could check it.",
+   "spoken": "The driver could check it. You could check it. Your grandmother could check it.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/03.01.04_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.071
+    }
+   ],
+   "duration_s": 3.92,
+   "words_per_s": 3.57,
+   "heard": "The driver could check it. You could check it. Your grandmother could check it.",
+   "wer": 0.0,
+   "end_db": -84.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Then it rains. Ten people want an umbrella, and our merchant has five. So he raises his price, and raises it, until five people walk away. Nina stays. Leo gets wet.",
+   "spoken": "Then it rains. Ten people want an umbrella, and our merchant has five. So he raises his price, and raises it, until five people walk away. Nina stays. Leo gets wet.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/03.02.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 10.807,
+   "words_per_s": 2.87,
+   "heard": "Then it rains, 10 people want an umbrella, and our merchant has 5, so he raises his price and raises it until 5 people walk away. Nina stays, Leo gets wet.",
+   "wer": 0.0,
+   "end_db": -87.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Now make it Halloween night, 2011. Everybody wants a car at the same hour, and half of them are dressed as pumpkins. So Uber's prices can go up to double. That's called surge: more riders than drivers, and a higher price.",
+   "spoken": "Now make it Halloween night, twenty eleven. Everybody wants a car at the same hour, and half of them are dressed as pumpkins. So Uber's prices can go up to double. That's called surge: more riders than drivers, and a higher price.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/03.02.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 13.05,
+   "words_per_s": 3.14,
+   "heard": "Now make it Halloween night, 2011. Everybody wants a car at the same hour and half of them are dressed as pumpkins. So Uber's prices can go up to double. That's called surge, more riders than drivers, and a higher price.",
+   "wer": 0.0,
+   "end_db": -62.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "But cars aren't umbrellas. When the price goes up, Uber says, more drivers come out to work.",
+   "spoken": "But cars aren't umbrellas. When the price goes up, Uber says, more drivers come out to work.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/03.02.03_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 5.525,
+   "words_per_s": 3.08,
+   "heard": "But cars aren't umbrellas. When the price goes up, Uber says more drivers come out to work.",
+   "wer": 0.0,
+   "end_db": -93.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And back then, you see it happen. The app tells you that the price has gone up, and you have to say yes before the car comes.",
+   "spoken": "And back then, you see it happen. The app tells you that the price has gone up, and you have to say yes before the car comes.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/03.02.04_25.wav",
+   "take": 3,
+   "seed": 25,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    },
+    {
+     "seed": 25,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 7.2,
+   "words_per_s": 3.75,
+   "heard": "And back then, you see it happen. The app tells you that the price has gone up, and you have to say yes before the car comes.",
+   "wer": 0.0,
+   "end_db": -75.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "You may be thinking: fine for Halloween, but not in a real storm. October 2012, New York, just after Hurricane Sandy. Uber makes three decisions.",
+   "spoken": "You may be thinking: fine for Halloween, but not in a real storm. October twenty twelve, New York, just after Hurricane Sandy. Uber makes three decisions.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/03.03.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 9.2,
+   "words_per_s": 2.72,
+   "heard": "You may be thinking fine for Halloween, but not in a real storm October 2012 New York just after Hurricane Sandy uber makes three decisions",
+   "wer": 0.0,
+   "end_db": -77.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "First, it doubles its prices. Then, the same day, riders go back to the usual price, and drivers are still paid double. And the next day, higher prices return, but Uber drops its own fee: all of the money goes to the drivers.",
+   "spoken": "First, it doubles its prices. Then, the same day, riders go back to the usual price, and drivers are still paid double. And the next day, higher prices return, but Uber drops its own fee: all of the money goes to the drivers.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/03.03.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 13.67,
+   "words_per_s": 3.15,
+   "heard": "First, it doubles its prices. Then, the same day riders go back to the usual price and drivers are still paid double. And the next day, higher prices return, but Uber drops its own fee. All of the money goes to the drivers.",
+   "wer": 0.0,
+   "end_db": -44.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "So surge isn't like the weather. Somebody has a hand on the switch. And for now, when it moves, you can see it.",
+   "spoken": "So surge isn't like the weather. Somebody has a hand on the switch. And for now, when it moves, you can see it.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/03.03.03_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 6.69,
+   "words_per_s": 3.44,
+   "heard": "So surge isn't like the weather. Somebody has a hand on the switch. And for now, when it moves, you can see it.",
+   "wer": 0.0,
+   "end_db": -66.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Then, in 2016, Uber tidies the screen. No more lightning bolt, no more pop-up, just one price, before you get in.",
+   "spoken": "Then, in twenty sixteen, Uber tidies the screen. No more lightning bolt, no more pop-up, just one price, before you get in.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/04.01.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 7.851,
+   "words_per_s": 2.67,
+   "heard": "Then, in 2016, Uber tidies the screen. No more lightning bolt, no more pop-up, just one price, before you get in.",
+   "wer": 0.0,
+   "end_db": -39.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And honestly, it's nicer. You know what you'll pay before the car even arrives, and nobody has to do math in the rain.",
+   "spoken": "And honestly, it's nicer. You know what you'll pay before the car even arrives, and nobody has to do math in the rain.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/04.01.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 6.718,
+   "words_per_s": 3.42,
+   "heard": "And honestly, it's nicer. You know what you'll pay before the car even arrives, and nobody has to do math in the rain.",
+   "wer": 0.0,
+   "end_db": -72.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "But the crowd is still inside that price. If ten people want five cars, it still goes up. It just doesn't tell you why anymore.",
+   "spoken": "But the crowd is still inside that price. If ten people want five cars, it still goes up. It just doesn't tell you why anymore.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/04.01.03_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 7.34,
+   "words_per_s": 3.41,
+   "heard": "But the crowd is still inside that price. If 10 people want five cars, it still goes up. It just doesn't tell you why anymore.",
+   "wer": 0.0,
+   "end_db": -97.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Kalanick stops running Uber in 2017, and leaves its board at the end of 2019. What comes next happens without him.",
+   "spoken": "Kalanick stops running Uber in twenty seventeen, and leaves its board at the end of twenty nineteen. What comes next happens without him.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/04.01.04_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 7.52,
+   "words_per_s": 2.79,
+   "heard": "Kalanick stops running Uber in 2017 and leaves its board at the end of 2019. What comes next happens without him.",
+   "wer": 0.0,
+   "end_db": -92.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "So that's the turn in this story. In 2011, you had the rule. Since 2016, you get the result.",
+   "spoken": "So that's the turn in this story. In twenty eleven, you had the rule. Since twenty sixteen, you get the result.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/04.02.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 6.1,
+   "words_per_s": 3.11,
+   "heard": "So that's the turn in this story. In 2011, you had the rule. Since 2016, you get the result.",
+   "wer": 0.0,
+   "end_db": -31.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Subscribe, and our detective turns the page.",
+   "spoken": "Subscribe, and our detective turns the page.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/04.02.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.88,
+   "words_per_s": 2.43,
+   "heard": "subscribe, and our detective turns the page.",
+   "wer": 0.0,
+   "end_db": -100.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Because what's on the next one, Uber has confirmed itself.",
+   "spoken": "Because what's on the next one, Uber has confirmed itself.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/04.02.03_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.954,
+   "words_per_s": 3.38,
+   "heard": "Because what's on the next one? Uber has confirmed itself.",
+   "wer": 0.0,
+   "end_db": -79.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Back to Leo and Nina, because they're not alone. In that test, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about forty-two percent.",
+   "spoken": "Back to Leo and Nina, because they're not alone. In that test, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about forty-two percent.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/05.01.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 11.52,
+   "words_per_s": 3.12,
+   "heard": "Back to Leo and Nina, because they're not alone. In that test, counting Uber and Lyft together, discounts included, the gap between the lowest and the highest prices on a typical route was about 42%.",
+   "wer": 0.0,
+   "end_db": -53.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But on one New York trip, most riders saw the same price, within two cents, and the test didn't follow the drivers or the traffic. So we have a gap, and no cause. To find one, we need the merchant again. And a die.",
+   "spoken": "But on one New York trip, most riders saw the same price, within two cents, and the test didn't follow the drivers or the traffic. So we have a gap, and no cause. To find one, we need the merchant again. And a die.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/05.01.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 12.771,
+   "words_per_s": 3.45,
+   "heard": "But on one New York trip, most riders saw the same price, within 2 cents, and the test didn't follow the drivers or the traffic. So we have a gap and no cause. To find one, we need the merchant again, and a die.",
+   "wer": 0.0,
+   "end_db": -40.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "He sells his umbrellas at ten dollars, and he wonders if people would pay eleven. He can't tell by looking at them. So he rolls a die.",
+   "spoken": "He sells his umbrellas at ten dollars, and he wonders if people would pay eleven. He can't tell by looking at them. So he rolls a die.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/05.02.01_24.wav",
+   "take": 2,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    },
+    {
+     "seed": 25,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 7.202,
+   "words_per_s": 3.75,
+   "heard": "He sells his umbrellas at ten dollars and he wonders if people would pay eleven. He can't tell by looking at them, so he rolls a die.",
+   "wer": 0.0,
+   "end_db": -84.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Say a hundred customers come by. Half of them hear ten, half hear eleven, by pure chance, and he writes down who buys.",
+   "spoken": "Say a hundred customers come by. Half of them hear ten, half hear eleven, by pure chance, and he writes down who buys.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/05.02.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 7.36,
+   "words_per_s": 3.12,
+   "heard": "say a hundred customers come by. Half of them hear 10, half hear 11, by pure chance, and he writes down who buys.",
+   "wer": 0.0,
+   "end_db": -35.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "At ten, all fifty buy, and he makes five hundred dollars. At eleven, four people walk away, and he makes five hundred and six. Now he knows something nobody told him.",
+   "spoken": "At ten, all fifty buy, and he makes five hundred dollars. At eleven, four people walk away, and he makes five hundred and six. Now he knows something nobody told him.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/05.02.03_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 9.55,
+   "words_per_s": 3.25,
+   "heard": "at 10, all 50 buy, and he makes $500 at 11. Four people walk away, and he makes 506. Now he knows something nobody told him.",
+   "wer": 0.0,
+   "end_db": -37.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Uber does this too. In November 2026, it confirmed that it tests prices, up and down, on trips picked at random. It says this helps it understand demand on each route, and set its prices. Its own website says it too: it measures how price changes work on groups of riders and drivers, picked at random.",
+   "spoken": "Uber does this too. In November twenty twenty-six, it confirmed that it tests prices, up and down, on trips picked at random. It says this helps it understand demand on each route, and set its prices. Its own website says it too: it measures how price changes work on groups of riders and drivers, picked at random.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/05.02.04_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 18.539,
+   "words_per_s": 3.02,
+   "heard": "Uber does this too. In November 2026, it confirmed that it tests prices up and down on trips picked at random. It says this helps it understand demand on each route and set its prices. Its own website says it too. It measures how price changes work on groups of riders and drivers picked at random.",
+   "wer": 0.0,
+   "end_db": -43.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "At random, it says, and not because of who you are or what you did before. The die doesn't know Leo.",
+   "spoken": "At random, it says, and not because of who you are or what you did before. The die doesn't know Leo.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/05.02.05_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 5.98,
+   "words_per_s": 3.51,
+   "heard": "At random, it says, and not because of who you are or what you did before. The die doesn't know Leo.",
+   "wer": 0.0,
+   "end_db": -69.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.06",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And it's a small die. One unnamed source says ten percent at most, normally, on a small part of all trips. On its own, that's not enough for Leo's twenty-three dollars.",
+   "spoken": "And it's a small die. One unnamed source says ten percent at most, normally, on a small part of all trips. On its own, that's not enough for Leo's twenty-three dollars.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/05.02.06_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 10.127,
+   "words_per_s": 3.06,
+   "heard": "and it's a small die. One unnamed source says 10% at most, normally, on a small part of all trips. On its own, that's not enough for Leo's $23.",
+   "wer": 0.0,
+   "end_db": -72.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.07",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Leo doesn't mind. Leo has a discount.",
+   "spoken": "Leo doesn't mind. Leo has a discount.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/05.02.07_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.32,
+   "words_per_s": 3.02,
+   "heard": "Leo doesn't mind. Leo has a discount.",
+   "wer": 0.0,
+   "end_db": -89.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.01",
+   "speaker": "CH05",
+   "tone": "irony",
+   "text": "Almost ten dollars off!",
+   "spoken": "Almost ten dollars off!",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/06.01.01_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    },
+    {
+     "seed": 25,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 1.456,
+   "words_per_s": 2.75,
+   "heard": "Almost $10 off.",
+   "wer": 0.0,
+   "end_db": -107.8,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L06.01.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Off what, Leo? Watch the merchant. He sells the same lamp to everybody, forty dollars. One customer is already hugging it. The other one has a hand on the door. Guess who gets the big coupon.",
+   "spoken": "Off what, Leo? Watch the merchant. He sells the same lamp to everybody, forty dollars. One customer is already hugging it. The other one has a hand on the door. Guess who gets the big coupon.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "file": "takes/06.01.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 11.699,
+   "words_per_s": 3.08,
+   "heard": "Off what, Leo? Watch the merchant. He sells the same lamp to everybody, $40. One customer is already hugging it, the other one has a hand on the door. Guess who gets the big coupon?",
+   "wer": 0.0,
+   "end_db": -64.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "The one who's leaving. He gets a quarter off, and pays thirty dollars. The one who hugs the lamp gets a tenth off, pays thirty-six, and goes home delighted.",
+   "spoken": "The one who's leaving. He gets a quarter off, and pays thirty dollars. The one who hugs the lamp gets a tenth off, pays thirty-six, and goes home delighted.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/06.01.03_25.wav",
+   "take": 4,
+   "seed": 25,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    },
+    {
+     "seed": 25,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 9.13,
+   "words_per_s": 3.18,
+   "heard": "The one who's leaving, he gets a quarter off and pays thirty dollars. The one who hugs the lamp gets a tenth off, pays thirty-six, and goes home delighted.",
+   "wer": 0.0,
+   "end_db": -34.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Internal documents seen by one news outlet describe an Uber program like that. They say it aims discounts at the riders most likely to give up if the price is higher.",
+   "spoken": "Internal documents seen by one news outlet describe an Uber program like that. They say it aims discounts at the riders most likely to give up if the price is higher.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/06.01.04_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 9.019,
+   "words_per_s": 3.44,
+   "heard": "Internal documents seen by one news outlet describe an Uber program like that. They say it aims discounts at the riders most likely to give up if the price is higher.",
+   "wer": 0.0,
+   "end_db": -87.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Uber's answer: a discount always lowers what you'd pay, never raises it. And that program doesn't raise prices based on personal information.",
+   "spoken": "Uber's answer: a discount always lowers what you'd pay, never raises it. And that program doesn't raise prices based on personal information.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/06.01.05_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 7.84,
+   "words_per_s": 2.81,
+   "heard": "Uber's answer, a discount always lowers what you'd pay, never raises it, and that program doesn't raise prices based on personal information.",
+   "wer": 0.0,
+   "end_db": -52.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Remember Nina's sixty-six dollars, with no discount at all? In the same test, a third rider saw that same sixty-six, but with eighty-two crossed out above it.",
+   "spoken": "Remember Nina's sixty-six dollars, with no discount at all? In the same test, a third rider saw that same sixty-six, but with eighty-two crossed out above it.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/06.02.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 8.64,
+   "words_per_s": 3.12,
+   "heard": "Remember Nina's sixty-six dollars with no discount at all? In the same test, a third rider saw that same sixty-six, but with eighty-two crossed out above it.",
+   "wer": 0.0,
+   "end_db": -41.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Same price. Only one of them felt clever.",
+   "spoken": "Same price. Only one of them felt clever.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/06.02.02_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.88,
+   "words_per_s": 2.78,
+   "heard": "Same price. Only one of them felt clever.",
+   "wer": 0.0,
+   "end_db": -102.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "On this third rider's screen, a banner said \"Fares lower than usual\". Uber says that's a comparison, not a discount. Either way, a crossed-out price tells you nothing about your neighbor.",
+   "spoken": "On this third rider's screen, a banner said \"Fares lower than usual\". Uber says that's a comparison, not a discount. Either way, a crossed-out price tells you nothing about your neighbor.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/06.02.03_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.031
+    },
+    {
+     "seed": 24,
+     "wer": 0.062
+    },
+    {
+     "seed": 25,
+     "wer": 0.062
+    }
+   ],
+   "duration_s": 10.875,
+   "words_per_s": 2.85,
+   "heard": "On this third writer's screen, a banner said, fares lower than usual. Uber says that's a comparison, not a discount. Either way, a crossed-out price tells you nothing about your neighbor.",
+   "wer": 0.031,
+   "end_db": -57.5,
+   "retake": true,
+   "status": "flagged",
+   "verdict": "only 'riders' is written 'writers' by Whisper: the two words sound alike in American speech; every seed gives the same"
+  },
+  {
+   "id": "L06.03.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So does Uber know who it's talking to?",
+   "spoken": "So does Uber know who it's talking to?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "file": "takes/06.03.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.048,
+   "words_per_s": 3.91,
+   "heard": "So does Uber know who it's talking to?",
+   "wer": 0.0,
+   "end_db": -42.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.02",
+   "speaker": "CH03",
+   "tone": "irony",
+   "text": "Of course! In 2016, its own economist said it: low battery, and you'll accept a higher price!",
+   "spoken": "Of course! In twenty sixteen, its own economist said it: low battery, and you'll accept a higher price!",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/06.03.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 6.046,
+   "words_per_s": 2.81,
+   "heard": "Of course, in 2016, its own economist said it, low battery and you'll accept a higher price.",
+   "wer": 0.0,
+   "end_db": -37.8,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L06.03.03",
+   "speaker": "CH04",
+   "tone": "calm",
+   "text": "Same man, same interview: Uber doesn't use that to raise it.",
+   "spoken": "Same man, same interview: Uber doesn't use that to raise it.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/06.03.03_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 3.231,
+   "words_per_s": 3.4,
+   "heard": "Same man, same interview. Uber doesn't use that to raise it.",
+   "wer": 0.0,
+   "end_db": -63.6,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L06.03.04",
+   "speaker": "CH01",
+   "tone": "reveal",
+   "text": "Two lines, then. Base price: never personal, says Uber, and I have no proof against it. Discounts: Uber itself says they may use personal data.",
+   "spoken": "Two lines, then. Base price: never personal, says Uber, and I have no proof against it. Discounts: Uber itself says they may use personal data.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/06.03.04_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 9.627,
+   "words_per_s": 2.6,
+   "heard": "Two lines then. Base price, never personal, says Uber, and I have no proof against it. Discounts, Uber itself says they may use personal data.",
+   "wer": 0.0,
+   "end_db": -44.6,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L06.04.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "For those discounts, its new privacy notice even mentions estimates of your age and your income. You can turn the personal ones off: in the app, under Privacy. Just don't expect a lower price every time.",
+   "spoken": "For those discounts, its new privacy notice even mentions estimates of your age and your income. You can turn the personal ones off: in the app, under Privacy. Just don't expect a lower price every time.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/06.04.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 11.56,
+   "words_per_s": 3.11,
+   "heard": "For those discounts, its new privacy notice even mentions estimates of your age and your income. You can turn the personal ones off. In the app, under privacy, just don't expect a lower price every time.",
+   "wer": 0.0,
+   "end_db": -53.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.04.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So much for the riders. But somebody's been sitting in that car since the start of this film.",
+   "spoken": "So much for the riders. But somebody's been sitting in that car since the start of this film.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/06.04.02_32.wav",
+   "take": 6,
+   "seed": 32,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.056
+    },
+    {
+     "seed": 24,
+     "wer": 0.056
+    },
+    {
+     "seed": 25,
+     "wer": 0.056
+    },
+    {
+     "seed": 30,
+     "wer": 0.056
+    },
+    {
+     "seed": 31,
+     "wer": 0.056
+    },
+    {
+     "seed": 32,
+     "wer": 0.056
+    },
+    {
+     "seed": 33,
+     "wer": 0.056
+    }
+   ],
+   "duration_s": 4.725,
+   "words_per_s": 3.81,
+   "heard": "So much for the writers, but somebody's been sitting in that car since the start of this film",
+   "wer": 0.056,
+   "end_db": -56.5,
+   "retake": true,
+   "status": "flagged",
+   "verdict": "only 'riders' is written 'writers' by Whisper: the two words sound alike in American speech; every seed gives the same"
+  },
+  {
+   "id": "L07.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "This is Sam. He's invented too, and he's very patient.",
+   "spoken": "This is Sam. He's invented too, and he's very patient.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/07.01.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 3.624,
+   "words_per_s": 2.76,
+   "heard": "This is Sam. He's invented too, and he's very patient.",
+   "wer": 0.0,
+   "end_db": -76.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.02",
+   "speaker": "CH02",
+   "tone": "irony",
+   "text": "I had the heating on.",
+   "spoken": "I had the heating on.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/07.01.02_32.wav",
+   "take": 11,
+   "seed": 32,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    },
+    {
+     "seed": 25,
+     "wer": 0.0
+    },
+    {
+     "seed": 26,
+     "wer": 0.0
+    },
+    {
+     "seed": 27,
+     "wer": 0.0
+    },
+    {
+     "seed": 28,
+     "wer": 0.0
+    },
+    {
+     "seed": 29,
+     "wer": 0.2
+    },
+    {
+     "seed": 30,
+     "wer": 0.0
+    },
+    {
+     "seed": 31,
+     "wer": 0.0
+    },
+    {
+     "seed": 32,
+     "wer": 0.0
+    },
+    {
+     "seed": 33,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 1.347,
+   "words_per_s": 3.71,
+   "heard": "I had the heating on.",
+   "wer": 0.0,
+   "end_db": -110.1,
+   "retake": true,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L07.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Picture two envelopes. In the first one, what the rider pays. Say twenty dollars. In the second, what Sam earns. Say twelve.",
+   "spoken": "Picture two envelopes. In the first one, what the rider pays. Say twenty dollars. In the second, what Sam earns. Say twelve.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/07.01.03_24.wav",
+   "take": 2,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.045
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    },
+    {
+     "seed": 25,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 8.94,
+   "words_per_s": 2.46,
+   "heard": "Picture two envelopes. In the first one, what the rider pays. Say $20. In the second, what Sam earns. Say 12.",
+   "wer": 0.0,
+   "end_db": -42.9,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.04",
+   "speaker": "CH01",
+   "tone": "reveal",
+   "text": "Stop. Look between the two. Eight dollars. In many markets, that gap is Uber's share.",
+   "spoken": "Stop. Look between the two. Eight dollars. In many markets, that gap is Uber's share.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/07.01.04_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 6.442,
+   "words_per_s": 2.33,
+   "heard": "Stop, look between the two, eight dollars. In many markets, that gap is Uber's share.",
+   "wer": 0.0,
+   "end_db": -72.2,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L07.01.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "But it doesn't all stay there. Insurance has to come out of it, and insurance is heavy. In California, Uber says, it ate almost a third of an average fare at the end of 2025.",
+   "spoken": "But it doesn't all stay there. Insurance has to come out of it, and insurance is heavy. In California, Uber says, it ate almost a third of an average fare at the end of twenty twenty-five.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/07.01.05_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 9.867,
+   "words_per_s": 3.55,
+   "heard": "But it doesn't all stay there, insurance has to come out of it, and insurance is heavy. In California, Uber says it ate almost a third of an average fare at the end of 2025.",
+   "wer": 0.0,
+   "end_db": -66.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So this is where Leo's eighty-nine dollars would go next: to a driver, to the insurance, to Uber. And there are two ways to count Uber's share.",
+   "spoken": "So this is where Leo's eighty-nine dollars would go next: to a driver, to the insurance, to Uber. And there are two ways to count Uber's share.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/07.02.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 8.0,
+   "words_per_s": 3.38,
+   "heard": "So this is where Leo's $89 would go next, to a driver, to the insurance, to Uber. And there are two ways to count Uber's share.",
+   "wer": 0.0,
+   "end_db": -65.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "You can count the insurance as part of it. In that same test, a real driver in Portland did six rides. Between the two of them, the driver got a bit more than half, and Uber a bit less than half. That's one example, not an average.",
+   "spoken": "You can count the insurance as part of it. In that same test, a real driver in Portland did six rides. Between the two of them, the driver got a bit more than half, and Uber a bit less than half. That's one example, not an average.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/07.02.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 13.65,
+   "words_per_s": 3.44,
+   "heard": "You can count the insurance as part of it. In that same test, a real driver in Portland did six rides. Between the two of them, the driver got a bit more than half and Uber a bit less than half. That's one example, not an average.",
+   "wer": 0.0,
+   "end_db": -67.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Or you can take the insurance out first. Then Uber says it keeps around twenty percent, in the United States.",
+   "spoken": "Or you can take the insurance out first. Then Uber says it keeps around twenty percent, in the United States.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/07.02.03_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 5.269,
+   "words_per_s": 3.8,
+   "heard": "or you can take the insurance out first. Then Uber says it keeps around 20% in the United States.",
+   "wer": 0.0,
+   "end_db": -78.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.04",
+   "speaker": "CH02",
+   "tone": "irony",
+   "text": "So even my share has two prices.",
+   "spoken": "So even my share has two prices.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/07.02.04_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.0,
+   "words_per_s": 3.5,
+   "heard": "So even my share has two prices.",
+   "wer": 0.0,
+   "end_db": -76.8,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L08.01.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So why eighty-nine for Leo, and sixty-six for Nina?",
+   "spoken": "So why eighty-nine for Leo, and sixty-six for Nina?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "file": "takes/08.01.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 3.397,
+   "words_per_s": 2.65,
+   "heard": "So, why 89 for Leo and 66 for Nina?",
+   "wer": 0.0,
+   "end_db": -31.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "There was never one price waiting for both of them. There's the moment: how many are asking, how many are driving. On some trips, there's the die. And then there's the coupon, which may be for you and not for your neighbor.",
+   "spoken": "There was never one price waiting for both of them. There's the moment: how many are asking, how many are driving. On some trips, there's the die. And then there's the coupon, which may be for you and not for your neighbor.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/08.01.02_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.024
+    },
+    {
+     "seed": 23,
+     "wer": 0.024
+    }
+   ],
+   "duration_s": 13.52,
+   "words_per_s": 3.11,
+   "heard": "There was never one price waiting for both of them. There's the moment. How many are asking? How many are driving? On some trips, there's the dye. And then there's the coupon, which may be for you and not for your neighbor.",
+   "wer": 0.024,
+   "end_db": -54.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Which one made Leo's twenty-three dollars? The screen doesn't say. And from outside, nobody can measure it.",
+   "spoken": "Which one made Leo's twenty-three dollars? The screen doesn't say. And from outside, nobody can measure it.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/08.01.03_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 6.007,
+   "words_per_s": 2.83,
+   "heard": "Which one made Leo's $23? The screen doesn't say. And from outside, nobody can measure it.",
+   "wer": 0.0,
+   "end_db": -65.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In October 2026, the American trade regulator ordered nine big companies, Uber included, to explain if they use personal data to set prices. It's a study. It accuses nobody.",
+   "spoken": "In October twenty twenty-six, the American trade regulator ordered nine big companies, Uber included, to explain if they use personal data to set prices. It's a study. It accuses nobody.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/08.01.04_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 12.01,
+   "words_per_s": 2.41,
+   "heard": "In October 2026, the American Trade Regulator ordered nine big companies, Uber included, to explain if they use personal data to set prices. It's a study. It accuses nobody.",
+   "wer": 0.0,
+   "end_db": -60.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "On the napkin, you could check the price. On the screen, you can only take it or leave it.",
+   "spoken": "On the napkin, you could check the price. On the screen, you can only take it or leave it.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/08.01.05_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 5.476,
+   "words_per_s": 3.47,
+   "heard": "On the napkin, you could check the price. On the screen, you can only take it or leave it.",
+   "wer": 0.0,
+   "end_db": -99.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So skip the crossed-out price, and read the last one. Check it again a moment later, because it can move within seconds. And ask next door.",
+   "spoken": "So skip the crossed-out price, and read the last one. Check it again a moment later, because it can move within seconds. And ask next door.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/08.02.01_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 8.15,
+   "words_per_s": 3.19,
+   "heard": "So skip the crossed out price and read the last one. Check it again a moment later because it can move within seconds. And ask next door.",
+   "wer": 0.0,
+   "end_db": -87.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Leo asks next door. And Nina is going to the same place. She has been since the first second of this film.",
+   "spoken": "Leo asks next door. And Nina is going to the same place. She has been since the first second of this film.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/08.02.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 7.597,
+   "words_per_s": 2.9,
+   "heard": "Leo asks next door, and Nina is going to the same place. She has been since the first second of this film.",
+   "wer": 0.0,
+   "end_db": -34.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "One car. Nina's price, cut in two: about thirty-three dollars each. Leo's screen said eighty-nine.",
+   "spoken": "One car. Nina's price, cut in two: about thirty-three dollars each. Leo's screen said eighty-nine.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/08.02.03_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 7.034,
+   "words_per_s": 2.13,
+   "heard": "One car. Nina's price cut in two, about thirty-three dollars each. Leo's screen said eighty-nine.",
+   "wer": 0.0,
+   "end_db": -100.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.04",
+   "speaker": "CH02",
+   "tone": "irony",
+   "text": "Great. And I lose a ride.",
+   "spoken": "Great. And I lose a ride.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/08.02.04_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 1.692,
+   "words_per_s": 3.55,
+   "heard": "Great, and I lose a ride.",
+   "wer": 0.0,
+   "end_db": -46.7,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L08.02.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Your turn. Two phones, same ride, same moment. What do you see? Tell me in the comments.",
+   "spoken": "Your turn. Two phones, same ride, same moment. What do you see? Tell me in the comments.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "file": "takes/08.02.05_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 6.57,
+   "words_per_s": 2.59,
+   "heard": "Your turn. Two phones. Same ride, same moment. What do you see? Tell me in the comments.",
+   "wer": 0.0,
+   "end_db": -34.9,
+   "retake": false,
+   "status": "ok"
+  }
+ ]
+}
