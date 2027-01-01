@@ -1,5 +1,5 @@
-# State — 2026-12-31
-System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. Subjects chosen (D-157): Uber, Google Maps, tap to pay. **Next: Franco makes the mascot in Gemini** (`docs/v3/briefs/gemini_mascotte_lot1_2026-12-31_fr.md`), then a 10 s animation test. No script before.
+# State — 2027-01-01
+System **v4** (`docs/v4/`, D-155, D-156) from video 014; 001 to 013 on v3. Subjects chosen (D-157): Uber, Google Maps, tap to pay. Mascot approved (D-158), articulated in `system/characters/mascot_v5/`; **next: Franco judges the 10 s test**, then the three characters. No script before.
 
 ## Where we are
 - **001-nvidia** published 2026-12-06 (https://youtu.be/wxtdeFH8ETw); **002-anthropic** published 2026-12-14 (https://youtu.be/xZJdzIk9I0A).
