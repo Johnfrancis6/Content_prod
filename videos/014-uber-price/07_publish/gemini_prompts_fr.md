@@ -1,42 +1,66 @@
-# 014 · Uber : 4 prompts Gemini pour les miniatures (01/01/2027)
-Une image par paire, avant le choix de Franco (D-167). Les quatre suivent un modèle qui marche : `thumbnails_that_work_fr.md`. On reprend l'idée, jamais l'image, le personnage ni le texte d'une autre chaîne (D-103).
+# 014 · Uber : 4 prompts Gemini pour les miniatures (01/01/2027, version 2)
+Franco, 01/01/2027, après la version 1 : « mais dans les miniatures 02  montreront la mascotte.  elle doit etre dessinee  normalement   en couleur sans les defauts  du sticker ». Lecture de l'agent, qu'il peut corriger : la mascotte sur 2 miniatures seulement (A et C) ; dans ces images, un vrai personnage en couleur : peau naturelle, vrais bras et mains, pas de contour blanc. Le dessin de la mascotte dans les films ne change pas.
 
-**Mode d'emploi**
-1. Une **nouvelle conversation** Gemini par miniature.
-2. Joindre **seulement** `gemini_ref_mascot.png` (la mascotte validée, en détective).
-3. Coller le prompt. Demander 2 ou 3 versions et garder la meilleure.
-4. La déposer sur Drive, dans `videos/014-uber-price/07_publish/gemini/`, sous le nom indiqué.
+Modèles : `thumbnails_that_work_fr.md`. L'idée seulement, jamais l'image (D-103).
 
-**À vérifier sur chaque image :** UBER entier et lisible · mots et prix exacts · même visage, mêmes lunettes, même chapeau · aucun autre texte. Si seul un mot est raté, garder l'image : l'agent le corrigera.
+**Mode d'emploi :** une nouvelle conversation Gemini par miniature. Pour A et C, joindre `gemini_ref_mascot.png`. Pour B et D, ne rien joindre. Déposer sur Drive dans `videos/014-uber-price/07_publish/gemini/`, sous le nom indiqué. Si seul un mot est raté, garder l'image : l'agent le corrige.
 
 ## A. Why Is Your Neighbor's Uber Cheaper Than Yours?
-Fichier : `A.png`
-
-**Inspirée de :** Le modèle n° 1 : deux téléphones, deux prix (Business Insider, 1,45 M de vues, 195 fois sa médiane). Pourquoi : la preuve se voit sans lire.
+Fichier : `A.png` · Montre : la mascotte (joindre `gemini_ref_mascot.png`) · Modèle : n° 1
 ```
-YouTube thumbnail, 16:9, high resolution. Clean hand-drawn 2D cartoon illustration, thick even black outlines, flat vivid colours, soft shading, one soft glow behind the main character, polished and sharp, readable at tiny size. Use the attached character sheet: it shows ONE character, the same man five times. Draw him exactly the same: round white head, large round black glasses, brown felt hat with a burgundy band, one thin curved black strand above the hat, beige trench coat with a brown belt, white shirt, burgundy tie, thin solid black arms and small black hands. Change only his pose and expression. His emotion is strong and clear at first glance, but natural: no distorted face. SCENE: he stands in the centre, waist-up, his head about 40 percent of the image height, very surprised: eyes wide open, eyebrows high, mouth open. He holds one large smartphone in each hand, one on each side of his head, both screens facing us and tilted slightly towards him. Each phone is about half the image height. Both phones are identical, black, with a plain white screen and a small simple black car at the top of the screen. The left screen shows "$89" in very large bold red numbers. The right screen shows "$66" in very large bold green numbers. His fingers hold only the outer edges and never cover the numbers. BACKGROUND: a dark blue night street, very simple and blurred, with two lit front doors side by side far behind him. TEXT: At the top, the word "UBER" in huge, heavy, plain white capital letters with a thick black outline, across most of the width, fully visible: nothing covers any letter. The hat stays below the letters. Apart from "UBER", "$89" and "$66", there is no text. Spell every word and number exactly as written, each one only once. Not crowded. Do not add any other text, number, logo, app icon, watermark or signature. No official Uber logo. No real person. No photo, no 3D, not realistic. Do not show the character sheet itself.
+YouTube thumbnail, 16:9, high resolution. Polished 2D cartoon illustration in full colour, clean dark outlines, soft shading, natural light and shadow.
+
+CHARACTER: the attached sheet shows one man. Keep his identity: round face, large round black glasses, brown felt hat with a burgundy band, short black hair, beige trench coat, white shirt, burgundy tie. But redraw him as a normal, fully coloured cartoon person: natural warm skin on his face, ears, neck and hands, real coat sleeves with normal arms inside, normal hands with five fingers, one small curl of black hair on his forehead under the hat. Do not copy the flat look of the sheet: no pure white face, no black stick arms, no hair coming out through the hat, no white sticker outline, no cut-out look. He belongs to the scene and receives its light.
+
+SCENE: he stands in the centre, waist-up, very surprised: eyes wide open, eyebrows high, mouth open. He holds one large black smartphone in each hand, one on each side of his head, screens facing us. Both screens are white with the same small black car. The left screen shows "$89" in very large red numbers. The right screen shows "$66" in very large green numbers. His fingers never cover the numbers.
+
+BACKGROUND: a quiet street at night, dark blue and slightly blurred, with two lit front doors side by side behind him.
+
+TEXT: At the top, "UBER" in huge, heavy, plain white capital letters with a thick black outline. Nothing covers any letter. His hat stays below the letters.
+
+Write only these words and numbers, spelled exactly, each one once: "UBER", "$89", "$66". No other text, no logo, no watermark. No real person, no photo, no 3D.
 ```
 
 ## B. Your Uber Discount Isn't Always a Good Deal
-Fichier : `B.png`
-
-**Inspirée de :** Le modèle n° 5 : devant, celui qui croit gagner ; derrière, celui qui gagne vraiment (Mogulnomics, 458 000 vues, 186 fois sa médiane). Pourquoi : la contradiction raconte l'histoire, et c'est un dessin, comme chez nous. La mascotte n'est donc plus en colère : elle est fière de sa remise.
+Fichier : `B.png` · Montre : deux passagers inventés, sans la mascotte (ne rien joindre) · Modèle : n° 5
 ```
-YouTube thumbnail, 16:9, high resolution. Clean hand-drawn 2D cartoon illustration, thick even black outlines, flat vivid colours, soft shading, one soft glow behind the main character, polished and sharp, readable at tiny size. Use the attached character sheet: it shows ONE character, the same man five times. Draw him exactly the same: round white head, large round black glasses, brown felt hat with a burgundy band, one thin curved black strand above the hat, beige trench coat with a brown belt, white shirt, burgundy tie, thin solid black arms and small black hands. Change only his pose and expression. His emotion is strong and clear at first glance, but natural: no distorted face. SCENE: he stands on the left, large, waist-up, proud and delighted, laughing with his eyes closed, sure that he got a bargain. He holds a large smartphone towards us in the middle of the image. Its white screen shows "$89" in very large bold red numbers, and a bright green price tag attached to the top corner of the phone says "10% OFF". On the right, a little behind him and smaller, another passenger looks at us with a sly, amused smile. He is clearly a different person, invented: short brown hair, no glasses, no hat, orange hoodie, drawn in the same simple round-headed style. He holds up his own smartphone, white screen, with "$66" in large bold green numbers and no tag. Both prices are fully visible and easy to compare; no finger covers a number. BACKGROUND: a dark red night street at the curb, simple and blurred, with the headlights of one plain black car. TEXT: At the top, the word "UBER" in huge, heavy, plain white capital letters with a thick black outline, across most of the width, fully visible: nothing covers any letter. At the bottom, a bright yellow band across the full width with "$23 MORE THAN HIM" in huge heavy black capital letters, on one line. Nothing covers the band. Apart from "UBER", "$89", "10% OFF", "$66" and "$23 MORE THAN HIM", there is no text. Spell every word and number exactly as written, each one only once. Not crowded. Do not add any other text, number, logo, app icon, watermark or signature. No official Uber logo. No real person. No photo, no 3D, not realistic. Do not show the character sheet itself.
+YouTube thumbnail, 16:9, high resolution. Polished 2D cartoon illustration in full colour, clean dark outlines, soft shading, natural light and shadow. No white sticker outline, no cut-out look.
+
+SCENE: two invented passengers at the curb at night, both waist-up, with natural skin and normal hands. On the left, large and in front, a woman of about 30 with curly dark hair and a yellow jacket laughs with joy, sure that she got a bargain. She holds a large smartphone towards us: white screen, "$89" in very large red numbers, and a bright green price tag on the top corner of the phone that says "10% OFF". On the right, a little behind her and smaller, a man of about 40 with short brown hair and a blue sweater looks at us with a sly, amused smile. He holds up his own smartphone: white screen, "$66" in large green numbers, no tag. Both prices are fully visible and easy to compare.
+
+BACKGROUND: a city street at night in dark red tones, slightly blurred, with the headlights of one plain black car.
+
+TEXT: At the top, "UBER" in huge, heavy, plain white capital letters with a thick black outline. Nothing covers any letter. At the bottom, a bright yellow band across the full width with "$23 MORE THAN HIM" in huge heavy black capital letters, on one line.
+
+Write only these words and numbers, spelled exactly, each one once: "UBER", "$89", "10% OFF", "$66", "$23 MORE THAN HIM". No other text, no logo, no watermark. No real person, no photo, no 3D.
 ```
 
 ## C. How Uber Decides What You Pay
-Fichier : `C.png`
-
-**Inspirée de :** Le modèle n° 8 : un objet très gros tendu vers nous, un visage méfiant derrière (RTINGS, 5,67 M de vues, 29 fois sa médiane). Pourquoi : un seul objet à comprendre, l'étiquette vide.
+Fichier : `C.png` · Montre : la mascotte (joindre `gemini_ref_mascot.png`) · Modèle : n° 8
 ```
-YouTube thumbnail, 16:9, high resolution. Clean hand-drawn 2D cartoon illustration, thick even black outlines, flat vivid colours, soft shading, one soft glow behind the main character, polished and sharp, readable at tiny size. Use the attached character sheet: it shows ONE character, the same man five times. Draw him exactly the same: round white head, large round black glasses, brown felt hat with a burgundy band, one thin curved black strand above the hat, beige trench coat with a brown belt, white shirt, burgundy tie, thin solid black arms and small black hands. Change only his pose and expression. His emotion is strong and clear at first glance, but natural: no distorted face. SCENE: he is on the right, waist-up, his head about 40 percent of the image height, suspicious: one eyebrow raised, eyes half closed, looking at the object. With one arm stretched forward, he holds a giant paper price tag towards us, so close that it fills the left half of the image below the title. The tag is cream white with a hole and a short string, and it is completely blank: no number, no currency sign, no line, no writing on it. The string goes back to the door handle of a plain black car, small, in the background on the left. BACKGROUND: one plain warm yellow-orange colour with a soft lighter glow behind his head, nothing else. TEXT: At the top, the word "UBER" in huge, heavy, plain white capital letters with a thick black outline, across most of the width, fully visible: nothing covers any letter. At the bottom, a black band across the full width with "NO FIXED PRICE" in huge heavy yellow capital letters, on one line. Nothing covers the band. Apart from "UBER" and "NO FIXED PRICE", there is no text, and the price tag stays empty. Spell every word and number exactly as written, each one only once. Not crowded. Do not add any other text, number, logo, app icon, watermark or signature. No official Uber logo. No real person. No photo, no 3D, not realistic. Do not show the character sheet itself.
+YouTube thumbnail, 16:9, high resolution. Polished 2D cartoon illustration in full colour, clean dark outlines, soft shading, natural light and shadow.
+
+CHARACTER: the attached sheet shows one man. Keep his identity: round face, large round black glasses, brown felt hat with a burgundy band, short black hair, beige trench coat, white shirt, burgundy tie. But redraw him as a normal, fully coloured cartoon person: natural warm skin on his face, ears, neck and hands, real coat sleeves with normal arms inside, normal hands with five fingers, one small curl of black hair on his forehead under the hat. Do not copy the flat look of the sheet: no pure white face, no black stick arms, no hair coming out through the hat, no white sticker outline, no cut-out look. He belongs to the scene and receives its light.
+
+SCENE: he is on the right, waist-up, suspicious: one eyebrow raised, eyes slightly narrowed. With one arm stretched forward, he holds a giant paper price tag towards us, so close that it fills the left half of the image below the title. The tag is cream white, with a hole and a short string. It is completely blank: no number, no currency sign, no writing. Behind it, small, one plain black car.
+
+BACKGROUND: one plain warm yellow-orange colour with a soft lighter glow behind his head.
+
+TEXT: At the top, "UBER" in huge, heavy, plain white capital letters with a thick black outline. Nothing covers any letter. At the bottom, a black band across the full width with "NO FIXED PRICE" in huge heavy yellow capital letters, on one line.
+
+Write only these words and numbers, spelled exactly, each one once: "UBER", "NO FIXED PRICE". No other text, no logo, no watermark. No real person, no photo, no 3D. The price tag stays empty.
 ```
 
 ## D. Uber Tests Its Prices on Random Rides
-Fichier : `D.png`
-
-**Inspirée de :** Le modèle n° 4 : mots empilés à gauche, grand visage à droite, fond d'une seule couleur (rideXserve, sur Uber, 222 000 vues, 158 fois sa médiane). Pourquoi : le plus lisible en très petit. Le dé remplace le téléphone : il montre le hasard tout de suite.
+Fichier : `D.png` · Montre : un objet seul, sans la mascotte (ne rien joindre) · Modèle : n° 3 (un seul objet, énorme) et n° 4 (mots empilés à gauche, fond uni)
 ```
-YouTube thumbnail, 16:9, high resolution. Clean hand-drawn 2D cartoon illustration, thick even black outlines, flat vivid colours, soft shading, one soft glow behind the main character, polished and sharp, readable at tiny size. Use the attached character sheet: it shows ONE character, the same man five times. Draw him exactly the same: round white head, large round black glasses, brown felt hat with a burgundy band, one thin curved black strand above the hat, beige trench coat with a brown belt, white shirt, burgundy tie, thin solid black arms and small black hands. Change only his pose and expression. His emotion is strong and clear at first glance, but natural: no distorted face. SCENE: he is on the right half of the image, shown from the chest up, very large, his head about half the image height, worried: eyebrows raised in the middle, eyes wide, mouth turned down. He looks at one big white die that he holds up in his hand beside his face, at the centre of the image. The die has rounded corners. One visible face shows a thick red arrow pointing up, the other visible face shows a thick green arrow pointing down; no dots and no numbers on it. BACKGROUND: one plain vivid purple colour with a soft lighter glow behind his head, nothing else. TEXT: on the left side, stacked and aligned to the left, first the word "UBER" in huge, heavy, plain white capital letters with a thick black outline, the biggest word of the image, fully visible. Under it, on three lines, "PICKED", "BY", "CHANCE" in large heavy yellow capital letters with a thick black outline. Nothing covers a letter. Apart from "UBER" and "PICKED BY CHANCE", there is no text. Spell every word and number exactly as written, each one only once. Not crowded. Do not add any other text, number, logo, app icon, watermark or signature. No official Uber logo. No real person. No photo, no 3D, not realistic. Do not show the character sheet itself.
+YouTube thumbnail, 16:9, high resolution. Polished 2D cartoon illustration in full colour, clean dark outlines, soft shading, natural light and shadow. No white sticker outline, no cut-out look.
+
+SCENE: on the right half of the image, one giant white die with rounded corners, seen from slightly above, tumbles towards us. One visible face has a thick red arrow pointing up. Another visible face has a thick green arrow pointing down. Every other visible face is plain white: no dots, no numbers. Under the die, much smaller, one plain black car drives away from its shadow.
+
+BACKGROUND: one plain vivid purple colour with a soft lighter glow behind the die.
+
+TEXT: on the left side, aligned to the left, "UBER" in huge, heavy, plain white capital letters with a thick black outline: it is the biggest word. Under it, "PICKED BY CHANCE" on three lines, in large heavy yellow capital letters with a thick black outline. Nothing covers any letter.
+
+Write only these words and numbers, spelled exactly, each one once: "UBER", "PICKED BY CHANCE". No other text, no logo, no watermark. No real person, no photo, no 3D.
 ```

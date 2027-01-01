@@ -9,14 +9,14 @@ Proposition de la session 1. Rien n'est choisi. Le lecteur teste les paires avan
 - **Qui on suit du début à la fin :** les deux voisins (inventés) et leurs deux téléphones ; Sam, le chauffeur, arrive à la fin et montre sa part. Le détective mène l'enquête.
 
 ## Les 4 paires
-Même dessin pour les quatre, nom UBER très grand, jamais caché. Idées revues le 01/01/2027 d'après les miniatures qui marchent (`thumbnails_that_work_fr.md`) : deux décors sombres (A, B), deux fonds unis (C, D). Le personnage est la mascotte, déjà validée : aucun nouveau personnage à créer.
+Même dessin pour les quatre, nom UBER très grand, jamais caché. Idées revues le 01/01/2027 d'après les miniatures qui marchent (`thumbnails_that_work_fr.md`) : deux décors sombres (A, B), deux fonds unis (C, D). La mascotte n'est que sur A et C, dessinée en vrai personnage en couleur (Franco, 01/01/2027, `gemini_prompts_fr.md`).
 
 | Paire | Titre | Miniature | Texte (hors nom UBER) |
 |---|---|---|---|
 | **A** | Why Is Your Neighbor's Uber Cheaper Than Yours? | Très surprise, la mascotte tient un téléphone dans chaque main. Même voiture à l'écran, deux prix. | $89 / $66 |
-| **B** | Your Uber Discount Isn't Always a Good Deal | La mascotte rit, fière de sa remise : son téléphone montre $89, avec une étiquette verte « 10% OFF ». Derrière elle, un autre passager sourit en coin : son téléphone montre $66, sans étiquette. | $23 MORE THAN HIM |
+| **B** | Your Uber Discount Isn't Always a Good Deal | Sans la mascotte. Une passagère inventée rit, fière de sa remise : $89, avec une étiquette verte « 10% OFF ». Derrière elle, un passager sourit en coin : $66, sans étiquette. | $23 MORE THAN HIM |
 | **C** | How Uber Decides What You Pay | Méfiante, la mascotte tend vers nous une énorme étiquette de prix, vide, attachée à une voiture. Fond jaune uni. | NO FIXED PRICE |
-| **D** | Uber Tests Its Prices on Random Rides | Inquiète, la mascotte regarde un gros dé : une flèche rouge qui monte, une verte qui descend. Mots empilés à gauche, fond violet uni. | PICKED BY CHANCE |
+| **D** | Uber Tests Its Prices on Random Rides | Sans personnage. Un dé géant : une flèche rouge qui monte, une verte qui descend. Mots empilés à gauche, fond violet uni. | PICKED BY CHANCE |
 
 **Croquis, première idée, dépassés par les prompts Gemini :** `sketches/A.png` à `D.png`, et les quatre ensemble avec leurs titres dans `sketches/board.png`. Dessinés en code avec la mascotte validée (`system/thumbs/film_014/sketches.mjs`), vérifiés à 160 px de large.
 
