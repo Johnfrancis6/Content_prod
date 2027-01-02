@@ -1,7 +1,7 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 4, hook v1 and film sheet **accepted by central on stills**, shown to Franco for gate V3. Waiting for: Franco. Meanwhile the hook session makes the four openings and `continuity.md`. No block starts before V3.
+**Now**: step 4, hook v1 and film sheet **accepted by central on stills**, shown to Franco for gate V3. Waiting for: Franco. The four openings and `continuity.md` are done, for central to look at. No block starts before V3.
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
@@ -122,5 +122,6 @@ From the hook session to central, 2027-01-02: **hook v1 (0:00 to 0:40.9) and fil
 - **Checks**: `wd-ci` OK; three 014 pictures identical after the kit change, a fourth differs by the font of the comparison copy only; `wd-camera` 0 to correct; `check.mjs` 1 to correct, left on purpose: at 5.00 s Maya's hand is 5 cm from its arm for one picture, at the start of her gesture, not seen; `motion.py`: no frozen passage over 0.7 s. Looked at picture by picture; nobody has watched it in motion with its sound.
 - **For Franco to judge**: the four suspects with eyes (Apple Pay phone, Visa, Mastercard, bank, box); the bill and its bite; the bank in a coat (sheet, 1:41); Walt put at the front of the story (5:33).
 - **Differences from the script**: the detective keeps his hat on behind the newspaper, so he does not put it on; the bill dives into the box but we cut to Theo's side instead of diving with it.
-- **Open**: openings of the four blocks and `continuity.md` are next, they do not wait for the gate.
+- **Openings and continuity, done**: `05_production/b1` to `b4/first.jpg`, code `system/cinema/scenes/tap_openings.mjs` (`check.mjs` 0 to correct); new street `sets/fresno.mjs`, pigeon in `sets/money.mjs`; `05_production/continuity.md` has the exact limits of the blocks (40.90, 137.60, 236.60, 332.60).
+- **Open**: gate V3 only. If Franco changes the hook at 3.3 s, render the opening of b4 again (same shot).
 Voice, still true: length 7:50.5; peaks 1:41, 2:18, 3:27, 4:56, 5:33 (5:41 for "Same coffee"), 6:28 (6:57 for "Not that one"); hook = S01, 0:00 to 0:40.9; lips and gestures follow `words.json`; to change a silence: `04_audio/choices.json` > `gap`, then `place.py`; details in `04_audio/README.md`. Nobody has listened to the voice by ear.

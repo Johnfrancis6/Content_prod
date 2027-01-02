@@ -114,6 +114,7 @@ Copy from `scenes/hook.mjs` (finished), `scenes/hook_parts.mjs` (each part alone
 | tap_hook | Theo, Maya, Walt | `THEO, MAYA, WALT` (`cast.mjs`, drawn in `cafe_people.mjs`) | approved with the sample (2027-01-02) |
 | tap_hook | the $100 bill, whole or bitten, in a hand or alone; the missing corner; cards; the four suspects with shifty eyes | `sets/money.mjs`: held `{obj: 'bill', paint: billHand({val, bite})}`, `billAt({at, frame: frameTo(at, to), val, bite})`, `corner`, `bitePoly` (a hole to go through), `cardFace('visa', 'mc', 'visa76', '')`, `suspect('phone', 'visa', 'mc', 'bank')` | `''` = a card of 1958, without a name; Visa and Apple: same size |
 | tap_sheet | the bank as a person (coat closed, coat that bursts, hatch, empty pockets, child's size), heap of coins, hand that offers coins, thread of light | `sets/money_parts.mjs`: `bank, heap, offer, thread, coinAt` | flat, faces the camera; used by blocks 1 to 4 of 015 |
+| tap_openings | **a street of houses, Fresno 1958**, mailboxes that open, a car with fins; pigeon in round glasses | `sets/fresno.mjs`: `fresno({cam})`, `mailboxAt({at, flag, open, mail})`, `finCar({at, col, flip})`, `LIGHT`; `pigeon({at, look, wink, nod})` in `sets/money.mjs` | look toward -z only, 60 degrees to either side |
 | tap_hook | inside of the box (sorting office, door on the Visa road), the envelope | `sets/inside_box.mjs`: `INSIDE`, `question` | |
 
 ## What Franco and central accepted or refused (times in hook v3)
