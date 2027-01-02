@@ -180,5 +180,19 @@
   "target": "block b03, the napkin and the storm, v2 (commits 8fc807f, 3f29305)",
   "problem": "Asked: « Est-ce que tu valides « La serviette et la tempête » ? » Franco, 2027-01-02: « Je valide . Il reste combien de blocks pour la video  finale »",
   "resolution": "v2 goes into the film. Block b06 opened."
+ },
+ {
+  "id": "N0014",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "central session, 2027-01-02",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "block b04, one price and the die, v2 (commit a9b22e1)",
+  "problem": "Asked: « Est-ce que tu valides la partie 4, version 2 ? » Franco, 2027-01-02: « Partie 4 validée »",
+  "resolution": "v2 goes into the film. Block b07 opened."
  }
 ]

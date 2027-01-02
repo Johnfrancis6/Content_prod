@@ -4,7 +4,7 @@ Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) ·
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished, except their packaging (D-178, separate session opened by Franco).
 **Central session: hand-over in `CENTRAL.md` (same folder).**
-Now: **hook, b02 and b03 approved by Franco** (b03: « Je valide . », 2027-01-02). Blocks b04 and b06 are running, two at a time; then b07 and b08, then sound pass 2 and assembly (card `docs/v4/sessions/4b_block.md`, continuity `videos/014-uber-price/05_production/continuity.md`).
+Now: **hook, b02, b03 and b04 approved by Franco** (b04: « Partie 4 validée », 2027-01-02). Blocks b06 (corrections) and b07 are running, two at a time; then b08, then sound pass 2 and assembly (card `docs/v4/sessions/4b_block.md`, continuity `videos/014-uber-price/05_production/continuity.md`).
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
@@ -20,8 +20,9 @@ Now: **hook, b02 and b03 approved by Franco** (b03: « Je valide . », 2027-01-0
 | 6 bis Hook A in pictures (014) | same session | **v3 complete (D-176: slower ending from 33.8 s; before it, same frames as v2), 39.2 s, 14 shots, 1920x1080, on the locked voice**; blocking accepted by central, its six points applied; `wd-camera` 0 to correct; **approved by Franco** (« Les deux sont validés »). Film, silent picture, stills: Drive `05_production/hook/`; times for the sound: `videos/014-uber-price/05_production/hook/actions.md` | see git log | hook 0:37 |
 | 7 Block b02, the merchant (014) | https://claude.ai/code/session_01Cw13LfB3wAz7UWJ8u4AJwg | **v3, accepted by central, approved by Franco** (« Marchand validé », 2027-01-01; he watched v2, v3 changes 11 pictures); **v4 for the film**: last 29 pictures on b03's corrected first picture, the rest identical: 52.3 s, 17 shots, 1920x1080, with the voice; `wd-camera` 0 to correct; **not listened to**. Drive `05_production/b02/`; times for the sound: `videos/014-uber-price/05_production/b02/actions.md` | see git log | 0:52.3 |
 | 7 Block b03, the napkin and the storm (014) | https://claude.ai/code/session_01Cw13LfrocWVwdhFrYEnDEb | **v2, accepted by central, approved by Franco** (« Je valide . », 2027-01-02): 107.8 s, 26 shots, 1920x1080, with the voice; Drive `05_production/b03/014_b03_v2.mp4`; times for the sound: `videos/014-uber-price/05_production/b03/actions.md` | see git log | 1:48 |
-| 7 Block b04, one price, and the die (014) | https://claude.ai/code/session_01Cw13LfRScjAXxhd13b9UFa | **v2, accepted by central on stills (not listened to, motion not judged), sent to Franco, his answer awaited** (he first received v1). The four points of central and the short arms (212 to 292) are corrected; voice identical to v1. Drive `05_production/b04/014_b04_v2.mp4`; times for the sound: `videos/014-uber-price/05_production/b04/actions.md`. If b06 changes `first.jpg`: render 10275 to 10314 again | see git log | 2:25 |
+| 7 Block b04, one price, and the die (014) | https://claude.ai/code/session_01Cw13LfRScjAXxhd13b9UFa | **v2, accepted by central on stills, approved by Franco** (« Partie 4 validée », 2027-01-02). The four points of central and the short arms (212 to 292) are corrected; voice identical to v1. Drive `05_production/b04/014_b04_v2.mp4`; times for the sound: `videos/014-uber-price/05_production/b04/actions.md`. If b06 changes `first.jpg`: render 10275 to 10314 again | see git log | 2:25 |
 | 7 Block b06, the coupon and the switch (014) | https://claude.ai/code/session_01Cw13LdJ4Kf4jEZtECdvdPe | **v1 checked by central on stills: staging, facts and labels accepted; one round of six corrections sent on 2027-01-02, 09:07 UTC, before Franco sees it** (Sam's beard reads as an eye patch and his watch has no hand, 451.5; battery reads as full, 415 to 421; phone with a map, behind the ear, 421 to 426.9; cat's glasses leave its face, 368.6 to 386; red mark before the stroke, 394; thumb on "Privacy", 442.6). Not listened to, motion not judged. Drive `05_production/b06/`; last page on plain paper until `b07/first.jpg` | see git log | 1:51 |
+| 7 Block b07, Sam and the two envelopes (014) | (link below when open) | running | | 1:07 |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
@@ -32,6 +33,7 @@ Franco's choices (exact words, date):
 - 2027-01-01, hook v3 and drawing of Kalanick: « Les deux sont validés »
 - 2027-01-01, block b02, the merchant: « Marchand validé »
 - 2027-01-02, block b03, the napkin and the storm: « Je valide . »
+- 2027-01-02, block b04, one price, and the die (v2): « Partie 4 validée »
 - 2027-01-01, packaging of 014: « JE prend F  et le titre. » (D-170)
 
 ## Characters (fixed, drawn in code: no Gemini sheet needed for them)
