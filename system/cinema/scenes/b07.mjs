@@ -203,8 +203,8 @@ shot(517.35, {rig: [[517.35, 519.95, P15]],
   over: (c, cam, t, W, H) => vign(c, W, H)});
 
 // the air freshener, kept in the notebook; the page turns
-const PIC = paint(700, 860, () => {});
-shot(519.95, {end: F30(521.45), rig: [[519.95, 520.25, PAGE.read], [521.36, 521.45, PAGE.fill]],
+const PIC = paint(700, 860, () => {}), FILLED = {pos: [0, -.0001, 1.1601], to: [0, 0, 0], fov: 42, focus: 1.16, ap: 0};   // the page is exactly the picture: no jump at the cut
+shot(519.95, {end: F30(521.45), rig: [[519.95, 520.25, PAGE.read], [521.36, 521.45, FILLED]],
   plan: {from: CAR, to: 'notebook page', type: 'match', link: 'the air freshener of the mirror hangs on the page', strong: true, why: 'we close the chapter of the driver; the page turns on the answer', angle: 'above the page', eye_out: [.35, .35], eye_in: [.4, .5]},
   set: (t) => page({lines: [{text: 'One share,', x: 760, y: 400, size: 130}, {text: 'two ways to count', x: 760, y: 560, size: 88, red: 1}, {obj: (c, w, h) => { c.fillStyle = '#fffdf2'; c.fillRect(0, 0, w, h); c.drawImage(PIC, 0, 0, w, h); }, x: 470, y: 480, w: 420, h: 516, rot: -3, pin: 1, k: 1}], turn: turning(t, 520.27), under: t > 520.2 && NEXT ? NEXT : undefined}), over: (c, cam, t, W, H) => vign(c, W, H, .26 * (1 - soft((t - 520.6) / .6)))});
 export const init = async () => { LIPS = await (await fetch('/system/cinema/scenes/b07.lips.json')).json(); const q = await fetch('/videos/014-uber-price/05_production/b08/first.jpg').catch(() => null); if (q?.ok) NEXT = await createImageBitmap(await q.blob());
