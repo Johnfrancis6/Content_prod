@@ -4,7 +4,7 @@ Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) ·
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished, except their packaging (D-178, separate session opened by Franco).
 **Central session: hand-over in `CENTRAL.md` (same folder).**
-Now: **every scene approved by Franco** (2027-01-02, b07 and b08 in advance, no more picture corrections, D-180), then two corrections he accepted (« Prends les corrections »): b08 v2, and the last page of b04 (v3). The seven blocks are complete and checked by central on stills; **sound pass 2 is running** (session in the table), picture assembled on Drive `05_production/film/014_picture_v2_silent.mp4` (18056 frames, 601.87 s); then the mix is mounted and Franco watches the film (V4) (card `docs/v4/sessions/4b_block.md`, continuity `videos/014-uber-price/05_production/continuity.md`).
+Now: **every scene approved by Franco** (2027-01-02, b07 and b08 in advance, no more picture corrections, D-180), then two corrections he accepted (« Prends les corrections »): b08 v2, and the last page of b04 (v3). The seven blocks are complete and checked by central on stills; **sound pass 2 delivered and mounted**: whole film on Drive `05_production/film/014_film_v1.mp4` (10:01.87, -13.9 LUFS; voice in sync at 9 points, nobody has listened to it); **sent to Franco on 2027-01-02, his score (V4) awaited**. Open: the hook uses a synthesised sound four times (Freesound 879790, against D-98), Franco decides (card `docs/v4/sessions/4b_block.md`, continuity `videos/014-uber-price/05_production/continuity.md`).
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
