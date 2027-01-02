@@ -27,9 +27,18 @@ def align(text, b):
             s, e = (b[y1][1], b[y2 - 1][2]) if y2 > y1 else ((b[y1 - 1][2] if y1 else 0.), (b[y1][1] if y1 < len(b) else b[-1][2])); w = np.cumsum([0] + [len(x) + 1 for x in A_[x1:x2]]); w = w / w[-1]
             for i in range(x2 - x1): o[x1 + i] = [a[x1 + i], s + (e - s) * w[i], s + (e - s) * w[i + 1]]
     return o
+def snap(y, w):
+    """After a full stop or a comma, Whisper often starts the next word up to 0.25 s late: it starts where the sound starts again after the longest silence between the two."""
+    e = np.sqrt(np.convolve(y ** 2, np.ones(480) / 480, 'same')); q = e < e.max() * 10 ** (-36 / 20)
+    for a, b in zip(w, w[1:]):
+        if a[0][-1] not in '.,?!:"': continue
+        lo, hi = int((a[1] + .05) * SR), int((b[2] - .03) * SR); r = np.flatnonzero(np.diff(np.concatenate([[0], q[lo:hi].astype(int), [0]]))).reshape(-1, 2)
+        if not len(r): continue
+        u = r[np.argmax(r[:, 1] - r[:, 0])]
+        if u[1] - u[0] > .1 * SR and lo + u[1] < hi: a[2] = min(a[2], (lo + u[0]) / SR + .03); b[1] = (lo + u[1]) / SR - .01
 def line(i):
     l, s = L[i], TAKE[i]; c = K[i][s]; y, sr = sf.read(D / f'{i}_{s}.wav'); up = l['speaker'] != 'NARRATOR'; f = Fraction(SR, sr) / (RAISE if up else 1); y = resample_poly(y, f.numerator, f.denominator); k = float(1 / RAISE) if up else 1.
-    w = [[x, p * k, q * k] for x, p, q in align(l['text'], c['words'])]; e = np.sqrt(np.convolve(y ** 2, np.ones(480) / 480, 'same')); on = np.nonzero(e > e.max() * 10 ** (-46 / 20))[0]; a, b = max(0, on[0] - int(.03 * SR)), min(len(y), on[-1] + int(.16 * SR))
+    w = [[x, p * k, q * k] for x, p, q in align(l['spoken' if len(l['spoken'].split()) == len(l['text'].split()) else 'text'], c['words'])]; w = [[x, p, q] for x, (_, p, q) in zip(l['text'].split(), w)]; e = np.sqrt(np.convolve(y ** 2, np.ones(480) / 480, 'same')); on = np.nonzero(e > e.max() * 10 ** (-46 / 20))[0]; a, b = max(0, on[0] - int(.03 * SR)), min(len(y), on[-1] + int(.16 * SR))
     y, e = y[a:b], e[a:b]; w = [[x, max(0., p - a / SR), min((b - a) / SR, q - a / SR)] for x, p, q in w]; w[0][1] = min(w[0][1], .05); loud = e > e.max() * 10 ** (-34 / 20); cuts = []
     for n_, x in enumerate(w):                                                        # Whisper often starts a word inside the silence before it: a word begins and ends where there is sound
         p, q = int(x[1] * SR), int(x[2] * SR); z = np.nonzero(loud[p:q])[0]
@@ -44,7 +53,7 @@ def line(i):
     for j in range(len(pts) - 1):
         z = y[pts[j]:pts[j + 1]].copy(); m = int((.09 if j == len(pts) - 2 else .03) * SR); z[-m:] *= np.cos(np.linspace(0, np.pi / 2, m)) ** 2; h = int(.01 * SR); z[:h] *= np.linspace(0, 1, h); seg.append(z)
         if j < len(cuts): seg.append(np.zeros(int(cuts[j][1] * SR)))
-    w = [[x, p + sum(s_ for _, s_, jj in cuts if n > jj), q + sum(s_ for _, s_, jj in cuts if n > jj)] for n, (x, p, q) in enumerate(w)]; y = np.concatenate(seg); pad = np.concatenate([y, np.zeros(max(0, int(.5 * SR) - len(y)))])
+    w = [[x, p + sum(s_ for _, s_, jj in cuts if n > jj), q + sum(s_ for _, s_, jj in cuts if n > jj)] for n, (x, p, q) in enumerate(w)]; y = np.concatenate(seg); snap(y, w); pad = np.concatenate([y, np.zeros(max(0, int(.5 * SR) - len(y)))])
     y = y * 10 ** ((-16 - pyloudnorm.Meter(SR).integrated_loudness(pad)) / 20); pk = np.abs(y).max(); lim = 10 ** (-1.5 / 20)
     if pk > lim: th = .6; y = np.where(np.abs(y) > th, np.sign(y) * (th + (lim - th) * np.tanh((np.abs(y) - th) / (lim - th))), y)      # rare peaks rounded, never cut
     return y, w

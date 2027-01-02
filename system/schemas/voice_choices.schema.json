@@ -1,0 +1,19 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://whosedime.invalid/schemas/voice_choices.schema.json",
+ "title": "04_audio/choices.json (v4 voice, system/thumbs/film_014/place.py): chosen takes, silences and spellings, by line id without the L",
+ "type": "object",
+ "$defs": {
+  "line_id": {"pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{2}$"}
+ },
+ "properties": {
+  "take": {"type": "object", "propertyNames": {"$ref": "#/$defs/line_id"}, "additionalProperties": {"type": "integer"}, "description": "seed of the chosen take"},
+  "gap": {"type": "object", "propertyNames": {"$ref": "#/$defs/line_id"}, "additionalProperties": {"type": "number", "minimum": 0}, "description": "silence after the line, s"},
+  "pause": {"type": "object", "propertyNames": {"$ref": "#/$defs/line_id"}, "additionalProperties": {"type": "object", "additionalProperties": {"type": "number", "minimum": 0}}, "description": "extra silence after a word of the line, s"},
+  "say": {"type": "object", "propertyNames": {"$ref": "#/$defs/line_id"}, "additionalProperties": {"type": "string"}, "description": "spelling sent to the voice, same words heard"},
+  "verdict": {"type": "object", "propertyNames": {"$ref": "#/$defs/line_id"}, "additionalProperties": {"type": "string"}},
+  "clip": {"type": "object", "propertyNames": {"$ref": "#/$defs/line_id"}, "additionalProperties": {"type": "string"}},
+  "lead": {"type": "number", "minimum": 0, "description": "silence before the first word, s"}
+ },
+ "additionalProperties": false
+}

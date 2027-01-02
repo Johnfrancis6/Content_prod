@@ -1,7 +1,7 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 3, voice: card `5_sound.md`, **pass 1 only**, on the approved script v2 (gate V2). No word of the script changes. Waiting for: the voice session. If a clip of Franco's voice is missing, it tells central the exact text to record.
+**Now**: step 3, voice, delivered. Waiting for: central, to check it and open step 4 (sample, film sheet, hook).
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
@@ -10,7 +10,7 @@ Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`
 | Central | `session_01Cw13LcsJo6DR2vAujn9iye` | open | 12 | | started 2027-01-02 18:09 UTC |
 | 1 Full research | 015 · 1 Research (`session_01Cw13LdKWt83Uj6KqGxTjog`) | **accepted** | 8 | not shown to central | about 8 min |
 | 2 Script + reader | 015 · 2 Script, 2b Reader, 2 Script corrections | **approved by Franco** (« Je valide le script », 2027-01-02) | 10 | not shown to central | about 15 min |
-| 3 Voice | 015 · 3 Voice | in progress | 6 | | |
+| 3 Voice | 015 · 3 Voice | **delivered** | 6 | not known to the session | about 1 h |
 | 4 Sample 5 s, film sheet, hook, parts | | todo | 30 | | |
 | 5 Blocks, about 4 | | todo | 64 | | |
 | 6 Mix | | todo | 8 | | |
@@ -101,4 +101,9 @@ For the script:
 - Lessons of 014: `docs/v4/revue_014_fr.md`.
 
 ## Last hand-off
-From central to the voice session, 2027-01-02: `02_story/script.md` v2 is final; peaks estimated at 1:37, 2:29, 3:40, 5:11, 5:56, 6:59. Give their real times, and say if two are more than 2 min apart after minute 3.
+From the voice session to central, 2027-01-02. Files and checks: `04_audio/README.md`; sound on Drive `videos/015-tap-to-pay/04_audio/` (`voice.flac`, `015_voice_franco.mp3`), listed in `media.json`.
+- **Length 7:50.5**, last 8 s silent: 10 s under the 8 to 10 min aimed at. No word added or changed. No clip of Franco was missing.
+- **Peaks**: 1:41, 2:18, 3:27, 4:56, 5:33 (5:41 for "Same coffee"), 6:28 (6:57 for "Not that one"). Largest gap 1:29: never more than 2 min apart, four after minute 3.
+- For step 4: hook = S01, 0:00 to 0:40.9; lips and gestures follow `words.json`. The silence before each peak is already in the voice; to change one: `04_audio/choices.json` > `gap`, then `place.py`.
+- Checks are by machine only; nobody has listened by ear.
+- Changed in `system/thumbs/film_014/`: choices per video, times of figures and of the words after a silence are now more exact.

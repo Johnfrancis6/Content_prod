@@ -1,0 +1,2203 @@
+{
+ "video": "015-tap-to-pay",
+ "script_version": 3,
+ "date": "2027-01-02",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+ "mode": "ICL voice clone with ref_text (ref_clip per line)",
+ "vo1_max_wer": 0.03,
+ "first_seed": 22,
+ "throughput": {
+  "takes": 229,
+  "compute_s": 2612.4,
+  "audio_s": 1297.5,
+  "x_real_time": 2.01,
+  "where": "cloud container, 4 CPU with amx_bf16"
+ },
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "Coffee for the whole office. A hundred dollars. Maya taps her phone, and it's paid.",
+   "spoken": "Coffee for the whole office. A hundred dollars. Maya taps her phone, and it's paid.",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "file": "takes/01.01.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 5.12,
+   "words_per_s": 2.93,
+   "heard": "Coffee for the whole office. $100, Maya taps her phone and it's paid.",
+   "wer": 0.0,
+   "end_db": -65.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But Theo, behind the counter, gets ninety-seven dollars and sixty-four cents.",
+   "spoken": "But Theo, behind the counter, gets ninety-seven dollars and sixty-four cents.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/01.01.02_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 4.546,
+   "words_per_s": 2.42,
+   "heard": "But Theo, behind the counter, gets $97.64.",
+   "wer": 0.0,
+   "end_db": -50.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.03",
+   "speaker": "CH02",
+   "tone": "irony",
+   "text": "Hey. Where's the rest?",
+   "spoken": "Hey. Where's the rest?",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/01.01.03_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    },
+    {
+     "seed": 25,
+     "wer": 0.0
+    },
+    {
+     "seed": 26,
+     "wer": 0.0
+    },
+    {
+     "seed": 27,
+     "wer": 0.0
+    },
+    {
+     "seed": 28,
+     "wer": 0.0
+    },
+    {
+     "seed": 29,
+     "wer": 0.0
+    },
+    {
+     "seed": 30,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 1.357,
+   "words_per_s": 2.95,
+   "heard": "Hey, where's the rest?",
+   "wer": 0.0,
+   "end_db": -84.2,
+   "retake": true,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L01.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The people here are invented. The missing money is real. It's the American average, on a credit card.",
+   "spoken": "The people here are invented. The missing money is real. It's the American average, on a credit card.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/01.02.01_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 5.76,
+   "words_per_s": 3.12,
+   "heard": "The people here are invented. The missing money is real. It's the American average on a credit card.",
+   "wer": 0.0,
+   "end_db": -29.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Two dollars and thirty-six cents, gone in one beep. And there are four suspects. Apple, on the phone. Visa or Mastercard, on the card. Maya's bank, behind it. And the little box on the counter.",
+   "spoken": "Two dollars and thirty-six cents, gone in one beep. And there are four suspects. Apple, on the phone. Visa or Mastercard, on the card. Maya's bank, behind it. And the little box on the counter.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/01.02.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 13.035,
+   "words_per_s": 2.69,
+   "heard": "$2.36 gone in one beep, and there are four suspects. Apple on the phone, Visa or Mastercard on the card, Maya's bank behind it, and the little box on the counter.",
+   "wer": 0.0,
+   "end_db": -67.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Maya's card is a Visa, so we'll follow Visa.",
+   "spoken": "Maya's card is a Visa, so we'll follow Visa.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/01.02.03_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.111
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.96,
+   "words_per_s": 3.04,
+   "heard": "Maya's card is a Visa, so we'll follow Visa.",
+   "wer": 0.0,
+   "end_db": -111.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So who takes a cut when you tap to pay?",
+   "spoken": "So who takes a cut when you tap to pay?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "file": "takes/01.02.04_27.wav",
+   "take": 6,
+   "seed": 27,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    },
+    {
+     "seed": 25,
+     "wer": 0.0
+    },
+    {
+     "seed": 26,
+     "wer": 0.0
+    },
+    {
+     "seed": 27,
+     "wer": 0.0
+    },
+    {
+     "seed": 28,
+     "wer": 0.0
+    },
+    {
+     "seed": 29,
+     "wer": 0.0
+    },
+    {
+     "seed": 30,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.56,
+   "words_per_s": 3.91,
+   "heard": "So who takes a cut when you tap to pay?",
+   "wer": 0.0,
+   "end_db": -95.6,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Slow down that beep, and you hear a question. Can Maya pay for this?",
+   "spoken": "Slow down that beep, and you hear a question. Can Maya pay for this?",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/02.01.01_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 4.715,
+   "words_per_s": 2.97,
+   "heard": "Slow down that beep, and you hear a question. Can Maya pay for this?",
+   "wer": 0.0,
+   "end_db": -88.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The box on the counter asks it. It belongs to the shop's payment company. Visa carries the question, like a road. And at the end of the road, somebody has to say yes.",
+   "spoken": "The box on the counter asks it. It belongs to the shop's payment company. Visa carries the question, like a road. And at the end of the road, somebody has to say yes.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/02.01.02_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 10.106,
+   "words_per_s": 3.27,
+   "heard": "The box on the counter asks it. It belongs to the shop's payment company. Visa carries the question, like a road. And at the end of the road, somebody has to say yes.",
+   "wer": 0.0,
+   "end_db": -65.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "That's Maya's bank. The one that gave her the card. Visa says it doesn't give out cards itself, or lend anyone money.",
+   "spoken": "That's Maya's bank. The one that gave her the card. Visa says it doesn't give out cards itself, or lend anyone money.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/02.01.03_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 6.913,
+   "words_per_s": 3.18,
+   "heard": "That's Maya's bank. The one that gave her the card, Visa says it doesn't give out cards itself or lend anyone money.",
+   "wer": 0.0,
+   "end_db": -59.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Now imagine ordering a pizza, and it arrives with a piece missing. You'd blame the delivery guy. But here, several people had a bite on the way.",
+   "spoken": "Now imagine ordering a pizza, and it arrives with a piece missing. You'd blame the delivery guy. But here, several people had a bite on the way.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/02.02.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 8.933,
+   "words_per_s": 3.02,
+   "heard": "Now imagine ordering a pizza, and it arrives with a piece missing. You'd blame the delivery guy, but here several people had a bite on the way.",
+   "wer": 0.0,
+   "end_db": -60.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "All of it together is the fee. The shop pays it, out of the sale. And Maya usually never sees it. And the bites aren't the same size.",
+   "spoken": "All of it together is the fee. The shop pays it, out of the sale. And Maya usually never sees it. And the bites aren't the same size.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/02.02.02_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 8.3,
+   "words_per_s": 3.37,
+   "heard": "All of it together is the fee. The shop pays it out of the sale, and Maya usually never sees it, and the bites aren't the same size.",
+   "wer": 0.0,
+   "end_db": -64.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Most people would point at Visa. Or at Apple. Let's open their hands.",
+   "spoken": "Most people would point at Visa. Or at Apple. Let's open their hands.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/02.02.03_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 4.512,
+   "words_per_s": 2.88,
+   "heard": "Most people would point at Visa or at Apple. Let's open their hands.",
+   "wer": 0.0,
+   "end_db": -84.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Visa first. About fourteen cents. That's it. Now the box. We found no exact figure for it, so here's our estimate: twenty to forty cents.",
+   "spoken": "Visa first. About fourteen cents. That's it. Now the box. We found no exact figure for it, so here's our estimate: twenty to forty cents.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/03.01.01_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 9.8,
+   "words_per_s": 2.55,
+   "heard": "Visa first, about fourteen cents. That's it. Now the box. We found no exact figure for it. So here's our estimate, twenty to forty cents.",
+   "wer": 0.0,
+   "end_db": -51.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And the biggest slice, about a dollar eighty, goes to Maya's own bank.",
+   "spoken": "And the biggest slice, about a dollar eighty, goes to Maya's own bank.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/03.01.02_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 3.76,
+   "words_per_s": 3.46,
+   "heard": "And the biggest slice, about a dollar eighty, goes to Maya's own bank.",
+   "wer": 0.0,
+   "end_db": -31.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.03",
+   "speaker": "CH02",
+   "tone": "irony",
+   "text": "Her bank? I've never even met her bank!",
+   "spoken": "Her bank? I've never even met her bank!",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/03.01.03_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.231,
+   "words_per_s": 3.59,
+   "heard": "Her bank? I've never even met her bank.",
+   "wer": 0.0,
+   "end_db": -100.7,
+   "retake": true,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L03.01.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "No. But you pay it every time she's thirsty.",
+   "spoken": "No. But you pay it every time she's thirsty.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/03.01.04_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.88,
+   "words_per_s": 3.12,
+   "heard": "No, but you pay it every time she's thirsty.",
+   "wer": 0.0,
+   "end_db": -105.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And who sets that price? Usually, Visa does. It writes the list, and the bank gets the money. Visa says it earns nothing from that part.",
+   "spoken": "And who sets that price? Usually, Visa does. It writes the list, and the bank gets the money. Visa says it earns nothing from that part.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/03.02.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.038
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 8.216,
+   "words_per_s": 3.16,
+   "heard": "and who sets that price. Usually Visa does. It writes the list and the bank gets the money. Visa says it earns nothing from that part.",
+   "wer": 0.0,
+   "end_db": -89.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And the banks' side has an answer for Theo. You get paid fast, you're protected from fraud, and you get customers like Maya.",
+   "spoken": "And the banks' side has an answer for Theo. You get paid fast, you're protected from fraud, and you get customers like Maya.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/03.02.02_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.043
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.043
+    }
+   ],
+   "duration_s": 6.605,
+   "words_per_s": 3.48,
+   "heard": "And the bank's side has an answer for Theo. You get paid fast, you're protected from fraud, and you get customers like Maya.",
+   "wer": 0.0,
+   "end_db": -104.8,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Fair enough. But how do you convince a shopkeeper to hand over a piece of every sale? You start with his customers. And a mailbox.",
+   "spoken": "Fair enough. But how do you convince a shopkeeper to hand over a piece of every sale? You start with his customers. And a mailbox.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "file": "takes/03.02.03_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 8.297,
+   "words_per_s": 3.01,
+   "heard": "Fair enough. But how do you convince a shopkeeper to hand over a piece of every sale? You start with his customers and a mailbox.",
+   "wer": 0.0,
+   "end_db": -54.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Fresno, California, 1958. One morning, Bank of America drops sixty thousand credit cards in the mail. Nobody asked for them.",
+   "spoken": "Fresno, California, nineteen fifty-eight. One morning, Bank of America drops sixty thousand credit cards in the mail. Nobody asked for them.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/04.01.01_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 9.1,
+   "words_per_s": 2.2,
+   "heard": "Fresno, California 1958 one morning Bank of America drops 60,000 credit cards in the mail Nobody asked for them",
+   "wer": 0.0,
+   "end_db": -89.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Now put yourself behind the grocer's counter. Everybody walks in with the same card. You can say no, and watch them cross the street. Or you can say yes, and give up six percent.",
+   "spoken": "Now put yourself behind the grocer's counter. Everybody walks in with the same card. You can say no, and watch them cross the street. Or you can say yes, and give up six percent.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/04.01.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 11.43,
+   "words_per_s": 2.97,
+   "heard": "Now put yourself behind the grocer's counter. Everybody walks in with the same card. You can say no and watch them cross the street. Or you can say yes and give up 6%.",
+   "wer": 0.0,
+   "end_db": -77.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So the shops say yes. And the bank mails more. Over two million cards. By the next year, it has lost about twenty million dollars.",
+   "spoken": "So the shops say yes. And the bank mails more. Over two million cards. By the next year, it has lost about twenty million dollars.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/04.01.03_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 8.262,
+   "words_per_s": 3.03,
+   "heard": "So the shops say yes and the bank mails more over 2 million cards by the next year it has lost about 20 million dollars",
+   "wer": 0.0,
+   "end_db": -107.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "It turns out that if you mail people credit cards, some of them go shopping.",
+   "spoken": "It turns out that if you mail people credit cards, some of them go shopping.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/04.01.04_29.wav",
+   "take": 8,
+   "seed": 29,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    },
+    {
+     "seed": 25,
+     "wer": 0.0
+    },
+    {
+     "seed": 26,
+     "wer": 0.0
+    },
+    {
+     "seed": 27,
+     "wer": 0.0
+    },
+    {
+     "seed": 28,
+     "wer": 0.0
+    },
+    {
+     "seed": 29,
+     "wer": 0.0
+    },
+    {
+     "seed": 30,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 4.16,
+   "words_per_s": 3.61,
+   "heard": "It turns out that if you mail people credit cards, some of them go shopping.",
+   "wer": 0.0,
+   "end_db": -87.4,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "But the idea survives. Shops want the customers, customers have the card. In 1976, that card takes a new name. Visa.",
+   "spoken": "But the idea survives. Shops want the customers, customers have the card. In nineteen seventy-six, that card takes a new name. Visa.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/04.02.01_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 9.23,
+   "words_per_s": 2.28,
+   "heard": "But the idea survives. Shops want the customers. Customers have the card. In 1976, that card takes a new name, Visa.",
+   "wer": 0.0,
+   "end_db": -91.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Then the gesture gets smaller. A tag on a key ring, at the gas pump, in the nineties. A phone, in 2014. Today, in America, about three in four Visa payments made in person are taps.",
+   "spoken": "Then the gesture gets smaller. A tag on a key ring, at the gas pump, in the nineties. A phone, in twenty fourteen. Today, in America, about three in four Visa payments made in person are taps.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/04.02.02_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.081
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.054
+    }
+   ],
+   "duration_s": 12.058,
+   "words_per_s": 2.99,
+   "heard": "Then the gesture gets smaller. A tag on a key ring at the gas pump in the nineties. A phone in twenty fourteen. Today in America about three in four visa payments made in person are taps.",
+   "wer": 0.0,
+   "end_db": -100.5,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "You used to count out the bills. Now you hear a beep. It doesn't feel like anyone's paying. And for Maya, it's even better than free.",
+   "spoken": "You used to count out the bills. Now you hear a beep. It doesn't feel like anyone's paying. And for Maya, it's even better than free.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/04.02.03_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 8.11,
+   "words_per_s": 3.21,
+   "heard": "You used to count out the bills, now you hear a beep. It doesn't feel like anyone's paying, and for Maya, it's even better than free.",
+   "wer": 0.0,
+   "end_db": -108.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Watch what her bank does with Theo's money. It gives most of it away. To Maya. On average, about a dollar fifty, in points and cash back.",
+   "spoken": "Watch what her bank does with Theo's money. It gives most of it away. To Maya. On average, about a dollar fifty, in points and cash back.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/05.01.01_28.wav",
+   "take": 7,
+   "seed": 28,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.037
+    },
+    {
+     "seed": 23,
+     "wer": 0.037
+    },
+    {
+     "seed": 24,
+     "wer": 0.037
+    },
+    {
+     "seed": 25,
+     "wer": 0.0
+    },
+    {
+     "seed": 26,
+     "wer": 0.0
+    },
+    {
+     "seed": 27,
+     "wer": 0.037
+    },
+    {
+     "seed": 28,
+     "wer": 0.0
+    },
+    {
+     "seed": 29,
+     "wer": 0.0
+    },
+    {
+     "seed": 30,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 9.11,
+   "words_per_s": 2.96,
+   "heard": "Watch what her bank does with Theo's money. It gives most of it away, to Maya. On average, about a dollar fifty in points and cash back.",
+   "wer": 0.0,
+   "end_db": -40.0,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.02",
+   "speaker": "CH02",
+   "tone": "irony",
+   "text": "So I'm paying for her vacation?",
+   "spoken": "So I'm paying for her vacation?",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/05.01.02_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 1.462,
+   "words_per_s": 4.11,
+   "heard": "So I'm paying for her vacation?",
+   "wer": 0.0,
+   "end_db": -102.3,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L05.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "One coffee at a time.",
+   "spoken": "One coffee at a time.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/05.01.03_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 1.553,
+   "words_per_s": 3.22,
+   "heard": "One coffee at a time.",
+   "wer": 0.0,
+   "end_db": -79.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And if your card gives you points, that's you, up there. But it leaves the bank very little.",
+   "spoken": "And if your card gives you points, that's you, up there. But it leaves the bank very little.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/05.01.04_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 5.203,
+   "words_per_s": 3.46,
+   "heard": "And if your card gives you points, that's you up there. But it leaves the bank very little.",
+   "wer": 0.0,
+   "end_db": -63.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "At the biggest American banks, a study found, other costs ate all of it. The real profit came from lending, when people don't pay the whole bill at the end of the month.",
+   "spoken": "At the biggest American banks, a study found, other costs ate all of it. The real profit came from lending, when people don't pay the whole bill at the end of the month.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/05.01.05_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 8.88,
+   "words_per_s": 3.72,
+   "heard": "At the biggest American banks, a study found other costs ate all of it. The real profit came from lending when people don't pay the whole bill at the end of the month.",
+   "wer": 0.0,
+   "end_db": -56.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.01",
+   "speaker": "CH01",
+   "tone": "reveal",
+   "text": "Stop. Apple's hand isn't in Theo's pocket. It's in the bank's.",
+   "spoken": "Stop. Apple's hand isn't in Theo's pocket. It's in the bank's.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/05.02.01_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 4.785,
+   "words_per_s": 2.3,
+   "heard": "Stop. Apple's hand isn't in Theo's pocket. It's in the banks.",
+   "wer": 0.0,
+   "end_db": -61.7,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L05.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Think of a landlord who owns the door. Each time Maya comes in through her iPhone, the bank pays him. Fifteen cents on a hundred dollars, says the US Justice Department. Samsung and Google, it says, let banks in for free.",
+   "spoken": "Think of a landlord who owns the door. Each time Maya comes in through her iPhone, the bank pays him. Fifteen cents on a hundred dollars, says the US Justice Department. Samsung and Google, it says, let banks in for free.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/05.02.02_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 13.56,
+   "words_per_s": 3.02,
+   "heard": "Think of a landlord who owns the door. Each time Maya comes in through her iPhone, the bank pays him. Fifteen cents on a hundred dollars, says the U.S. Justice Department. Samsung and Google, it says, let banks in for free.",
+   "wer": 0.0,
+   "end_db": -62.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Nothing is added to Maya's bill. Some banks and credit unions are suing over the fee. Apple answers that it has plenty of competition. No court has settled it.",
+   "spoken": "Nothing is added to Maya's bill. Some banks and credit unions are suing over the fee. Apple answers that it has plenty of competition. No court has settled it.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/05.02.03_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 9.29,
+   "words_per_s": 3.12,
+   "heard": "Nothing is added to Maya's bill. Some banks and credit unions are suing over the fee. Apple answers that it has plenty of competition. No court has settled it.",
+   "wer": 0.0,
+   "end_db": -64.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "So that's everyone. The bank takes the most, and gives most of it back. The box comes a distant second. Visa and Apple get about the same: Visa out of Theo's fee, Apple out of the bank's slice.",
+   "spoken": "So that's everyone. The bank takes the most, and gives most of it back. The box comes a distant second. Visa and Apple get about the same: Visa out of Theo's fee, Apple out of the bank's slice.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/05.03.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.026
+    }
+   ],
+   "duration_s": 12.286,
+   "words_per_s": 3.09,
+   "heard": "So that's everyone. The bank takes the most and gives most of it back. The box comes a distant second. Visa and Apple get about the same. Visa out of Theo's fee. Apple out of the bank's slice.",
+   "wer": 0.0,
+   "end_db": -49.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Subscribe, and our detective turns the page.",
+   "spoken": "Subscribe, and our detective turns the page.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/05.03.02_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.88,
+   "words_per_s": 2.43,
+   "heard": "subscribe, and our detective turns the page.",
+   "wer": 0.0,
+   "end_db": -101.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Because Visa is a giant, and it's holding fourteen cents.",
+   "spoken": "Because Visa is a giant, and it's holding fourteen cents.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/05.03.03_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 3.459,
+   "words_per_s": 2.89,
+   "heard": "Because Visa is a giant, and it's holding 14 cents.",
+   "wer": 0.0,
+   "end_db": -83.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Picture a toll booth. A few cents a car. You'd never get rich on one car.",
+   "spoken": "Picture a toll booth. A few cents a car. You'd never get rich on one car.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/06.01.01_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 4.98,
+   "words_per_s": 3.21,
+   "heard": "Picture a toll booth. A few cents a car. You'd never get rich on one car.",
+   "wer": 0.0,
+   "end_db": -94.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Now make it the busiest road in the world. In one year, two hundred and eighty-one billion payments and withdrawals went through Visa.",
+   "spoken": "Now make it the busiest road in the world. In one year, two hundred and eighty-one billion payments and withdrawals went through Visa.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/06.01.02_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 7.484,
+   "words_per_s": 3.07,
+   "heard": "Now make it the busiest road in the world. In one year, 281 billion payments and withdrawals went through Visa.",
+   "wer": 0.0,
+   "end_db": -51.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "All its business together brought in nearly forty-six billion dollars. And once everything's paid, taxes included, about half of it is profit.",
+   "spoken": "All its business together brought in nearly forty-six billion dollars. And once everything's paid, taxes included, about half of it is profit.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/06.01.03_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 7.95,
+   "words_per_s": 2.77,
+   "heard": "All its business together brought in nearly $46 billion. And once everything's paid, taxes included, about half of it is profit.",
+   "wer": 0.0,
+   "end_db": -44.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Try that with a coffee shop.",
+   "spoken": "Try that with a coffee shop.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/06.01.04_29.wav",
+   "take": 8,
+   "seed": 29,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    },
+    {
+     "seed": 25,
+     "wer": 0.0
+    },
+    {
+     "seed": 26,
+     "wer": 0.0
+    },
+    {
+     "seed": 27,
+     "wer": 0.0
+    },
+    {
+     "seed": 28,
+     "wer": 0.0
+    },
+    {
+     "seed": 29,
+     "wer": 0.0
+    },
+    {
+     "seed": 30,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 1.429,
+   "words_per_s": 4.2,
+   "heard": "Try that with a coffee shop.",
+   "wer": 0.0,
+   "end_db": -35.1,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "At Theo's, it's the small orders that sting. Take a five-dollar coffee. With one well-known payment company, a tap costs the shop twenty-eight cents. More than five percent.",
+   "spoken": "At Theo's, it's the small orders that sting. Take a five-dollar coffee. With one well-known payment company, a tap costs the shop twenty-eight cents. More than five percent.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/06.02.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 10.79,
+   "words_per_s": 2.59,
+   "heard": "At Theo's, it's the small orders that sting. Take a $5 coffee. With one well-known payment company, a tap costs the shop 28 cents, more than 5%.",
+   "wer": 0.0,
+   "end_db": -92.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.02",
+   "speaker": "CH02",
+   "tone": "tension",
+   "text": "So I put my prices up a little.",
+   "spoken": "So I put my prices up a little.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/06.02.02_34.wav",
+   "take": 13,
+   "seed": 34,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    },
+    {
+     "seed": 25,
+     "wer": 0.0
+    },
+    {
+     "seed": 26,
+     "wer": 0.0
+    },
+    {
+     "seed": 27,
+     "wer": 0.0
+    },
+    {
+     "seed": 28,
+     "wer": 0.0
+    },
+    {
+     "seed": 29,
+     "wer": 0.0
+    },
+    {
+     "seed": 30,
+     "wer": 0.0
+    },
+    {
+     "seed": 31,
+     "wer": 0.0
+    },
+    {
+     "seed": 32,
+     "wer": 0.0
+    },
+    {
+     "seed": 33,
+     "wer": 0.0
+    },
+    {
+     "seed": 34,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.324,
+   "words_per_s": 3.44,
+   "heard": "So, I put my prices up a little.",
+   "wer": 0.0,
+   "end_db": -50.5,
+   "retake": true,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L06.02.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Careful, Theo. Look who's next in line.",
+   "spoken": "Careful, Theo. Look who's next in line.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/06.02.03_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.165,
+   "words_per_s": 3.23,
+   "heard": "Careful, Theo. Look who's next in line.",
+   "wer": 0.0,
+   "end_db": -46.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "This is Walt. He's been standing behind Maya since the first second of this film. He pays cash.",
+   "spoken": "This is Walt. He's been standing behind Maya since the first second of this film. He pays cash.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/07.01.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 5.7,
+   "words_per_s": 3.16,
+   "heard": "This is Walt. He's been standing behind Maya since the first second of this film. He pays cash.",
+   "wer": 0.0,
+   "end_db": -47.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Same coffee, same price. Maya gets points. Walt gets a coffee. And if Theo's prices carry the fee, then Walt is paying for a piece of her vacation.",
+   "spoken": "Same coffee, same price. Maya gets points. Walt gets a coffee. And if Theo's prices carry the fee, then Walt is paying for a piece of her vacation.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/07.01.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 10.426,
+   "words_per_s": 2.69,
+   "heard": "Same coffee, same price. Maya gets points. Walt gets a coffee. And if Theo's prices carry the fee, then Walt is paying for a piece of her vacation.",
+   "wer": 0.0,
+   "end_db": -32.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Economists tried to measure that, across America. Their estimate is about thirty billion dollars a year, moving from people who pay with cash or debit to people who pay with credit cards.",
+   "spoken": "Economists tried to measure that, across America. Their estimate is about thirty billion dollars a year, moving from people who pay with cash or debit to people who pay with credit cards.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/07.01.03_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.032
+    }
+   ],
+   "duration_s": 9.209,
+   "words_per_s": 3.47,
+   "heard": "Economists tried to measure that across America. Their estimate is about $30 billion a year, moving from people who pay with cash or debit to people who pay with credit cards.",
+   "wer": 0.0,
+   "end_db": -30.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It's like a round of drinks. Everybody pays the same, and only some people get change.",
+   "spoken": "It's like a round of drinks. Everybody pays the same, and only some people get change.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/07.01.04_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 4.88,
+   "words_per_s": 3.28,
+   "heard": "It's like a round of drinks. Everybody pays the same, and only some people get change.",
+   "wer": 0.0,
+   "end_db": -81.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And here come the two little voices in the detective's head.",
+   "spoken": "And here come the two little voices in the detective's head.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/07.02.01_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.88,
+   "words_per_s": 3.82,
+   "heard": "And here come the two little voices in the detective's head.",
+   "wer": 0.0,
+   "end_db": -92.7,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.02",
+   "speaker": "CH03",
+   "tone": "irony",
+   "text": "Free points! And cash costs shops money too, somebody has to count it!",
+   "spoken": "Free points! And cash costs shops money too, somebody has to count it!",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/07.02.02_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 4.892,
+   "words_per_s": 2.66,
+   "heard": "free points, and cash costs shops money too. Somebody has to count it.",
+   "wer": 0.0,
+   "end_db": -66.1,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L07.02.03",
+   "speaker": "CH04",
+   "tone": "calm",
+   "text": "True. But Walt never got to choose.",
+   "spoken": "True. But Walt never got to choose.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/07.02.03_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.541,
+   "words_per_s": 2.75,
+   "heard": "True, but Walt never got to choose.",
+   "wer": 0.0,
+   "end_db": -44.9,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L07.02.04",
+   "speaker": "CH01",
+   "tone": "reveal",
+   "text": "And nobody can say how much of the fee ends up in one cup of coffee. It depends on the shop, and on the café across the street.",
+   "spoken": "And nobody can say how much of the fee ends up in one cup of coffee. It depends on the shop, and on the cafe across the street.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/07.02.04_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 6.893,
+   "words_per_s": 4.06,
+   "heard": "And nobody can say how much of the fee ends up in one cup of coffee. It depends on the shop and on the cafe across the street.",
+   "wer": 0.0,
+   "end_db": -31.3,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L08.01.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Now make the same tap in Paris. In the European Union, the bank's slice on a personal credit card can't go over thirty cents on a hundred. Same beep, much smaller bite.",
+   "spoken": "Now make the same tap in Paris. In the European Union, the bank's slice on a personal credit card can't go over thirty cents on a hundred. Same beep, much smaller bite.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/08.01.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 10.57,
+   "words_per_s": 3.03,
+   "heard": "Now make the same tap in Paris. In the European Union, the banks slice on a personal credit card, can't go over 30 cents on a hundred. Same beep, much smaller bite.",
+   "wer": 0.0,
+   "end_db": -37.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In America, a deal between the shops, Visa and Mastercard is waiting for a judge. It would trim the fee a little. And for the first time, it would let shops refuse some of the expensive cards.",
+   "spoken": "In America, a deal between the shops, Visa and Mastercard is waiting for a judge. It would trim the fee a little. And for the first time, it would let shops refuse some of the expensive cards.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "file": "takes/08.01.02_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 10.922,
+   "words_per_s": 3.39,
+   "heard": "In America, a deal between the shops, Visa and MasterCard is waiting for a judge. It would trim the fee a little, and for the first time, it would let shops refuse some of the expensive cards.",
+   "wer": 0.0,
+   "end_db": -88.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "So one day, you tap your favorite card, the one with all the points. And Theo says...",
+   "spoken": "So one day, you tap your favorite card, the one with all the points. And Theo says...",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/08.01.03_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 4.96,
+   "words_per_s": 3.43,
+   "heard": "So one day, you tap your favorite card, the one with all the points, and Theo says...",
+   "wer": 0.0,
+   "end_db": -80.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.04",
+   "speaker": "CH02",
+   "tone": "irony",
+   "text": "Not that one.",
+   "spoken": "Not that one.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/08.01.04_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 0.769,
+   "words_per_s": 3.9,
+   "heard": "not that one.",
+   "wer": 0.0,
+   "end_db": -30.9,
+   "retake": true,
+   "status": "ok",
+   "pitch_semitones": 0.68
+  },
+  {
+   "id": "L09.01.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So, who takes a cut when you tap to pay?",
+   "spoken": "So, who takes a cut when you tap to pay?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "file": "takes/09.01.01_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 2.679,
+   "words_per_s": 3.73,
+   "heard": "So, who takes a cut when you tap to pay?",
+   "wer": 0.0,
+   "end_db": -81.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Maya's bank takes the most, and hands most of it to Maya. The box on the counter takes its twenty to forty cents. Visa and Apple get a few cents each: Visa out of Theo's fee, Apple out of the bank's piece.",
+   "spoken": "Maya's bank takes the most, and hands most of it to Maya. The box on the counter takes its twenty to forty cents. Visa and Apple get a few cents each: Visa out of Theo's fee, Apple out of the bank's piece.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/09.01.02_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 13.397,
+   "words_per_s": 3.13,
+   "heard": "Maya's bank takes the most and hands most of it to Maya. The box on the counter takes its 20 to 40 cents. Visa and Apple get a few cents each. Visa out of Theo's fee. Apple out of the bank's piece.",
+   "wer": 0.0,
+   "end_db": -37.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "But the real surprise is who pays. Theo, every time a card comes out. And sometimes Walt, who never tapped anything.",
+   "spoken": "But the real surprise is who pays. Theo, every time a card comes out. And sometimes Walt, who never tapped anything.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "file": "takes/09.01.03_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 8.32,
+   "words_per_s": 2.52,
+   "heard": "But the real surprise is who pays Theo every time a card comes out and sometimes Walt who never tapped anything.",
+   "wer": 0.0,
+   "end_db": -102.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Next morning, same counter. Maya taps. And this time, she hears the bite.",
+   "spoken": "Next morning, same counter. Maya taps. And this time, she hears the bite.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "file": "takes/09.02.01_22.wav",
+   "take": 1,
+   "seed": 22,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 5.393,
+   "words_per_s": 2.41,
+   "heard": "Next morning, same counter. Maya taps. And this time, she hears the bite.",
+   "wer": 0.0,
+   "end_db": -43.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "So she buys Walt a coffee. With her points, it's almost on Theo.",
+   "spoken": "So she buys Walt a coffee. With her points, it's almost on Theo.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "file": "takes/09.02.02_23.wav",
+   "take": 2,
+   "seed": 23,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 3.68,
+   "words_per_s": 3.53,
+   "heard": "so she buys Walt a coffee with her points. It's almost on Theo.",
+   "wer": 0.0,
+   "end_db": -100.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "What does your card give you back? Tell me in the comments. Now you know where it comes from.",
+   "spoken": "What does your card give you back? Tell me in the comments. Now you know where it comes from.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "file": "takes/09.02.03_24.wav",
+   "take": 3,
+   "seed": 24,
+   "candidates": [
+    {
+     "seed": 22,
+     "wer": 0.0
+    },
+    {
+     "seed": 23,
+     "wer": 0.0
+    },
+    {
+     "seed": 24,
+     "wer": 0.0
+    }
+   ],
+   "duration_s": 5.304,
+   "words_per_s": 3.58,
+   "heard": "What does your card give you back? Tell me in the comments. Now you know where it comes from.",
+   "wer": 0.0,
+   "end_db": -26.2,
+   "retake": false,
+   "status": "ok"
+  }
+ ]
+}

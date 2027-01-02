@@ -13,6 +13,8 @@ Install (tested): venv Python 3.13 with `uv`; `torch==2.11.* torchaudio==2.11.*`
 
 Measured here (4 CPU): `bf16` 1.4 to 2.3 s of computing per second of voice, `f32` 3.2 on the same batch; only on a CPU with `amx_bf16` (`lscpu`). Shards 0/4 to 3/4 at the same time, `THREADS=1`: about a minute for the film.
 
+Times of the words (2027-01-02): figures are timed from the reading in letters (`check.py`); after a silence, a word starts where the sound starts again (`snap` in `place.py`): Whisper put it up to 0.25 s late.
+
 # 014, the animatic (session 3, 2027-01-01)
 `plan.mjs` is the only master: 95 shots, camera, passages, actions, sounds. Everything else reads it.
 
