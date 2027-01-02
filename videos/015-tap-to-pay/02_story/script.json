@@ -1,0 +1,1409 @@
+{
+ "video": "015-tap-to-pay",
+ "version": 1,
+ "locked": false,
+ "sections": [
+  {
+   "id": "S01",
+   "title": "The missing corner",
+   "blocks": [
+    {
+     "id": "B01.01",
+     "context": "One beep",
+     "where": "Theo's small café, morning rush, steam and low sun",
+     "who": [
+      "NARRATOR",
+      "CH02",
+      "CH05",
+      "CH06"
+     ],
+     "intent": "changes: a payment that looked whole arrives with a piece missing | feel: quick, warm, then a small shock | next: where is the rest? | mascot: a customer reading a newspaper at the window, round glasses above the page; lowers it at the word \"rest\"",
+     "recon": true,
+     "hook": true,
+     "silence_s": 0.5,
+     "show": [
+      {
+       "text": "from the first picture: a tray with a tower of coffees slides to the edge of the counter, the till reads $100; Maya taps her phone on the terminal, one-handed; behind her, Walt, coins in his palm",
+       "facts": [
+        "F012"
+       ]
+      },
+      {
+       "text": "LINK on the beep, a $100 bill jumps out of the phone and dives into the terminal; we dive with it; it comes out on Theo's side with a corner bitten off: $97.64",
+       "facts": [
+        "F012"
+       ]
+      },
+      {
+       "text": "Theo lifts the bill to the light and looks at us through the hole",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "steam, cups, one clean beep, a small crisp bite"
+     ],
+     "lines": [
+      {
+       "id": "L01.01.01",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "Coffee for the whole office. A hundred dollars. Maya taps her phone, and it's paid.",
+       "facts": [
+        "F012"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L01.01.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "But Theo, behind the counter, gets ninety-seven dollars and sixty-four cents.",
+       "facts": [
+        "F012"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L01.01.03",
+       "speaker": "CH02",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Hey. Where's the rest?",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      }
+     ]
+    },
+    {
+     "id": "B01.02",
+     "context": "Four suspects",
+     "where": "the same counter; then the notebook, full screen",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02",
+      "CH05"
+     ],
+     "intent": "changes: a missing corner becomes an investigation with four names | feel: caught, curious | next: which one has it? | mascot: detective; folds his newspaper, puts on his hat, glint on one lens in silence, writes \"Who takes a cut?\"; the page turns",
+     "recon": true,
+     "hook": true,
+     "silence_s": 1.2,
+     "show": [
+      {
+       "text": "Theo and Maya turn into pencil lines, the bill keeps its colour; label: US average, Visa and Mastercard credit cards, 2025",
+       "facts": [
+        "F001"
+       ]
+      },
+      {
+       "text": "four objects light up one by one: the phone, the card inside it, a bank far behind the window, the box on the counter; each hides something behind its back",
+       "facts": []
+      },
+      {
+       "text": "LINK the page turns and its hole has the shape of the missing corner; we go through it",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "pencil, four small notes, pen, page"
+     ],
+     "lines": [
+      {
+       "id": "L01.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The people here are invented. The missing money is real. It's the American average, on a credit card.",
+       "facts": [
+        "F001"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L01.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Two dollars and thirty-six cents, gone in one beep. And there are four suspects. Apple, on the phone. Visa, on the card. Maya's bank, behind it. And the little box on the counter.",
+       "facts": [
+        "F001"
+       ],
+       "keywords": [],
+       "words": 33
+      },
+      {
+       "id": "L01.02.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So who takes a cut when you tap to pay?",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "title": "Inside the beep",
+   "blocks": [
+    {
+     "id": "B02.01",
+     "context": "The question that travels",
+     "where": "inside the terminal, then a wire over the city at night speed, then a bank",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH05"
+     ],
+     "intent": "changes: the tap stops being magic and becomes a question with an answer | feel: speed, wonder | next: who charges for the trip? | mascot: postman on a bicycle, carries the question along the wire, out of breath, wink at the bank's door",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the beep becomes an envelope marked \"Can Maya pay?\"; it runs from the box, along a road with a Visa sign, to a bank door; a hatch opens, a thumb goes up, the envelope runs back",
+       "facts": []
+      },
+      {
+       "text": "at the café nobody has moved: a drop of milk is still falling",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "bicycle bell, wind, hatch, then the beep finishes"
+     ],
+     "lines": [
+      {
+       "id": "L02.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Slow down that beep, and you hear a question. Can Maya pay for this?",
+       "facts": [],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L02.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The box on the counter asks it. It belongs to the shop's payment company. Visa carries the question, like a road. And at the end of the road, somebody has to say yes.",
+       "facts": [],
+       "keywords": [],
+       "words": 33
+      },
+      {
+       "id": "L02.01.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's Maya's bank. The one that gave her the card. Visa says it doesn't give out cards itself, or lend anyone money.",
+       "facts": [
+        "F009"
+       ],
+       "keywords": [],
+       "words": 22
+      }
+     ]
+    },
+    {
+     "id": "B02.02",
+     "context": "The pizza",
+     "where": "the café door, a delivery box on the counter; then a notebook page",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02"
+     ],
+     "intent": "changes: one missing amount becomes several slices | feel: amused, indignant for Theo | next: who has the big slice? | mascot: pizza delivery man, sauce on his chin, looks away when Theo opens the box",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "Theo opens a pizza box: one piece is gone; on the notebook, the missing piece is cut again into slices of different sizes, no names yet",
+       "facts": [
+        "F002"
+       ]
+      },
+      {
+       "text": "label: image only, the sizes change from card to card",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "cardboard, a guilty swallow"
+     ],
+     "lines": [
+      {
+       "id": "L02.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Now imagine ordering a pizza, and it arrives with a piece missing. You'd blame the delivery guy. But here, several people had a bite on the way.",
+       "facts": [
+        "F002"
+       ],
+       "keywords": [],
+       "words": 27
+      },
+      {
+       "id": "L02.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "All of it together is the fee. The shop pays it, out of the sale. And Maya usually never sees it. And the bites aren't the same size.",
+       "facts": [],
+       "keywords": [],
+       "words": 28
+      },
+      {
+       "id": "L02.02.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Most people would point at Visa. Or at Apple. Let's open their hands.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "title": "The biggest slice",
+   "blocks": [
+    {
+     "id": "B03.01",
+     "context": "Open your hands",
+     "where": "a line-up wall with height marks, hard light",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02"
+     ],
+     "intent": "changes: PEAK 1, the culprit is the one on the customer's side | feel: surprise, a laugh | next: why would the shop pay her bank? | mascot: detective, walks along the line-up, asks each hand to open",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Visa's hand opens: a few coins, 14 cents; the box's hand: a little more, no figure",
+       "facts": [
+        "F004"
+       ]
+      },
+      {
+       "text": "the bank tries to leave on tiptoe; its coat bursts and coins flood the floor up to the detective's knees: about $1.80",
+       "facts": [
+        "F014"
+       ]
+      },
+      {
+       "text": "Theo points at it, at himself, at Maya",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "one coin, two coins, then an avalanche; the music comes up"
+     ],
+     "lines": [
+      {
+       "id": "L03.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Visa first. About fourteen cents. That's it. The box on the counter keeps a bit more.",
+       "facts": [
+        "F004"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L03.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the biggest slice, about a dollar eighty, goes to Maya's own bank.",
+       "facts": [
+        "F014"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L03.01.03",
+       "speaker": "CH02",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Her bank? I've never even met her bank!",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L03.01.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "No. But you pay it every time she's thirsty.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      }
+     ]
+    },
+    {
+     "id": "B03.02",
+     "context": "Who writes the price",
+     "where": "a printing room, a long paper table coming out of a press",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02"
+     ],
+     "intent": "changes: the bank's part has an author | feel: suspicion, then fairness | next: how did shops ever accept this? | mascot: printer with ink on his nose, holds up the sheet, reads it twice",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the press stamps a price list; a Visa stamp on top; the line of the premium card is longer than the line of the basic card",
+       "facts": [
+        "F055"
+       ]
+      },
+      {
+       "text": "two labels of the same size: \"Visa: we earn nothing from it\" and \"The banks' side: shops get speed, security and customers\"",
+       "facts": [
+        "F029",
+        "F030"
+       ]
+      }
+     ],
+     "sound": [
+      "press, stamp"
+     ],
+     "lines": [
+      {
+       "id": "L03.02.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "And who sets that price? Usually, Visa does. It writes the list, and the bank gets the money. Visa says it earns nothing from that part.",
+       "facts": [
+        "F029"
+       ],
+       "keywords": [],
+       "words": 26
+      },
+      {
+       "id": "L03.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the banks' side has an answer for Theo. You get paid fast, you're protected from fraud, and you get customers like Maya.",
+       "facts": [
+        "F030"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L03.02.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "Fair enough. But how do you convince a shopkeeper to hand over a piece of every sale? You start with his customers. And a mailbox.",
+       "facts": [],
+       "keywords": [],
+       "words": 25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "title": "Sixty thousand envelopes",
+   "blocks": [
+    {
+     "id": "B04.01",
+     "context": "Fresno",
+     "where": "Fresno, California, September 1958, blue morning, a street of mailboxes",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "changes: PEAK 2, the machine starts as a mass mailing that nearly sinks its maker | feel: delight, then the fall | next: why didn't it stop there? | mascot: postman of 1958, buried under envelopes, only his glasses stick out",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the sky of Fresno rains envelopes; every mailbox coughs up a card; label: Bank of America, 60,000 cards, 1958",
+       "facts": [
+        "F048"
+       ]
+      },
+      {
+       "text": "a grocer, arms folded; ten customers in a row hold up the same card; he unfolds his arms",
+       "facts": []
+      },
+      {
+       "text": "one year later: the bank's floor gives way under a pile of unpaid bills: $20 million",
+       "facts": [
+        "F050"
+       ]
+      }
+     ],
+     "sound": [
+      "a flutter that becomes a storm, mailbox lids, then a long wooden crack"
+     ],
+     "lines": [
+      {
+       "id": "L04.01.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Fresno, California, 1958. One morning, Bank of America drops sixty thousand credit cards in the mail. Nobody asked for them.",
+       "facts": [
+        "F048"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L04.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Now put yourself behind the grocer's counter. Everybody walks in with the same card. You can say no, and watch them cross the street. Or you can say yes, and give up six percent.",
+       "facts": [
+        "F049"
+       ],
+       "keywords": [],
+       "words": 34
+      },
+      {
+       "id": "L04.01.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "So the shops say yes. And the bank mails more. Over two million cards. By the next year, it has lost about twenty million dollars.",
+       "facts": [
+        "F050"
+       ],
+       "keywords": [],
+       "words": 25
+      },
+      {
+       "id": "L04.01.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It turns out that if you mail credit cards to strangers, some of them go shopping.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    },
+    {
+     "id": "B04.02",
+     "context": "From paper to air",
+     "where": "one counter that travels through the years without a cut",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH05"
+     ],
+     "intent": "changes: the gesture shrinks to nothing, the fee stays | feel: a smooth ride, then a doubt | next: what does the bank do with all that? | mascot: the customer of each period, changes hat three times, same glasses, wink at the last one",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the card on the counter changes its name to VISA, 1976; a key-ring tag at a petrol pump, 1997; a phone, 2014; the same small corner leaves the bill each time",
+       "facts": [
+        "F051",
+        "F052",
+        "F054"
+       ]
+      },
+      {
+       "text": "LINK the last phone is Maya's; her screen shows a shower of points",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "paper, till, pump, beep: each shorter than the one before"
+     ],
+     "lines": [
+      {
+       "id": "L04.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "But the idea survives. Shops want the customers, customers have the card. In 1976, that card takes a new name. Visa.",
+       "facts": [
+        "F051"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L04.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then the gesture gets smaller. A tag on a key ring, at the gas pump, in the nineties. A phone, in 2014. Today, in America, about three in four Visa payments made in person are taps.",
+       "facts": [
+        "F052",
+        "F054",
+        "F008"
+       ],
+       "keywords": [],
+       "words": 36
+      },
+      {
+       "id": "L04.02.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "You used to count out the bills. Now you hear a beep. It doesn't feel like anyone's paying. And for Maya, it's even better than free.",
+       "facts": [],
+       "keywords": [],
+       "words": 26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "title": "The bank gives it back",
+   "blocks": [
+    {
+     "id": "B05.01",
+     "context": "Points",
+     "where": "Maya's bank, a grand hall; a back door on the street",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02",
+      "CH05"
+     ],
+     "intent": "changes: PEAK 3, the villain of chapter 3 hands most of the loot to the customer | feel: laughing disbelief, then \"wait, that's me\" | next: what does the bank live on? | mascot: bank guard at the back door, watches the coins go out, scratches his head",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the bank drags the coins in by the front door and pours them out by the back door, straight into Maya's bag: $1.40 to $1.57 on $100; the bag inflates like a balloon and lifts her off the ground, a plane ticket between her teeth",
+       "facts": [
+        "F017"
+       ]
+      },
+      {
+       "text": "Theo, at the front door, recognises his own coins",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "coins in, coins out, a balloon stretching; music up"
+     ],
+     "lines": [
+      {
+       "id": "L05.01.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Watch what her bank does with Theo's money. It gives most of it away. To Maya. On average, about a dollar fifty, in points and cash back.",
+       "facts": [
+        "F017"
+       ],
+       "keywords": [],
+       "words": 27
+      },
+      {
+       "id": "L05.01.02",
+       "speaker": "CH02",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "So I'm paying for her vacation?",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L05.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "One coffee at a time.",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L05.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And if your card gives you points, that's you, up there. The bank keeps maybe thirty to fifty cents, before its own costs.",
+       "facts": [
+        "F059"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L05.01.05",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "For the biggest American banks, the payment itself even lost a little money, in a study of their cards. Most of the profit came from lending, when people don't pay the whole bill at the end of the month.",
+       "facts": [
+        "F041",
+        "F040"
+       ],
+       "keywords": [],
+       "words": 39
+      }
+     ]
+    },
+    {
+     "id": "B05.02",
+     "context": "The landlord of the door",
+     "where": "the café again, the second of the tap",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH05"
+     ],
+     "intent": "changes: the fourth suspect is paid, but by another suspect | feel: the click of a hidden thing | next: and Visa, with its tiny coins? | mascot: TIME STOP; steps out of the queue as a customer, walks around the frozen phone, lifts a tiny door in it, speaks to camera, goes back, wink, restart",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "TIME STOP: colours fade except him, the phone and one thread of light from the phone to the bank; 15 cents slide along it",
+       "facts": [
+        "F005"
+       ]
+      },
+      {
+       "text": "restart; two labels of the same size: \"US Justice Department, 2024\" and \"Apple, in court: Apple Pay has many competitors\"",
+       "facts": [
+        "F005",
+        "F021"
+       ]
+      }
+     ],
+     "sound": [
+      "clear stop of the background, then clear restart"
+     ],
+     "beats": [
+      {
+       "line": "L05.02.01",
+       "action": "time stop, speech to camera, 7 s at most"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.02.01",
+       "speaker": "CH01",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Stop. Apple's hand isn't in Theo's pocket. It's in the bank's.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L05.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Think of a landlord who owns the door. Each time Maya comes in through her iPhone, the bank pays him. Fifteen cents on a hundred dollars, says the US Justice Department. Samsung and Google, it says, let banks in for free.",
+       "facts": [
+        "F005",
+        "F006"
+       ],
+       "keywords": [],
+       "words": 41
+      },
+      {
+       "id": "L05.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nothing is added to Maya's bill. And other apps can now open that door, if they pay Apple too. Some banks and credit unions are suing over the fee. Apple answers that it has plenty of competition. No court has settled it.",
+       "facts": [
+        "F023",
+        "F026",
+        "F010",
+        "F021"
+       ],
+       "keywords": [],
+       "words": 42
+      }
+     ]
+    },
+    {
+     "id": "B05.03",
+     "context": "First answer",
+     "where": "the notebook, a double page",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "changes: all four hands are open, one does not add up | feel: satisfied, then hungry again | next: how can 14 cents make a giant? | mascot: detective, pins four coins on the page, holds the corner of the next page, points at the button",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the page: bank, the biggest pile, with an arrow to Maya; box; Visa; Apple, paid by the bank",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "four pins, a page half turned"
+     ],
+     "beats": [
+      {
+       "line": "L05.03.02",
+       "action": "the only call to subscribe, 5 s at most"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.03.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "So that's everyone. The bank takes the most, and gives most of it back. The box, Visa and Apple take the small change.",
+       "facts": [],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L05.03.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Subscribe, and our detective turns the page.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L05.03.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "Because one of them is a giant, and it's holding fourteen cents.",
+       "facts": [
+        "F004"
+       ],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "title": "The small toll",
+   "blocks": [
+    {
+     "id": "B06.01",
+     "context": "The busiest road",
+     "where": "a toll booth on a road as wide as a continent, night, rivers of lights",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "changes: PEAK 4, the smallest slice makes the biggest machine | feel: vertigo | next: so who is really out of pocket? | mascot: toll collector in the booth, catches one coin, then ten, then is swept off by the wave",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "one car, one coin in a tin cup; the camera rises and does not stop: the road covers the Earth, every light is a payment; the tin cup overflows and becomes a sea",
+       "facts": []
+      },
+      {
+       "text": "label: Visa, whole world, its 2026 financial year: 281 billion transactions, $45.9 billion",
+       "facts": [
+        "F031",
+        "F007"
+       ]
+      }
+     ],
+     "sound": [
+      "one coin, a pause, then a rain of coins that turns into surf; the biggest surge of music in the film"
+     ],
+     "lines": [
+      {
+       "id": "L06.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Picture a toll booth. A few cents a car. You'd never get rich on one car.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L06.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Now make it the busiest road in the world. In one year, two hundred and eighty-one billion payments and withdrawals went through Visa. All its business together comes to about sixteen cents each time.",
+       "facts": [
+        "F031",
+        "F032"
+       ],
+       "keywords": [],
+       "words": 34
+      },
+      {
+       "id": "L06.01.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's nearly forty-six billion dollars. And once everything's paid, taxes included, about half of it is profit.",
+       "facts": [
+        "F007",
+        "F034"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L06.01.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Try that with a coffee shop.",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      }
+     ]
+    },
+    {
+     "id": "B06.02",
+     "context": "The five-dollar coffee",
+     "where": "Theo's counter, mid-morning, one small cup",
+     "who": [
+      "NARRATOR",
+      "CH02",
+      "CH01"
+     ],
+     "intent": "changes: the small change is not small for everybody | feel: back to earth, tender, funny | next: what can Theo do about it? | mascot: a mouse in round glasses beside the sugar, nibbles the edge of a biscuit in time with the coin",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "a $5 coffee; the box bites off 28 cents, label: one payment company's price, basic plan; Theo looks at the cup, then at the sugar he was about to offer, and puts one back",
+       "facts": [
+        "F058"
+       ]
+      }
+     ],
+     "sound": [
+      "a tiny bite, a sugar cube returned to its bowl"
+     ],
+     "lines": [
+      {
+       "id": "L06.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "At Theo's, it's the small orders that sting. Take a five-dollar coffee. With one well-known payment company, a tap costs the shop twenty-eight cents. More than five percent.",
+       "facts": [
+        "F058"
+       ],
+       "keywords": [],
+       "words": 28
+      },
+      {
+       "id": "L06.02.02",
+       "speaker": "CH02",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "So I put my prices up a little.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L06.02.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "Careful, Theo. Look who's next in line.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "title": "The man behind her",
+   "blocks": [
+    {
+     "id": "B07.01",
+     "context": "Same coffee",
+     "where": "the queue of the opening, same frame, this time the picture follows Walt",
+     "who": [
+      "NARRATOR",
+      "CH02",
+      "CH05",
+      "CH06",
+      "CH01"
+     ],
+     "intent": "changes: PEAK 5, the person who pays the points was in the first shot | feel: a small punch, then thinking of one's own card | next: is that fair? | mascot: a pigeon in round glasses on the window sill, looks at Maya, at Walt, at the viewer",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "the first shot of the film again, but the focus goes past Maya to Walt, who has been there all along, coins in his palm",
+       "facts": []
+      },
+      {
+       "text": "Walt pays the same price in cash; from Maya's balloon bag a thread runs back to his pocket and pulls out a coin",
+       "facts": [
+        "F038"
+       ]
+      },
+      {
+       "text": "the thread multiplies over the whole country: label: economists' estimate, about $30 billion a year",
+       "facts": [
+        "F036"
+       ]
+      }
+     ],
+     "sound": [
+      "the opening beep, then the music drops out; coins counted one by one"
+     ],
+     "lines": [
+      {
+       "id": "L07.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "This is Walt. He's been standing behind Maya since the first second of this film. He pays cash.",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L07.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Same coffee, same price. Maya gets points. Walt gets a coffee. And if Theo's prices carry the fee, then Walt is paying for a piece of her vacation.",
+       "facts": [
+        "F038"
+       ],
+       "keywords": [],
+       "words": 28
+      },
+      {
+       "id": "L07.01.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Economists tried to measure that, across America. Their estimate is about thirty billion dollars a year, moving from people who pay with cash or debit to people who pay with credit cards.",
+       "facts": [
+        "F036"
+       ],
+       "keywords": [],
+       "words": 32
+      },
+      {
+       "id": "L07.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's like a round of drinks. Everybody pays the same, and only some people get change.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    },
+    {
+     "id": "B07.02",
+     "context": "The two spirits",
+     "where": "the detective's table in the closed café, one lamp, chairs turned over",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH03",
+      "CH04"
+     ],
+     "intent": "changes: the viewer's defence is heard, and the limit of the estimate is said | feel: one's own doubt, then clear ground | next: could it work another way? | mascot: detective between the two, stirs a cold coffee, writes two lines and concludes",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the cunning spirit surfs on a loyalty card; the fair one puts a coin and a card on its scales",
+       "facts": []
+      },
+      {
+       "text": "the page: two lines: \"the fee: known\" and \"how much reaches the price: depends on the shop\"",
+       "facts": [
+        "F039"
+       ]
+      }
+     ],
+     "sound": [
+      "two small, distinct whooshes; pen"
+     ],
+     "lines": [
+      {
+       "id": "L07.02.01",
+       "speaker": "CH03",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Free points! And cash costs shops money too, somebody has to count it!",
+       "facts": [
+        "F030"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L07.02.02",
+       "speaker": "CH04",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "True. But Walt never got to choose.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L07.02.03",
+       "speaker": "CH01",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And nobody can say how much of the fee ends up in one cup of coffee. It depends on the shop, and on the café across the street.",
+       "facts": [
+        "F039"
+       ],
+       "keywords": [],
+       "words": 28
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "title": "Two ways out",
+   "blocks": [
+    {
+     "id": "B08.01",
+     "context": "The same tap in Paris",
+     "where": "a café terrace in Paris; then a courtroom with an empty verdict sheet",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02",
+      "CH05"
+     ],
+     "intent": "changes: PEAK 6, the slice is a choice, and the viewer's own card may be refused one day | feel: surprise, then a personal alarm | next: so what is the answer? | mascot: Paris waiter with a tray, holds up three tiny coins, then a court usher asleep on his feet",
+     "recon": true,
+     "hook": false,
+     "silence_s": 0.8,
+     "show": [
+      {
+       "text": "the same tap, the same beep; the bank's big coat shrinks to a child's size: 30 cents at most on $100",
+       "facts": [
+        "F042"
+       ]
+      },
+      {
+       "text": "LINK the waiter's tray becomes the judge's bench; Maya holds out her gold card, Theo's hand comes up, palm open: NO; freeze, label: not decided on 2 January 2027",
+       "facts": [
+        "F011",
+        "F046"
+       ]
+      }
+     ],
+     "sound": [
+      "accordion for two seconds only, cut dead by a gavel that does not fall"
+     ],
+     "lines": [
+      {
+       "id": "L08.01.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Now make the same tap in Paris. In the European Union, the bank's slice on a personal credit card can't go over thirty cents on a hundred. Same beep, much smaller bite.",
+       "facts": [
+        "F042"
+       ],
+       "keywords": [],
+       "words": 32
+      },
+      {
+       "id": "L08.01.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "In America, a deal between the shops, Visa and Mastercard is waiting for a judge. It would trim the fee a little. And for the first time, it would let shops refuse some of the expensive cards.",
+       "facts": [
+        "F011",
+        "F045",
+        "F046"
+       ],
+       "keywords": [],
+       "words": 37
+      },
+      {
+       "id": "L08.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "So one day, you tap your favorite card, the one with all the points. And Theo says...",
+       "facts": [],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L08.01.04",
+       "speaker": "CH02",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Not that one.",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "title": "The whole hundred",
+   "blocks": [
+    {
+     "id": "B09.01",
+     "context": "The answer",
+     "where": "Theo's counter, closing time; the $100 bill rebuilt like a puzzle",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02",
+      "CH05",
+      "CH06"
+     ],
+     "intent": "changes: the question of the title gets its full answer | feel: everything falls into place | next: and my own card? | mascot: detective, puts the pieces back one by one, circles the missing corner in the notebook",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the torn bill on the counter, $97.64; the pieces come back in order: the bank's, with Maya's bag on it; the box's; Visa's sliver; a crumb of the bank's piece goes to Apple",
+       "facts": [
+        "F012"
+       ]
+      },
+      {
+       "text": "the corner is whole; on its back, small, the faces of Theo and Walt",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "paper pieces, one by one, then quiet"
+     ],
+     "lines": [
+      {
+       "id": "L09.01.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So, who takes a cut when you tap to pay?",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L09.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Maya's bank takes the most, and hands most of it to Maya. Apple gets a crumb of the bank's piece. Visa takes a few cents, from almost everywhere. And the box on the counter takes the rest.",
+       "facts": [],
+       "keywords": [],
+       "words": 37
+      },
+      {
+       "id": "L09.01.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "But the real surprise is who pays. Theo, every time a card comes out. And sometimes Walt, who never tapped anything.",
+       "facts": [],
+       "keywords": [],
+       "words": 21
+      }
+     ]
+    },
+    {
+     "id": "B09.02",
+     "context": "One more beep",
+     "where": "the café the next morning, the frame of the first shot",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02",
+      "CH05",
+      "CH06"
+     ],
+     "intent": "changes: the same gesture is no longer invisible | feel: a smile, the wish to look at one's own card | next: the next film | mascot: customer at the window, folds his newspaper, tips his hat, last wink; then only his empty chair",
+     "recon": true,
+     "hook": false,
+     "silence_s": 8.0,
+     "show": [
+      {
+       "text": "Maya taps; the bite is heard, and this time she hears it too; she looks at Walt, and pays for his coffee",
+       "facts": []
+      },
+      {
+       "text": "Walt looks at his coins, puts them in Theo's tip jar; Theo counts: nobody takes a bite out of it",
+       "facts": []
+      },
+      {
+       "text": "END SCREEN, the closing silence, no voice, no new information: the café empties, steam, the window leaves room for two films",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "the beep, the small bite, coins in a glass jar; then the joyful music alone"
+     ],
+     "lines": [
+      {
+       "id": "L09.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Next morning, same counter. Maya taps. And this time, she hears the bite.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L09.02.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "So she buys Walt a coffee. With her points, it's almost on Theo.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L09.02.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "What does your card give you back? Tell me in the comments. Now you know where it comes from.",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "words": 1222,
+  "dialogue_share": 0.072,
+  "est_duration_s": 475.25,
+  "wpm_used": 160
+ }
+}

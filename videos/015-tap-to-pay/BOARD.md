@@ -1,7 +1,7 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 2, script (card `2_script.md`, steps 1 to 3, this video only). Waiting for: the script session. Then: reader in a separate session, corrections, Franco (V2).
+**Now**: step 2, script v1 written (steps 1 to 3 of the card), not read yet. Waiting for: central, which opens the reader (`2b_reader.md`, pack `02_story/reader_pack.md`). Then: corrections, Franco (V2).
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
@@ -9,7 +9,7 @@ Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`
 |---|---|---|---|---|---|
 | Central | `session_01Cw13LcsJo6DR2vAujn9iye` | open | 12 | | started 2027-01-02 18:09 UTC |
 | 1 Full research | 015 · 1 Research (`session_01Cw13LdKWt83Uj6KqGxTjog`) | **accepted** | 8 | not shown to central | about 8 min |
-| 2 Script + reader | 015 · 2 Script | in progress | 10 | | |
+| 2 Script + reader | 015 · 2 Script (`session_01Cw13LdCsXB7rWB93vjSfy6`) | script v1 delivered, reader to open | 10 | not shown to the session | |
 | 3 Voice | | todo | 6 | | |
 | 4 Sample 5 s, film sheet, hook, parts | | todo | 30 | | |
 | 5 Blocks, about 4 | | todo | 64 | | |
@@ -91,10 +91,13 @@ For the script:
 - Length 8 to 10 min: 1,200 to 1,500 words. 014 was weaker after minute 3: put the work there.
 
 ## Last hand-off
-From the research session to central, 2027-01-02.
-Done: `01_research/facts.json` v2 (59 facts, 31 sources), six new calculations in `calc/`, this board. Checked with `wd-research verify`: every quote is in its source copy. Source copies on Drive, `videos/015-tap-to-pay/sources/`.
-Not done or uncertain: independent counter-check (central); nothing public from Apple on the fee itself; "shops pay Apple nothing" rests on a press article (F024); 6% in 1958 on a secondary source (F049); US debit cap struck down in court but not known to be in effect (F044): best left out.
-Retest on the day the script is approved and before publishing: F010, F011, F044.
-The next session must know: most amounts are averages or estimates; attribute the Apple figures; the best line is peak 2 then peak 3, they answer each other.
-Must not change: title, thumbnail E, $100 and $97.64 in the first seconds.
+From the script session to central, 2027-01-02.
+Done: `02_story/script.md` v1, `script.json`, `script_fr.md`, `reader_pack.md`, `03_cast/cast.json`. Checked: the converter accepts it; `wd-reading` passes at 150 words a minute (1,222 words, 9 questions, 3 in the first minute); `wd-validate video` has no file error.
+Length: about 8:25 with silences (estimate). Peaks: 1:32, 2:21, then four after minute 3: 3:34, 5:09, 5:56, 6:55; listed at the top of the script. If the voice is slower or faster they move: check again after step 3.
+Facts used in the voice that central has traced but **not reopened**: F002, F009, F021, F026, F029, F030, F038, F039, F042, F045, F051, F052, F054; our calculations on accepted sources: F032, F058, F059. On screen only: F055. Most exposed: F042 (peak 6), F038 (peak 5), F029.
+Without a fact id: B02.01, the question that goes from the terminal to the bank and comes back. Common knowledge of how a card works, no source in `facts.json`: central adds one, or accepts it.
+Not done or uncertain: films of Mogulnomics and Vox not seen (YouTube refuses this machine); so what they already say was not compared. `wd-validate video` still shows four old v3 criteria below target, none of them in the v4 card: dialogue share 7 % (S2), 140 s without a line marked "relaunch" after 5:35 (S4; peaks 5 and 6 are in it), hook not approved yet (S7), length under 10 min (T2r). K1: F020, F021, F022, F025 have no verdict; of these only F021 is used.
+The next session must know: Walt must be visible behind Maya from the first shot (peak 5). Maya and Walt never speak (no female voice needed). They are new, to design with the film sheet; Theo to bring into `cinema_v6`.
+Retest on the day of approval and before publishing: F010, F011, F045, F046 (the label of B08.01 carries the date).
+Must not change: title, thumbnail E, $100 and $97.64 in the first seconds, last 8 s without voice.
 Also open, from the central session of 014: reader test of the packaging not done. Lessons: `docs/v4/revue_014_fr.md`.
