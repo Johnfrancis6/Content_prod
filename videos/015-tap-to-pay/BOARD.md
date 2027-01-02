@@ -1,7 +1,7 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 3, voice, delivered. Waiting for: central, to check it and open step 4 (sample, film sheet, hook).
+**Now**: step 4, card `3_hook.md`, **only its step 1: the 5 s sample** (Maya's phone touches the terminal, Theo behind the counter, Walt visible behind her, inside 0:00 to 0:08 of the voice, 1920x1080). Then message central and stop: central checks, Franco sees it, and central sends the answer. Nothing else is drawn before. Waiting for: the hook session.
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
@@ -10,8 +10,8 @@ Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`
 | Central | `session_01Cw13LcsJo6DR2vAujn9iye` | open | 12 | | started 2027-01-02 18:09 UTC |
 | 1 Full research | 015 · 1 Research (`session_01Cw13LdKWt83Uj6KqGxTjog`) | **accepted** | 8 | not shown to central | about 8 min |
 | 2 Script + reader | 015 · 2 Script, 2b Reader, 2 Script corrections | **approved by Franco** (« Je valide le script », 2027-01-02) | 10 | not shown to central | about 15 min |
-| 3 Voice | 015 · 3 Voice | **delivered** | 6 | not known to the session | about 1 h |
-| 4 Sample 5 s, film sheet, hook, parts | | todo | 30 | | |
+| 3 Voice | 015 · 3 Voice | **accepted by central** (file, length, 63 lines identical to script v2, silent end; not listened to) | 6 | not shown to central | 57 min |
+| 4 Sample 5 s, film sheet, hook, parts | 015 · 4 Hook | sample in progress | 30 | | |
 | 5 Blocks, about 4 | | todo | 64 | | |
 | 6 Mix | | todo | 8 | | |
 | 7 Film, publishing folder, cleanup | | todo | in central | | |
