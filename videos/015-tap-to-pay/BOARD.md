@@ -1,7 +1,7 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 4, the 5 s sample v1 is delivered (see Last hand-off). Nothing else is drawn. Waiting for: central checks it, Franco sees it, central sends the answer to the hook session.
+**Now**: step 4, sample v1 (11 min of work) **accepted by central**, shown to Franco. Waiting for: Franco's answer on the 5 s sample. Central's points, for the hook, not for a new sample: heads and Theo's knot inside the frame; Walt's face free of Maya's head; Theo really looks at us on his last look (he looks up and aside).
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
