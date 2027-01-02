@@ -239,7 +239,7 @@ shot(448.5, {rig: [[448.5, 449.55, P26], [451.05, 452.9, {...P26b, lead: 1.5}]],
 
 // the picture is in the notebook; the page turns
 const PICT = 452.86, FILLED = {pos: [0, -.0001, 1.1601], to: [0, 0, 0], fov: 42, focus: 1.16, ap: 0};
-shot(452.9, {end: F30(454.71), rig: [[452.9, 452.93, {pos: [0, .07, .586], to: [0, .0701, 0], fov: 42, focus: .58, ap: .001}], [453.65, 453.68, PAGE.read], [454.66, 454.71, PAGE.fill]],
+shot(452.9, {end: F30(454.71), rig: [[452.9, 452.93, {pos: [0, .07, .586], to: [0, .0701, 0], fov: 42, focus: .58, ap: .001}], [453.65, 453.68, PAGE.read], [454.66, 454.71, FILLED]],
   plan: {from: KIT, to: 'notebook page', type: 'match', link: 'the picture of Sam is pinned in the notebook', strong: true, why: 'we close the chapter of the riders; the page turns on the driver', angle: 'above the page', eye_out: [.5, .5], eye_in: [.5, .45]},
   set: (t) => page({lines: [{obj: (c, w, h) => c.drawImage(PIC, 0, 0, w, h), x: 800, y: 430, w: 800, h: 450, pin: t > 453.05 ? 1 : 0, k: 1}], turn: turning(t, 453.57), under: t > 453.5 && NEXT ? NEXT : undefined}), over: (c, cam, t, W, H) => vign(c, W, H, .28 * (1 - soft((t - 453.9) / .6)))});
 export const init = async () => { LIPS = await (await fetch('/system/cinema/scenes/b06.lips.json')).json(); const q = await fetch('/videos/014-uber-price/05_production/b07/first.jpg').catch(() => null); if (q?.ok) NEXT = await createImageBitmap(await q.blob()); const st = new Stage(1280, 720); st.frame({camera: () => P26b, ...S26}, PICT); PIC = document.createElement('canvas'); PIC.width = 1280; PIC.height = 720; PIC.getContext('2d').drawImage(st.cv, 0, 0); };
