@@ -1,7 +1,10 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 4, sample v1 (11 min of work) **accepted by central**, shown to Franco. Waiting for: Franco's answer on the 5 s sample. Central's points, for the hook, not for a new sample: heads and Theo's knot inside the frame; Walt's face free of Maya's head; Theo really looks at us on his last look (he looks up and aside).
+**Now**: step 4, steps 2 to 6 of card `3_hook.md`: film sheet, hook finished (S01, 0:00 to 0:40.9), common parts, openings, continuity. Sample v1 **approved by Franco**. Waiting for: the hook session, one message with sheet + hook together (gate V3); openings and continuity can follow.
+- Yes, move `tap_parts.mjs` into the kit first (`cast.mjs`, `sets/`), same drawings.
+- In the hook: heads and Theo's knot inside the frame; Walt's face free of Maya's head; Theo really looks at us when he asks; $100 and $97.64 both seen in the first seconds.
+- Propose on the sheet the cut into about 4 blocks of about 2 min, with their times.
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
@@ -11,7 +14,7 @@ Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`
 | 1 Full research | 015 · 1 Research (`session_01Cw13LdKWt83Uj6KqGxTjog`) | **accepted** | 8 | not shown to central | about 8 min |
 | 2 Script + reader | 015 · 2 Script, 2b Reader, 2 Script corrections | **approved by Franco** (« Je valide le script », 2027-01-02) | 10 | not shown to central | about 15 min |
 | 3 Voice | 015 · 3 Voice | **accepted by central** (file, length, 63 lines identical to script v2, silent end; not listened to) | 6 | not shown to central | 57 min |
-| 4 Sample 5 s, film sheet, hook, parts | 015 · 4 Hook | sample v1 delivered, waits for central then Franco | 30 | | |
+| 4 Sample 5 s, film sheet, hook, parts | 015 · 4 Hook (`session_01Cw13Lg5Gwt5MewtMCVRjqz`) | sample **approved by Franco**; sheet and hook in progress | 30 | | sample 11 min |
 | 5 Blocks, about 4 | | todo | 64 | | |
 | 6 Mix | | todo | 8 | | |
 | 7 Film, publishing folder, cleanup | | todo | in central | | |
@@ -22,6 +25,7 @@ Sum 138; aim 130 to 160. 014 cost 282 (estimates shown by the sessions, not a bi
 - At least four peaks (D-181): « Les films concue dans le systeme  doivent veiller a augmenter le taux de dopamine  a certain moment au moins 4 fois dans le film »
 - Shorter path, samples of 5 s (D-182): « ramene les essaies a 5 secondes . Pour les reste je valide . »
 - Script v2 (V2): « Je valide le script » (2027-01-02)
+- 5 s sample v1: « Je valide l'essai » (2027-01-02)
 
 ## Story card (from the packaging)
 In one sentence: someone pays $100 with one gesture; the shop receives about $97.64; we follow the missing money.

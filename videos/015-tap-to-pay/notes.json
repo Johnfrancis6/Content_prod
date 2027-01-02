@@ -26,5 +26,19 @@
   "target": "gate V2: script v2 of video 015",
   "problem": "Asked: « Valides-tu ce script ? » Franco, 2027-01-02: « Je valide le script »",
   "resolution": "Script v2 approved as it is (02_story/script.md, French copy script_fr.md). He was told that the reader read v1, not the corrections, and that the box's 20 to 40 cents are our estimate. Next: the voice."
+ },
+ {
+  "id": "N0003",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "central session of 015, 2027-01-02",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "5 s sample v1 of video 015 (not a gate)",
+  "problem": "Asked: « Valides-tu l'essai de 5 secondes ? » (the gesture, the faces of Maya and Walt, Theo redrawn, the café). Franco, 2027-01-02: « Je valide l'essai »",
+  "resolution": "Sample v1 approved: touch, Maya, Walt, Theo and café are the reference for the film. Three details to correct in the hook, told to him: heads cut at the top, Maya's head over Walt's face, Theo looking aside at the end."
  }
 ]
