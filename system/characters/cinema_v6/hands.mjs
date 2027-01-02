@@ -24,6 +24,7 @@ const SK = {
         {z: pose === 'fist' || pose === 'point' ? 2 : 0, r: .0105, p: pose === 'fist' || pose === 'point' ? [[t * .012, .028, .008], [t * .036, .06, .028], [t * .002, .084, .046]] : pose === 'open' ? [[t * .006, .022, .004], [t * .04, .05, .008], [t * .074, .094, .006]] : pose === 'flat' ? [[t * .006, .022, .004], [t * .034, .052, .008], [t * .042, .098, .006]] : [[t * .006, .02, .008], [t * .03, .052, .02], [t * .03, .096, .03]]}]}; },
 };
 export const OBJ = {
+  bill: {k: 'card', w: .46, h: .2, d: .001, y: -.01, wrap: 0},
   phone: {k: 'card', w: .15, h: .29, d: .018, y: -.035, wrap: 1}, paper: {k: 'card', w: .24, h: .16, d: .001, y: -.01, wrap: 0}, coupon: {k: 'card', w: .2, h: .095, d: .001, y: 0, wrap: 0},
   apple: {k: 'ball', r: .055}, book: {k: 'card', w: .36, h: .26, d: .03, y: -.02, wrap: 1}, napkin: {k: 'card', w: .2, h: .2, d: .001, y: -.02, wrap: 0}, letter: {k: 'card', w: .2, h: .13, d: .001, y: 0, wrap: 0}, pen: {k: 'pen'}, handle: {k: 'bar', r: .014}, wheel: {k: 'bar', r: .018}, mop: {k: 'bar', r: .015}, wrench: {k: 'bar', r: .014}, torch: {k: 'bar', r: .022}, umbrella: {k: 'bar', r: .012}, keys: {k: 'bar', r: .012}, lens: {k: 'bar', r: .016}, stamp: {k: 'bar', r: .018}, coupon: {k: 'card', w: .26, h: .13, d: .001, y: -.01, wrap: 0},
 };
@@ -75,7 +76,8 @@ export const grip = (h, p, s) => {
   };
   const obj = (c, cam, L) => {
     const kk = cam.F / cam.p(O)[2] * k;
-    if (o?.k === 'card') slab(c, cam, W, o, h.obj === 'phone' ? .02 : .003, h.draw, h.obj === 'phone' ? phoneBack(h.shell || '#3a3f52') : h.drawBack, h.obj === 'phone' ? (h.shell || '#3a3f52') : h.paper || '#fffdf3', L);
+    if (h.paint) h.paint(c, (x, y = 0, z = 0) => cam.p(W([x, y, z])), kk, dot(sub(cam.pos, O), F[2]) > 0);   // its own drawing (the torn bill, sets/money.mjs)
+    else if (o?.k === 'card') slab(c, cam, W, o, h.obj === 'phone' ? .02 : .003, h.draw, h.obj === 'phone' ? phoneBack(h.shell || '#3a3f52') : h.drawBack, h.obj === 'phone' ? (h.shell || '#3a3f52') : h.paper || '#fffdf3', L);
     else if (h.obj === 'apple') { const q = cam.p(O), r = o.r * kk, f = () => { c.beginPath(); c.moveTo(q[0], q[1] - r * .8); c.bezierCurveTo(q[0] + r * .9, q[1] - r * 1.5, q[0] + r * 1.7, q[1] + r * .5, q[0] + r * .3, q[1] + r); c.quadraticCurveTo(q[0], q[1] + r * .85, q[0] - r * .3, q[1] + r); c.bezierCurveTo(q[0] - r * 1.7, q[1] + r * .5, q[0] - r * .9, q[1] - r * 1.5, q[0], q[1] - r * .8); c.closePath(); }; f(); c.fillStyle = h.color || '#d93a30'; c.fill(); st(c, kk * .012, INK); c.beginPath(); c.moveTo(q[0], q[1] - r * .75); c.quadraticCurveTo(q[0] + r * .1, q[1] - r * 1.2, q[0] + r * .3, q[1] - r * 1.35); st(c, kk * .012, '#4a2a16'); c.beginPath(); c.arc(q[0] - r * .45, q[1] - r * .25, r * .3, 3, 4.6); st(c, kk * .01, 'rgba(255,255,255,.75)'); }
     else if (TOOL[h.obj]) TOOL[h.obj](c, (x, y = 0, z = 0) => cam.p(W([x, y, z])), kk, h, s);
     else if (h.obj === 'pen') { const a = cam.p(W([0, -.05, 0])), b = cam.p(W([.02 * s, .16, -.05])), t = cam.p(W([.0015 * s, -.032, -.003])); for (const [w, col] of [[.022, L.edge || '#39426e'], [.015, '#c9352b']]) { c.beginPath(); c.moveTo(t[0], t[1]); c.lineTo(b[0], b[1]); st(c, kk * w, col); } c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(t[0], t[1]); st(c, kk * .007, INK); }

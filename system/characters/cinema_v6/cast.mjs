@@ -1,4 +1,5 @@
 // The cast in style A (D-174). Same person in every video: change a look only through central.
+export {THEO, MAYA, WALT} from './cafe_people.mjs';
 import {mix} from './vec.mjs'; import {pumpkin} from './props.mjs';
 const D5 = Math.PI / 180 * 6, INK = '#0b0b10', g = (d, v, s) => Math.exp(-((d[0] - v[0]) ** 2 + (d[1] - v[1]) ** 2 + (d[2] - v[2]) ** 2) / s);
 const line = (k) => (a) => { let i = 0; while (i < k.length - 2 && a > k[i + 1][0]) i++; const u = Math.min(1, Math.max(0, (a - k[i][0]) / (k[i + 1][0] - k[i][0]))), e = u * u * (3 - 2 * u); return mix(k[i][1], k[i + 1][1], e); };

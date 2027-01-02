@@ -1,7 +1,7 @@
 // 015 "Who Takes a Cut When You Tap to Pay?", sample of 5 s (D-182): 3.00 to 8.00 of the voice. Maya's phone touches the box, Theo behind the counter, Walt behind her.
 import {rig} from '../camera.mjs'; import {behindTable} from '../sets/room.mjs';
 import {act, blinks, ease, face, gait, lag, look, pulse, track} from '../../characters/cinema_v6/acting.mjs'; import {add, mix, mul} from '../../characters/cinema_v6/vec.mjs';
-import {CAFE, COUNTER, LIGHT, MAYA, THEO, WALT, box, boxAt, coffees, coins, onBox, payScreen, steam} from './tap_parts.mjs';
+import {MAYA, THEO, WALT} from '../../characters/cinema_v6/cast.mjs'; import {CAFE, COUNTER, LIGHT, box, boxAt, coffees, coins, onBox, payScreen, steam} from '../sets/cafe.mjs';
 export const FROM = 3, TO = 8, CUTS = [3, 5.5];
 const TOUCH = 3.89, one = (t) => t < CUTS[1];
 export const SHOTS = [

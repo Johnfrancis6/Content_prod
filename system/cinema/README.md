@@ -110,6 +110,11 @@ Copy from `scenes/hook.mjs` (finished), `scenes/hook_parts.mjs` (each part alone
 | shop_sheet 2 | the two spirits, approved drawings unchanged | `characters/cinema_v6/spirits.mjs`: `spiritAt(at, 'malin' or 'juste', pose, {s, a, wave, extra})` in `props` | flat drawings that always face the camera; `a` = arrival |
 | shop_sheet 3 | panels | `screens.mjs`: `privacyScreen({on, press, line})`, `withBanner(screen, k, lines)`, `batteryScreen(level)` | words of the script, no copy of the real app |
 | 14 | a line of customers that moves up when one leaves | `crowd.mjs`: `line({t, n, leave: [{i, t, to}], look, st})` | leaving person i: `st(i, {left})` opens an umbrella |
+| tap_hook, tap_sheet | **Theo's cafe** (015): counter, menu, window on the street, door; the box that reads a tap, its phone, coffees, coins | `sets/cafe.mjs`: `CAFE` or `cafe({beyond, mood})`, `LIGHT`, `COUNTER`, `box({at, yaw, paid, lit, nod, text})`, `boxAt`, `onBox(B, lift, along)` = place of the phone on its slope, `payScreen(k)`, `coffees`, `coins`, `steam` | Theo: `table: behindTable(COUNTER)`; no figure but $100 unless `text` |
+| tap_hook | Theo, Maya, Walt | `THEO, MAYA, WALT` (`cast.mjs`, drawn in `cafe_people.mjs`) | approved with the sample (2027-01-02) |
+| tap_hook | the $100 bill, whole or bitten, in a hand or alone; the missing corner; cards; the four suspects with shifty eyes | `sets/money.mjs`: held `{obj: 'bill', paint: billHand({val, bite})}`, `billAt({at, frame: frameTo(at, to), val, bite})`, `corner`, `bitePoly` (a hole to go through), `cardFace('visa', 'mc', 'visa76', '')`, `suspect('phone', 'visa', 'mc', 'bank')` | `''` = a card of 1958, without a name; Visa and Apple: same size |
+| tap_sheet | the bank as a person (coat closed, coat that bursts, hatch, empty pockets, child's size), heap of coins, hand that offers coins, thread of light | `sets/money_parts.mjs`: `bank, heap, offer, thread, coinAt` | flat, faces the camera; used by blocks 1 to 4 of 015 |
+| tap_hook | inside of the box (sorting office, door on the Visa road), the envelope | `sets/inside_box.mjs`: `INSIDE`, `question` | |
 
 ## What Franco and central accepted or refused (times in hook v3)
 Franco's words: D-174, D-175, D-176 in `docs/DECISIONS.md`. The rest was asked by central on hook v1 and v2.

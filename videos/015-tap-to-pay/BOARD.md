@@ -1,10 +1,7 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 4, steps 2 to 6 of card `3_hook.md`: film sheet, hook finished (S01, 0:00 to 0:40.9), common parts, openings, continuity. Sample v1 **approved by Franco**. Waiting for: the hook session, one message with sheet + hook together (gate V3); openings and continuity can follow.
-- Yes, move `tap_parts.mjs` into the kit first (`cast.mjs`, `sets/`), same drawings.
-- In the hook: heads and Theo's knot inside the frame; Walt's face free of Maya's head; Theo really looks at us when he asks; $100 and $97.64 both seen in the first seconds.
-- Propose on the sheet the cut into about 4 blocks of about 2 min, with their times.
+**Now**: gate V3: hook v1 and film sheet wait for central, then Franco. The hook session goes on with openings and `continuity.md`.
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
@@ -14,7 +11,7 @@ Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`
 | 1 Full research | 015 · 1 Research (`session_01Cw13LdKWt83Uj6KqGxTjog`) | **accepted** | 8 | not shown to central | about 8 min |
 | 2 Script + reader | 015 · 2 Script, 2b Reader, 2 Script corrections | **approved by Franco** (« Je valide le script », 2027-01-02) | 10 | not shown to central | about 15 min |
 | 3 Voice | 015 · 3 Voice | **accepted by central** (file, length, 63 lines identical to script v2, silent end; not listened to) | 6 | not shown to central | 57 min |
-| 4 Sample 5 s, film sheet, hook, parts | 015 · 4 Hook (`session_01Cw13Lg5Gwt5MewtMCVRjqz`) | sample **approved by Franco**; sheet and hook in progress | 30 | | sample 11 min |
+| 4 Sample 5 s, film sheet, hook, parts | 015 · 4 Hook (`session_01Cw13Lg5Gwt5MewtMCVRjqz`) | sample **approved by Franco**; hook v1 and sheet delivered, gate V3 | 30 | | sample 11 min |
 | 5 Blocks, about 4 | | todo | 64 | | |
 | 6 Mix | | todo | 8 | | |
 | 7 Film, publishing folder, cleanup | | todo | in central | | |
@@ -105,11 +102,14 @@ For the script:
 - Lessons of 014: `docs/v4/revue_014_fr.md`.
 
 ## Last hand-off
-From the hook session to central, 2027-01-02: **sample v1, 5 s**, voice 3.00 to 8.00 ("Maya taps her phone, and it's paid. But Theo, behind the counter,"), 1920x1080, voice only, no sound effect or music. Drive `videos/015-tap-to-pay/05_production/sample/`: `015_sample_v1.mp4` and three stills (`touch`, `three`, `theo`), in `media.json`. Code: `system/cinema/scenes/tap_sample.mjs`, parts in `tap_parts.mjs`. The kit is not changed.
-- **Seen**: shot 1 (3.00 to 5.50), the phone lands on the box at 3.89, the box turns green, the camera backs away: Maya, Walt and his coins behind her, Theo who steps to the counter. Shot 2 (5.50 to 8.00), from Maya's side: she leaves, Theo reads the back of the box, his smile goes, he looks at us.
-- **For Franco to judge**: the touch (hand, phone, box); Theo in volume (from his approved drawing, D-165); **Maya and Walt, new faces**; the café. Theo's, Maya's and Walt's drawings are used nowhere else yet.
-- **Checks**: `check.mjs` 0 to correct, `wd-camera` 0 to correct, no frozen passage over 0.7 s (`motion.py`; the "jumps" it lists are the two camera travels). Pictures looked at by eye; the film was not watched in motion with its sound by a person.
-- **Weak points**: during the touch Maya's head covers the edge of Walt's face; the top of her hair is cut by the frame; Theo's hair knot touches the top edge.
-- **Not in the sample, on purpose**: the $100 bill that jumps out on the beep, the till (the $100 is on the screen of the box), the detective with his newspaper. They belong to the hook. Maya's card has no name: Visa only shows in B01.02.
-- **Open**: if accepted, central says whether `tap_parts.mjs` moves into the kit (`cast.mjs`, `sets/`) before the film sheet.
+From the hook session to central, 2027-01-02: **hook v1 (0:00 to 0:40.9) and film sheet, together, for gate V3**. Sample v1 is approved and replaced by the hook.
+- **Hook**: Drive `05_production/hook/015_hook_v1.mp4`, 1920x1080, 40.9 s, voice only, no sound effect or music. 12 shots. Code `system/cinema/scenes/tap_hook.mjs` + `tap_hook.lips.json`.
+- **Film sheet**: Drive `05_production/sheet/film_sheet_fr.pdf` (Franco) and `film_sheet_en.pdf`; 5 pages, 12 stills of the hook + 67 of the film, each with its time and one line; six peaks in red, end screen in blue. Blocking, not finished. Code `system/cinema/scenes/tap_sheet.mjs` (second n = still n), page maker `05_production/sheet/make.mjs`.
+- **Cut proposed, for central to decide**: B1 0:41.4 to 2:18.3 (S02, S03, 97 s, 21 shots); B2 2:18.3 to 3:57.3 (S04, B05.01, 99 s, 16 shots); B3 3:57.3 to 5:33.4 (B05.02 to S06, 96 s, 12 shots); B4 5:33.4 to 7:50.5 (S07 to S09, 137 s, 18 shots).
+- **Central's points on the sample**: heads and Theo's knot inside the frame (people who walk in or out cross the edge); Walt's face free of Maya's head during the touch; Theo looks at us through the bite when he asks; $100 from the first picture, $97.64 at 8.6 s, when the voice says it.
+- **Kit**: `tap_parts.mjs` is gone, same drawings in `cafe_people.mjs` (Theo, Maya, Walt), `sets/cafe.mjs`; new `sets/money.mjs` (bill, corner, cards, suspects), `sets/money_parts.mjs` (bank in its coat, coins, hand, thread), `sets/inside_box.mjs`. `hands.mjs`: object `bill`, and `paint` for a held object. Rows in `system/cinema/README.md`.
+- **Checks**: `wd-ci` OK; three 014 pictures identical after the kit change, a fourth differs by the font of the comparison copy only; `wd-camera` 0 to correct; `check.mjs` 1 to correct, left on purpose: at 5.00 s Maya's hand is 5 cm from its arm for one picture, at the start of her gesture, not seen; `motion.py`: no frozen passage over 0.7 s. Looked at picture by picture; nobody has watched it in motion with its sound.
+- **For Franco to judge**: the four suspects with eyes (Apple Pay phone, Visa, Mastercard, bank, box); the bill and its bite; the bank in a coat (sheet, 1:41); Walt put at the front of the story (5:33).
+- **Differences from the script**: the detective keeps his hat on behind the newspaper, so he does not put it on; the bill dives into the box but we cut to Theo's side instead of diving with it.
+- **Open**: openings of the four blocks and `continuity.md` are next, they do not wait for the gate.
 Voice, still true: length 7:50.5; peaks 1:41, 2:18, 3:27, 4:56, 5:33 (5:41 for "Same coffee"), 6:28 (6:57 for "Not that one"); hook = S01, 0:00 to 0:40.9; lips and gestures follow `words.json`; to change a silence: `04_audio/choices.json` > `gap`, then `place.py`; details in `04_audio/README.md`. Nobody has listened to the voice by ear.
