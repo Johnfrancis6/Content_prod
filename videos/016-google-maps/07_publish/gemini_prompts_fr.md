@@ -69,3 +69,22 @@ TEXT: at the top, "GOOGLE MAPS" on one line in huge, heavy, plain white capital 
 
 Write only these words and numbers, spelled exactly, each one once: "GOOGLE MAPS", "$58 MILLION". No other text, no logo, no watermark. No real person, no photo, no 3D.
 ```
+
+# Images reçues (02/01/2027)
+A, B, C, D : mots et montants exacts, sur Drive et dans `media.json`. A et C : le chapeau ou le repère touche le bas de quelques lettres, lisible.
+
+## E. Who Pays for Google Maps If You Don't? (cinquième, demandée par Franco)
+Franco, 02/01/2027 : « Pour une autre miniatures juste une ville sur map avec 03points de localisation( le principale rouge plsu geant que les autres et les second bleu).  Veillez a ce que l'imaage soit  bien  nette et visible ». Par l'agent : le nom GOOGLE MAPS en haut, pour que la marque soit claire.
+Fichier : `E.png` · ne rien joindre
+
+```
+YouTube thumbnail, 16:9, high resolution. Polished 2D cartoon illustration in full colour, clean sharp dark outlines, soft shading, bright daylight. Everything is crisp and in focus, strong contrast, no blur, no haze.
+
+SCENE: no character. A giant city map lies flat and fills the whole image, seen from above at an angle. Real small buildings rise out of the map in 3D-looking cartoon style: a few colourful shops in front, some glass towers behind, a green park, a blue river, and wide pale streets in a simple grid. Only about fifteen buildings, large and simple, with clear space between them, so that the image stays easy to read on a phone.
+
+PINS: exactly three location pins stand on the map, each with a white round centre and a thin white outline. The main pin is bright red, gigantic, in the centre: almost as tall as the space under the title, far bigger than any building, its tip touching the roof of one small shop. The two other pins are bright blue, the same shape, each about one third of the height of the red pin, one on the left and one on the right, a little further back. Nothing hides any pin. No other pin anywhere.
+
+TEXT: at the top, on a plain clear light blue sky, "GOOGLE MAPS" on one line in huge, heavy, plain white capital letters with a thick black outline. Nothing covers any letter: not the red pin, not a building.
+
+Write only these words, spelled exactly, once: "GOOGLE MAPS". No other text: no street names, no shop signs. No logo, no watermark. Keep the bottom right corner free of anything important. No photo.
+```
