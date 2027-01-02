@@ -71,7 +71,7 @@ Write only these words and numbers, spelled exactly, each one once: "YOUR BANK",
 ```
 
 # Images reçues dans le chat (02/01/2027)
-A, B, C, D : mots et montants exacts. A : le chapeau cache le bas du L et du E de APPLE, à corriger si elle est choisie. B, C, D : rien à corriger. Pas encore importées ni listées dans `media.json`.
+A, B, C, D : mots et montants exacts. A : le chapeau cache le bas du L et du E de APPLE, à corriger si elle est choisie. B, C, D : rien à corriger. E reçue ensuite : mot exact, rien à corriger. Les cinq sont sur Drive et dans `media.json` ; netteté bonne (151 à 186, seuil 110).
 
 ## E. Who Takes a Cut When You Tap to Pay? (cinquième, demandée par Franco)
 Franco, 02/01/2027, avec une miniature (une femme entre une carte Visa et une carte Mastercard, fond bleu et orange) : « Je veux une   05 miniature  ou  la macotte sera  au milieu  qui fait l'expression why avec un leger point d'interrogation sur la tete.inpiration (images jointe) ». Composition seulement (D-103).
