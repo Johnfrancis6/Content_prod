@@ -7,9 +7,9 @@ Franco asked for a fresh central session (« ouvre une  autre  session  plus fre
 | hook | 0 to 39.20 | approved (« Les deux sont validés »); v3b = new stall in the last 1.3 s, Franco told | `1TWW-pU5XZe9SW2z6m3A6i2KlJPqduJrL`, with its final sound |
 | b02 merchant | to 91.49 | approved (« Marchand validé »); v4 = last page on b03's corrected picture | `14EQTRHZMy5tnaQCBbus31SJWmtXCW-EV` |
 | b03 napkin, storm | to 199.26 | approved (« Je valide . »); v2 | `videos/014-uber-price/05_production/b03/014_b03_v2.mp4` |
-| b04 one price, die | to 343.84 | corrected film being calculated, delivery announced 08:55 to 09:15 UTC | |
-| b06 coupon, switch | to 454.71 | shot list accepted, blocking sheet next (45 to 75 min from 08:31), finished 2 h 30 to 4 h | |
-| b07 Sam, envelopes | to 521.45 | not open: opens when b04 is approved | |
+| b04 one price, die | to 343.84 | approved (« Partie 4 validée »); v2 | `videos/014-uber-price/05_production/b04/014_b04_v2.mp4` |
+| b06 coupon, switch | to 454.71 | v1 checked, six corrections asked at 09:07 UTC, v2 then Franco | `videos/014-uber-price/05_production/b06/` |
+| b07 Sam, envelopes | to 521.45 | open since 09:11 UTC, session `session_01Cw13LeKmXyaCFg2t4xAgAH`; then b06 renders its last page again on `b07/first.jpg` | |
 | b08 the answer | to 601.86 | not open: opens when b06 is approved | |
 
 ## Sessions (send_message, session_id)
