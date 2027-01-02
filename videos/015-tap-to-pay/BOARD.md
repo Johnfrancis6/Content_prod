@@ -1,12 +1,14 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 1, full research. Title and thumbnail chosen (P). Waiting for: Franco opens the central session with `00_brief/brief_central.md`.
+**Now**: step 1, full research: card `1_subject.md`, **pass B only**, for this video only; answer every line of "To find in the full research" below. Title and thumbnail chosen (P). Waiting for: the research session.
+
+**Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
 | Step | Session | Status | Cost target [A], $ | Real cost | Duration |
 |---|---|---|---|---|---|
-| Central | | to open | 12 | | |
-| 1 Full research | | todo | 8 | | |
+| Central | `session_01Cw13LcsJo6DR2vAujn9iye` | open | 12 | | started 2027-01-02 18:09 UTC |
+| 1 Full research | 015 · 1 Research | in progress | 8 | | |
 | 2 Script + reader | | todo | 10 | | |
 | 3 Voice | | todo | 6 | | |
 | 4 Sample 5 s, film sheet, hook, parts | | todo | 30 | | |
