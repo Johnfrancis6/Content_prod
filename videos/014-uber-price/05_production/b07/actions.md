@@ -8,7 +8,8 @@ Film `014_b07_v1.mp4`, 454.70 to 521.47 s of the film, 30 frames a second, 2003 
 | 454.85 to 456.30 | 13646 to 13689 | the camera goes to the windscreen |
 | 455.15 to 456.70 | 13654 to 13701 | Sam waves |
 | 456.06 to 456.97 | 13682 to 13709 | on "invented" he becomes a pencil drawing, then comes back (pencil) |
-| 457.00 to 457.70 | 13710 to 13731 | a spider comes down on its thread in front of him; 457.35 he looks at it |
+| 456.10 to 457.35 | 13683 to 13720 | tag "invented" (small stamp) |
+| 457.20 to 457.80 | 13716 to 13734 | a spider comes down on its thread, far from his face; 457.50 he looks at it |
 | 457.30 to 458.60 | 13719 to 13758 | his fingers drum on the wheel (11 small taps a second at most, very low) |
 | 458.60 | 13758 | cut, inside the car; a little electric heater hums and glows; Sam rubs his hands; he speaks (lips) |
 | 459.98 to 460.12 | 13799 to 13804 | his finger presses the button of the heater (click); 460.12 to 460.34 the glow goes out, hum stops |
@@ -46,7 +47,7 @@ Film `014_b07_v1.mp4`, 454.70 to 521.47 s of the film, 30 frames a second, 2003 
 | 488.82 to 489.22 | 14665 to 14677 | it winks |
 | 489.30 to 490.10 | 14679 to 14703 | the camera goes down to the dashboard |
 | 489.70 to 490.32 | 14691 to 14710 | a bundle "$89.05" slides in from the left and stops (slide, knock) |
-| 490.20 | 14706 | label "Consumer Reports test, one Florida route, 2026" |
+| 489.70 | 14691 | label "Consumer Reports test, one Florida route, 2026" |
 | 491.90 to 492.30 | 14757 to 14769 | Sam opens his hand |
 | 492.40 to 493.00 | 14772 to 14790 | notes fly to his hand; 493.28 to 493.88 to the insurance; 494.20 to 494.80 to Uber (three flutters) |
 | 495.00 | 14850 | cut; 495.00 to 495.60 the first calculator comes up and is put down; 495.35 to 495.95 the second (two small knocks) |
