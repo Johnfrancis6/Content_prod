@@ -1,5 +1,5 @@
 # 014, block b03: exact time of each action in the picture (for the sound session)
-Film `014_b03_v1.mp4`, 91.50 to 199.27 s of the film, 30 frames a second, 3233 frames (2745 to 5977), scene `system/cinema/scenes/b03.mjs`, sets `b03_sets.mjs`. Times in seconds of the whole film; frame = time x 30 (frame in the clip = frame - 2745). They come from the code that draws the action; "about" = read on the picture.
+Film `014_b03_v2.mp4`, 91.50 to 199.27 s of the film, 30 frames a second, 3233 frames (2745 to 5977), scene `system/cinema/scenes/b03.mjs`, sets `b03_sets.mjs`. Times in seconds of the whole film; frame = time x 30 (frame in the clip = frame - 2745). They come from the code that draws the action; "about" = read on the picture.
 
 | Time | Frame | Action |
 |---|---|---|
@@ -41,7 +41,7 @@ Film `014_b03_v1.mp4`, 91.50 to 199.27 s of the film, 30 frames a second, 3233 f
 | 138.20 | 4146 | match cut: the red roof of a car, Halloween night, rain; it drives off from 138.50 |
 | 139.95 | 4198 | "Halloween night, 2011" |
 | 141.0, 141.7, 142.3, 142.9 | 4230, 4251, 4269, 4287 | about: the blue, yellow, green and purple cars pass close to us, all full (estimate at the place of the camera) |
-| 144.75 | 4342 | the mummy winks |
+| 144.20 to 144.56 | 4326 to 4337 | the mummy winks, one eye |
 | 146.45 | 4394 | the phone changes to 2x and YES; 146.75 the 2x swells |
 | 146.90 to 149.80 | 4407 to 4494 | the camera goes back and up over the whole crowd |
 | 148.17 | 4445 | "surge" |
@@ -49,7 +49,7 @@ Film `014_b03_v1.mp4`, 91.50 to 199.27 s of the film, 30 frames a second, 3233 f
 | 150.50 to 151.00 | 4515 to 4530 | the phones of the crowd swell, one after the other |
 | 151.86 to 152.34 | 4556 to 4570 | whip to the empty stand; five empty hooks |
 | 152.35 to 152.75 | 4570 to 4582 | the merchant shrugs; 152.90 he blinks |
-| 154.07 | 4622 | the driver's phone shows 2x |
+| 154.00 | 4620 | the driver's phone shows 2x; 154.28 to 154.75 he walks from the front of the car to his door |
 | 154.75, 155.35, 155.95, 156.45, 156.85 | 4642, 4660, 4678, 4694, 4706 | five drivers get in, 0.9 s each (five doors) |
 | 155.30 | 4659 | "Uber says: a higher price brings more drivers out" |
 | 156.10, 156.70, 157.30, 157.80, 158.20 | 4683, 4701, 4719, 4734, 4746 | the five cars start to move, one after the other |
@@ -65,12 +65,14 @@ Film `014_b03_v1.mp4`, 91.50 to 199.27 s of the film, 30 frames a second, 3233 f
 | 174.05 | 5222 | its driver nods |
 | 174.90 to 175.75 | 5247 to 5272 | the electrician's torch goes along the wall to the switch |
 | 177.41 to 177.55 | 5322 to 5326 | FLIP 1, UP (heavy: slow, then a clack); the coins run twice as fast; 177.75 chalk "1" |
+| 178.50 to 181.00 | 5355 to 5430 | coins laid one by one: five on the riders' pile, four on the drivers' |
 | 179.80 | 5394 | "the same day" |
 | 181.16 to 181.30 | 5435 to 5439 | FLIP 2, USUAL; the riders' pile goes down; 182.30 chalk "2" |
+| 181.80 to 185.35 | 5454 to 5560 | coins leave Uber's tray, one by one, go up the pipe and along to the drivers; the tray goes from five to one (ringed coins) |
 | 184.70 | 5541 | "the next day" |
 | 185.51 to 185.65 | 5565 to 5570 | FLIP 3, UP; coins faster again |
 | 187.90 | 5637 | chalk "3" |
-| 188.10 | 5643 | the tap of "Uber's fee" is closed; the drivers' pile grows until 189.20 |
+| 187.35 to 188.10 | 5620 to 5643 | the tap of "Uber's fee" turns and is closed, nothing falls in it after that; the drivers' pile gets one coin more until 189.20; 188.35 and 190.35 the electrician nods |
 | 191.50 to 193.10 | 5745 to 5793 | the rain at the window stops by itself, the moon comes out |
 | 193.45 to 194.20 | 5804 to 5826 | a hand comes and closes on the switch |
 | 195.70 to 196.75 | 5871 to 5902 | the picture becomes a drawing pinned in the notebook |
