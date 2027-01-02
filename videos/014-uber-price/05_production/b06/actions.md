@@ -76,6 +76,6 @@ Film `014_b06_v1.mp4`, 343.83 to 454.70 s of the film, 30 frames a second, 3326 
 | 446.55 | 13396 | he taps the phone twice (446.55, 446.85); 447.20 he leans closer; 447.85 he looks at us |
 | 448.50 | 13455 | the kitchen; 449.20 both turn to the window |
 | 449.55 to 451.05 | 13486 to 13532 | the camera goes to the window; a white car behind it (idling engine, heard through the glass) |
-| 451.35 to 451.85 | 13540 to 13556 | Sam lifts his wrist and looks at his watch (ticking); 452.55 the arm goes down, he looks at us |
+| 451.05 to 451.50 | 13532 to 13545 | Sam lays his arm on the sill of the open window, the watch on his wrist, and looks at it (ticking); 452.45 he looks at us, the arm stays |
 | 452.90 | 13587 | that picture is in the notebook; 453.07 a pin (small tap) |
 | 453.57 to 454.66 | 13607 to 13640 | the page turns (soft paper, 1.09 s); plain paper to 454.71, until the first picture of b07 |
