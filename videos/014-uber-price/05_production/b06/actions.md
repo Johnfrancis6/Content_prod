@@ -14,8 +14,8 @@ Film `014_b06_v1.mp4`, 343.83 to 454.70 s of the film, 30 frames a second, 3326 
 | 355.20 to 356.10 | 10656 to 10683 | the little bell of the door tinkles |
 | 355.45 to 356.00 | 10664 to 10680 | the customer looks back into the shop, then at the street |
 | 356.20 | 10686 | behind the merchant's back: a big coupon and a small one; 357.05 to 357.65 the big one wiggles (paper) |
-| 357.70 to 358.75 | 10731 to 10762 | he swells, then springs forward |
-| 358.77 to 359.90 | 10763 to 10797 | he runs to the door with the big coupon (steps on wood, about 3 a second); 359.20 Leo is brushed by the wind and sways |
+| 357.35 to 358.10 | 10720 to 10743 | he swells, then springs forward |
+| 358.10 to 359.90 | 10743 to 10797 | he runs to the door with the big coupon (small fast steps on wood); 358.90 Leo is brushed by the wind and sways |
 | 359.90 to 360.10 | 10797 to 10803 | he brakes at the door; the bell rings 359.90 to 360.75 |
 | 360.40 | 10812 | the merchant stops the customer with an open hand; out of breath to 362.30 |
 | 360.75 to 361.05 | 10822 to 10832 | the coupon "A QUARTER OFF" goes up |
@@ -28,9 +28,11 @@ Film `014_b06_v1.mp4`, 343.83 to 454.70 s of the film, 30 frames a second, 3326 
 | 367.55 | 11026 | "$36, the one who hugs"; 367.95 "$30, the one who leaves" |
 | 368.35 | 11050 | the cat turns to us |
 | 369.00 | 11070 | the counter from above: the two papers; the cat looks from one to the other (all along to 387.00) |
-| 373.30 to 373.90 | 11199 to 11217 | the folder with the winged horse opens (paper); 373.72 the small riders and the door appear |
+| 372.95 to 373.30 | 11188 to 11199 | the cat's paw comes down on the file |
+| 373.30 to 373.90 | 11199 to 11217 | the paw pulls, the file with the winged horse opens (paper); 373.72 the small riders and the door appear |
 | 374.90 to 375.45 | 11247 to 11264 | a "DISCOUNT" coupon lands on the last rider; 376.00 to 376.80 that rider steps to the door |
 | 376.30 | 11289 | "most likely to give up if the price is higher" |
+| 378.45 to 378.95 | 11354 to 11368 | the light passes to Uber's paper (lamp) |
 | 378.75 to 379.20 | 11362 to 11376 | the cover of Uber's paper opens (paper) |
 | 380.20 to 380.65 | 11406 to 11420 | green arrow down, "always lowers"; 381.50 grey arrow up; 381.95 to 382.35 it is crossed out (two strokes), "never raises" |
 | 383.10 to 383.60 | 11493 to 11508 | the arrows shrink, the personal file appears; 383.50 "this program raises no price" |
