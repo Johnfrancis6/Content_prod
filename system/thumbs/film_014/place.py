@@ -1,6 +1,6 @@
 """Chosen takes of the whole film → one voice file and its real times.
 place.py VIDEO LINES.json TAKES_DIR OUT_DIR   → OUT/voice.wav (48 kHz mono), OUT/S01.wav…, videos/VIDEO/04_audio/lines.json, words.json, blocks.json, OUT/marks.json
-choices.json: take {id: seed} (else the best take by check.py), gap {id: silence after the line, s}, pause {id: {"word": extra silence after it, s}}.
+videos/VIDEO/04_audio/choices.json: take {id: seed} (else the best take by check.py), gap {id: silence after the line, s}, pause {id: {"word": extra silence after it, s}}.
 Silence after a line: GAP below by the tone and what follows, never less than the script's '> silence:'. Characters: the same voice 4 % higher and faster by resampling (D-138). Endings: the whole take is kept, soft tail of 90 ms (D-154)."""
 import glob, json, re, subprocess, sys, datetime, numpy as np, pyloudnorm, soundfile as sf
 from difflib import SequenceMatcher
@@ -9,8 +9,9 @@ from pathlib import Path
 from scipy.signal import resample_poly
 H = Path(__file__).resolve().parent; R = H.parents[2]; sys.path.insert(0, str(H))
 from check import why  # noqa: E402
+from choices import choices  # noqa: E402
 V, LN, D, O = sys.argv[1], sys.argv[2], Path(sys.argv[3]), Path(sys.argv[4]); SR = 48000; O.mkdir(parents=True, exist_ok=True); A = R / f'videos/{V}/04_audio'
-S = json.load(open(R / f'videos/{V}/02_story/script.json')); L = {l['id']: l for l in json.load(open(LN))}; C = json.load(open(H / 'choices.json')); RAISE = Fraction(104, 100)
+S = json.load(open(R / f'videos/{V}/02_story/script.json')); L = {l['id']: l for l in json.load(open(LN))}; C = choices(V); RAISE = Fraction(104, 100)
 GAP = dict(line=.7, reply=.5, punch=.95, place=1.1, chapter=1.4)                     # s: next line, a character answers, after a reveal/question/irony, other scene, other chapter (a page turns)
 K = {i: {int(f.stem[9:]): json.load(open(f)) for f in sorted((D / 'check').glob(i + '_*.json'))} for i in L}
 def cost(c): return 10 * len(why(c)) + 100 * c['wer'] + max(0, c['end'] + 30) / 5 + max(0, c['script_wps'] - 3.9) * 4 + max(0, c['hole'] - .9) * 3 - min(c['spread'], 5) * .3      # lower is better: right words, whole ending, calm pace, lively tone

@@ -1,7 +1,9 @@
 # 014, the voice (session 5, pass 1, 2027-01-01)
 Adapted from `../film_013/`: reads `script.json`, keeps the hook and every speaker, whole film in one file.
 
-Install (tested): venv Python 3.13 with `uv`; `torch==2.11.* torchaudio==2.11.*` from download.pytorch.org/whl/cpu, then `sox==1.4.1`, `qwen-tts==0.1.1 faster-whisper==1.2.1 librosa soundfile scipy pyloudnorm`. Models from Hugging Face: Qwen3-TTS-12Hz-1.7B-Base, faster-whisper-small.en. Clips: Drive `channel/narrator/`.
+Install (tested): venv Python 3.13 with `uv`; `torch==2.11.* torchaudio==2.11.*` from download.pytorch.org/whl/cpu, then `sox==1.4.1`, `qwen-tts==0.1.1 faster-whisper==1.2.1 librosa soundfile scipy pyloudnorm 'numba>=0.61' 'llvmlite>=0.44'` (without the last two, uv picks an old numba that refuses Python 3.13, 2027-01-02). Models from Hugging Face: Qwen3-TTS-12Hz-1.7B-Base, faster-whisper-small.en. Clips: Drive `channel/narrator/`.
+
+`choices.json` of a video: `videos/<id>/04_audio/choices.json` (014: beside the scripts).
 
 1. `lines.py VIDEO LINES.json`: script → lines. `choices.json` > `say`: another spelling for the voice only.
 2. `WD_DTYPE=bf16 BATCH=9 takes.py LINES.json CLIPS TAKES SEED,SEED [IDS]`: takes, saved one batch at a time.
