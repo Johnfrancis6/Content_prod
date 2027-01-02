@@ -8,9 +8,9 @@ Franco asked for a fresh central session (« ouvre une  autre  session  plus fre
 | b02 merchant | to 91.49 | approved (« Marchand validé »); v4 = last page on b03's corrected picture | `14EQTRHZMy5tnaQCBbus31SJWmtXCW-EV` |
 | b03 napkin, storm | to 199.26 | approved (« Je valide . »); v2 | `videos/014-uber-price/05_production/b03/014_b03_v2.mp4` |
 | b04 one price, die | to 343.84 | approved (« Partie 4 validée »); v2 | `videos/014-uber-price/05_production/b04/014_b04_v2.mp4` |
-| b06 coupon, switch | to 454.71 | v1 checked, six corrections asked at 09:07 UTC, v2 then Franco | `videos/014-uber-price/05_production/b06/` |
+| b06 coupon, switch | to 454.71 | approved by Franco (D-180), v2; last page rendered again on `b07/first.jpg` = v3 | `videos/014-uber-price/05_production/b06/` |
 | b07 Sam, envelopes | to 521.45 | open since 09:11 UTC, session `session_01Cw13LeKmXyaCFg2t4xAgAH`; then b06 renders its last page again on `b07/first.jpg` | |
-| b08 the answer | to 601.86 | not open: opens when b06 is approved | |
+| b08 the answer | to 601.86 | open since 09:37 UTC, session `session_01Cw13LfsL7KhdqXBByBve5G`; b07 and b08 approved in advance, no correction round (D-180) | |
 
 ## Sessions (send_message, session_id)
 b04 `session_01Cw13LfRScjAXxhd13b9UFa` · b06 `session_01Cw13LdJ4Kf4jEZtECdvdPe` · kit `session_01Cw13LfzvGjdaASEASVKTXm` (the only one that changes `system/cinema/*.mjs` outside the blocks' scenes, and `system/characters`) · sound `session_01Cw13Lf2BPrNFehKUh1B3GU` (waits for pass 2) · b02 `session_01Cw13LfB3wAz7UWJ8u4AJwg` and b03 `session_01Cw13LfrocWVwdhFrYEnDEb` (finished, only for a correction) · new central `session_01Cw13LcmiBge4wvWjer2JvX` · former central `session_01Cw13LeWzy6FZw3PFbHasDF` (closed, passes on what still reaches it).
@@ -19,7 +19,7 @@ b04 `session_01Cw13LfRScjAXxhd13b9UFa` · b06 `session_01Cw13LdJ4Kf4jEZtECdvdPe`
 1. **b04 arrives**: look for these corrections: behind the wall we stand among the ten people, no row on a stage; the map is a living city at night; neighbours spread over steps and windows; labels at least 4 % of the height, two labels of 266.9 same size and together; no ladder of ten boxes for the 10 %; no price on the coloured route. Its last page (342.4) waits for `05_production/b06/first.jpg`. Then Franco.
 2. **b06 blocking sheet**, then film. Points given: the 18 s with the two papers is a scene, not a document; the merchant's run gets its time; the rest 399.55 to 400.8 locked; both halves of the 2016 interview equal; "Uber says" on each line of the page.
 3. **Open b07, then b08** (two blocks at a time, his choice): copy the prompt of b06 from its first message, with the script of the scenes. Parts are ready: `scenes/car_papers_sheet.mjs`. b07: time stop: freeze 470.07, "Stop." 470.87, speech ends 477.32, restart before 478.27; the eight notes fall in a bunch, insurance tray clearly fuller, **never countable** (the $20 and $12 are invented, no source gives the split); Sam warm, calculators in close view (`calcView`, `sideLabel`); his arm is short, objects stand close. b08: same street and frame as the opening; nine folders, only UBER named, stamp "A STUDY", "it accuses nobody"; end screen readable 1.2 s after the last word; last page or end as in the script.
-4. **Sound pass 2** (sound session): each block has an `actions.md`; hook mix is final; rules D-98 (recorded sounds only), D-176.
+4. **Sound pass 2** (sound session), at once when b07 and b08 are delivered (D-180): each block has an `actions.md`; hook mix is final; rules D-98 (recorded sounds only), D-176.
 5. **Assembly, V4 (Franco), `00_PUBLISH/`, cleanup D-171**, then measure the tokens against D-177, then one short report to the session that opened the project, `session_01Cw13LgpC8SF1xeFpzDbfg2` (not `@parent`). Then stop: Franco runs a full review of the process (costs, system) before 015 tap to pay and 016 Google Maps (D-178). Their packaging is prepared meanwhile by a session he opens himself (`brief_packaging_015_016.md`); central does not touch it.
 6. Franco, when he wants: channel name (he changes it himself), profile picture, banner, description. He has not answered on the YouTube thumbnail test F, A, C: agent's advice only.
 
@@ -29,5 +29,5 @@ Fetch: `rclone backend copyid wddrive: <id> <file>` or `rclone copyto wddrive:<p
 ## With Franco
 - French, simple, short. Waiting time in every message that leaves work running, marked as an estimate. One question at a time. Video sent with `SendUserFile`, from the scratchpad, 50 MB at most (re-encode above).
 - D-177: write to him for something to watch, a decision, a delay that slips.
-- His exact words go in `notes.json` (last one N0013), `BOARD.md`, `continuity.md`; never an approval he did not give.
+- His exact words go in `notes.json` (last one N0015), `BOARD.md`, `continuity.md`; never an approval he did not give.
 - Nothing paid, no deletion of a film, voice or folder, no upload, no renaming of the channel without his explicit yes. No pull request. No subagents or scheduled tasks unless he asks. His email address and any key stay out of files and services.
