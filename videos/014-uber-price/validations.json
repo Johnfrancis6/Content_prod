@@ -63,5 +63,21 @@
    "N0007"
   ],
   "scores": []
+ },
+ {
+  "gate": "V4",
+  "date": "2027-01-02",
+  "verdict": "approved",
+  "versions": {
+   "facts": 3,
+   "script": 3
+  },
+  "franco_notes": [
+   "Je valide le  film."
+  ],
+  "notes_decided": [
+   "N0017"
+  ],
+  "scores": []
  }
 ]

@@ -222,5 +222,19 @@
   "target": "block b08 v2 (commit 4b7d138) and the last page of block b04",
   "problem": "Asked: « Veux-tu que je mette la partie 7 corrigée dans le film et que je répare le petit saut de la partie 4 ? » Franco, 2027-01-02: « Prends les corrections »",
   "resolution": "b08 v2 goes into the film. b04: last page rendered again at the right size (v3), nothing else touched. No other picture correction (D-180 stays)."
+ },
+ {
+  "id": "N0017",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "central session, 2027-01-02",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "whole film of 014, 05_production/film/014_film_v1.mp4 (V4)",
+  "problem": "Asked: « Quelle note donnes-tu au film, de 1 à 5, et qu'est-ce qui te gêne ? » Franco, 2027-01-02: « Je valide le  film. Mais je remarqu 'il  ya une baisse de dopamine apres les 3  premieres  minutes .Les films concue dans le systeme  doivent veiller a augmenter le taux de dopamine  a certain moment au moins 4 fois dans le film . » He gave no score.",
+  "resolution": "Film approved as it is, nothing rendered again; the four synthesised pops of the hook stay (told, he did not ask to replace them). The drop after minute 3 becomes a rule for the next films: D-181."
  }
 ]

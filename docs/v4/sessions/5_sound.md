@@ -17,7 +17,8 @@
 2. Effects recorded, never made by code (D-98); licence read and noted in `channel/licences.json`.
 3. Every appearance has its sound, without flooding (D-145): `system/sound_v3/coverage.py`.
 4. Clean effects that ring out, music that can be heard, crowds rare and low (D-148, D-149): `system/sound_v3/effects.py`.
-5. Silence before a reveal is a choice: keep the ones the script marks.
+5. Each peak of the script (D-181) is heard: silence just before, then the liveliest music of the film.
+6. Silence before a reveal is a choice: keep the ones the script marks.
 
 **Output 2**: mix and stems on Drive, `06_sound/measured.json`, list of sounds and licences.
 **Refused if**

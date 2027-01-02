@@ -17,6 +17,7 @@
 - a thread has no answer and the script does not say why;
 - a principle you could not say again at step 1;
 - two flat passages in a row (interest 2 or less);
+- you felt fewer than four peaks (surprise, laugh, thrill), or none for 2 minutes: give their times;
 - the opening person or object disappears for more than 2 minutes.
 
 Otherwise: accepted, with at most 5 remarks, most useful first.
