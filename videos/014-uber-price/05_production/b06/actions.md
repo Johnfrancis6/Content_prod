@@ -17,7 +17,7 @@ Film `014_b06_v1.mp4`, 343.83 to 454.70 s of the film, 30 frames a second, 3326 
 | 357.70 to 358.75 | 10731 to 10762 | he swells, then springs forward |
 | 358.77 to 359.90 | 10763 to 10797 | he runs to the door with the big coupon (steps on wood, about 3 a second); 359.20 Leo is brushed by the wind and sways |
 | 359.90 to 360.10 | 10797 to 10803 | he brakes at the door; the bell rings 359.90 to 360.75 |
-| 360.40 | 10812 | his hand is on the customer's shoulder; out of breath to 362.30 |
+| 360.40 | 10812 | the merchant stops the customer with an open hand; out of breath to 362.30 |
 | 360.75 to 361.05 | 10822 to 10832 | the coupon "A QUARTER OFF" goes up |
 | 361.05 | 10832 | "$40"; 361.45 to 361.70 it is crossed out; 361.80 "$30, example" |
 | 361.90 to 362.50 | 10857 to 10875 | the door closes a little |
