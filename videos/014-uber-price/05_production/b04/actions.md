@@ -20,7 +20,7 @@ Film `014_b04_v1.mp4`, 199.27 to 343.83 s of the film, 30 frames a second, 4337 
 | 215.40 | 6462 | the white wall, quiet |
 | 215.55, 215.95, 216.40, 216.95, 217.50 | 6466, 6478, 6492, 6508, 6525 | five blows behind the wall, plaster falls after each; the crack opens in four steps (215.50, 215.95, 216.40, 216.95) |
 | 216.10 to 218.10 | 6483 to 6543 | the camera goes to the crack |
-| 218.30 | 6549 | behind the wall: ten people under a beam, five cars on it |
+| 218.30 | 6549 | behind the wall: we stand among ten people who carry a platform with five cars, effort |
 | 220.30 to 220.75 | 6609 to 6622 | first push (effort) |
 | 220.75 to 221.25 | 6622 to 6638 | second push, the beam and the price card go up |
 | 221.40 | 6642 | in front again, calm; 221.50 to 221.90 the card rises |
@@ -50,7 +50,7 @@ Film `014_b04_v1.mp4`, 199.27 to 343.83 s of the film, 30 frames a second, 4337 
 | 246.85 to 247.95 | 7406 to 7438 | **the page turns** |
 | 248.17 | 7445 | Nina and Leo, two doors, dusk |
 | 249.70 to 251.00 | 7491 to 7530 | the camera goes back |
-| 250.35, 250.63, 250.91, 251.19 | 7510, 7519, 7527, 7536 | four other phones light up |
+| 250.35, 250.50, 250.63, 250.78, 250.91, 251.19 | 7510, 7515, 7519, 7523, 7527, 7536 | six neighbours, each lit by a phone: on the step, at two windows, sitting, farther away |
 | 252.90 | 7587 | wall of 29 phones |
 | 252.95 to 255.85 | 7588 to 7676 | the phones light up one by one (one every 0.1 s, small clicks); he walks until 255.30 |
 | 254.30 | 7629 | label: Consumer Reports test |
@@ -89,23 +89,25 @@ Film `014_b04_v1.mp4`, 199.27 to 343.83 s of the film, 30 frames a second, 4337 
 | 301.95 to 302.05 | 9058 to 9062 | **one finger pushes the die** |
 | 302.25 | 9068 | the die goes over the edge and falls |
 | 302.95 | 9088 | same die, above the map |
-| 303.20, 303.50, 303.75, 303.95 | 9096, 9105, 9112, 9118 | it hits the map among the little cars |
-| 305.20 | 9156 | "Confirmed by Uber, November 2026" |
-| 307.55 | 9226 | the die jumps; it lands on a trip at 308.15, 308.70, 309.40, 310.00 |
-| 308.30, 308.85, 309.55, 310.15 | 9249, 9266, 9286, 9304 | an arrow: up, down, up, down |
-| 311.30 to 312.80 | 9339 to 9384 | a route draws itself on the map |
-| 312.00 to 313.20 | 9360 to 9396 | five people stand up along the route, one every 0.22 s |
+| 303.20, 303.50, 303.75, 303.95 | 9096, 9105, 9112, 9118 | it hits the street, in a city at night, among the little cars |
+| 305.00 | 9150 | "Confirmed by Uber, November 2026" |
+| 307.55 | 9226 | the die jumps; it lands on a moving car at 308.15, 308.70, 309.40, 310.00, and that car lights up |
+| 308.43, 308.98, 309.68, 310.30 | 9253, 9269, 9290, 9309 | an arrow: up, down, up, down |
+| 311.30 to 312.80 | 9339 to 9384 | a lit car drives through the streets and draws its route |
+| 312.00, 312.24, 312.48, 312.72, 312.96 | 9360, 9367, 9374, 9382, 9389 | five people along the route raise a hand, one after the other |
 | 315.30 | 9459 | "Uber's own website" |
-| 315.45 to 316.45 | 9464 to 9494 | ten riders appear |
-| 317.10 to 318.20 | 9513 to 9546 | small arrows over them, some up, some down; gone at 319.15 |
-| 319.50 to 320.20 | 9585 to 9606 | ten cars appear |
-| 321.05 to 321.95 | 9632 to 9658 | red pencil: six circles, riders (321.05, 321.27, 321.49) and drivers (321.20, 321.42, 321.64) |
+| 315.10 to 317.65 | 9453 to 9530 | ten riders walk in, one every 0.2 s |
+| 317.30 to 318.20 | 9519 to 9546 | small arrows over them, some up, some down; gone at 319.40 |
+| 319.10 to 321.10 | 9573 to 9633 | ten cars drive in, one every 0.11 s |
+| 321.15 to 322.05 | 9634 to 9662 | red pencil: six circles, riders (321.15, 321.37, 321.59) and drivers (321.30, 321.52, 321.74) |
 | 322.75 | 9682 | **the blindfold is tied on the die** |
-| 323.00, 323.90, 324.90, 325.60 | 9690, 9717, 9747, 9768 | somebody walks past the die |
+| 322.95, 323.90, 324.90, 325.60 | 9688, 9717, 9747, 9768 | somebody walks past the die |
 | 326.90 | 9807 | Leo nose to nose with the die; 328.05 he leans closer |
 | 329.10 | 9873 | the small die in his palm |
 | 329.75 to 330.65 | 9892 to 9920 | the die jumps in his hand |
-| 332.20 to 332.50 | 9966 to 9975 | ten boxes appear, one is yellow |
+| 331.60 | 9948 | a white card "price" |
+| 332.20 | 9966 | a thin slice of it, a tenth, turns yellow and comes off |
+| 332.40 | 9972 | "10%" |
 | 335.90 | 10077 | two hands like a scale |
 | 338.30 | 10149 | **$23** appears, that hand goes down, the die goes up |
 | 339.00 to 339.90 | 10170 to 10197 | he shakes his head |
