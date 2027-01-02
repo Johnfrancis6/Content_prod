@@ -13,6 +13,8 @@
 3. Write the verdict on the board: accepted, or refused + the exact line or time + what is expected. Second refusal on the same point: ask Franco.
 4. Franco's turn: one message in French with the link, one recommendation, one question, and the waiting time after his answer. Record his words exactly in each video's `notes.json` and `validations.json` (gates: P packaging, V2 script, V3 animatic, V4 film). Never record an approval he did not give.
 
+**Spend fewer tokens (D-177)**: each message received makes central read its whole conversation again. So: a session writes only for a hand-off or a real block; central answers a hand-off once, with one complete list (look at the whole film, every defect, before writing); no thanks, no "received"; small later details wait for the next round. One long session is worth less than two short ones: a new session for each block, a new central session for each video. Franco sees a short sample before a whole part is drawn. Write to him only for something to watch, a decision, or a delay that slips; the waiting time is still given each time.
+
 **Fact check (step 3)**: before Franco reads the scripts, trace every figure, date, name, quote and causal claim to `facts.json`, then open the source of each one the title depends on.
 
 **Reader pack (step 4)**: `system/bin/wd-reading videos/<id> --title … --thumb …`; for the packaging pass, a file with titles and thumbnails only.

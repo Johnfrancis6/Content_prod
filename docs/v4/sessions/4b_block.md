@@ -16,6 +16,8 @@
 4. Check: `wd-camera` 0 to correct; a strip of 3 pictures a second read without sound; full-size faces and hands of every shot; each fast gesture picture by picture; both edges of the block beside the neighbour's picture.
 5. Deliver: film with the voice, silent picture, stills (Drive `05_production/<block>/`, `media.json`), `actions.md` (exact time of each action for the sound), your line on the board, in one message to central.
 
+**Three messages to central, no more** (D-177): (1) shot list and blocking sheet together, with waiting times; (2) the finished block, with the whole list of what was checked and not checked; (3) a real block only (you cannot go on). Progress goes on your line of the board, never in a message. Do not answer "received". Before you deliver, read the messages that wait for you. Look again at your film as central will, with the list "Refused if", so that one round is enough.
+
 **Files**: yours only: `system/cinema/scenes/<block>.mjs`, `videos/<id>/05_production/<block>/`. Another block works at the same time: pull with rebase before each push, never touch its files. **The kit belongs to the kit session**: ask for a change through central, with the reason.
 
 **Refused if**
@@ -27,4 +29,4 @@
 - a face, clothes, a place or its light differ from `continuity.md`;
 - the merchant looks mean, the detective plays a real person, a real person speaks or is mocked.
 
-Two rounds of correction, then Franco decides.
+One round of correction, complete; a second one only for a false fact or a visible defect, then Franco decides.
