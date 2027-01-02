@@ -1,15 +1,15 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 1 delivered (pass B), `facts.json` v2. Waiting for: the central session checks the facts, then opens the script.
+**Now**: step 2, script (card `2_script.md`, steps 1 to 3, this video only). Waiting for: the script session. Then: reader in a separate session, corrections, Franco (V2).
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
 | Step | Session | Status | Cost target [A], $ | Real cost | Duration |
 |---|---|---|---|---|---|
 | Central | `session_01Cw13LcsJo6DR2vAujn9iye` | open | 12 | | started 2027-01-02 18:09 UTC |
-| 1 Full research | 015 · 1 Research | delivered, to check | 8 | see session | |
-| 2 Script + reader | | todo | 10 | | |
+| 1 Full research | 015 · 1 Research (`session_01Cw13LdKWt83Uj6KqGxTjog`) | **accepted** | 8 | not shown to central | about 8 min |
+| 2 Script + reader | 015 · 2 Script | in progress | 10 | | |
 | 3 Voice | | todo | 6 | | |
 | 4 Sample 5 s, film sheet, hook, parts | | todo | 30 | | |
 | 5 Blocks, about 4 | | todo | 64 | | |
@@ -50,7 +50,7 @@ Length [A]: 8 to 10 min, the story decides.
    - **So who pays your points?** Partly the person behind you who pays cash, same price: about $30 billion a year moves, an estimate (F036 to F038).
    - **The smallest slice, the giant business**: 14 cents, but 281 billion transactions; 51% of Visa's net revenue stays as net income (F004, F031, F034).
    - **Same gesture in Europe**: the bank's part is at most 30 cents on 100 (F042).
-   - **1958**: 60,000 cards nobody asked for, the shop already pays 6%, $20 million lost (F048 to F050).
+   - **1958**: 60,000 cards nobody asked for, the shop already pays 6%; a year later, after more than 2 million cards, $20 million lost (F048 to F050).
    - **The $5 coffee**: 28 cents, 5.6%, at one provider (F058). Fits Theo.
    - **The end is open**: a judge may let shops refuse your rewards card (F046).
 
@@ -79,6 +79,16 @@ For the script: look at Mogulnomics and Vox for what is already said; copy the p
 **2. The small toll.** Idea: a tiny part of each payment becomes huge through the number of payments. Image: a toll of a few cents on the busiest road in the world. In your head: 16 cents, 281 billion times. Stops being true: Visa also sells other services; 16 cents is our average, not a price. Facts: F004, F007, F031 to F034.
 **3. The reward that goes round.** Idea: the shop's fee pays your points, and the shop's prices may pay the fee. Image: a round of drinks where everyone pays the same and only some get change. In your head: same $5 coffee, one customer gets cents back, the cash customer gets none. Stops being true: shops do not always pass on the fee; the size is an estimate. Facts: F017, F036 to F039.
 **4. The bank pays Apple.** Idea: Apple is paid by the bank, out of the bank's part. Image: the landlord of the door, paid by the bank for each customer who comes through. In your head: 15 cents on $100, taken from the bank's slice, not added to the bill. Stops being true: other doors exist since iOS 18.1, also paid to Apple. Facts: F005, F006, F020, F026.
+
+## Central's verdict on step 1 (2027-01-02): accepted
+Sources reopened by central, outside the research: the 29 facts marked in `counter_check`, among them every fact the title depends on (F001, F003 to F005, F012 to F014, F016). 28 confirmed, 1 corrected: **F050**, the $20 million is not Fresno alone. The others were traced to their quote, not reopened: if the script uses one, name it in the hand-off.
+For the script:
+- "33 to 50 cents stay" mixes averages: always "about", and "before its own costs" in the same breath. For large banks the payment itself earned slightly less than nothing (F041): never say the bank gets rich on the tap.
+- F001 and F013 most likely share one publisher: never "two studies agree".
+- Leave out the debit cap (F043, F044) and the $1,200 per family (F039).
+- F011: on 2027-01-02 central found no final decision either (only the preliminary approval of June 2026).
+- `03_cast/cast.json` does not exist yet and the converter needs it: the script session makes it (model: 010; detective, Theo, the customer).
+- Length 8 to 10 min: 1,200 to 1,500 words. 014 was weaker after minute 3: put the work there.
 
 ## Last hand-off
 From the research session to central, 2027-01-02.

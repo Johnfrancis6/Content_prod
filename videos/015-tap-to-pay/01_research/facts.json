@@ -359,7 +359,7 @@
    "risk": "normal",
    "wording": "An average; each shop and card differs. Credit cards only, never debit. It is the shop's whole cost, not only the bank's part. The Nilson Report is behind it; the banks' lobby gives 2.35% (F013) and our check on Nilson's own totals gives 2.30% for all credit cards (F019).",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F002",
@@ -391,7 +391,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F004",
@@ -407,7 +407,7 @@
    "risk": "normal",
    "wording": "'about 14 cents'. Two sources give 0.14% (also F016). Other network fees can be added.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F005",
@@ -423,7 +423,7 @@
    "risk": "sensitive",
    "wording": "'According to the US Justice Department'. The bank pays, not the shop or the customer. Same figure in the 2022 lawsuit of the credit unions (F020).",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F006",
@@ -439,7 +439,7 @@
    "risk": "sensitive",
    "wording": "Attribute to the Justice Department",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F007",
@@ -455,7 +455,7 @@
    "risk": "normal",
    "wording": "Whole world, all payments, not only taps",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F008",
@@ -471,7 +471,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F009",
@@ -503,7 +503,7 @@
    "risk": "sensitive",
    "wording": "Case open, nothing decided on the merits; a trial date of December 2027 is only proposed",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F011",
@@ -519,7 +519,7 @@
    "risk": "normal",
    "wording": "'At the time of this video': search again on the day the script is approved and before publishing. Do not date the hearing 18 November: it was the 16th",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F012",
@@ -541,7 +541,7 @@
     ],
     "code": "calc/F012.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F013",
@@ -557,7 +557,7 @@
    "risk": "normal",
    "wording": "'The shops' lobby and the banks' lobby give nearly the same number.' Not two independent measures: both most likely quote the Nilson Report (2.35% is its 2024 figure). The text says 'last year' and does not limit it to Visa and Mastercard",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F014",
@@ -573,7 +573,7 @@
    "risk": "normal",
    "wording": "'about $1.80 of the $2.36'. Average, never a promise for one card",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F015",
@@ -605,7 +605,7 @@
    "risk": "normal",
    "wording": "Working paper, older base data. Do not subtract the parts to the cent: the network is paid by both banks",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F017",
@@ -621,7 +621,7 @@
    "risk": "normal",
    "wording": "'about $1.40 to $1.57 on $100'. Average; a card without rewards gives nothing back",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F018",
@@ -724,7 +724,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F024",
@@ -788,7 +788,7 @@
    "risk": "sensitive",
    "wording": "'According to the US Justice Department, Apple predicted'. A forecast, not a result",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F028",
@@ -852,7 +852,7 @@
    "risk": "normal",
    "wording": "Whole world, credit, debit and cash withdrawals",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F032",
@@ -891,7 +891,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F034",
@@ -914,7 +914,7 @@
     ],
     "code": "calc/F034.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F035",
@@ -946,7 +946,7 @@
    "risk": "normal",
    "wording": "'Economists estimate'. US. The study assumes shops pass the fee into prices",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F037",
@@ -962,7 +962,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F038",
@@ -1010,7 +1010,7 @@
    "risk": "normal",
    "wording": "Interest on unpaid balances, not the tap",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F041",
@@ -1026,7 +1026,7 @@
    "risk": "normal",
    "wording": "Large banks, 2014 to 2021. The biggest slice does not mean the biggest profit",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F042",
@@ -1106,7 +1106,7 @@
    "risk": "normal",
    "wording": "'would'. Stake for the viewer: your rewards card could be refused",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F047",
@@ -1138,7 +1138,7 @@
    "risk": "normal",
    "wording": "Nobody had asked for them",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F049",
@@ -1154,12 +1154,12 @@
    "risk": "normal",
    "wording": "Secondary source; the transcript (SRC25) confirms only that shops paid a percentage",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F050",
    "type": "fact",
-   "claim": "The experiment lost about $20 million before it earned",
+   "claim": "By 1959, after mailing more than 2 million cards, Bank of America had lost about $20 million",
    "value": 20,
    "unit": "million USD",
    "as_of": "1959",
@@ -1168,9 +1168,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
+   "wording": "Not Fresno alone: the loss comes after the mailing of more than 2 million cards. Never tie the $20 million to the 60,000 cards",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F051",
@@ -1218,7 +1218,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F054",
@@ -1266,7 +1266,7 @@
    "risk": "normal",
    "wording": "One provider, basic plan. Theo's café could be here",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F057",
