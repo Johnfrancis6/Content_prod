@@ -33,3 +33,5 @@
 **Avertissement :** sur Visa, un bon script d'une autre chaîne n'a fait que 6 563 vues (Tradeoff Layer, relevé du 31/12/2026). Une petite chaîne a déjà pris l'angle B : 2 286 vues (Slightly Off).
 
 **Accord Visa-Mastercard :** toujours pas définitif d'après ce qui a été trouvé le 02/01/2027 ; le juge n'a pas tranché à l'audience de novembre 2026 (F011). Aucun titre n'en dépend.
+
+**Test par un lecteur neuf : pas fait.** La session lecteur n'a pas pu être ouverte le 02/01/2027. Le dossier est prêt : `reader_pack_packaging.md`.
