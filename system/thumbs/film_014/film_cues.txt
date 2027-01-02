@@ -1,0 +1,357 @@
+# times (s of the film, comma = the same action several times) | sound of film_palette.txt | length s | options | what we see
+# options: l quieter, s strong, hold = lasts exactly as long as the gesture, pan=-1..1, pk= level dB, v= forced variant, rest = silence on purpose
+## b02 the merchant
+39.50 | hatcloth | .45 | hold | his hand leaves the hat
+40.95 | apple | .3 | | THE apple rises on the pile
+41.30 | straw | .5 | | the mouse's head comes out of the apples
+42.40 | apple | .2 | l | Nina's finger stops at the apple
+46.05 | woodslide | .6 | l | down to the crate, the mouse plays dead
+48.22 | price | .3 | | $2 pops
+49.95,50.18,50.42,50.66 | apple | .25 | l | the apples go, one after the other (29 steps, heard as four)
+50.78 | run | 1.0 | n hold pan=.3 | Leo runs in
+53.90 | price | .3 | | $3 pops
+54.95 | price | .3 | l | $2 pops, seen by the merchant
+55.30 | mouse | .15 | l | the mouse winks
+55.74 | apple | .3 | | Leo takes the apple
+58.44 | price | .3 | | a finger asks: $3
+59.02 | paperfly | .35 | | the price falls and goes out
+61.20 | woodslide | .5 | | the crates slide away, the posts close in
+61.42 | canvas | .6 | hold | the awning narrows
+61.95 | woodslide | .4 | l | the phone has closed round the merchant
+63.50 | glasstap | .2 | | Nina taps the glass
+65.18 | wooddrop | .4 | | the road lands in the box
+66.29 | wooddrop | .4 | | the clock lands
+67.12 | softland | .3 | l | the cloud lands, soft
+67.94 | wooddrop | .4 | | the car lands
+69.62 | wooddrop | .4 | | the little people land
+70.25 | woodslide | .3 | l | he digs in the box
+70.75 | paperfly | .4 | | he pulls out $20
+71.95 | water | 1.0 | hold | it starts to rain on the phone
+72.80 | card | .3 | | the price flips from $20 to $25
+77.45 | cloth | .4 | l | Leo pops in beside her
+78.82 | hatcloth | .5 | pk=-14 | the brim comes down over the picture
+83.05 | cloth | .3 | l | Leo's hand drops
+84.60 | rest | 0 | | glint on the glasses: silence, as in the hook
+85.55 | straw | .7 | | she dives into the straw
+86.60,86.95,87.30 | straw | .25 | l | three tugs
+87.45 | napkin | .3 | | the napkin comes out
+87.90 | napkin | .4 | l | it unfolds
+88.70 | paperfly | .5 | | it flies to the lens and covers it
+89.63 | pin | .2 | | red pin
+90.62 | page | 1.1 | v=0 | the page turns
+## b03 a black car
+97.00 | glasstap | .2 | | his finger taps the phone
+97.55 | carstopwet | 2.0 | hold pan=.2 | the black car comes up, passes us and stops
+99.55 | dooropen | .4 | v=0 | the rear door opens
+100.95 | doorclose | .6 | v=0 | the door closes
+101.25 | carpass | 2.6 | hold | the two cars drive side by side on the wet road
+101.66,102.22,102.78 | coin | .5 | | coins land on the roofs (heard on the black car)
+101.94,102.50 | coin | .5 | l | coins between them
+105.15 | napkin | .35 | l | he takes out the napkin
+107.55 | wooddrop | .35 | | the $8 post stands up
+109.05 | wooddrop | .35 | l | the first $4.90 post
+112.10,112.35 | wooddrop | .3 | l | second and third posts
+112.60,113.00,113.70 | lampclick | .2 | | the three posts light up
+114.55 | pen | .28 | hold | example, three miles
+114.90 | pen | .9 | hold | 3 x 4.90
+116.05 | pen | .95 | hold | = 14.70
+117.65 | pen | .7 | hold | + 8
+118.50 | pen | .25 | hold | the line
+119.05 | pen | 1.1 | hold | 22.70
+120.45 | redpen | .5 | hold | the red circle
+124.90 | napkin | .3 | l | grandmother's finger on the napkin
+126.14,126.38,126.60,126.78 | drop | .2 | | first drops on the car windows
+127.90 | pop | .2 | l | he counts the umbrellas with his finger
+131.88,132.50,133.10,133.75,134.35 | chalk | .35 | | the slate: $12 to $20
+132.15,133.25,134.50 | steps | .7 | hold l | one walks away after each price
+136.06 | umbrella | .7 | | Nina opens the fifth umbrella
+136.87 | splash | .6 | | the water falls on Leo's head
+138.45 | caraway | 1.5 | hold pan=-.2 | the red roof drives off, rain
+139.97 | label | .25 | | "Halloween night, 2011"
+140.85,141.40,142.05,142.55 | carclose | 1.1 | hold pan=.2 | the blue, yellow, green and purple cars pass close to us (read on the pictures)
+146.47 | price | .3 | | the phone changes to 2x and YES
+148.60 | label | .25 | l | "surge"
+150.52,150.75,150.98 | pop | .2 | l | the phones of the crowd swell
+151.86 | whoosh | .45 | | whip to the empty stand
+152.45 | cloth | .35 | l | the merchant shrugs
+154.00 | price | .3 | l | the driver's phone shows 2x
+154.30 | steps | .5 | hold | he walks to his door
+155.05,155.95,156.85 | doorclose | .4 | | drivers get in, one after the other
+155.55,156.45 | doorclose | .4 | l pan=.3 | the drivers behind
+156.15,157.35 | engine | 1.0 | hold | the cars start to move
+159.90 | price | .3 | l | the map becomes 2x and YES
+164.06 | click | .2 | pk=-14 | the finger presses YES
+164.25 | carstop | 1.2 | hold | the white car arrives
+169.35 | wind | 1.6 | hold | the wind rises
+169.80 | candle | .4 | | the candle goes out
+171.90 | carpass | 2.3 | hold pan=.2 | one car comes through the dark
+174.90 | torch | .2 | l | the electrician's torch
+177.50 | bigswitch | .9 | v=0 | FLIP 1
+177.78 | chalk | .2 | l | "1"
+178.50,179.10,179.72,180.35,180.95 | coin | .4 | | coins laid one by one, two piles
+181.25 | bigswitch | .9 | | FLIP 2
+182.30 | chalk | .2 | l | "2"
+181.95,183.10,184.25,185.20 | coinfall | .5 | l | Uber's coins go up the pipe to the drivers
+185.60 | bigswitch | .9 | | FLIP 3
+187.40 | valve | .6 | hold | the tap of Uber's fee is closed
+187.95 | chalk | .2 | l | "3"
+189.10 | coin | .4 | l | one coin more for the drivers
+194.10 | leather | .35 | l | a hand closes on the switch
+196.00 | paperfly | .4 | l | the picture becomes a drawing in the notebook
+196.32 | pen | 1.3 | hold | "when it moves, you can see it"
+198.35 | page | 1.1 | v=1 | the page turns
+## b04 one price
+201.95 | effort | .35 | | the 2x sign comes loose
+202.55 | stepsin | 1.4 | hold l | a man carries the 2x away
+203.10 | bolt | .5 | | the bolt hits the floor
+203.25 | slidemetal | .45 | hold | and slides to the cleaner's feet
+204.40 | stepsin | 1.3 | hold l pan=.3 | the pop-up is carried out by the door
+210.00 | carcome | 2.1 | hold pan=.15 | a car comes from the end of the street
+213.70 | napkin | .35 | l | the wet napkin goes down
+215.52,215.95,216.40,216.95,217.50 | blow | .5 | | five blows behind the wall
+216.10,217.10 | plaster | .8 | | plaster falls
+218.60 | effort | .6 | l | ten people carry the platform
+220.35 | effort | .5 | | first push
+220.90 | effort | .6 | | second push, the beam goes up
+222.50 | card | .3 | pk=-13 | the price turns: $20 becomes $25
+222.95 | bolt | .3 | l | the cleaner puts the bolt away
+224.66 | keys | .7 | | the keys touch the wood
+225.72 | label | .25 | l | "2017: stops running Uber"
+227.15 | stepsin | 2.1 | hold | he walks out
+228.32 | label | .25 | l | "2019: leaves the board"
+229.60 | rest | 0 | | nobody: silence
+235.42 | pin | .2 | | the napkin is pinned
+236.10 | pen | .45 | hold | "the rule"
+237.00 | pen | .4 | hold | "2016"
+237.77 | pin | .2 | | the phone screen is pinned
+238.35 | pen | .45 | hold | "the result"
+238.90 | rest | 0 | | nothing moves
+239.85 | price | .3 | | Subscribe pops up
+240.68 | click | .2 | | finger on the button
+243.05 | pop | .2 | l | the button goes
+244.10 | halfpage | .5 | hold | the corner of the page lifts
+245.35 | pen | .9 | hold | "next: in Uber's own words"
+247.35 | page | 1.1 | v=2 | the page turns
+250.35,250.78,251.19 | pop | .2 | l | six neighbours, each lit by a phone
+252.95,253.25,253.55,253.85,254.15,254.45,254.75,255.05,255.35,255.65 | lampclick | .15 | l | the wall of phones lights up (one in three is heard)
+254.55 | label | .25 | l | label of the test
+257.88 | rise | .5 | | the low column rises
+258.58 | rise | .6 | | the high column rises
+260.05 | redpen | .4 | hold | the arrow measures the gap
+260.86 | label | .3 | s | 42.4 %
+264.20,264.50,264.80 | lampclick | .15 | | 17 phones turn green
+267.10 | woodslide | .3 | l | the magnifying glass on the map
+267.78,268.05,268.35,268.62,268.95 | pop | .2 | l | ten cars vanish
+270.78 | cloth | .3 | l | he opens his hands
+273.85 | cloth | .3 | l | he takes the die out
+275.12 | dicewood | .7 | s v=0 | the die hits the counter
+275.60 | rest | 0 | | rest: a die
+278.40 | wooddrop | .3 | l | the merchant's hand on the counter
+280.00 | chalk | .35 | | the slate "$11?"
+283.12 | dicewood | .5 | | the die hits the counter
+283.42,283.70 | dicehop | .3 | | each time nearer
+284.50 | crowdsteps | .7 | hold n | a hundred customers appear
+286.60 | dicebig | .5 | | a large die falls on the square
+287.12,287.62,288.00 | dicebig | .4 | l | its bounces
+286.80 | crowdsteps | 1.5 | hold n | the crowd splits into 50 and 50
+287.27 | chalk | .3 | l | slate $10
+288.42 | chalk | .3 | l | slate $11
+289.28 | dicehand | .4 | | the small die rolls on the counter
+289.78,290.25,290.75,291.20,291.65,292.05 | tick | .15 | | a pencil mark for each one who buys
+292.50 | pen | .3 | hold n | $10
+293.50 | pen | .4 | hold n | 50
+294.00 | pen | .4 | hold n | x 10
+294.90 | pen | .45 | hold n | = 500
+295.50 | pen | .4 | hold n | $11
+296.75,297.01,297.27,297.53 | steps | .2 | hold n | four people leave the row
+298.00 | pen | .35 | hold n | x 11
+298.40 | pen | .7 | hold n | = 506
+299.32 | redpen | .45 | hold | the red circle on 506
+302.00 | dicehand | .25 | | one finger pushes the die
+302.35 | paperfly | .3 | l | it goes over the edge
+303.20 | diceglass | .4 | s | it hits the map
+303.50,303.75,303.95 | dicehop | .3 | | among the little cars
+305.02 | label | .25 | | "Confirmed by Uber, November 2026"
+307.56 | swish | .25 | | the die jumps
+308.15,308.70,309.40,310.00 | diceroof | .35 | | it lands on a car, which lights up
+311.35 | carclose | 1.4 | hold | a lit car drives through the streets
+312.00,312.48,312.96 | pop | .2 | l | people along the route raise a hand
+315.32 | label | .25 | l | "Uber's own website"
+315.60 | crowdsteps | 1.8 | hold l | ten riders walk in
+317.40,317.80 | pop | .2 | l | small arrows over them
+319.20 | carpass | 1.8 | hold | ten cars drive in
+321.15,321.45,321.75 | redpen | .2 | hold | six red circles
+322.78 | tie | .5 | | the blindfold is tied on the die
+323.00,324.90 | steps | .9 | hold l | somebody walks past the die
+327.02 | dicehop | .2 | l | Leo nose to nose with the die
+330.05 | dicehand | .5 | | the die jumps in his hand
+331.62 | card | .3 | l | a white card "price"
+332.28 | slice | .35 | | a thin slice comes off
+336.05 | cloth | .3 | l | two hands like a scale
+338.32 | price | .3 | | $23 appears
+340.02 | swish | .25 | l | his phone: $98.95 crossed out
+343.15 | page | 1.1 | v=3 | the page turns
+## b06 the coupon and the switch
+344.98 | cloth | .4 | l | Leo hugs his lamp
+349.55 | stepsin | 1.3 | hold l | the merchant walks along the lamps
+350.15,350.50,350.85,351.17 | card | .2 | | four tags turn to $40
+353.28 | cloth | .4 | l | he squeezes the lamp
+355.15 | latch | .25 | | the door opens a little
+355.24 | bellshop | 1.0 | v=0 | the little bell
+357.10 | paperfly | .45 | | the big coupon wiggles
+358.10 | runwood | 1.75 | hold | he runs to the door
+359.92 | bellshop | 1.1 | n v=1 | he brakes, the bell rings
+360.88 | coupon | .35 | | "A QUARTER OFF" goes up
+361.47 | redpen | .25 | hold | $40 is crossed out
+361.82 | price | .3 | l | $30
+362.10 | latch | .25 | l | the door closes a little
+365.25 | pat | .25 | n | the small coupon stays stuck on the lampshade
+365.36 | redpen | .22 | hold | $40 is crossed out
+365.74 | price | .3 | l | $36
+366.55 | stepsin | 1.1 | hold n | Leo walks out, the lamp in his arms
+367.50 | bellshop | 1.2 | v=2 | the door, its bell
+367.97 | label | .25 | l | the two labels
+373.20 | softland | .2 | l | the cat's paw on the file
+373.45 | folder | .5 | | the first file opens
+375.40 | coupon | .3 | | a DISCOUNT coupon lands on the last rider
+376.15 | pop | .2 | l | that rider steps to the door
+378.50 | lampclick | .2 | | the light passes to Uber's paper
+378.90 | folder | .5 | | Uber's paper opens, with the same care
+380.25 | redpen | .4 | hold n | arrow down, "always lowers"
+381.97 | redpen | .35 | hold | arrow up crossed out
+383.20 | paperfly | .3 | l | the personal file appears
+384.12 | redpen | .4 | hold | it is crossed out
+387.45 | cloth | .3 | l | Nina lifts her phone
+388.00 | price | .3 | l | $65.95
+392.95 | price | .3 | | the other rider: $65.95
+394.57 | price | .3 | l | $82.08 above
+395.17 | redpen | .28 | hold | it is crossed out
+395.60 | sofa | .6 | | the rider bounces on the sofa
+396.64 | card | .3 | | two price cards, the same
+397.92 | feet | 1.1 | hold pan=-.3 | the rider dances on the rug
+399.03 | horn | .9 | hold pan=-.45 | the tiny party horn, on the left only
+400.00 | rest | 0 | | WRITTEN SILENCE
+402.47 | notif | .6 | | the banner drops
+405.32 | label | .25 | l | label
+411.50 | water | .5 | hold | the goldfish winks
+415.26 | puff | .45 | | the mischievous spirit pops up
+418.25 | halfpage | .45 | l | the first half of the page slides in
+418.90 | pop | .15 | l | an empty battery
+421.60 | chime | .8 | n | the fair spirit pops up
+422.60 | halfpage | .45 | l | the second half slides in
+423.85 | join | .2 | n | the two halves join
+425.60 | leather | .3 | l | the detective lifts his pen
+427.30 | pen | .6 | hold | BASE PRICE
+428.02 | pen | 1.4 | hold | never personal, says Uber
+429.90 | pen | 1.05 | hold | no proof against it
+431.32 | pen | .4 | hold | the line between the two
+432.00 | pen | .6 | hold | DISCOUNTS
+432.85 | pen | 1.8 | hold | may be personal, says Uber
+434.97 | redpen | .28 | hold | line under it
+435.72 | join | .2 | l | the frame of the phone closes
+437.80 | glasstap | .2 | l | his finger taps the glass
+438.55 | scan | .9 | hold | a line of light scans his face
+440.12,440.87 | sticker | .25 | | two tags stick
+441.50 | pipe | .5 | | a tool knocks under the sink
+443.66 | glasstap | .2 | | he presses Privacy
+444.66 | switch | .3 | s | the switch goes off
+446.55,446.85 | glasstap | .2 | l | he taps the phone twice
+451.15 | leather | .5 | l | Sam's arm on the sill
+451.50 | watch | 1.3 | hold | the watch ticks
+453.07 | pin | .2 | l | pinned in the notebook
+453.57 | page | 1.09 | v=4 at=454.02 | the page turns
+## b07 Sam
+456.10 | pencil | .8 | hold | he becomes a pencil drawing
+456.60 | stamp | .3 | l | tag "invented"
+457.80 | drum | .8 | hold | his fingers drum on the wheel
+458.60 | heater | 1.72 | hold pk=-26 | the little heater hums, then stops
+460.05 | button | .2 | | he presses its button
+460.95 | envelope | .5 | | two envelopes come up
+463.10 | envelope | .4 | | RIDER PAYS is put down
+465.44 | pat | .2 | l | tap; "$20, example"
+466.20 | slide | .45 | hold | he slides it aside
+467.45 | envelope | .4 | | DRIVER EARNS is put down
+469.44 | pat | .2 | l | tap; "$12, example"
+470.25 | newspaper | .5 | | TIME STOPS: only the newspaper goes down
+471.55 | leather | .55 | | he leans in between the seats
+473.48,473.60,473.72,473.84 | note | .12 | | eight notes appear (one in two is heard)
+473.96 | rest | 0 | | nothing but his voice
+477.30 | leather | .4 | | he sits back
+478.35 | envelope | .35 | l | Sam takes DRIVER EARNS down
+479.48 | knock | .3 | | the insurance tray
+479.64 | knock | .3 | | Uber's tray, the same
+480.05 | notes | .6 | | five notes in the insurance tray
+480.90 | notes | .5 | | three notes in Uber's tray
+481.35 | strain | .8 | hold | the insurance tray hardly leaves the dashboard
+482.32 | heavy | .5 | | it falls back
+483.00 | card | .3 | l | the strip "an average fare"
+484.65 | tear | .45 | | almost a third tears off
+485.50 | coupon | .3 | l | the piece falls in the tray
+488.40 | swing | .7 | l | the air freshener swings
+489.75 | slide | .5 | hold | a bundle slides in
+490.30 | knock | .3 | l | and stops
+492.45,493.30,494.25 | flutter | .5 | pk=-18 | notes fly: to the driver, the insurance, Uber (same sound, same level)
+495.58 | knock | .3 | pk=-21 v=1 | the first calculator is put down
+495.93 | knock | .3 | pk=-21 v=1 | the second, the same
+499.20 | knock | .35 | | one tray on the other
+500.35 | cloth | .3 | l | the phone comes up
+500.62 | label | .25 | l | label of the test
+502.30,502.70,503.10 | tick | .15 | l | six routes draw themselves (one in two is heard)
+504.75,505.38,507.24 | calcA | .25 | pk=-18 | first calculator, its keys
+505.52,507.38 | blip | .15 | l | its two results
+509.60 | cloth | .3 | l | one finger up
+512.75 | slide | .7 | hold | the insurance tray is pushed aside
+514.12 | button | .15 | l | the second calculator lights up
+514.55,515.28 | calcB | .25 | pk=-18 | its keys, another click
+515.42 | blip | .15 | l | its result
+519.97 | pin | .2 | l | pinned in the notebook
+520.27 | page | 1.09 | v=5 at=520.75 | the page turns
+## b08 the answer
+524.60 | knock | .35 | l | he rises with the board
+525.60 | card | .3 | | he lifts a price tag
+526.65 | card | .3 | | nothing on the back
+527.60 | cloth | .3 | l | empty hands
+529.20 | coin3 | .35 | pk=-16 | the umbrella lands
+529.24 | umbrella2 | .4 | l | it springs open
+530.12,530.38,530.64 | pop | .15 | l | the little heads
+531.73,531.90 | pop | .15 | l | two little cars
+534.49 | dicewood | .4 | pk=-16 v=0 | the die lands, same weight
+534.74 | pop | .15 | l | two arrows, same size
+536.36 | coupon | .35 | pk=-16 | the coupon lands, same weight
+538.80 | cloth | .3 | l | Nina opens her hands
+541.25 | redpen | .75 | hold v=1 | the red pencil writes the curve
+542.20 | tick | .15 | | the dot
+543.25 | cloth | .35 | l | the phone turns: blank
+546.05 | cloth | .3 | l | his other hand: nothing
+549.35 | pat | .2 | l | he lowers the stamp, without stamping
+550.10,550.58,551.06,551.38 | cardslide | .3 | | eight folders slide in (one in two is heard)
+552.00 | cardslide | .35 | | the ninth, UBER
+553.40,553.92,554.43,554.95 | insert | .25 | | a sheet in each folder
+556.92 | stampdull | .35 | pk=-18 | stamp "A STUDY": dull, an office
+557.14,557.34,557.54,557.74 | stampdull | .2 | l | the other eight, light and regular
+559.65 | napkin | .35 | | the napkin with its sum
+560.97,561.30 | tick | .15 | l | two ticks
+562.40 | cloth | .3 | l | Leo's phone: no sum
+566.90 | glasstap | .2 | l | his thumb covers the crossed-out price
+568.30 | pop | .15 | l | the price that stays beats once
+570.02 | cloth | .3 | l | he lowers the phone
+571.35 | reel | 1.85 | hold | the digits roll, no result
+573.38 | steps | 1.85 | hold n | he walks to door 14
+575.95 | doorbell | 2.2 | pk=-13 | the doorbell of the hook
+577.05 | cloth | .3 | l | two phones with maps
+578.25,579.20 | glasstap | .2 | v=0 | the same dot, the same tap
+582.62 | carstop | 1.3 | hold pan=-.2 | one white car arrives
+585.82 | tear | .5 | | $65.95 is cut in two
+586.50 | paperfly | .3 | l | one half goes to his phone
+586.86,587.55 | pop | .2 | l | "about", "each"
+587.00 | price | .3 | l | "$33"
+589.80 | dooropen | .4 | | the rear door opens
+590.50 | seat | .5 | l | he gets in
+591.18 | doorclose | .6 | v=1 | the door closes
+592.40 | swish | .35 | | one ride slides off
+594.30 | driveoff | 2.5 | hold pan=.2 | the car drives away
+595.50,596.10 | steps | .35 | hold l | two steps
+598.60 | rest | 0 | | WHAT DO YOU SEE?: rest
+600.84 | bookclose | .3 | | he closes the notebook
+601.00 | hatcloth | .35 | l | he tips his hat
+601.40 | leather | .35 | l | he turns, the bag
