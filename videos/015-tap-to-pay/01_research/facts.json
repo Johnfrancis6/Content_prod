@@ -375,7 +375,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F003",
@@ -487,7 +487,7 @@
    "risk": "normal",
    "wording": "Visa's answer: the interest and card fees go to the banks. But it does set the default interchange table (SRC02).",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F010",
@@ -692,7 +692,7 @@
    "risk": "sensitive",
    "wording": "'Apple answers, in court...'. Apple gave no public comment on the fee itself to Payments Dive in 2026",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F022",
@@ -772,7 +772,7 @@
    "risk": "normal",
    "wording": "Never say today that only Apple Pay can tap on an iPhone: that was the 2024 complaint",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F027",
@@ -804,7 +804,7 @@
    "risk": "normal",
    "wording": "'Visa says'. True in form: the shop's bank pays it and passes it on (F002, F003)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F029",
@@ -820,7 +820,7 @@
    "risk": "normal",
    "wording": "Visa writes the price that goes to the customer's bank",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F030",
@@ -836,7 +836,7 @@
    "risk": "normal",
    "wording": "'Their lobby answers'. It also says handling cash costs shops more, its own figures",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F031",
@@ -875,7 +875,7 @@
     ],
     "code": "calc/F032.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F033",
@@ -978,7 +978,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F039",
@@ -994,7 +994,7 @@
    "risk": "normal",
    "wording": "Never 'every price is 2.36% higher'. The $1,200 per family is a claim of the shops' lobby: leave it out",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F040",
@@ -1042,7 +1042,7 @@
    "risk": "normal",
    "wording": "'at most 30 cents on 100'. Only the bank's part, not the shop's whole cost; company cards are outside",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F043",
@@ -1090,7 +1090,7 @@
    "risk": "normal",
    "wording": "'would'",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F046",
@@ -1186,7 +1186,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F052",
@@ -1202,7 +1202,7 @@
    "risk": "normal",
    "wording": "'one of the early taps', never 'the first'",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F053",
@@ -1234,7 +1234,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F055",
@@ -1310,7 +1310,7 @@
     ],
     "code": "calc/F058.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F059",
@@ -1332,7 +1332,23 @@
     ],
     "code": "calc/F059.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F060",
+   "type": "fact",
+   "claim": "The card reader's message goes through the payment company and the network to the customer's bank, which says yes or no",
+   "value": null,
+   "unit": null,
+   "as_of": "2024-10",
+   "quote": "The card reader sends a signal to the issuing bank to seek authorization for transfer of funds",
+   "source": "SRC02",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "For B02.01. Same source: the network \"routes the authorization request to the issuing bank\"",
+   "calc": null,
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],

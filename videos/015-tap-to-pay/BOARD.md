@@ -1,7 +1,7 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 2, script v1 written (steps 1 to 3 of the card), not read yet. Waiting for: central, which opens the reader (`2b_reader.md`, pack `02_story/reader_pack.md`). Then: corrections, Franco (V2).
+**Now**: step 2. Script v1 written (commit 9275d16), facts checked by central; the reader (`015 · 2b Reader`) is testing it. Then: one round of corrections, Franco (V2).
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
@@ -89,6 +89,13 @@ For the script:
 - F011: on 2027-01-02 central found no final decision either (only the preliminary approval of June 2026).
 - `03_cast/cast.json` does not exist yet and the converter needs it: the script session makes it (model: 010; detective, Theo, the customer).
 - Length 8 to 10 min: 1,200 to 1,500 words. 014 was weaker after minute 3: put the work there.
+
+## Central's list on script v1 (2027-01-02), to correct in the same round as the reader's remarks
+Every fact used in the voice has now been reopened on its source by central, except F055 (on screen only).
+1. B04.01, "mail credit cards to strangers": wrong. F048's source says they went to "basically every Bank of America customer in Fresno". Keep the joke, drop "strangers".
+2. B01.02 and after: the thumbnail shows Visa **and** Mastercard, the voice names Mastercard only at 6:55. Name it once among the suspects ("Visa or Mastercard, on the card"), then follow Visa, and say so.
+3. B02.01: source added, **F060**.
+4. Correct script, French version and reader pack together; then `script_changes_fr.md`.
 
 ## Last hand-off
 From the script session to central, 2027-01-02.
