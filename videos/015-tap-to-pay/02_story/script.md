@@ -92,7 +92,7 @@ NARRATOR (tension): Most people would point at Visa. Or at Apple. Let's open the
 > show: Theo points at it, at himself, at Maya
 > sound: one coin, two coins, then an avalanche; the music comes up
 
-NARRATOR (calm): Visa first. About fourteen cents [F004]. That's it. Now the box. Its exact share isn't published, so here's our estimate: twenty to forty cents [F061].
+NARRATOR (calm): Visa first. About fourteen cents [F004]. That's it. Now the box. We found no exact figure for it, so here's our estimate: twenty to forty cents [F061].
 NARRATOR (reveal): And the biggest slice, about a dollar eighty, goes to Maya's own bank [F014].
 CH02 (irony): Her bank? I've never even met her bank!
 NARRATOR (irony): No. But you pay it every time she's thirsty.

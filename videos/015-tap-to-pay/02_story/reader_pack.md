@@ -19,7 +19,7 @@ Two dollars and thirty-six cents, gone in one beep. And there are four suspects.
 Maya's card is a Visa, so we'll follow Visa.
 So who takes a cut when you tap to pay?
 
-## 0:40
+## 0:38
 *(on screen: the beep becomes an envelope marked "Can Maya pay?"; it runs from the box, along a road with a Visa sign, to a bank door; a hatch opens, a thumb goes up, the envelope runs back)*
 *(on screen: at the café nobody has moved: a drop of milk is still falling)*
 Slow down that beep, and you hear a question. Can Maya pay for this?
@@ -31,11 +31,11 @@ Now imagine ordering a pizza, and it arrives with a piece missing. You'd blame t
 All of it together is the fee. The shop pays it, out of the sale. And Maya usually never sees it. And the bites aren't the same size.
 Most people would point at Visa. Or at Apple. Let's open their hands.
 
-## 1:35
+## 1:29
 *(on screen: Visa's hand opens: a few coins, 14 cents; the box's hand: a little more, label: about 20 to 40 cents, our estimate)*
 *(on screen: the bank tries to leave on tiptoe; its coat bursts and coins flood the floor up to the detective's knees: about $1.80)*
 *(on screen: Theo points at it, at himself, at Maya)*
-Visa first. About fourteen cents. That's it. Now the box. Its exact share isn't published, so here's our estimate: twenty to forty cents.
+Visa first. About fourteen cents. That's it. Now the box. We found no exact figure for it, so here's our estimate: twenty to forty cents.
 And the biggest slice, about a dollar eighty, goes to Maya's own bank.
 CH02: Her bank? I've never even met her bank!
 No. But you pay it every time she's thirsty.
@@ -45,7 +45,7 @@ And who sets that price? Usually, Visa does. It writes the list, and the bank ge
 And the banks' side has an answer for Theo. You get paid fast, you're protected from fraud, and you get customers like Maya.
 Fair enough. But how do you convince a shopkeeper to hand over a piece of every sale? You start with his customers. And a mailbox.
 
-## 2:26
+## 2:18
 *(on screen: the sky of Fresno rains envelopes; every mailbox coughs up a card; label: Bank of America, 60,000 cards, 1958)*
 *(on screen: a grocer, arms folded; ten customers in a row hold up the same card; he unfolds his arms)*
 *(on screen: one year later: the bank's floor gives way under a pile of unpaid bills: $20 million)*
@@ -59,7 +59,7 @@ But the idea survives. Shops want the customers, customers have the card. In 197
 Then the gesture gets smaller. A tag on a key ring, at the gas pump, in the nineties. A phone, in 2014. Today, in America, about three in four Visa payments made in person are taps.
 You used to count out the bills. Now you hear a beep. It doesn't feel like anyone's paying. And for Maya, it's even better than free.
 
-## 3:37
+## 3:24
 *(on screen: the bank drags the coins in by the front door and pours them out by the back door, straight into Maya's bag: $1.40 to $1.57 on $100; the bag inflates like a balloon and lifts her off the ground, a plane ticket between her teeth)*
 *(on screen: Theo, at the front door, recognises his own coins)*
 Watch what her bank does with Theo's money. It gives most of it away. To Maya. On average, about a dollar fifty, in points and cash back.
@@ -77,7 +77,7 @@ So that's everyone. The bank takes the most, and gives most of it back. The box 
 Subscribe, and our detective turns the page.
 Because Visa is a giant, and it's holding fourteen cents.
 
-## 5:07
+## 4:48
 *(on screen: one car, one coin in a tin cup; the camera rises and does not stop: the road covers the Earth, every light is a payment; the tin cup overflows and becomes a sea)*
 *(on screen: label: Visa, whole world, its 2026 financial year: 281 billion transactions, $45.9 billion)*
 Picture a toll booth. A few cents a car. You'd never get rich on one car.
@@ -89,7 +89,7 @@ At Theo's, it's the small orders that sting. Take a five-dollar coffee. With one
 CH02: So I put my prices up a little.
 Careful, Theo. Look who's next in line.
 
-## 5:51
+## 5:30
 *(on screen: the first shot of the film again, but the focus goes past Maya to Walt, who has been there all along, coins in his palm)*
 *(on screen: Walt pays the same price in cash; from Maya's balloon bag a thread runs back to his pocket and pulls out a coin)*
 *(on screen: the thread multiplies over the whole country: label: economists' estimate, about $30 billion a year)*
@@ -104,7 +104,7 @@ CH03: Free points! And cash costs shops money too, somebody has to count it!
 CH04: True. But Walt never got to choose.
 CH01: And nobody can say how much of the fee ends up in one cup of coffee. It depends on the shop, and on the café across the street.
 
-## 6:52
+## 6:27
 *(on screen: the same tap, the same beep; the bank's big coat shrinks to a child's size: 30 cents at most on $100)*
 *(on screen: LINK the waiter's tray becomes the judge's bench; Maya holds out her gold card, Theo's hand comes up, palm open: NO; freeze, label: not decided on 2 January 2027)*
 Now make the same tap in Paris. In the European Union, the bank's slice on a personal credit card can't go over thirty cents on a hundred. Same beep, much smaller bite.
@@ -112,7 +112,7 @@ In America, a deal between the shops, Visa and Mastercard is waiting for a judge
 So one day, you tap your favorite card, the one with all the points. And Theo says...
 CH02: Not that one.
 
-## 7:28
+## 7:00
 *(on screen: the torn bill on the counter, $97.64; the pieces come back in order: the bank's, with Maya's bag on it; the box's; Visa's sliver; a sliver of the same size, cut from the bank's piece, goes to Apple)*
 *(on screen: the corner is whole; on its back, small, the faces of Theo and Walt)*
 So, who takes a cut when you tap to pay?

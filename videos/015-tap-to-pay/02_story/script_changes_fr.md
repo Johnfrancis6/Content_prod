@@ -12,7 +12,7 @@
 ## 2. La part de la boîte (chapitre 3)
 **Avant :** « La boîte sur le comptoir garde un peu plus. »
 
-**Après :** « Maintenant, la boîte. Sa part exacte n'est pas publiée, alors voici notre estimation : vingt à quarante cents. »
+**Après :** « Maintenant, la boîte. Nous n'avons trouvé aucun chiffre exact, alors voici notre estimation : vingt à quarante cents. »
 
 **Pourquoi :** c'était le seul suspect sans chiffre. C'est notre calcul, à partir de sources qui ne tombent pas juste entre elles ; le film le dit.
 

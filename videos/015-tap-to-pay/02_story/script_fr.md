@@ -37,7 +37,7 @@ La plupart des gens montreraient Visa du doigt. Ou Apple. Ouvrons leurs mains.
 
 *Un mur d'identification de police. La main de Visa s'ouvre : quelques pièces. La banque essaie de filer sur la pointe des pieds ; son manteau craque, les pièces inondent le sol.* **(Pic 1)**
 
-Visa d'abord. Environ quatorze cents. C'est tout. Maintenant, la boîte. Sa part exacte n'est pas publiée, alors voici notre estimation : vingt à quarante cents.
+Visa d'abord. Environ quatorze cents. C'est tout. Maintenant, la boîte. Nous n'avons trouvé aucun chiffre exact, alors voici notre estimation : vingt à quarante cents.
 Et la plus grosse part, environ un dollar quatre-vingts, va à la propre banque de Maya.
 **Theo :** Sa banque ? Je n'ai même jamais rencontré sa banque !
 Non. Mais tu la paies chaque fois que Maya a soif.

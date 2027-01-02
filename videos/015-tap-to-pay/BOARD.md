@@ -1,7 +1,7 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 2, script v2 delivered (corrections done). Waiting for: central's check of v2 and F061, then Franco (V2).
+**Now**: step 2, script v2 accepted by central (F061 checked; "isn't published" became "we found no exact figure", the only thing we can prove). **Waiting for Franco: approval of the script (V2)**, `02_story/script_fr.md`. Then step 3, voice.
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 

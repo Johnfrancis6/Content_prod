@@ -1,6 +1,6 @@
 {
  "video": "015-tap-to-pay",
- "version": 2,
+ "version": 3,
  "locked": false,
  "sections": [
   {
@@ -348,13 +348,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Visa first. About fourteen cents. That's it. Now the box. Its exact share isn't published, so here's our estimate: twenty to forty cents.",
+       "text": "Visa first. About fourteen cents. That's it. Now the box. We found no exact figure for it, so here's our estimate: twenty to forty cents.",
        "facts": [
         "F004",
         "F061"
        ],
        "keywords": [],
-       "words": 23
+       "words": 25
       },
       {
        "id": "L03.01.02",
@@ -1424,9 +1424,9 @@
   }
  ],
  "stats": {
-  "words": 1238,
+  "words": 1240,
   "dialogue_share": 0.071,
-  "est_duration_s": 481.25,
+  "est_duration_s": 482.0,
   "wpm_used": 160
  }
 }
