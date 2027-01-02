@@ -108,3 +108,4 @@ TEXT: "GOOGLE MAPS" in pure white with a thicker black outline, perfectly readab
 
 Write only these words, spelled exactly, once: "GOOGLE MAPS". No other text, no logo, no watermark. 16:9, high resolution. Clearly a drawing, no photo.
 ```
+E corrigée reçue le 02/01/2027 : mots exacts, trois repères, couleurs fortes. Sur Drive et dans `media.json`.
