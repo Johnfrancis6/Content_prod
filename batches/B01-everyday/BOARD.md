@@ -2,7 +2,7 @@
 Subject and everyday moment: three things people did this week: ask for a ride, follow a map, tap a card. Each time: who takes a share?
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
-**Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
+**Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished, except their packaging (D-178, separate session opened by Franco).
 **Central session: hand-over in `CENTRAL.md` (same folder).**
 Now: **hook, b02 and b03 approved by Franco** (b03: « Je valide . », 2027-01-02). Blocks b04 and b06 are running, two at a time; then b07 and b08, then sound pass 2 and assembly (card `docs/v4/sessions/4b_block.md`, continuity `videos/014-uber-price/05_production/continuity.md`).
 
