@@ -1,14 +1,14 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 1, full research: card `1_subject.md`, **pass B only**, for this video only; answer every line of "To find in the full research" below. Title and thumbnail chosen (P). Waiting for: the research session.
+**Now**: step 1 delivered (pass B), `facts.json` v2. Waiting for: the central session checks the facts, then opens the script.
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
 | Step | Session | Status | Cost target [A], $ | Real cost | Duration |
 |---|---|---|---|---|---|
 | Central | `session_01Cw13LcsJo6DR2vAujn9iye` | open | 12 | | started 2027-01-02 18:09 UTC |
-| 1 Full research | 015 · 1 Research | in progress | 8 | | |
+| 1 Full research | 015 · 1 Research | delivered, to check | 8 | see session | |
 | 2 Script + reader | | todo | 10 | | |
 | 3 Voice | | todo | 6 | | |
 | 4 Sample 5 s, film sheet, hook, parts | | todo | 30 | | |
@@ -32,18 +32,27 @@ Length [A]: 8 to 10 min, the story decides.
 
 ## Limits the film must respect
 - $97.64 = US **average** 2025, Visa or Mastercard **credit** card (F001, F012). The fee exists without Apple Pay too: Apple adds nothing to the shop's bill.
-- The exact split between bank, network and processor is not published: give the order and examples (F002 to F004).
-- Apple: "according to the US Justice Department"; the bank pays, not the customer (F005, F006). The banks' lawsuit is open, nothing is judged (F010).
+- The split: say "about" and "on average". Bank $1.80 to $1.90, network about 14 cents, the shop's payment company the rest (F004, F014, F016). Never subtract to the cent: the sources and years differ.
+- Apple: "according to the US Justice Department"; the bank pays, not the customer (F005, F006). The banks' lawsuit is open, nothing is judged (F010). Never say that only Apple Pay can tap on an iPhone today: changed with iOS 18.1 (F026).
+- US figures, except Visa's totals (world) and the EU cap. Study on who pays = estimate (F036, F037). Never "every price is 2.36% higher" (F039).
 - $45.9 billion = Visa, whole world, all payments (F007).
 - The thumbnail shows no money and is not a "Visa against Mastercard" match: show $100 and $97.64 in the first seconds.
 
-## To find in the full research
-1. Apple's own answer on the fee (missing today). Visa's and the banks' answers on theirs.
-2. A source read in full for each fact the title depends on: all six sources are marked `read_in_full: false`. SRC01 (2.36%) comes from a shops' lobby quoting the Nilson Report: look for a second source.
-3. Status of the Visa-Mastercard settlement on the day (last seen 2026-11-18, F011).
-4. History, for the travel: the birth of the card, of the network, of the tap.
-5. Who pays in the end: effect on shop prices, and card rewards.
-6. Material for four peaks: reversals and stakes for the viewer, sourced.
+## Answers of the full research (2027-01-02)
+1. **Answers of the companies.** Apple: free for the customer (F023); in court, Apple Pay has many competitors (F021) and rival wallets earn in other ways (F022, disputed); security (F025). **No public statement by Apple on the 0.15% itself was found**: say "Apple did not comment on the fee" only as Payments Dive reports it. Visa: F009, F028, F029. Banks: their lobby, F030.
+2. **The 2.36% holds, but rests on one publisher.** The shops' lobby quotes the Nilson Report; Nilson's own page refuses us. Checks: Nilson's press release gives 2.30% for all credit cards in 2024 (F019, our calculation); the banks' lobby says 2.35% (F013), most likely from Nilson too. Read in full: SRC01, SRC02, SRC07, SRC08, SRC10. Read in part: the complaint against Apple, Visa's annual report, the NBER paper, the Fed note, the laws (`read_in_full` in `facts.json`).
+3. **Settlement**: no decision found on 2027-01-02. The hearing was on **16 November**, not the 18th (F011). If refused, trial in 2027. Terms F045 to F047.
+4. **History**: F048 to F054. The first tap is not settled: say "one of the early ones".
+5. **Who pays**: F036 to F041.
+6. **Peaks**, candidates in the order of the story (the script chooses at least four):
+   - **The biggest slice goes to your own bank**, not to Visa or Apple (F003, F014).
+   - **Your bank gives most of it back to you**: $1.40 to $1.57 as rewards; 33 to 50 cents stay, before its costs, and Apple's 15 cents come out of that (F017, F059, F005).
+   - **So who pays your points?** Partly the person behind you who pays cash, same price: about $30 billion a year moves, an estimate (F036 to F038).
+   - **The smallest slice, the giant business**: 14 cents, but 281 billion transactions; 51% of Visa's net revenue stays as net income (F004, F031, F034).
+   - **Same gesture in Europe**: the bank's part is at most 30 cents on 100 (F042).
+   - **1958**: 60,000 cards nobody asked for, the shop already pays 6%, $20 million lost (F048 to F050).
+   - **The $5 coffee**: 28 cents, 5.6%, at one provider (F058). Fits Theo.
+   - **The end is open**: a judge may let shops refuse your rewards card (F046).
 
 ## Kit
 Ready: detective, spirits, extras, shop with its bell, notebook, rooms, street, phones, tags (`system/cinema/README.md`).
@@ -54,8 +63,28 @@ Least certain link, so the subject of the 5 s sample: a card or phone touching a
 Large: Vox ySH5SudRwak 1.91 M and CNBC bkYx9R2k5pk 1.52 M (who pays for rewards); WSJ ugjhVHcYbMU 1.83 M (Apple against banks); WSJ Z1dgvwpxud8 1.13 M (cards more expensive); FINAiUS YpZiTrWGmL4 1.05 M, CNBC 0lpOMNC2Elo 1.05 M (Visa). Closest and recent: Mogulnomics nzZ8nwy2xSY 594 k in one month, small channel. Our exact angle (banks, Visa and Apple in one payment): only small ones found, Slightly Off fhmZk-uEjFM 2.3 k.
 For the script: look at Mogulnomics and Vox for what is already said; copy the pattern, never the content (D-103).
 
-## Word list · Principle cards
-(research and script sessions)
+## Word list
+| Word we use | Means only | Never say | Image |
+|---|---|---|---|
+| the fee | all the shop pays on one card payment | tax, commission, swipe fee | the piece missing from the $100 bill |
+| your bank | the bank that gave the customer the card | issuer | the biggest slice |
+| the network | Visa or Mastercard, which carry the message | the card company, the bank | the road with a small toll |
+| the shop's payment company | the one behind the terminal | acquirer, processor | the box on the counter |
+| the bank's part | what goes to your bank | interchange | the biggest slice |
+| rewards | points or cash given back by your bank | free money | coins coming back to the customer |
+| credit card | a card you pay later | card alone, when a figure is credit only | |
+
+## Principle cards
+**1. One payment, several hands.** Idea: one fee leaves the shop, then is shared; nobody at the counter sees it. Familiar image: a pizza delivered with slices missing. In your head: $100 leaves, $97.64 arrives; share $2.36: about 1.85 for the bank, 0.14 for the network, the rest for the payment company. Image stops being true: the parts are not fixed and come from different sources. Facts: F001 to F004, F012, F014, F016.
+**2. The small toll.** Idea: a tiny part of each payment becomes huge through the number of payments. Image: a toll of a few cents on the busiest road in the world. In your head: 16 cents, 281 billion times. Stops being true: Visa also sells other services; 16 cents is our average, not a price. Facts: F004, F007, F031 to F034.
+**3. The reward that goes round.** Idea: the shop's fee pays your points, and the shop's prices may pay the fee. Image: a round of drinks where everyone pays the same and only some get change. In your head: same $5 coffee, one customer gets cents back, the cash customer gets none. Stops being true: shops do not always pass on the fee; the size is an estimate. Facts: F017, F036 to F039.
+**4. The bank pays Apple.** Idea: Apple is paid by the bank, out of the bank's part. Image: the landlord of the door, paid by the bank for each customer who comes through. In your head: 15 cents on $100, taken from the bank's slice, not added to the bill. Stops being true: other doors exist since iOS 18.1, also paid to Apple. Facts: F005, F006, F020, F026.
 
 ## Last hand-off
-From the central session of 014, 2027-01-02. Lessons: `docs/v4/revue_014_fr.md`. Reader test of the packaging not done (the session could not be opened).
+From the research session to central, 2027-01-02.
+Done: `01_research/facts.json` v2 (59 facts, 31 sources), six new calculations in `calc/`, this board. Checked with `wd-research verify`: every quote is in its source copy. Source copies on Drive, `videos/015-tap-to-pay/sources/`.
+Not done or uncertain: independent counter-check (central); nothing public from Apple on the fee itself; "shops pay Apple nothing" rests on a press article (F024); 6% in 1958 on a secondary source (F049); US debit cap struck down in court but not known to be in effect (F044): best left out.
+Retest on the day the script is approved and before publishing: F010, F011, F044.
+The next session must know: most amounts are averages or estimates; attribute the Apple figures; the best line is peak 2 then peak 3, they answer each other.
+Must not change: title, thumbnail E, $100 and $97.64 in the first seconds.
+Also open, from the central session of 014: reader test of the packaging not done. Lessons: `docs/v4/revue_014_fr.md`.
