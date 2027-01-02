@@ -1,5 +1,5 @@
 # 014, block b08: exact time of each action in the picture (for the sound session)
-Film `014_b08_v1.mp4`, 521.47 to 601.87 s of the film, 30 frames a second, 2412 frames (15644 to 18055), scene `system/cinema/scenes/b08.mjs`. Times in seconds of the whole film, read in the scene, not listened to; frame = time x 30.
+Film `014_b08_v2.mp4`, 521.47 to 601.87 s of the film, 30 frames a second, 2412 frames (15644 to 18055), scene `system/cinema/scenes/b08.mjs`. Times in seconds of the whole film, read in the scene, not listened to; frame = time x 30.
 **No sound may give an answer**: umbrella, die and coupon weigh the same. Nothing is an accusation in the office (556 to 559).
 
 | Time | Frame | Action |
@@ -68,6 +68,7 @@ Film `014_b08_v1.mp4`, 521.47 to 601.87 s of the film, 30 frames a second, 2412 
 | 585.80 to 586.00 | 17574 to 17580 | a zigzag cuts $65.95 in two (paper tear starts) |
 | 586.08 to 586.38 | 17582 to 17591 | the right half leaves her phone (tear); 586.34 to 586.64 it arrives on his, $89.05 is gone |
 | 586.85 to 587.83 | 17606 to 17635 | on both phones at once: "about" 586.85, "$33" 587.00, "each" 587.55 (three light pops) |
+| 586.70 to 587.06 | 17601 to 17612 | the label changes: "Consumer Reports test" goes, "our division: $65.95 in two" comes (no sound needed) |
 | 588.90 | 17667 | cut, Leo beside the open car with his $89.05 |
 | 589.35 to 589.95 | 17680 to 17698 | he laughs, silent, shoulders shaking |
 | 589.75 to 590.10 | 17692 to 17703 | the rear door opens (car door) |
@@ -80,7 +81,7 @@ Film `014_b08_v1.mp4`, 521.47 to 601.87 s of the film, 30 frames a second, 2412 
 | 595.20 | 17856 | label "Two phones."; 595.30 to 596.70 the detective walks in from the right (two steps, coat) |
 | 596.08 | 17882 | label "Same ride."; he shows his notebook: two phones and a question mark |
 | 596.91 | 17907 | label "Same moment." |
-| 598.14 | 17944 | label "What do you see?"; then nothing moves but his eyes until 600.72: a rest, leave it empty |
+| 598.14 | 17944 | label "What do you see?"; then nothing moves but his eyes until 600.72: a rest, leave it empty; last word of the voice ends at 600.40, so notebook, hat and wink fall in the silence |
 | 600.72 to 600.98 | 18022 to 18029 | he closes the notebook (soft clap) |
 | 600.95 to 601.19 | 18028 to 18036 | he tips his hat; 601.34 to 601.54 his hand goes down |
 | 601.28 to 601.68 | 18038 to 18050 | he winks; he turns, the bag on his hip shows (leather) |

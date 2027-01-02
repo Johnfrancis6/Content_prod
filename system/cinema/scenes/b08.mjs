@@ -51,8 +51,8 @@ const T3 = [529.2, 534.49, 536.36], SCALE = .36, landY = (t, T, h = .5) => { con
 const umb = (t) => { const y = landY(t, T3[0]); if (y === null) return []; const at = add(Q.SPOT(0), [0, .055 + y, 0]), w = 3 * Math.sin((t - T3[0]) * 12) * Math.exp(-Math.max(0, t - T3[0]) * 3); return [{...umbSmall(at, [0, 0, w], clamp(.25 + .75 * soft((t - T3[0] + .1) / .25)))}]; };
 const umbSmall = (at, rot, open) => ({at, blur: false, draw: (c, cam) => { const M = turn(ID, rot); umbrellaPaint(c, (v) => cam.p(add(at, out(M, mul(v, SCALE)))), cam.F / cam.p(at)[2] * SCALE, {open, r: .46}); }});
 const die = (t) => { const y = landY(t, T3[1], .6); if (y === null) return []; const k = clamp((t - T3[1] + .2) / .3); return [{...dieAt(add(Q.SPOT(1), [0, .08 + y, 0]), .15, [-78 + 200 * (1 - k), 160 * (1 - k), 90 * (1 - k)], {blind: 1}), blur: false}]; };
-const COUP = coupon({}), cpn = (t) => { const y = landY(t, T3[2], .45); if (y === null) return []; const w = 5 * Math.sin((t - T3[2]) * 14) * Math.exp(-Math.max(0, t - T3[2]) * 4), M = turn(Q.WALL.map((v) => v), [0, -8, w]); return [Q.card({at: add(Q.SPOT(2), [0, .08 + y, 0]), M: [M[0], M[1], M[2]], w: .29, h: .145, draw: COUP, back: (c, W, H) => { c.fillStyle = '#fdb528'; c.fillRect(0, 0, W, H); }})]; };
-const things = (t) => { const h = (i) => Math.max(0, act(t, 530.12 + i * .13, .3, 0, .2)), k = (i) => Math.max(0, act(t, 531.72 + i * .16, .3, 0, .2)), s = Q.SPOT(0), d = Q.SPOT(1), fl = 1 - soft((t - 533.9) / .3); return [Q.shelf(), ...umb(t), ...(fl > 0 ? [...[-.13, -.06, .035, .105].map((z, i) => Q.cut(add(s, [-.05 - .004 * (i % 2), 0, z]), 'head', h(i) * fl, ['#3c5fa0', '#d2603f', '#4f8f77', '#8a5f9a'][i], 1.7)), ...[0, 1].map((i) => Q.cut(add(s, [-.06, 0, .25 + i * .19]), 'car', k(i) * fl, ['#e9c24a', '#7fa9c4'][i], 1.7))] : []), ...die(t), Q.arrows(add(d, [-.01, .065, 0]), Math.max(0, act(t, 534.72, .3, 0, .15)) * (1 - soft((t - 535.5) / .3)), t), ...cpn(t)]; };
+const COUP = coupon({}), cpn = (t) => { const y = landY(t, T3[2], .45); if (y === null) return []; const w = 5 * Math.sin((t - T3[2]) * 14) * Math.exp(-Math.max(0, t - T3[2]) * 4), M = turn(Q.WALL.map((v) => v), [0, -8, w]); return [Q.card({at: add(Q.SPOT(2), [0, .066 + y, -.005]), M: [M[0], M[1], M[2]], w: .24, h: .12, draw: COUP, back: (c, W, H) => { c.fillStyle = '#fdb528'; c.fillRect(0, 0, W, H); }})]; };
+const things = (t) => { const h = (i) => Math.max(0, act(t, 530.12 + i * .13, .3, 0, .2)), k = (i) => Math.max(0, act(t, 531.72 + i * .16, .3, 0, .2)), s = Q.SPOT(0), d = Q.SPOT(1), fl = 1 - soft((t - 533.9) / .3); return [Q.shelf(), ...umb(t), ...(fl > 0 ? [...[-.09, -.02, .05, .12].map((z, i) => Q.cut(add(s, [-.05 - .004 * (i % 2), 0, z]), 'head', h(i) * fl, ['#3c5fa0', '#d2603f', '#4f8f77', '#8a5f9a'][i], 1.7)), ...[0, 1].map((i) => Q.cut(add(s, [-.06, 0, .27 + i * .18]), 'car', k(i) * fl, ['#e9c24a', '#7fa9c4'][i], 1.7))] : []), ...die(t), Q.arrows(add(d, [-.01, .065, 0]), Math.max(0, act(t, 534.72, .3, 0, .15)) * (1 - soft((t - 535.5) / .3)), t), ...cpn(t)]; };
 const A3 = {pos: [.5, 1.62, -1.62], to: [1.55, 1.53, -2.44], fov: 43, focus: 1.1, ap: .005}, BR = {n: P65(), l: P89(), paper: 0};
 const ninaBy = (t, o = {}, K = [[0, Q.SPOT(0)]]) => man(NINA, t, K, {pos: [1.18, .0, -3.12], yaw: -26, lean: 4, side: 2, seed: 8, ...o}, {light: DUSKIN});
 shot(528.6, {rig: [[528.6, 533.3, A3], [533.95, 535.5, {...A3, pos: [.66, 1.6, -1.66], to: [1.55, 1.5, -2.2], focus: .95}]],
@@ -62,7 +62,7 @@ shot(528.6, {rig: [[528.6, 533.3, A3], [533.95, 535.5, {...A3, pos: [.66, 1.6, -
   over: (c, cam, t, W, H) => { vign(c, W, H); label(c, W, H, CR, .935, 1, {x: .69}); }});
 
 // 4. the coupon: you have it, your neighbour has not
-const A4a = {pos: [.55, 1.52, -2.85], to: [1.55, 1.52, -1.86], fov: 42, focus: 1.1, ap: .005}, A4b = {pos: [-1.15, 1.4, -2.24], to: [1.7, 1.2, -2.24], fov: 43, focus: 2.3, ap: .004};
+const A4a = {pos: [.4, 1.5, -2.42], to: [1.55, 1.5, -1.9], fov: 44, focus: 1.1, ap: .005}, A4b = {pos: [-1.15, 1.4, -2.24], to: [1.7, 1.2, -2.24], fov: 43, focus: 2.3, ap: .004};
 shot(535.5, {rig: [[535.5, 536.62, A4a], [538.15, 539.9, A4b]],
   plan: {from: ST, to: ST, type: 'cut', why: 'the third reason lands beside the two others; then we see who has it and who has not', angle: 'from Nina\'s side, then back to the road, facing the board', eye_out: [.45, .5], eye_in: [.55, .5]},
   set: (t, cam) => dusk(t, cam, BR), props: things,
@@ -140,8 +140,16 @@ const NL = {light: NIGHT}, LX = [.1, 0, -2.4], PE = [.12, 1.16, -1.42], A11 = {p
 shot(566.2, {rig: [[566.2, 569.5, A11]],
   plan: {from: ST, to: ST, type: 'match', link: 'the same phone, from the detective\'s hand to Leo\'s', why: 'the gesture: the crossed-out price disappears under the hand, one price is left', angle: 'Leo\'s own eyes, looking down', eye_out: [.65, .55], eye_in: [.5, .45]},
   set: (t, cam) => night(t, cam),
-  cast: (t) => { const k = act(t, 566.62, .42, .08, .05), pop = pulse(t, 568.3, .1, .1, .3), W = add(PE, [-.125, .073, -.02]); return [{look: {...LEO, pov: 1}, ...NL, st: {pos: LX, yaw: 0, f: calm(), l: {...OR, at: PE, face: add(A11.pos, [0, -.06, 0]), draw: P89({pop: 1 + .08 * pop})}, r: {space: 'world', at: mix(add(W, [-.34, -.2, -.1]), W, k), dir: [.25, 1, .1], palm: [0, 0, 1], hand: 'fist', over: 1}}}]; },
-  props: (t) => { const k = act(t, 566.62, .42, .08, .05), W = mix(add(PE, [-.458, -.117, -.12]), add(PE, [-.125, .073, -.02]), k), a = add(W, [-.005, .024, -.012]), b = add(W, [.19, -.006, -.0]), el = add(W, [-.13, -.34, -.16]); return [{at: a, depth: .1501, blur: false, draw: (c, cam) => { const A = cam.p(a), M = cam.p(add(mix(a, b, .45), [0, .012, -.012])), B = cam.p(b), z = cam.F / A[2], go = (w, col) => { c.beginPath(); c.moveTo(A[0], A[1]); c.quadraticCurveTo(M[0], M[1], B[0], B[1]); Q.st(c, w * z, col); }; const E = cam.p(el), w0 = cam.p(add(W, [0, .01, 0])), arm = (w, col) => { c.beginPath(); c.moveTo(w0[0], w0[1]); c.lineTo(E[0], E[1]); Q.st(c, w * z, col); }; arm(.034, NIGHT.edge); arm(.029, INK); go(.035, NIGHT.edge); go(.030, INK); arm(.029, INK); }}]; },
+  cast: (t) => { const k = act(t, 566.62, .42, .08, .05), pop = pulse(t, 568.3, .1, .1, .3), W = add(PE, [-.125, .073, -.02]); return [{look: {...LEO, pov: 1}, ...NL, st: {pos: LX, yaw: 0, f: calm(), l: {...OR, at: PE, face: add(A11.pos, [0, -.06, 0]), draw: P89({pop: 1 + .04 * pop})}, r: {at: [-.3, -.6, .0]}}}]; },
+  // the covering hand, drawn on the plane of the phone (u, v: thousandths of the picture when the hand is down); the kit has no thumb that covers
+  props: (t) => { const k = act(t, 566.62, .42, .08, .05), at = add(PE, [0, .08, -.03]); return [{at, depth: .1501, blur: false, draw: (c, cam) => { const off = mix([-.333, -.24, -.1], [0, 0, 0], k), P = (u, v) => cam.p(add(add(PE, [.065 - (u - 345) / 1640, .067 - (v - 172) / 1667, -.03]), off)), z = cam.F / cam.p(at)[2] / 1640, E = NIGHT.edge;
+    const path = (L) => { c.beginPath(); L.forEach((q, i) => { const a = P(q[0], q[1]); if (!i) c.moveTo(a[0], a[1]); else if (q.length === 2) c.lineTo(a[0], a[1]); else { const b = P(q[2], q[3]), d = P(q[4], q[5]); c.bezierCurveTo(a[0], a[1], b[0], b[1], d[0], d[1]); } }); }, cap = (L, w) => { path(L); Q.st(c, (w + 5) * z, E); path(L); Q.st(c, w * z, INK); };
+    cap([[735, 215], [860, 560]], 50);
+    for (const [x, y] of [[775, 118], [744, 98], [710, 90], [676, 96]]) cap([[x + 4, 205], [x, y]], 33); // four curled fingers
+    path([[632, 168], [640, 120, 790, 130, 796, 190], [800, 250, 740, 268, 700, 258], [664, 250, 640, 226, 632, 168]]); Q.st(c, 5 * z, E); c.fillStyle = INK; c.fill();
+    const T = [[700, 232], [650, 226, 618, 190, 560, 174], [520, 168, 450, 170, 392, 168], [352, 166, 350, 116, 392, 113], [440, 110, 500, 112, 560, 113], [620, 114, 690, 130, 720, 160]]; path(T); Q.st(c, 5 * z, E); c.fillStyle = INK; c.fill(); // the thumb
+    path([[368, 140], [368, 122, 386, 121, 412, 123], [422, 130, 422, 150, 412, 157], [386, 159, 368, 158, 368, 140]]); c.fillStyle = '#2c3050'; c.fill(); Q.st(c, 3 * z, E); // its nail
+    path([[548, 126], [556, 138, 556, 150, 548, 161]]); Q.st(c, 3 * z, E); }}]; },
   over: (c, cam, t, W, H) => { vign(c, W, H); label(c, W, H, CR, .935, 1); }});
 
 // 12. look again later: it moves
@@ -216,7 +224,7 @@ shot(585.3, {rig: [[585.3, 588.9, A16b]],
     return [samIn(K, cam, t, {aim: [.3, 1.35, -2.9], gaze: [.3, 1.35, -2.9]}),
       man(NINA, t, [[0, QN], [586.3, QL], [586.95, QN], [587.9, hL]], {pos: [-.02, 0, -2.3], yaw: 98, lean: 3, side: -3, seed: 8, f: face([[0, calm({smile: .2})], [587.1, F0({from: 'amused'}), .2], [588.1, F0({from: 'smug', lid: [.35, .35]}), .2]], t), l: {...GR, at: QN, face: A16b.pos, draw: split(t, 'n')}}, NL),
       man(LEO, t, [[0, QN], [586.45, QL], [587.9, hN]], {pos: [-.02, 0, -3.6], yaw: 82, lean: 3 - 5 * j, side: 3, squash: 1 + .03 * j, seed: 6, f: face([[0, F0({from: 'think'})], [586.4, F0({from: 'wonder', lid: [.05, .05]}), .2], [587.1, F0({from: 'joy', lid: [.1, .1]}), .2]], t), r: {...OR, at: QL, face: A16b.pos, draw: split(t, 'l')}}, NL)]; },
-  over: (c, cam, t, W, H) => { vign(c, W, H); label(c, W, H, CR, .935, 1); }});
+  over: (c, cam, t, W, H) => { vign(c, W, H); label(c, W, H, CR, .935, 1 - soft((t - 586.7) / .14)); label(c, W, H, 'our division: $65.95 in two', .935, show(t, 586.86)); }});
 
 // 17. and his screen still says 89
 const A17 = {pos: [.55, 1.42, -3.35], to: [-1.25, 1.12, -1.85], fov: 40, focus: 1.8, ap: .005}, SPOT17 = [-1.02, 0, -1.72], doorR = (t) => ease((t - 589.75) / .35) - ease((t - 591.02) / .24);
@@ -258,7 +266,7 @@ function det19(t) {
   const yaw = mix(mix(-38, face_ - 34, soft((t - 596.2) / .5)), face_ + 62, tr), low = add([.0, .02, .0], [0, 0, 0]);
   return man(DETECTIVE, t, [[0, [-1.2, 1.25, -.6]], [596.0, C], [597.35, [.1, 1.05, -.9]], [597.95, C], [600.7, [.1, 1.05, -.9]], [600.9, C]], {pos, yaw, lean: 3 + 3 * mov, seed: 3, feet: {l: mix([.11, .03, 0], g.feet.l, mov), r: mix([-.1, -.03, 0], g.feet.r, mov)}, hatDown: .45 * tip, head: {pitch: 7 * tip},
     wink: t > 601.2 ? [pulse(t, 601.28, .08, .2, .12), 0] : undefined, f: face([[0, calm({smile: .2})], [597.9, F0({from: 'amused'}), .25], [598.5, F0({from: 'wonder', lid: [.15, .15], smile: .3}), .25], [600.0, F0({from: 'amused'}), .25]], t),
-    l: {obj: 'book', paper: '#f0a91e', at: mix([.2, -.34, .24], [.1, -.17, .36], up), face: t > 596.3 ? C : undefined, yaw: 180 * sh, roll: 3, draw: NOTE, drawBack: REDBOOK, size: .95},
+    l: {obj: 'book', paper: '#f0a91e', at: mix(mix([.2, -.34, .24], [.1, -.17, .36], up), [.14, -.25, .24], tr), face: t > 596.3 ? C : undefined, yaw: 180 * sh, roll: 3, draw: NOTE, drawBack: REDBOOK, size: .95},
     r: tip > .02 ? {at: mix([-.26, -.3, .2], [-.3, .47, .25], clamp(tip)), dir: mix([0, .2, 1], [.6, .8, -.1], clamp(tip)), palm: [.3, -.2, -1], hand: 'fist'} : {at: [-.25, -.42, .1]}}, NL);
 }
 export const init = async () => { LIPS = await (await fetch('/system/cinema/scenes/b08.lips.json')).json(); await HOOK.init?.(); };

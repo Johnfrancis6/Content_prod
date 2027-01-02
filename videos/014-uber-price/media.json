@@ -2906,21 +2906,21 @@
  },
  {
   "path": "05_production/b08/stills/shot_03.jpg",
-  "sha256": "798fa5a66168b2f3739f5f9017dead2ab2e58247de116c18ad8179e1c05e9de7",
+  "sha256": "42f97dd85da2f69c0cefa32b64351f49210967d6e5d1a3ee73677a6570966790",
   "drive_id": "1U73TVkhmMkNSI9fpq6kdOJntXufZ0jX7",
   "added": "2027-01-02",
   "by": "session 4b, block b08"
  },
  {
   "path": "05_production/b08/stills/shot_04.jpg",
-  "sha256": "dcf8f4c13ad899265abbd7bcfd0d3cb59e469cdbe140de2e38e5b9ba1adc1866",
+  "sha256": "01939fed2e237709c2d7ca2c0aac04a1a630c9014f9fba1b0b24483fccd45a15",
   "drive_id": "15tK5fRK5FOqO8N8NQ90UxJqNGxh386v9",
   "added": "2027-01-02",
   "by": "session 4b, block b08"
  },
  {
   "path": "05_production/b08/stills/shot_05.jpg",
-  "sha256": "495d8e881fba3feda54f7b0088e821370e054ddf8cc5cd6621b41c02fd26a890",
+  "sha256": "998a9616ce71551cc35b4213037eb1f4f3e384de37a5318ff3752cb9168d5a67",
   "drive_id": "17bm2J4TTxaG-WzImvcAthtrKQ_yB_IMy",
   "added": "2027-01-02",
   "by": "session 4b, block b08"
@@ -2955,14 +2955,14 @@
  },
  {
   "path": "05_production/b08/stills/shot_10.jpg",
-  "sha256": "4dc1f89bdd82c38bdb853e0d8895fc31ad257e2dba5e82d7df2d11bc1c1b94dc",
+  "sha256": "e404b956b9f4df8560e279d52cce5793fb5d184459e861d7525dc48cb1316d90",
   "drive_id": "15ea_GzJEGTwwIR0cKgZ49PoqXzxtGDgi",
   "added": "2027-01-02",
   "by": "session 4b, block b08"
  },
  {
   "path": "05_production/b08/stills/shot_11.jpg",
-  "sha256": "17bea4a1f2e1eb8927eb217bbcad6295f09dd66137ac6dd9a189961da2da8764",
+  "sha256": "370a68f9b0b1056e03e59196ecb26867b3bce29cfc591b1ae22beca2faa6f3f1",
   "drive_id": "1zlGyVi8Y094kE8KiJHBWnuvmLL0S4zuC",
   "added": "2027-01-02",
   "by": "session 4b, block b08"
@@ -3004,7 +3004,7 @@
  },
  {
   "path": "05_production/b08/stills/shot_17.jpg",
-  "sha256": "802657f2b679c1b1cfab34f29deda90a6a3784a741270e213b48a5fd5068db65",
+  "sha256": "53829ec0b13d75bd8450eae6d4717ed6a9b72e3c6ffa056149ea5e2bcb2e9839",
   "drive_id": "1epjgvp3alfcyYImao5QNTt_bWA0s8ObH",
   "added": "2027-01-02",
   "by": "session 4b, block b08"
@@ -3025,8 +3025,29 @@
  },
  {
   "path": "05_production/b08/stills/shot_20.jpg",
-  "sha256": "3f5b873077479d88a313fb173665e4b746cb01c8facdab44417cf0e9c959e34d",
+  "sha256": "5c593161b364088a9bc33a8219404a6a77509e6b7cb5e8c721f118cd6bcbdd7b",
   "drive_id": "1kbdODRWwU42LMTQbmzPSISD92zDBe-9z",
+  "added": "2027-01-02",
+  "by": "session 4b, block b08"
+ },
+ {
+  "path": "05_production/b08/014_b08_v2.mp4",
+  "sha256": "208030271dbc2bd46024cc0057519422ccce74de591661c8dd20b72253f41e55",
+  "drive_id": "101t0GhZx9tuqLwVI0mpnvfayJxw1yYNl",
+  "added": "2027-01-02",
+  "by": "session 4b, block b08"
+ },
+ {
+  "path": "05_production/b08/014_b08_v2_silent.mp4",
+  "sha256": "97bd15e2f6f62431b3988e48888f1a47048a0800ffca8ddb1257099296503f58",
+  "drive_id": "1OAF90voGl2T7Z3fQR19Jpm7u-SBaP5ij",
+  "added": "2027-01-02",
+  "by": "session 4b, block b08"
+ },
+ {
+  "path": "05_production/b08/014_b08_v2_stills.jpg",
+  "sha256": "257ddc838f95ae6b560c788ed4d96456bad37f8ce8896314388cb5ff3679be9a",
+  "drive_id": "1H6VA9NWBtassKGl8yc4wNAGvyvV8XkaL",
   "added": "2027-01-02",
   "by": "session 4b, block b08"
  }
