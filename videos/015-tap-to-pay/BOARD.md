@@ -1,7 +1,7 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 2. Script v1 written (commit 9275d16), facts checked by central; the reader (`015 · 2b Reader`) is testing it. Then: one round of corrections, Franco (V2).
+**Now**: step 2, corrections (step 4 of card `2_script.md`): the list "Corrections to script v1" below, one round, then Franco (V2). Waiting for: the correction session.
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
@@ -90,12 +90,18 @@ For the script:
 - `03_cast/cast.json` does not exist yet and the converter needs it: the script session makes it (model: 010; detective, Theo, the customer).
 - Length 8 to 10 min: 1,200 to 1,500 words. 014 was weaker after minute 3: put the work there.
 
-## Central's list on script v1 (2027-01-02), to correct in the same round as the reader's remarks
-Every fact used in the voice has now been reopened on its source by central, except F055 (on screen only).
-1. B04.01, "mail credit cards to strangers": wrong. F048's source says they went to "basically every Bank of America customer in Fresno". Keep the joke, drop "strangers".
-2. B01.02 and after: the thumbnail shows Visa **and** Mastercard, the voice names Mastercard only at 6:55. Name it once among the suspects ("Visa or Mastercard, on the card"), then follow Visa, and say so.
-3. B02.01: source added, **F060**.
-4. Correct script, French version and reader pack together; then `script_changes_fr.md`.
+## Corrections to script v1 (central and reader, 2027-01-02): one round, change only these passages
+Reader: **accepted**, 8 peaks felt, weak zone 3:50 to 4:50 (`02_story/reading_fr.md`, five remarks). Every fact in the voice was reopened on its source by central.
+1. **B05.01**, most likely place to leave: "keeps thirty to fifty cents" then "even lost a little money" contradict each other by ear. Say one idea: after points, little is left, and its costs can eat it (F041); the real profit is lending (F040). One figure at most.
+2. **B03.01, B05.03, B09.01**: the box is the only suspect without a figure. Give an order of size and say why it is vague: the sources leave about 20 to 40 cents (2.25 - 1.90 - 0.14 = 0.21, F016; 2.36 - 1.80 - 0.14 = 0.42, F001, F014, F004) and the exact split is not published. Add it as an estimate in `facts.json`, with its calculation.
+3. **B05.03, B09.01**: Apple (15 cents) must not sound smaller than Visa (14). Same words for both: about the same size; the difference is who pays them.
+4. **B06.01**: 14 cents (on $100) then 16 cents (per operation, all its business) sounds like a mistake. Keep only one of the two in this scene, or drop the 16 from the voice.
+5. **B07.02**: the two spirits arrive unknown. One short gesture or half a sentence to place them; no explanation.
+6. **B04.01**: "credit cards to strangers" is wrong, F048's source says "basically every Bank of America customer in Fresno". Keep the joke, drop "strangers".
+7. **B01.02**: the thumbnail shows Visa **and** Mastercard: name both among the suspects, then say we follow Visa.
+8. **B02.01**: source added, F060.
+9. 4:30, legal passage and recap: shorten if you can without losing Apple's answer (F021) and "No court has settled it".
+Keep the length (about 1,220 words), the peaks, and everything else. Then regenerate `script.json`, `reader_pack.md`, correct `script_fr.md` (the text Franco will read, clean, no mention of the corrections) and write `script_changes_fr.md`.
 
 ## Last hand-off
 From the script session to central, 2027-01-02.
