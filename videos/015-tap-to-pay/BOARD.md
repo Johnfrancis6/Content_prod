@@ -1,7 +1,7 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: gate V3: hook v1 and film sheet wait for central, then Franco. The hook session goes on with openings and `continuity.md`.
+**Now**: step 4, hook v1 and film sheet **accepted by central on stills**, shown to Franco for gate V3. Waiting for: Franco. Meanwhile the hook session makes the four openings and `continuity.md`. No block starts before V3.
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
@@ -100,6 +100,17 @@ For the script:
 - Must not change: title, thumbnail E, $100 and $97.64 in the first seconds, last 8 s without voice.
 - `wd-validate video` fails K1, S2, S4, S7, T2r: old v3 criteria, accepted.
 - Lessons of 014: `docs/v4/revue_014_fr.md`.
+
+## Blocks: cut accepted, and central's points on the sheet (2027-01-02)
+B1 0:41.4 to 2:18.3 · B2 2:18.3 to 3:57.3 · B3 3:57.3 to 5:33.4 · B4 5:33.4 to 7:50.5.
+For all: the sheet is the story, not the number of shots.
+1. **More life after minute 3**: no single angle longer than about 8 s without a new angle, action or place. Too long on the sheet: 2:33 (12 s), 2:46 (11 s), 2:57 (10 s), 4:05 (14 s), 4:27 (13 s), 5:04 (15 s), 7:02 (14 s). B3 has 12 shots for 96 s: aim at 18 or more.
+2. Hands belong to a body: the loose hands at 1:24, 1:31, 1:35, 4:05 are blocking only.
+3. Small bills: no "100" in the corners of the $20 (3:17) and of the $5 (5:18).
+4. Labels: two at most at the same time; at 4:19 there are three, spread them over the sentence.
+5. The mascot wears the costume the script gives: bicycle postman, pizza man, printer, guard, toll collector, Paris waiter, sleeping usher.
+6. The judge (6:39) is a generic invented face, like no real person.
+7. Peak 4 (4:55): the road becomes the Earth in one move of the camera, lights are payments; the biggest picture of the film.
 
 ## Last hand-off
 From the hook session to central, 2027-01-02: **hook v1 (0:00 to 0:40.9) and film sheet, together, for gate V3**. Sample v1 is approved and replaced by the hook.
