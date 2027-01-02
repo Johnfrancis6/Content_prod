@@ -7,6 +7,7 @@ For every block session of 014 and after. Rules of staging: `docs/v4/camera.md`.
 | `../characters/cinema_v6/cast.mjs` | LEO, NINA, SAM, MERCHANT, DETECTIVE (the approved detective: same face, hat, coat, glasses, strand) |
 | `../characters/cinema_v6/hands.mjs` | grips: phone, paper, coupon, apple, pen, door handle, wheel; free hands: relax, open, flat, point, fist |
 | `../characters/cinema_v6/acting.mjs` | 12 faces, looks, blinks, weight, follow-through |
+| `check.mjs` | known defects before the long computing: hand away from its arm, tag too small or cut (`node check.mjs scenes/x.mjs`, about 15 s for 2 min of film) |
 | `camera.mjs`, `stage.mjs` | camera (place, aim, lens, roll, focus, hand-held), painted planes in depth, light, shadows on the ground |
 | `sets/street.mjs` | the street of Leo (12) and Nina (14), evening, usable in both directions |
 | `scenes/two_prices.mjs` | the proof: read it first, it is the example |

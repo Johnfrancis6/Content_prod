@@ -97,7 +97,7 @@ export const draw = (c, cam, look, state, light = {}) => {
     const s = which === 'l' ? 1 : -1, h = {...(p[which] || {at: [s * .24, -.5, .04]})}, sh = add(p.C, out(p.ch, [s * .15 * H, -.05 * H + (h.shrug || 0), 0]));
     const g = grip(h, p, s), wr = g.wrist, [el, w2] = joint(sh, wr, .27 * H, .26 * H, out(p.ch, h.pole || [s * .7, -1, -.5]));
     const near = h.over ?? (depth(mix(el, w2, .5)) < depth(add(p.C, mul(p.ch[1], -.2))) - .02 || (s > 0) === (dot(p.ch[0], w) > 0) && Math.abs(dot(p.ch[0], w)) > .55);
-    return {near, only: () => g.thing?.(c, cam, L), draw: () => { g.back?.(c, cam, L); armLimb(c, cam, sh, el, w2, H, look.arm || INK, L.edge); g.front(c, cam, L, w2); }};
+    return {near, only: () => g.thing?.(c, cam, L), draw: () => { globalThis.WD_CHECK?.push({hand: which, pos: p.pos, gap: Math.hypot(...sub(wr, w2)), at: cam.p(w2), obj: h.obj}); g.back?.(c, cam, L); armLimb(c, cam, sh, el, w2, H, look.arm || INK, L.edge); g.front(c, cam, L, w2); }};
   };
   // pov: we are this person, only the arms are seen
   if (look.pov) { [arm('l'), arm('r')].forEach((a, i) => (state[i ? 'r' : 'l']?.obj || state[i ? 'r' : 'l']?.space === 'world') && (look.only ? a.only() : a.draw())); return p; }

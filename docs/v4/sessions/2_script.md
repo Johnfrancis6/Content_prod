@@ -15,6 +15,7 @@
 - One word for one thing (word list).
 - **At least four peaks [F]** (D-181): after minute 3, 2 min apart at most [A]; each brings two of: reversal, spectacular picture, laugh, stake for the viewer, surge of music. List them with their times at the top of `script.md`.
 - One request to subscribe, inside the story, after a first answer, near the middle (D-154) [A].
+- The last 8 s leave room for the end screen: no new information.
 - The mascot (`docs/v4/mascot.md` [F]): role in each scene, notebook for the question that opens chapter 1, winks, time stops; speech to camera is marked.
 - Sentences of 20 words at most on average; about 150 words per minute.
 

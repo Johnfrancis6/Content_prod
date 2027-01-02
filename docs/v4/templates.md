@@ -1,6 +1,6 @@
 # Templates v4 (copy the block, fill every line)
 
-## Board: `batches/<id>/BOARD.md` (the only hand-off file)
+## Board: `videos/<id>/BOARD.md` (the only hand-off file; example: 015)
 ```
 # B01-company
 Subject and everyday moment: …

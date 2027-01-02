@@ -5,8 +5,8 @@ Whose Dime (new name chosen by Franco on 2026-12-31: **Economics Ground**, D-157
 ## Read at start (≤ 3,000 words)
 **Reader session (2b): read only `docs/v4/sessions/2b_reader.md` and the pack you are given. Stop here.**
 1. `docs/v4/overview.md` (path of a batch, rules).
-2. Your card in `docs/v4/sessions/`, and the channel cards it names (`docs/v3/channel/animation.md`, `sound.md`).
-3. `batches/<id>/BOARD.md` (state of the batch, the only hand-off file).
+2. Your card in `docs/v4/sessions/`, and the files it names.
+3. `videos/<id>/BOARD.md` (state of the video, the only hand-off file; 014 and before: `batches/<id>/BOARD.md`).
 For a video numbered 013 or less: `docs/v3/overview.md`, `sessions.md`, `autonomous.md`, its block card and `videos/<id>/HANDOVER.md`.
 Look up only (search, never read whole): `docs/DECISIONS.md` (Franco's decisions, they **override every other file**), `docs/system/bible.en.md`, `docs/system/formats.md`.
 

@@ -20,3 +20,7 @@ if ! command -v rclone >/dev/null; then
   rm -rf "$d"
 fi
 echo "setup ok: jsonschema, remotion node_modules, $(rclone version | head -1)"
+# what the script does not install: said here rather than discovered in the middle of a film (docs/v4/install.md)
+for c in node python3 ffmpeg git; do command -v $c >/dev/null || echo "MISSING: $c"; done
+node -e "const fs=require('fs');const p=require('playwright').chromium.executablePath();if(!fs.existsSync(p))throw 1" 2>/dev/null || echo "MISSING: playwright with its Chromium (pictures)"
+[ -n "${RCLONE_CONFIG_WDDRIVE_TYPE:-}" ] || rclone listremotes 2>/dev/null | grep -q '^wddrive:' || echo "MISSING: rclone remote wddrive (Drive)"
