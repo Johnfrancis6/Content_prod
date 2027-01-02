@@ -30,7 +30,7 @@ shot(199.2667, {rig: [[199.2667, 199.8, P1], [201.5, 202.5, {pos: [-.05, 1.45, 3
   plan: {from: 'notebook page', to: 'phone room', type: 'page', why: 'a phone as big as a room, full of reasons: 2x, bolt, pop-up; we go in through the glass', angle: 'outside the glass, then inside'},
   set: (t, cam) => (t < 201.75 ? R0 : Q.phoneRoom({})).set(cam), props: (t, cam) => [...(t < 201.75 ? [] : [Q.boardAt(Q.SIGN2X, swung(TILT(t)), 1.25, .98, {roll: TILT(t)})]), Q.boardAt(Q.POPUP, POPAT, 1.02, 1.32, {yaw: -12, pitch: -6}), Q.boltAt(BOLT0, .56, 0)],
   cast: (t) => [kalIn(t, [[0, [-1.2, 1.6, -1.8]], [200.4, [0, 2.1, -1.7]], [201.8, [-1.4, 1.5, -1.7]]]), cleaner(t, [[0, [-1.3, .2, .9]], [200.9, [0, 2.1, -1.7]], [201.85, [-1.4, 1.5, -1.7]]], {f: face([[0, {from: 'think', tilt: 0}], [201.9, {from: 'wonder', tilt: 0}, .2]], t)})],
-  over: (c, cam, t, W, H) => { vign(c, W, H); caption(c, W, H, '2016', show(t, 199.9, 202.35), {x: .07, y: .88, size: .075}); }});
+  over: (c, cam, t, W, H) => { vign(c, W, H); caption(c, W, H, '2016', show(t, 199.9, 202.35), {x: .42, y: .9, size: .075}); }});
 
 // on the floor: the bolt falls and slides to the mop, the 2x leaves
 const R1 = Q.phoneRoom({}), BT = 202.78, BL = 203.1;   // it lets go, it lands
@@ -152,7 +152,7 @@ const LIFT = (t) => .2 * act(t, 243.95, .7, 0, .1) + .012 * Math.sin((t - 244) *
 const P16at = 248.1667, ME = {camera: (t) => camera(t), set: (t, cam) => set(t, cam), cast: (t, cam) => cast(t, cam), props: (t, cam) => props(t, cam), over: (c, cam, t, W, H) => over(c, cam, t, W, H)};
 shot(243.5, {rig: [[243.5, 246.85, PAGE.read], [247.8, 248.1667, PAGE.fill]],
   plan: {from: 'notebook table', to: 'notebook page', type: 'match', link: 'the corner he holds is the corner that lifts', why: 'we look under the page with him, then it turns on the two doors', angle: 'above the page', eye_out: [0.68, 0.78], eye_in: [0.6, 0.8]},
-  set: (t, cam) => page({lines: [{text: '2011: the rule', y: 290, size: 150}, {text: '2016: the result', y: 480, size: 150}, {text: 'next: in Uber\'s own words', y: 690, size: 118, red: 1, k: (t - 245.35) / .9}], turn: TURN(t), under: cam.hole}), portal: (t) => t > 243.9 ? {t: P16at + .01, scene: ME} : null,
+  set: (t, cam) => page({lines: [{text: '2011: the rule', y: 290, size: 150}, {text: '2016: the result', y: 480, size: 150}, {text: 'next: in Uber\'s own words', y: 690, size: 100, red: 1, k: (t - 245.35) / .9}], turn: TURN(t), under: cam.hole}), portal: (t) => t > 243.9 ? {t: P16at + .01, scene: ME} : null,
   over: (c, cam, t, W, H) => vign(c, W, H, .22 * (1 - soft((t - 247) / .8)))});
 
 // the map on his table in the dark shop, without the notebook
