@@ -9,7 +9,7 @@ Film: 1920x1080, 30 pictures a second, times counted from the first sample of `0
 | b03 | B03.01 to B03.03 | 91.49 | 199.26 | **approved by Franco**, v2, Drive `05_production/b03/014_b03_v2.mp4`; ends with the page turning on the first picture of b04 |
 | b04 | B04, B05 | 199.26 | 343.84 | **approved by Franco**, v2, Drive `05_production/b04/014_b04_v2.mp4`; ends with the page turning on the first picture of b06; picture about 0.8 % too big at that cut (measured), fix = FILLED as in b03, only if Franco says yes |
 | b06 | B06 | 343.84 | 454.71 | approved by Franco, v2 (D-180); **film uses v3**, same with its last page on b07: Drive `05_production/b06/014_b06_v3.mp4` |
-| b07 | B07 | 454.71 | 521.45 | approved in advance by Franco (D-180) |
+| b07 | B07 | 454.71 | 521.45 | approved in advance by Franco (D-180); v1, Drive `05_production/b07/014_b07_v1.mp4` |
 | b08 | B08 | 521.45 | 601.86 | approved in advance by Franco (D-180) |
 
 **Where two blocks meet**: the block that ends makes the page turn (about 1.1 s, soft at both ends, as 37.56 to 38.65 of the hook). Under the page lies the first picture of the next block. So each block **makes its first picture first**, pushes it as `05_production/<block>/first.jpg` (1920x1080) and keeps it still for 0.3 s at its start.

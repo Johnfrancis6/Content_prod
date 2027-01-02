@@ -9,7 +9,7 @@ Franco asked for a fresh central session (« ouvre une  autre  session  plus fre
 | b03 napkin, storm | to 199.26 | approved (« Je valide . »); v2 | `videos/014-uber-price/05_production/b03/014_b03_v2.mp4` |
 | b04 one price, die | to 343.84 | approved (« Partie 4 validée »); v2 | `videos/014-uber-price/05_production/b04/014_b04_v2.mp4` |
 | b06 coupon, switch | to 454.71 | approved by Franco (D-180), v2; last page rendered again on `b07/first.jpg` = v3 | `videos/014-uber-price/05_production/b06/` |
-| b07 Sam, envelopes | to 521.45 | open since 09:11 UTC, session `session_01Cw13LeKmXyaCFg2t4xAgAH`; then b06 renders its last page again on `b07/first.jpg` | |
+| b07 Sam, envelopes | to 521.45 | v1 accepted by central, goes into the film | `videos/014-uber-price/05_production/b07/014_b07_v1.mp4` |
 | b08 the answer | to 601.86 | open since 09:37 UTC, session `session_01Cw13LfsL7KhdqXBByBve5G`; b07 and b08 approved in advance, no correction round (D-180) | |
 
 ## Sessions (send_message, session_id)
