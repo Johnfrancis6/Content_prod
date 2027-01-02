@@ -142,6 +142,7 @@ Franco's words: D-174, D-175, D-176 in `docs/DECISIONS.md`. The rest was asked b
 - **Writing**: take the place of the pen from `lineWidth`, never by eye. `penHand` is the old hand without a body: do not use it.
 - The blur is one per character, the sharpest of head, body and held object.
 - The detective from behind, close: his head is not good; use `pov` and a soft brim (hook, 36.20).
+- Sam's beard (2027-01-02): it stays on the jaw at every turn, head down or up. Before, turned 50 to 80 degrees with the head down, it climbed to the eye like a patch (b06 v1, 452 s). Front, three quarters and level profile are drawn as before, to the pixel; `trueBeard` (`cast.mjs`) takes over only where the two differ by more than 2 % of the face. Nothing to change in a scene.
 - A figure in a picture is always drawn by code. A picture from `wd-image` can be the `tex` of a far plane.
 
 ## What the film still needs (script v3)
