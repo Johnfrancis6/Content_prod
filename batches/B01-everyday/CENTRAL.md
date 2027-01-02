@@ -7,7 +7,7 @@ Franco asked for a fresh central session (« ouvre une  autre  session  plus fre
 | hook | 0 to 39.20 | approved (« Les deux sont validés »); v3b = new stall in the last 1.3 s, Franco told | `1TWW-pU5XZe9SW2z6m3A6i2KlJPqduJrL`, with its final sound |
 | b02 merchant | to 91.49 | approved (« Marchand validé »); v4 = last page on b03's corrected picture | `14EQTRHZMy5tnaQCBbus31SJWmtXCW-EV` |
 | b03 napkin, storm | to 199.26 | approved (« Je valide . »); v2 | `videos/014-uber-price/05_production/b03/014_b03_v2.mp4` |
-| b04 one price, die | to 343.84 | approved (« Partie 4 validée »); v2; v3 = last page at the right size, accepted by Franco (« Prends les corrections »), asked of the b04 session at 16:25 UTC | `videos/014-uber-price/05_production/b04/014_b04_v2.mp4` |
+| b04 one price, die | to 343.84 | approved (« Partie 4 validée »); v2; v3 = last page at the right size, accepted by Franco (« Prends les corrections »), in the film | `videos/014-uber-price/05_production/b04/014_b04_v3.mp4` |
 | b06 coupon, switch | to 454.71 | approved by Franco (D-180), v2; last page rendered again on `b07/first.jpg` = v3 | `videos/014-uber-price/05_production/b06/` |
 | b07 Sam, envelopes | to 521.45 | v1 accepted by central, goes into the film | `videos/014-uber-price/05_production/b07/014_b07_v1.mp4` |
 | b08 the answer | to 601.86 | v2 in the film, chosen by Franco (« Prends les corrections ») | `videos/014-uber-price/05_production/b08/014_b08_v2.mp4` |
