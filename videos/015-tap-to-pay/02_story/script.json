@@ -1,6 +1,6 @@
 {
  "video": "015-tap-to-pay",
- "version": 1,
+ "version": 2,
  "locked": false,
  "sections": [
   {
@@ -104,7 +104,7 @@
        ]
       },
       {
-       "text": "four objects light up one by one: the phone, the card inside it, a bank far behind the window, the box on the counter; each hides something behind its back",
+       "text": "four objects light up one by one: the phone, the card inside it (a Visa, a Mastercard beside it, then only the Visa stays lit), a bank far behind the window, the box on the counter; each hides something behind its back",
        "facts": []
       },
       {
@@ -135,15 +135,26 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Two dollars and thirty-six cents, gone in one beep. And there are four suspects. Apple, on the phone. Visa, on the card. Maya's bank, behind it. And the little box on the counter.",
+       "text": "Two dollars and thirty-six cents, gone in one beep. And there are four suspects. Apple, on the phone. Visa or Mastercard, on the card. Maya's bank, behind it. And the little box on the counter.",
        "facts": [
         "F001"
        ],
        "keywords": [],
-       "words": 33
+       "words": 35
       },
       {
        "id": "L01.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Maya's card is a Visa, so we'll follow Visa.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L01.02.04",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -310,9 +321,10 @@
      "silence_s": 1.0,
      "show": [
       {
-       "text": "Visa's hand opens: a few coins, 14 cents; the box's hand: a little more, no figure",
+       "text": "Visa's hand opens: a few coins, 14 cents; the box's hand: a little more, label: about 20 to 40 cents, our estimate",
        "facts": [
-        "F004"
+        "F004",
+        "F061"
        ]
       },
       {
@@ -336,12 +348,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Visa first. About fourteen cents. That's it. The box on the counter keeps a bit more.",
+       "text": "Visa first. About fourteen cents. That's it. Now the box. Its exact share isn't published, so here's our estimate: twenty to forty cents.",
        "facts": [
-        "F004"
+        "F004",
+        "F061"
        ],
        "keywords": [],
-       "words": 16
+       "words": 23
       },
       {
        "id": "L03.01.02",
@@ -535,10 +548,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "It turns out that if you mail credit cards to strangers, some of them go shopping.",
+       "text": "It turns out that if you mail people credit cards, some of them go shopping.",
        "facts": [],
        "keywords": [],
-       "words": 16
+       "words": 15
       }
      ]
     },
@@ -690,12 +703,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And if your card gives you points, that's you, up there. The bank keeps maybe thirty to fifty cents, before its own costs.",
-       "facts": [
-        "F059"
-       ],
+       "text": "And if your card gives you points, that's you, up there. But it leaves the bank very little.",
+       "facts": [],
        "keywords": [],
-       "words": 23
+       "words": 18
       },
       {
        "id": "L05.01.05",
@@ -703,13 +714,13 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "For the biggest American banks, the payment itself even lost a little money, in a study of their cards. Most of the profit came from lending, when people don't pay the whole bill at the end of the month.",
+       "text": "At the biggest American banks, a study found, other costs ate all of it. The real profit came from lending, when people don't pay the whole bill at the end of the month.",
        "facts": [
         "F041",
         "F040"
        ],
        "keywords": [],
-       "words": 39
+       "words": 33
       }
      ]
     },
@@ -733,10 +744,11 @@
        ]
       },
       {
-       "text": "restart; two labels of the same size: \"US Justice Department, 2024\" and \"Apple, in court: Apple Pay has many competitors\"",
+       "text": "restart; two labels of the same size: \"US Justice Department, 2024\" and \"Apple, in court: Apple Pay has many competitors\"; then a small label: since iOS 18.1, other apps can open this door too, if they pay Apple",
        "facts": [
         "F005",
-        "F021"
+        "F021",
+        "F026"
        ]
       }
      ],
@@ -781,15 +793,14 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Nothing is added to Maya's bill. And other apps can now open that door, if they pay Apple too. Some banks and credit unions are suing over the fee. Apple answers that it has plenty of competition. No court has settled it.",
+       "text": "Nothing is added to Maya's bill. Some banks and credit unions are suing over the fee. Apple answers that it has plenty of competition. No court has settled it.",
        "facts": [
         "F023",
-        "F026",
         "F010",
         "F021"
        ],
        "keywords": [],
-       "words": 42
+       "words": 29
       }
      ]
     },
@@ -806,7 +817,7 @@
      "hook": false,
      "show": [
       {
-       "text": "the page: bank, the biggest pile, with an arrow to Maya; box; Visa; Apple, paid by the bank",
+       "text": "the page: bank, the biggest pile, with an arrow to Maya; box, a small pile; Visa and Apple, two coins of the same size, Visa's tied to Theo's fee, Apple's to the bank's pile",
        "facts": []
       }
      ],
@@ -826,10 +837,10 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "So that's everyone. The bank takes the most, and gives most of it back. The box, Visa and Apple take the small change.",
+       "text": "So that's everyone. The bank takes the most, and gives most of it back. The box comes a distant second. Visa and Apple get about the same: Visa out of Theo's fee, Apple out of the bank's slice.",
        "facts": [],
        "keywords": [],
-       "words": 23
+       "words": 38
       },
       {
        "id": "L05.03.02",
@@ -848,12 +859,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "Because one of them is a giant, and it's holding fourteen cents.",
+       "text": "Because Visa is a giant, and it's holding fourteen cents.",
        "facts": [
         "F004"
        ],
        "keywords": [],
-       "words": 12
+       "words": 10
       }
      ]
     }
@@ -909,13 +920,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Now make it the busiest road in the world. In one year, two hundred and eighty-one billion payments and withdrawals went through Visa. All its business together comes to about sixteen cents each time.",
+       "text": "Now make it the busiest road in the world. In one year, two hundred and eighty-one billion payments and withdrawals went through Visa.",
        "facts": [
-        "F031",
-        "F032"
+        "F031"
        ],
        "keywords": [],
-       "words": 34
+       "words": 23
       },
       {
        "id": "L06.01.03",
@@ -923,13 +933,13 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "That's nearly forty-six billion dollars. And once everything's paid, taxes included, about half of it is profit.",
+       "text": "All its business together brought in nearly forty-six billion dollars. And once everything's paid, taxes included, about half of it is profit.",
        "facts": [
         "F007",
         "F034"
        ],
        "keywords": [],
-       "words": 17
+       "words": 22
       },
       {
        "id": "L06.01.04",
@@ -1129,6 +1139,17 @@
      "lines": [
       {
        "id": "L07.02.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "And here come the two little voices in the detective's head.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L07.02.02",
        "speaker": "CH03",
        "tone": "irony",
        "thought": false,
@@ -1141,7 +1162,7 @@
        "words": 13
       },
       {
-       "id": "L07.02.02",
+       "id": "L07.02.03",
        "speaker": "CH04",
        "tone": "calm",
        "thought": false,
@@ -1152,7 +1173,7 @@
        "words": 7
       },
       {
-       "id": "L07.02.03",
+       "id": "L07.02.04",
        "speaker": "CH01",
        "tone": "reveal",
        "thought": false,
@@ -1280,7 +1301,7 @@
      "silence_s": 1.0,
      "show": [
       {
-       "text": "the torn bill on the counter, $97.64; the pieces come back in order: the bank's, with Maya's bag on it; the box's; Visa's sliver; a crumb of the bank's piece goes to Apple",
+       "text": "the torn bill on the counter, $97.64; the pieces come back in order: the bank's, with Maya's bag on it; the box's; Visa's sliver; a sliver of the same size, cut from the bank's piece, goes to Apple",
        "facts": [
         "F012"
        ]
@@ -1311,10 +1332,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Maya's bank takes the most, and hands most of it to Maya. Apple gets a crumb of the bank's piece. Visa takes a few cents, from almost everywhere. And the box on the counter takes the rest.",
-       "facts": [],
+       "text": "Maya's bank takes the most, and hands most of it to Maya. The box on the counter takes its twenty to forty cents. Visa and Apple get a few cents each: Visa out of Theo's fee, Apple out of the bank's piece.",
+       "facts": [
+        "F061"
+       ],
        "keywords": [],
-       "words": 37
+       "words": 42
       },
       {
        "id": "L09.01.03",
@@ -1401,9 +1424,9 @@
   }
  ],
  "stats": {
-  "words": 1222,
-  "dialogue_share": 0.072,
-  "est_duration_s": 475.25,
+  "words": 1238,
+  "dialogue_share": 0.071,
+  "est_duration_s": 481.25,
   "wpm_used": 160
  }
 }

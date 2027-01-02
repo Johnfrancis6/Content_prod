@@ -1,15 +1,15 @@
-# 015-tap-to-pay — Script v1 (2027-01-02)
+# 015-tap-to-pay — Script v2 (2027-01-02)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. French version for Franco: script_fr.md. -->
 <!-- Title: "Who Takes a Cut When You Tap to Pay?", thumbnail E. One question: who takes the $2.36 missing from $100? -->
-<!-- PEAKS (D-181). Times estimated at 150 words a minute, silences included; the film is about 8:25. Four come after minute 3 (3 to 6), largest gap 1:35. -->
-<!-- Before minute 3: 1 · 1:32 · B03.01 · the bank's coat bursts (reversal, laugh). 2 · 2:21 · B04.01 · 60,000 cards rain on Fresno (spectacular picture, reversal). -->
-<!-- 3 · 3:34 · B05.01 · the bank gives most of it to Maya (reversal, stake for the viewer, music). -->
-<!-- 4 · 5:09 · B06.01 · the busiest road in the world (spectacular picture, biggest surge of music). -->
+<!-- PEAKS (D-181). Times estimated at 150 words a minute, silences included; the film is about 8:30. Four come after minute 3 (3 to 6), largest gap 1:31. -->
+<!-- Before minute 3: 1 · 1:37 · B03.01 · the bank's coat bursts (reversal, laugh). 2 · 2:29 · B04.01 · 60,000 cards rain on Fresno (spectacular picture, reversal). -->
+<!-- 3 · 3:40 · B05.01 · the bank gives most of it to Maya (reversal, stake for the viewer, music). -->
+<!-- 4 · 5:11 · B06.01 · the busiest road in the world (spectacular picture, biggest surge of music). -->
 <!-- 5 · 5:56 · B07.01 · Walt was there from the first second, and may be paying (reversal, stake; the music drops out). -->
-<!-- 6 · 6:55 · B08.01 · Paris, then "Not that one" (reversal, laugh, stake for the viewer). -->
+<!-- 6 · 6:59 · B08.01 · Paris, then "Not that one" (reversal, laugh, stake for the viewer). -->
 <!-- Voices (D-138): NARRATOR says everything else. CH02 = Theo, CH01 = the detective, CH03 and CH04 = the spirits: narrator's voice, a little higher. Maya (CH05) and Walt (CH06) never speak: they act. -->
 <!-- Invented: Theo, his café, Maya, Walt. The voice says so in B01.02. Walt stands behind Maya from the first shot, cash in hand: needed by S07. -->
-<!-- Figures: US averages for a credit card, except Visa's totals (world) and Europe. Never subtract the parts to the cent. Apple's 15 cents: always "says the US Justice Department". -->
+<!-- Figures: US averages for a credit card, except Visa's totals (world) and Europe. Never subtract the parts to the cent: the box's share is a range, our estimate (F061). Visa and Apple: always the same size. Apple's 15 cents: always "says the US Justice Department". -->
 <!-- Time stop: B05.02 only. Spirits: B07.02 only. Subscribe: B05.03 only. -->
 <!-- Left out on purpose: debit cap (F043, F044), $1,200 a family (F039), Apple's billion (F027), Visa's incentives (F035). -->
 
@@ -39,12 +39,13 @@ CH02 (irony): Hey. Where's the rest?
 > hook: yes
 > silence: 1.2
 > show: Theo and Maya turn into pencil lines, the bill keeps its colour; label: US average, Visa and Mastercard credit cards, 2025 [F001]
-> show: four objects light up one by one: the phone, the card inside it, a bank far behind the window, the box on the counter; each hides something behind its back
+> show: four objects light up one by one: the phone, the card inside it (a Visa, a Mastercard beside it, then only the Visa stays lit), a bank far behind the window, the box on the counter; each hides something behind its back
 > show: LINK the page turns and its hole has the shape of the missing corner; we go through it
 > sound: pencil, four small notes, pen, page
 
 NARRATOR (calm): The people here are invented. The missing money is real. It's the American average, on a credit card [F001].
-NARRATOR (tension): Two dollars and thirty-six cents, gone in one beep [F001]. And there are four suspects. Apple, on the phone. Visa, on the card. Maya's bank, behind it. And the little box on the counter.
+NARRATOR (tension): Two dollars and thirty-six cents, gone in one beep [F001]. And there are four suspects. Apple, on the phone. Visa or Mastercard, on the card. Maya's bank, behind it. And the little box on the counter.
+NARRATOR (calm): Maya's card is a Visa, so we'll follow Visa.
 NARRATOR (question): So who takes a cut when you tap to pay?
 
 ## S02 · Inside the beep
@@ -86,12 +87,12 @@ NARRATOR (tension): Most people would point at Visa. Or at Apple. Let's open the
 > recon: yes
 > hook: no
 > silence: 1.0
-> show: Visa's hand opens: a few coins, 14 cents [F004]; the box's hand: a little more, no figure
+> show: Visa's hand opens: a few coins, 14 cents [F004]; the box's hand: a little more, label: about 20 to 40 cents, our estimate [F061]
 > show: the bank tries to leave on tiptoe; its coat bursts and coins flood the floor up to the detective's knees: about $1.80 [F014]
 > show: Theo points at it, at himself, at Maya
 > sound: one coin, two coins, then an avalanche; the music comes up
 
-NARRATOR (calm): Visa first. About fourteen cents [F004]. That's it. The box on the counter keeps a bit more.
+NARRATOR (calm): Visa first. About fourteen cents [F004]. That's it. Now the box. Its exact share isn't published, so here's our estimate: twenty to forty cents [F061].
 NARRATOR (reveal): And the biggest slice, about a dollar eighty, goes to Maya's own bank [F014].
 CH02 (irony): Her bank? I've never even met her bank!
 NARRATOR (irony): No. But you pay it every time she's thirsty.
@@ -127,7 +128,7 @@ NARRATOR (question, relaunch): Fair enough. But how do you convince a shopkeeper
 NARRATOR (reveal): Fresno, California, 1958 [F048]. One morning, Bank of America drops sixty thousand credit cards in the mail [F048]. Nobody asked for them.
 NARRATOR (calm): Now put yourself behind the grocer's counter. Everybody walks in with the same card. You can say no, and watch them cross the street. Or you can say yes, and give up six percent [F049].
 NARRATOR (tension): So the shops say yes. And the bank mails more. Over two million cards [F050]. By the next year, it has lost about twenty million dollars [F050].
-NARRATOR (irony): It turns out that if you mail credit cards to strangers, some of them go shopping.
+NARRATOR (irony): It turns out that if you mail people credit cards, some of them go shopping.
 
 ### B04.02 · From paper to air
 > where: one counter that travels through the years without a cut
@@ -159,8 +160,8 @@ NARRATOR (tension, relaunch): You used to count out the bills. Now you hear a be
 NARRATOR (reveal): Watch what her bank does with Theo's money. It gives most of it away. To Maya. On average, about a dollar fifty, in points and cash back [F017].
 CH02 (irony): So I'm paying for her vacation?
 NARRATOR (irony): One coffee at a time.
-NARRATOR (calm): And if your card gives you points, that's you, up there. The bank keeps maybe thirty to fifty cents, before its own costs [F059].
-NARRATOR (reveal): For the biggest American banks, the payment itself even lost a little money, in a study of their cards [F041]. Most of the profit came from lending, when people don't pay the whole bill at the end of the month [F040].
+NARRATOR (calm): And if your card gives you points, that's you, up there. But it leaves the bank very little.
+NARRATOR (reveal): At the biggest American banks, a study found, other costs ate all of it [F041]. The real profit came from lending, when people don't pay the whole bill at the end of the month [F040].
 
 ### B05.02 · The landlord of the door
 > where: the café again, the second of the tap
@@ -169,13 +170,13 @@ NARRATOR (reveal): For the biggest American banks, the payment itself even lost 
 > recon: yes
 > hook: no
 > show: TIME STOP: colours fade except him, the phone and one thread of light from the phone to the bank; 15 cents slide along it [F005]
-> show: restart; two labels of the same size: "US Justice Department, 2024" [F005] and "Apple, in court: Apple Pay has many competitors" [F021]
+> show: restart; two labels of the same size: "US Justice Department, 2024" [F005] and "Apple, in court: Apple Pay has many competitors" [F021]; then a small label: since iOS 18.1, other apps can open this door too, if they pay Apple [F026]
 > beat L05.02.01: time stop, speech to camera, 7 s at most
 > sound: clear stop of the background, then clear restart
 
 CH01 (reveal): Stop. Apple's hand isn't in Theo's pocket. It's in the bank's.
 NARRATOR (calm): Think of a landlord who owns the door. Each time Maya comes in through her iPhone, the bank pays him. Fifteen cents on a hundred dollars, says the US Justice Department [F005]. Samsung and Google, it says, let banks in for free [F006].
-NARRATOR (calm): Nothing is added to Maya's bill [F023]. And other apps can now open that door, if they pay Apple too [F026]. Some banks and credit unions are suing over the fee [F010]. Apple answers that it has plenty of competition [F021]. No court has settled it [F010].
+NARRATOR (calm): Nothing is added to Maya's bill [F023]. Some banks and credit unions are suing over the fee [F010]. Apple answers that it has plenty of competition [F021]. No court has settled it [F010].
 
 ### B05.03 · First answer
 > where: the notebook, a double page
@@ -183,13 +184,13 @@ NARRATOR (calm): Nothing is added to Maya's bill [F023]. And other apps can now 
 > intent: changes: all four hands are open, one does not add up | feel: satisfied, then hungry again | next: how can 14 cents make a giant? | mascot: detective, pins four coins on the page, holds the corner of the next page, points at the button
 > recon: yes
 > hook: no
-> show: the page: bank, the biggest pile, with an arrow to Maya; box; Visa; Apple, paid by the bank
+> show: the page: bank, the biggest pile, with an arrow to Maya; box, a small pile; Visa and Apple, two coins of the same size, Visa's tied to Theo's fee, Apple's to the bank's pile
 > beat L05.03.02: the only call to subscribe, 5 s at most
 > sound: four pins, a page half turned
 
-NARRATOR (reveal): So that's everyone. The bank takes the most, and gives most of it back. The box, Visa and Apple take the small change.
+NARRATOR (reveal): So that's everyone. The bank takes the most, and gives most of it back. The box comes a distant second. Visa and Apple get about the same: Visa out of Theo's fee, Apple out of the bank's slice.
 NARRATOR (irony): Subscribe, and our detective turns the page.
-NARRATOR (tension, relaunch): Because one of them is a giant, and it's holding fourteen cents [F004].
+NARRATOR (tension, relaunch): Because Visa is a giant, and it's holding fourteen cents [F004].
 
 ## S06 · The small toll
 
@@ -205,8 +206,8 @@ NARRATOR (tension, relaunch): Because one of them is a giant, and it's holding f
 > sound: one coin, a pause, then a rain of coins that turns into surf; the biggest surge of music in the film
 
 NARRATOR (calm): Picture a toll booth. A few cents a car. You'd never get rich on one car.
-NARRATOR (reveal): Now make it the busiest road in the world. In one year, two hundred and eighty-one billion payments and withdrawals went through Visa [F031]. All its business together comes to about sixteen cents each time [F032].
-NARRATOR (reveal): That's nearly forty-six billion dollars [F007]. And once everything's paid, taxes included, about half of it is profit [F034].
+NARRATOR (reveal): Now make it the busiest road in the world. In one year, two hundred and eighty-one billion payments and withdrawals went through Visa [F031].
+NARRATOR (reveal): All its business together brought in nearly forty-six billion dollars [F007]. And once everything's paid, taxes included, about half of it is profit [F034].
 NARRATOR (irony): Try that with a coffee shop.
 
 ### B06.02 · The five-dollar coffee
@@ -251,6 +252,7 @@ NARRATOR (calm): It's like a round of drinks. Everybody pays the same, and only 
 > show: the page: two lines: "the fee: known" and "how much reaches the price: depends on the shop" [F039]
 > sound: two small, distinct whooshes; pen
 
+NARRATOR (irony): And here come the two little voices in the detective's head.
 CH03 (irony): Free points! And cash costs shops money too, somebody has to count it [F030]!
 CH04 (calm): True. But Walt never got to choose.
 CH01 (reveal): And nobody can say how much of the fee ends up in one cup of coffee. It depends on the shop, and on the café across the street [F039].
@@ -282,12 +284,12 @@ CH02 (irony): Not that one.
 > recon: yes
 > hook: no
 > silence: 1.0
-> show: the torn bill on the counter, $97.64 [F012]; the pieces come back in order: the bank's, with Maya's bag on it; the box's; Visa's sliver; a crumb of the bank's piece goes to Apple
+> show: the torn bill on the counter, $97.64 [F012]; the pieces come back in order: the bank's, with Maya's bag on it; the box's; Visa's sliver; a sliver of the same size, cut from the bank's piece, goes to Apple
 > show: the corner is whole; on its back, small, the faces of Theo and Walt
 > sound: paper pieces, one by one, then quiet
 
 NARRATOR (question): So, who takes a cut when you tap to pay?
-NARRATOR (reveal): Maya's bank takes the most, and hands most of it to Maya. Apple gets a crumb of the bank's piece. Visa takes a few cents, from almost everywhere. And the box on the counter takes the rest.
+NARRATOR (reveal): Maya's bank takes the most, and hands most of it to Maya. The box on the counter takes its twenty to forty cents [F061]. Visa and Apple get a few cents each: Visa out of Theo's fee, Apple out of the bank's piece.
 NARRATOR (reveal): But the real surprise is who pays. Theo, every time a card comes out. And sometimes Walt, who never tapped anything.
 
 ### B09.02 · One more beep

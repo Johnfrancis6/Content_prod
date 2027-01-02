@@ -1,8 +1,8 @@
-# 015 · Payer sans contact : le script en français (v1)
+# 015 · Payer sans contact : le script en français
 
 *Titre : « Who Takes a Cut When You Tap to Pay? » (Qui prend sa part quand vous payez sans contact ?). Environ 8 min 30. C'est le même texte que la voix anglaise. En italique : ce qu'on voit. Theo, Maya et Walt sont inventés ; les chiffres sont vrais, et ce sont souvent des moyennes américaines.*
 
-**Les pics (temps estimés).** Avant la 3e minute : la banque démasquée (1:32), la pluie de cartes (2:21). Après : la banque rend l'argent (3:34), la route la plus fréquentée du monde (5:09), l'homme derrière Maya (5:56), Paris puis « Pas celle-là » (6:55).
+**Les pics (temps estimés).** Avant la 3e minute : la banque démasquée (1:37), la pluie de cartes (2:29). Après : la banque rend l'argent (3:40), la route la plus fréquentée du monde (5:11), l'homme derrière Maya (5:56), Paris puis « Pas celle-là » (6:59).
 
 ## 1. Le coin manquant
 
@@ -15,7 +15,8 @@ Mais Theo, derrière le comptoir, reçoit quatre-vingt-dix-sept dollars et soixa
 *Un client baisse son journal : c'est le détective. Un reflet passe sur son verre. Quatre objets s'allument. Il écrit la question dans son carnet, la page tourne.*
 
 Les gens ici sont inventés. L'argent manquant est réel. C'est la moyenne américaine, avec une carte de crédit.
-Deux dollars et trente-six cents, disparus en un bip. Et il y a quatre suspects. Apple, sur le téléphone. Visa, sur la carte. La banque de Maya, derrière. Et la petite boîte sur le comptoir.
+Deux dollars et trente-six cents, disparus en un bip. Et il y a quatre suspects. Apple, sur le téléphone. Visa ou Mastercard, sur la carte. La banque de Maya, derrière. Et la petite boîte sur le comptoir.
+La carte de Maya est une Visa, alors nous suivrons Visa.
 Alors, qui prend sa part quand vous payez sans contact ?
 
 ## 2. À l'intérieur du bip
@@ -36,7 +37,7 @@ La plupart des gens montreraient Visa du doigt. Ou Apple. Ouvrons leurs mains.
 
 *Un mur d'identification de police. La main de Visa s'ouvre : quelques pièces. La banque essaie de filer sur la pointe des pieds ; son manteau craque, les pièces inondent le sol.* **(Pic 1)**
 
-Visa d'abord. Environ quatorze cents. C'est tout. La boîte sur le comptoir garde un peu plus.
+Visa d'abord. Environ quatorze cents. C'est tout. Maintenant, la boîte. Sa part exacte n'est pas publiée, alors voici notre estimation : vingt à quarante cents.
 Et la plus grosse part, environ un dollar quatre-vingts, va à la propre banque de Maya.
 **Theo :** Sa banque ? Je n'ai même jamais rencontré sa banque !
 Non. Mais tu la paies chaque fois que Maya a soif.
@@ -54,7 +55,7 @@ D'accord. Mais comment convaincre un commerçant de donner un morceau de chaque 
 Fresno, Californie, 1958. Bank of America envoie soixante mille cartes de crédit par la poste. Personne ne les avait demandées.
 Mettez-vous derrière le comptoir de l'épicier. Tout le monde entre avec la même carte. Vous pouvez dire non, et les regarder traverser la rue. Ou vous pouvez dire oui, et abandonner six pour cent.
 Alors les commerçants disent oui. Et la banque en envoie d'autres. Plus de deux millions de cartes. L'année suivante, elle a perdu environ vingt millions de dollars.
-Il se trouve que si vous postez des cartes de crédit à des inconnus, certains vont faire les magasins.
+Il se trouve que si vous postez des cartes de crédit aux gens, certains vont faire les magasins.
 
 *Un seul comptoir traverse les années : la carte, le porte-clés à la pompe, le téléphone. Le même petit coin disparaît à chaque fois.*
 
@@ -69,28 +70,28 @@ Avant, vous comptiez les billets. Maintenant, vous entendez un bip. On n'a pas l
 Regardez ce que sa banque fait de l'argent de Theo. Elle en donne la plus grande partie. À Maya. En moyenne, environ un dollar cinquante, en points et en remboursements.
 **Theo :** Alors je paie ses vacances ?
 Un café à la fois.
-Et si votre carte vous donne des points, c'est vous, là-haut. La banque garde peut-être trente à cinquante cents, avant ses propres coûts.
-Pour les plus grandes banques américaines, le paiement lui-même perdait même un peu d'argent, selon une étude de leurs cartes. L'essentiel du profit venait du crédit, quand les gens ne paient pas toute la facture à la fin du mois.
+Et si votre carte vous donne des points, c'est vous, là-haut. Mais il reste très peu à la banque.
+Dans les plus grandes banques américaines, selon une étude, d'autres coûts mangeaient tout ce reste. Le vrai profit venait du crédit, quand les gens ne paient pas toute la facture à la fin du mois.
 
 *Le temps s'arrête. Seuls le détective et le téléphone gardent leurs couleurs. Il ouvre une toute petite porte dans le téléphone et nous parle.*
 
 **Le détective :** Stop. La main d'Apple n'est pas dans la poche de Theo. Elle est dans celle de la banque.
 Pensez à un propriétaire à qui appartient la porte. Chaque fois que Maya entre avec son iPhone, la banque le paie. Quinze cents sur cent dollars, dit le ministère américain de la Justice. Samsung et Google, dit-il, laissent entrer les banques gratuitement.
-Rien n'est ajouté à l'addition de Maya. Et d'autres applications peuvent maintenant ouvrir cette porte, si elles paient Apple aussi. Des banques et des coopératives de crédit attaquent ces frais en justice. Apple répond qu'elle a beaucoup de concurrents. Aucun tribunal n'a tranché.
+Rien n'est ajouté à l'addition de Maya. Des banques et des coopératives de crédit attaquent ces frais en justice. Apple répond qu'elle a beaucoup de concurrents. Aucun tribunal n'a tranché.
 
 *Le carnet, double page : quatre pièces épinglées. Le détective montre le bouton.*
 
-Voilà, tout le monde y est. La banque prend le plus, et en rend la plus grande partie. La boîte, Visa et Apple prennent la petite monnaie.
+Voilà, tout le monde y est. La banque prend le plus, et en rend la plus grande partie. La boîte arrive deuxième, loin derrière. Visa et Apple reçoivent à peu près la même chose : Visa sur les frais de Theo, Apple sur la part de la banque.
 Abonnez-vous, et notre détective tourne la page.
-Parce que l'un d'eux est un géant, et il tient quatorze cents dans la main.
+Parce que Visa est un géant qui tient quatorze cents dans la main.
 
 ## 6. Le petit péage
 
 *Une voiture, une pièce dans une tasse en métal. La caméra monte et ne s'arrête plus : la route couvre la Terre, chaque lumière est un paiement, la tasse devient une mer.* **(Pic 4)**
 
 Imaginez un péage. Quelques cents par voiture. Avec une seule voiture, vous ne deviendrez jamais riche.
-Maintenant, faites-en la route la plus fréquentée du monde. En un an, deux cent quatre-vingt-un milliards de paiements et de retraits sont passés par Visa. Toutes ses activités réunies rapportent environ seize cents à chaque fois.
-Cela fait presque quarante-six milliards de dollars. Et une fois tout payé, impôts compris, environ la moitié est du bénéfice.
+Maintenant, faites-en la route la plus fréquentée du monde. En un an, deux cent quatre-vingt-un milliards de paiements et de retraits sont passés par Visa.
+Toutes ses activités réunies ont rapporté presque quarante-six milliards de dollars. Et une fois tout payé, impôts compris, environ la moitié est du bénéfice.
 Essayez ça avec un café.
 
 *Le comptoir de Theo. Une petite tasse. Une souris à lunettes rondes près du sucre.*
@@ -110,6 +111,7 @@ C'est comme une tournée au bar. Tout le monde paie pareil, et seulement certain
 
 *Le café fermé, une lampe. Les deux petits esprits de chaque côté du détective.*
 
+Et voici les deux petites voix dans la tête du détective.
 **L'esprit malin :** Des points gratuits ! Et les espèces aussi coûtent de l'argent aux commerçants, il faut bien que quelqu'un les compte !
 **L'esprit juste :** C'est vrai. Mais Walt n'a jamais pu choisir.
 **Le détective :** Et personne ne peut dire quelle part des frais finit dans une tasse de café. Cela dépend du commerçant, et du café d'en face.
@@ -128,7 +130,7 @@ Alors un jour, vous sortez votre carte préférée, celle qui donne tous les poi
 *Le billet déchiré sur le comptoir. Les morceaux reviennent un par un.*
 
 Alors, qui prend sa part quand vous payez sans contact ?
-La banque de Maya prend le plus, et en donne la plus grande partie à Maya. Apple reçoit une miette du morceau de la banque. Visa prend quelques cents, presque partout. Et la boîte sur le comptoir prend le reste.
+La banque de Maya prend le plus, et en donne la plus grande partie à Maya. La boîte sur le comptoir prend ses vingt à quarante cents. Visa et Apple reçoivent quelques cents chacun : Visa sur les frais de Theo, Apple sur le morceau de la banque.
 Mais la vraie surprise, c'est qui paie. Theo, chaque fois qu'une carte sort. Et parfois Walt, qui n'a jamais rien payé sans contact.
 
 *Le lendemain, même image qu'au début. On entend la bouchée, et Maya aussi.*

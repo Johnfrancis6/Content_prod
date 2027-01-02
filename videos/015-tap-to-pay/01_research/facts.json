@@ -1349,6 +1349,30 @@
    "wording": "For B02.01. Same source: the network \"routes the authorization request to the issuing bank\"",
    "calc": null,
    "counter_check": "confirmed"
+  },
+  {
+   "id": "F061",
+   "type": "estimate",
+   "claim": "What the shop's payment company keeps on a $100 credit card payment: high end, about 40 cents (low end about 20)",
+   "value": 0.42,
+   "unit": "USD",
+   "as_of": "2025",
+   "quote": "The average swipe fee rate for Visa and Mastercard-branded credit cards rose to 2.36% of the transaction amount, up from 2.35% in 2024",
+   "source": "SRC01",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "'Our estimate: about 20 to 40 cents'. Always a range and always called an estimate: the sources and years differ, and no published split was found. High end: 2.36 (F001) less 1.80 (F014) less 0.14 (F004) = 0.42. Low end, all from F016: 2.25 less 1.90 less 0.14 = 0.21. Other network fees can be inside it",
+   "calc": {
+    "formula": "F001 - F014 - F004",
+    "inputs": [
+     "F001",
+     "F014",
+     "F004"
+    ],
+    "code": "calc/F061.py"
+   },
+   "counter_check": null
   }
  ],
  "colour": [],

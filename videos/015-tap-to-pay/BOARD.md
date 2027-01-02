@@ -1,7 +1,7 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 2, corrections (step 4 of card `2_script.md`): the list "Corrections to script v1" below, one round, then Franco (V2). Waiting for: the correction session.
+**Now**: step 2, script v2 delivered (corrections done). Waiting for: central's check of v2 and F061, then Franco (V2).
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
@@ -9,7 +9,7 @@ Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`
 |---|---|---|---|---|---|
 | Central | `session_01Cw13LcsJo6DR2vAujn9iye` | open | 12 | | started 2027-01-02 18:09 UTC |
 | 1 Full research | 015 · 1 Research (`session_01Cw13LdKWt83Uj6KqGxTjog`) | **accepted** | 8 | not shown to central | about 8 min |
-| 2 Script + reader | 015 · 2 Script (`session_01Cw13LdCsXB7rWB93vjSfy6`) | script v1 delivered, reader to open | 10 | not shown to the session | |
+| 2 Script + reader | 015 · 2 Script (`session_01Cw13LdCsXB7rWB93vjSfy6`) | v1 accepted by the reader; v2 delivered by a correction session, to check | 10 | not shown to the session | |
 | 3 Voice | | todo | 6 | | |
 | 4 Sample 5 s, film sheet, hook, parts | | todo | 30 | | |
 | 5 Blocks, about 4 | | todo | 64 | | |
@@ -104,12 +104,17 @@ Reader: **accepted**, 8 peaks felt, weak zone 3:50 to 4:50 (`02_story/reading_fr
 Keep the length (about 1,220 words), the peaks, and everything else. Then regenerate `script.json`, `reader_pack.md`, correct `script_fr.md` (the text Franco will read, clean, no mention of the corrections) and write `script_changes_fr.md`.
 
 ## Last hand-off
-From the script session to central, 2027-01-02.
-Done: `02_story/script.md` v1, `script.json`, `script_fr.md`, `reader_pack.md`, `03_cast/cast.json`. Checked: the converter accepts it; `wd-reading` passes at 150 words a minute (1,222 words, 9 questions, 3 in the first minute); `wd-validate video` has no file error.
-Length: about 8:25 with silences (estimate). Peaks: 1:32, 2:21, then four after minute 3: 3:34, 5:09, 5:56, 6:55; listed at the top of the script. If the voice is slower or faster they move: check again after step 3.
-Facts used in the voice that central has traced but **not reopened**: F002, F009, F021, F026, F029, F030, F038, F039, F042, F045, F051, F052, F054; our calculations on accepted sources: F032, F058, F059. On screen only: F055. Most exposed: F042 (peak 6), F038 (peak 5), F029.
-Without a fact id: B02.01, the question that goes from the terminal to the bank and comes back. Common knowledge of how a card works, no source in `facts.json`: central adds one, or accepts it.
-Not done or uncertain: films of Mogulnomics and Vox not seen (YouTube refuses this machine); so what they already say was not compared. `wd-validate video` still shows four old v3 criteria below target, none of them in the v4 card: dialogue share 7 % (S2), 140 s without a line marked "relaunch" after 5:35 (S4; peaks 5 and 6 are in it), hook not approved yet (S7), length under 10 min (T2r). K1: F020, F021, F022, F025 have no verdict; of these only F021 is used.
+From the correction session (step 4 of card 2) to central, 2027-01-02.
+Done, all 9 corrections, none refused: `02_story/script.md` v2, `script.json`, `reader_pack.md`, `script_fr.md` (clean, for Franco), `script_changes_fr.md`; `01_research/facts.json` + `calc/F061.py`.
+How the choices left open were made: (1) no figure in the voice at B05.01, F059 is no longer used; (4) the 16 cents are gone, F032 is no longer used; (5) half a sentence by the narrator; (9) B05.02: the sentence on other apps (F026) moved from the voice to a small label, Apple's answer and "No court has settled it" kept. Recap B05.03 is not shorter: it now has to place the box and make Visa and Apple equal. There, "one of them is a giant" became "Visa is a giant", because Apple is one too.
+Show lines changed to match: B01.02 (Mastercard beside Visa, then only Visa lit), B03.01 (label of the box), B05.02 (label F026), B05.03 and B09.01 (Visa and Apple drawn the same size).
+Checked: converter OK; `wd-reading` passes (1,238 words, 9 questions); R1 re-runs F061 = 0.42. Length about 8:30 with silences (estimate). Peaks: 1:37, 2:29, 3:40, 5:11, 5:56, 6:59; largest gap after minute 3: 1:31.
+To check by central: **F061** (box, about 20 to 40 cents, estimate, `counter_check` empty) and its voice line "Its exact share isn't published": it rests on the board, no source states it. v2 has not been read again by a reader.
+`wd-validate video` still fails K1 (F020, F022, F025 without verdict, none in the voice), S2, S4 (146 s, was 140), S7, T2r: same criteria as v1, all v3.
+
+### Still valid from the script session (v1)
+Facts used in the voice that central has traced but **not reopened**: F002, F009, F021, F029, F030, F038, F039, F042, F045, F051, F052, F054; our calculations on accepted sources: F058. On screen only: F026, F055. Most exposed: F042 (peak 6), F038 (peak 5), F029.
+Not done or uncertain: films of Mogulnomics and Vox not seen (YouTube refuses this machine); so what they already say was not compared. `wd-validate video` still shows four old v3 criteria below target, none of them in the v4 card: dialogue share 7 % (S2), 140 s without a line marked "relaunch" after 5:35 (S4; peaks 5 and 6 are in it), hook not approved yet (S7), length under 10 min (T2r). K1: F020, F021, F022, F025 have no verdict; F021 is now confirmed.
 The next session must know: Walt must be visible behind Maya from the first shot (peak 5). Maya and Walt never speak (no female voice needed). They are new, to design with the film sheet; Theo to bring into `cinema_v6`.
 Retest on the day of approval and before publishing: F010, F011, F045, F046 (the label of B08.01 carries the date).
 Must not change: title, thumbnail E, $100 and $97.64 in the first seconds, last 8 s without voice.
