@@ -208,5 +208,19 @@
   "target": "block b06 v2, and blocks b07 and b08 before he sees them",
   "problem": "Asked: « Est-ce que tu valides la partie 5 ? » Franco, 2027-01-02: « Des maintenant  je valide toutes les  scene  .  Des que tu a s  tout lance le block du son. Plus de retouche sur les images »",
   "resolution": "b06 v2 goes into the film. b07 and b08 go in without a viewing by him and without a correction round; central still checks them and tells him of a wrong fact or a broken picture. Sound pass 2 starts when both are delivered. Block b08 opened."
+ },
+ {
+  "id": "N0016",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "central session, 2027-01-02",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "block b08 v2 (commit 4b7d138) and the last page of block b04",
+  "problem": "Asked: « Veux-tu que je mette la partie 7 corrigée dans le film et que je répare le petit saut de la partie 4 ? » Franco, 2027-01-02: « Prends les corrections »",
+  "resolution": "b08 v2 goes into the film. b04: last page rendered again at the right size (v3), nothing else touched. No other picture correction (D-180 stays)."
  }
 ]
