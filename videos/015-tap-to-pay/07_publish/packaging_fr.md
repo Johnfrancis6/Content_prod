@@ -1,5 +1,5 @@
 # 015 · Payer sans contact : carte d'histoire, 4 titres et 4 miniatures (02/01/2027)
-**Choix de Franco : pas encore fait.** Sources des numéros F : `01_research/facts.json`.
+**CHOIX DE FRANCO (02/01/2027) : « Je prends E et ce titre ».** Miniature E (`gemini/E.png` sur Drive : la mascotte entre une carte Visa et une carte Mastercard, geste « pourquoi ? »), titre **Who Takes a Cut When You Tap to Pay?** (paire A). Preuves et limites du titre : ligne A. La miniature ne montre pas d'argent : le film montre les 100 $ et les 97,64 $ dès les premières secondes, et ce n'est pas un match Visa contre Mastercard. Sources des numéros F : `01_research/facts.json`.
 
 ## Carte d'histoire
 - **En une phrase :** quelqu'un paie 100 $ d'un geste avec son iPhone ; la boutique ne reçoit qu'environ 97,64 $, et on suit l'argent manquant.

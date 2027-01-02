@@ -1,0 +1,16 @@
+[
+ {
+  "id": "N0001",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "packaging session 015-016, 2027-01-02",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "gate P: title and main thumbnail of video 015",
+  "problem": "Asked: « Tu prends la miniature E avec le titre « Who Takes a Cut When You Tap to Pay? » ? » Franco, 2027-01-02: « Je prends E et ce titre »",
+  "resolution": "Title: Who Takes a Cut When You Tap to Pay? Main thumbnail: 07_publish/gemini/E.png. Packaging only: the script step is not opened. The reader test of the pairs was not done."
+ }
+]
