@@ -88,3 +88,23 @@ TEXT: at the top, on a plain clear light blue sky, "GOOGLE MAPS" on one line in 
 
 Write only these words, spelled exactly, once: "GOOGLE MAPS". No other text: no street names, no shop signs. No logo, no watermark. Keep the bottom right corner free of anything important. No photo.
 ```
+
+## E2. Correction de E
+E, première version : bonne composition, couleurs trop pâles. Franco, 02/01/2027 : « Les couleurs ne sont pas nette et assez eclairee. Veille a une  image tres nette tres remarqualble ». Première version pas importée.
+Fichier : `E.png` · joindre l'image E reçue
+
+```
+Repaint the attached image with much stronger colours and light. Keep the same composition: the same flat city map, the same three location pins in the same places, the same words "GOOGLE MAPS" in the same place.
+
+COLOURS: the current image is pale and washed out. Make every colour rich, saturated and bright, like a premium animated film poster. Sky: deep royal blue at the top, turning into bright turquoise near the horizon, no white haze. Ground of the map: bright warm yellow and orange city blocks instead of beige, clean white streets, vivid emerald green parks, intense deep blue river. Buildings in front: bright red, yellow and orange shops. Towers behind: strong blue and turquoise glass with bright reflections. No beige, no grey, no pastel colour anywhere.
+
+MAIN PIN: the red pin is the star of the image. Make it about 15% bigger, pure vivid red, glossy, with one sharp white highlight, a thick clean white outline around it, and a strong golden glow behind it that lights the streets and roofs near it. Its tip still touches the roof of the small shop. It stays below the words.
+
+BLUE PINS: same size as now, intense electric blue, glossy, with a thick white outline, clearly different from the sky and the towers behind them.
+
+LIGHT AND SHARPNESS: strong sunlight from the upper left, crisp dark shadows on the ground, very high contrast between light and dark, thick clean dark outlines. Everything perfectly sharp: no blur, no fog, no faded background.
+
+TEXT: "GOOGLE MAPS" in pure white with a thicker black outline, perfectly readable on the deep blue sky. Nothing covers any letter.
+
+Write only these words, spelled exactly, once: "GOOGLE MAPS". No other text, no logo, no watermark. 16:9, high resolution. Clearly a drawing, no photo.
+```
