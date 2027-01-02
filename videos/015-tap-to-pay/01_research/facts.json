@@ -265,5 +265,16 @@
  ],
  "colour": [],
  "timeline": [],
- "central_question": "Who takes a part of your money when you tap to pay?"
+ "central_question": {
+  "question": "Who takes a part of your money when you tap to pay?",
+  "answer": "The shop pays about 2.36% on average on a credit card. The customer's bank takes the largest part, the network a small one, and with Apple Pay the bank pays Apple 0.15%.",
+  "facts": [
+   "F001",
+   "F003",
+   "F004",
+   "F005",
+   "F012"
+  ],
+  "confidence": "partial"
+ }
 }
