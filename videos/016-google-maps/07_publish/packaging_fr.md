@@ -1,5 +1,5 @@
 # 016 · Google Maps : carte d'histoire, 4 titres et 4 miniatures (02/01/2027)
-**Choix de Franco : pas encore fait.** À lui montrer après son choix pour 015.
+**CHOIX DE FRANCO (02/01/2027) : « Je prend C ».** Miniature C (`gemini/C.png` sur Drive : la mascotte tend un repère rouge marqué AD), titre **Who Pays for Google Maps If You Don't?** (paire A), proposé ensemble. Preuves et limites du titre : ligne A.
 
 ## Carte d'histoire
 - **En une phrase :** tu suis la flèche bleue sans payer, et on cherche qui règle l'addition.

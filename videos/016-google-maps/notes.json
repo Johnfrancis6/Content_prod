@@ -1,0 +1,16 @@
+[
+ {
+  "id": "N0001",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "packaging session 015-016, 2027-01-02",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "gate P: title and main thumbnail of video 016",
+  "problem": "Asked: « Tu prends C ou E, avec le titre « Who Pays for Google Maps If You Don't? » ? » Franco, 2027-01-02: « Je prend C  . »",
+  "resolution": "Title: Who Pays for Google Maps If You Don't? Main thumbnail: 07_publish/gemini/C.png. Packaging only: the script step is not opened. The reader test of the pairs was not done."
+ }
+]
