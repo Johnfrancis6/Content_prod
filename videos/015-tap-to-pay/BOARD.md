@@ -1,7 +1,7 @@
 # 015-tap-to-pay: the board (only hand-off file)
 Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`.
 
-**Now**: step 2, script v2 accepted by central (F061 checked; "isn't published" became "we found no exact figure", the only thing we can prove). **Waiting for Franco: approval of the script (V2)**, `02_story/script_fr.md`. Then step 3, voice.
+**Now**: step 3, voice: card `5_sound.md`, **pass 1 only**, on the approved script v2 (gate V2). No word of the script changes. Waiting for: the voice session. If a clip of Franco's voice is missing, it tells central the exact text to record.
 
 **Central session**: `session_01Cw13LcsJo6DR2vAujn9iye`. When a step is finished, pushed and written in "Last hand-off", send it one message (`send_message`): result, files, commit, what is open. Nothing else before that, except a real block. Franco authorises every session of this video to commit and push to the branch above, and only to it. No pull request, nothing paid.
 
@@ -9,8 +9,8 @@ Branch of all work: `claude/zealous-hopper-deag6z`. Rules: `docs/v4/overview.md`
 |---|---|---|---|---|---|
 | Central | `session_01Cw13LcsJo6DR2vAujn9iye` | open | 12 | | started 2027-01-02 18:09 UTC |
 | 1 Full research | 015 · 1 Research (`session_01Cw13LdKWt83Uj6KqGxTjog`) | **accepted** | 8 | not shown to central | about 8 min |
-| 2 Script + reader | 015 · 2 Script (`session_01Cw13LdCsXB7rWB93vjSfy6`) | v1 accepted by the reader; v2 delivered by a correction session, to check | 10 | not shown to the session | |
-| 3 Voice | | todo | 6 | | |
+| 2 Script + reader | 015 · 2 Script, 2b Reader, 2 Script corrections | **approved by Franco** (« Je valide le script », 2027-01-02) | 10 | not shown to central | about 15 min |
+| 3 Voice | 015 · 3 Voice | in progress | 6 | | |
 | 4 Sample 5 s, film sheet, hook, parts | | todo | 30 | | |
 | 5 Blocks, about 4 | | todo | 64 | | |
 | 6 Mix | | todo | 8 | | |
@@ -21,6 +21,7 @@ Sum 138; aim 130 to 160. 014 cost 282 (estimates shown by the sessions, not a bi
 - Title **Who Takes a Cut When You Tap to Pay?**, thumbnail **E** (Drive `07_publish/gemini/E.png`: the detective between a Visa card and a Mastercard card, asking why): « Je prends E et ce titre » (2027-01-02)
 - At least four peaks (D-181): « Les films concue dans le systeme  doivent veiller a augmenter le taux de dopamine  a certain moment au moins 4 fois dans le film »
 - Shorter path, samples of 5 s (D-182): « ramene les essaies a 5 secondes . Pour les reste je valide . »
+- Script v2 (V2): « Je valide le script » (2027-01-02)
 
 ## Story card (from the packaging)
 In one sentence: someone pays $100 with one gesture; the shop receives about $97.64; we follow the missing money.
@@ -90,32 +91,14 @@ For the script:
 - `03_cast/cast.json` does not exist yet and the converter needs it: the script session makes it (model: 010; detective, Theo, the customer).
 - Length 8 to 10 min: 1,200 to 1,500 words. 014 was weaker after minute 3: put the work there.
 
-## Corrections to script v1 (central and reader, 2027-01-02): one round, change only these passages
-Reader: **accepted**, 8 peaks felt, weak zone 3:50 to 4:50 (`02_story/reading_fr.md`, five remarks). Every fact in the voice was reopened on its source by central.
-1. **B05.01**, most likely place to leave: "keeps thirty to fifty cents" then "even lost a little money" contradict each other by ear. Say one idea: after points, little is left, and its costs can eat it (F041); the real profit is lending (F040). One figure at most.
-2. **B03.01, B05.03, B09.01**: the box is the only suspect without a figure. Give an order of size and say why it is vague: the sources leave about 20 to 40 cents (2.25 - 1.90 - 0.14 = 0.21, F016; 2.36 - 1.80 - 0.14 = 0.42, F001, F014, F004) and the exact split is not published. Add it as an estimate in `facts.json`, with its calculation.
-3. **B05.03, B09.01**: Apple (15 cents) must not sound smaller than Visa (14). Same words for both: about the same size; the difference is who pays them.
-4. **B06.01**: 14 cents (on $100) then 16 cents (per operation, all its business) sounds like a mistake. Keep only one of the two in this scene, or drop the 16 from the voice.
-5. **B07.02**: the two spirits arrive unknown. One short gesture or half a sentence to place them; no explanation.
-6. **B04.01**: "credit cards to strangers" is wrong, F048's source says "basically every Bank of America customer in Fresno". Keep the joke, drop "strangers".
-7. **B01.02**: the thumbnail shows Visa **and** Mastercard: name both among the suspects, then say we follow Visa.
-8. **B02.01**: source added, F060.
-9. 4:30, legal passage and recap: shorten if you can without losing Apple's answer (F021) and "No court has settled it".
-Keep the length (about 1,220 words), the peaks, and everything else. Then regenerate `script.json`, `reader_pack.md`, correct `script_fr.md` (the text Franco will read, clean, no mention of the corrections) and write `script_changes_fr.md`.
+## Script: what still holds (2027-01-02)
+- Every fact in the voice was reopened on its source by central, F061 included. The box line now says "We found no exact figure for it".
+- Walt stands behind Maya from the first shot (peak 5). Maya and Walt never speak. Both are new; Theo to bring into `cinema_v6`.
+- Visa and Apple are drawn the same size; only Visa is lit after B01.02.
+- Retest before publishing: F010, F011, F045, F046 (the label of B08.01 carries the date).
+- Must not change: title, thumbnail E, $100 and $97.64 in the first seconds, last 8 s without voice.
+- `wd-validate video` fails K1, S2, S4, S7, T2r: old v3 criteria, accepted.
+- Lessons of 014: `docs/v4/revue_014_fr.md`.
 
 ## Last hand-off
-From the correction session (step 4 of card 2) to central, 2027-01-02.
-Done, all 9 corrections, none refused: `02_story/script.md` v2, `script.json`, `reader_pack.md`, `script_fr.md` (clean, for Franco), `script_changes_fr.md`; `01_research/facts.json` + `calc/F061.py`.
-How the choices left open were made: (1) no figure in the voice at B05.01, F059 is no longer used; (4) the 16 cents are gone, F032 is no longer used; (5) half a sentence by the narrator; (9) B05.02: the sentence on other apps (F026) moved from the voice to a small label, Apple's answer and "No court has settled it" kept. Recap B05.03 is not shorter: it now has to place the box and make Visa and Apple equal. There, "one of them is a giant" became "Visa is a giant", because Apple is one too.
-Show lines changed to match: B01.02 (Mastercard beside Visa, then only Visa lit), B03.01 (label of the box), B05.02 (label F026), B05.03 and B09.01 (Visa and Apple drawn the same size).
-Checked: converter OK; `wd-reading` passes (1,238 words, 9 questions); R1 re-runs F061 = 0.42. Length about 8:30 with silences (estimate). Peaks: 1:37, 2:29, 3:40, 5:11, 5:56, 6:59; largest gap after minute 3: 1:31.
-To check by central: **F061** (box, about 20 to 40 cents, estimate, `counter_check` empty) and its voice line "Its exact share isn't published": it rests on the board, no source states it. v2 has not been read again by a reader.
-`wd-validate video` still fails K1 (F020, F022, F025 without verdict, none in the voice), S2, S4 (146 s, was 140), S7, T2r: same criteria as v1, all v3.
-
-### Still valid from the script session (v1)
-Facts used in the voice that central has traced but **not reopened**: F002, F009, F021, F029, F030, F038, F039, F042, F045, F051, F052, F054; our calculations on accepted sources: F058. On screen only: F026, F055. Most exposed: F042 (peak 6), F038 (peak 5), F029.
-Not done or uncertain: films of Mogulnomics and Vox not seen (YouTube refuses this machine); so what they already say was not compared. `wd-validate video` still shows four old v3 criteria below target, none of them in the v4 card: dialogue share 7 % (S2), 140 s without a line marked "relaunch" after 5:35 (S4; peaks 5 and 6 are in it), hook not approved yet (S7), length under 10 min (T2r). K1: F020, F021, F022, F025 have no verdict; F021 is now confirmed.
-The next session must know: Walt must be visible behind Maya from the first shot (peak 5). Maya and Walt never speak (no female voice needed). They are new, to design with the film sheet; Theo to bring into `cinema_v6`.
-Retest on the day of approval and before publishing: F010, F011, F045, F046 (the label of B08.01 carries the date).
-Must not change: title, thumbnail E, $100 and $97.64 in the first seconds, last 8 s without voice.
-Also open, from the central session of 014: reader test of the packaging not done. Lessons: `docs/v4/revue_014_fr.md`.
+From central to the voice session, 2027-01-02: `02_story/script.md` v2 is final; peaks estimated at 1:37, 2:29, 3:40, 5:11, 5:56, 6:59. Give their real times, and say if two are more than 2 min apart after minute 3.
