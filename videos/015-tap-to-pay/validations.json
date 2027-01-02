@@ -13,5 +13,21 @@
    "N0001"
   ],
   "scores": []
+ },
+ {
+  "gate": "V2",
+  "date": "2027-01-02",
+  "verdict": "approved",
+  "versions": {
+   "facts": 2,
+   "script": 2
+  },
+  "franco_notes": [
+   "Je valide le script"
+  ],
+  "notes_decided": [
+   "N0002"
+  ],
+  "scores": []
  }
 ]
