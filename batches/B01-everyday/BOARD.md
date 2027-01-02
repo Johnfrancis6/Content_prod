@@ -4,7 +4,7 @@ Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) ·
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished, except their packaging (D-178, separate session opened by Franco).
 **Central session: hand-over in `CENTRAL.md` (same folder).**
-Now: **every scene approved by Franco** (2027-01-02, b07 and b08 in advance, no more picture corrections, D-180). b06 v3 and b07 v1 are complete and checked by central on stills; b08 is running; as soon as it is delivered, sound pass 2, then assembly (card `docs/v4/sessions/4b_block.md`, continuity `videos/014-uber-price/05_production/continuity.md`).
+Now: **every scene approved by Franco** (2027-01-02, b07 and b08 in advance, no more picture corrections, D-180). the seven blocks are complete and checked by central on stills; **sound pass 2 is running** (session in the table), picture assembled on Drive `05_production/film/014_picture_v1_silent.mp4` (18056 frames, 601.87 s); then the mix is mounted and Franco watches the film (V4) (card `docs/v4/sessions/4b_block.md`, continuity `videos/014-uber-price/05_production/continuity.md`).
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@ Now: **every scene approved by Franco** (2027-01-02, b07 and b08 in advance, no 
 | 7 Block b06, the coupon and the switch (014) | https://claude.ai/code/session_01Cw13LdJ4Kf4jEZtECdvdPe | **v3 delivered to central: v2 with the last page on `b07/first.jpg`, rest of the picture and voice the same** (v2 approved by Franco on 2027-01-02, reported by central). Drive `05_production/b06/014_b06_v3.mp4`; times for the sound: `videos/014-uber-price/05_production/b06/actions.md`. Not listened to by this session | see git log | 1:51 |
 | 7 Block b07, Sam and the two envelopes (014) | https://claude.ai/code/session_01Cw13LeKmXyaCFg2t4xAgAH | **v1 accepted by central on stills (facts and labels compared; not listened to)**, six points settled, last page on `b08/first.jpg`, voice identical; approved in advance by Franco (D-180), goes into the film. Drive `05_production/b07/014_b07_v1.mp4`; times for the sound: `videos/014-uber-price/05_production/b07/actions.md`. Not listened to by this session | see git log | 1:07 |
 | 7 Block b08, the answer (014) | https://claude.ai/code/session_01Cw13LfsL7KhdqXBByBve5G | **v1 delivered to central** (approved in advance by Franco, D-180): film, silent picture and stills on Drive `05_production/b08/014_b08_v1.mp4`; times for the sound: `videos/014-uber-price/05_production/b08/actions.md`; 20 shots, wd-camera 0 to correct. Not listened to by this session | see git log | 1:20 |
+| 8 Sound, pass 2 (014) | https://claude.ai/code/session_01Cw13LfQT6p61KPRbAsgHTV | running since 10:24 UTC, 2027-01-02 | | |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
