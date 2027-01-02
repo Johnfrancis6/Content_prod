@@ -7,7 +7,7 @@
 3. `system/cinema/README.md` (kit: first 5 s scene, what exists, what is refused, what your block needs).
 4. `docs/v4/camera.md`; `docs/v4/mascot.md` for his role in your scenes.
 5. `05_production/continuity.md`: clothes, places, light, and the pictures where your block meets its neighbours.
-6. **Watch the approved hook** as pictures, 3 a second (link in `continuity.md`). It is the level to hold.
+6. **Watch the approved hook** as pictures, 3 a second (link in `continuity.md`; model of 014: Drive `videos/014-uber-price/06_sound/hook/final_v3b/014_hook_v3b_sound.mp4`). It is the level to hold.
 
 **Steps**
 0. Start from your opening picture (`first.jpg` and its code) and end on the next block's: both exist, wait for nobody.
