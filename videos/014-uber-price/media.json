@@ -3050,5 +3050,19 @@
   "drive_id": "1H6VA9NWBtassKGl8yc4wNAGvyvV8XkaL",
   "added": "2027-01-02",
   "by": "session 4b, block b08"
+ },
+ {
+  "path": "05_production/b04/014_b04_v3.mp4",
+  "sha256": "77dcab10f35b567da9bd1f191fefc685ac38e66dd5e0dd8229d2dda39bd41cc4",
+  "drive_id": "1IephgUbmqVIXs50qwtVAsTFdVVPc83Dl",
+  "added": "2027-01-02",
+  "by": "session 4b, block b04"
+ },
+ {
+  "path": "05_production/b04/014_b04_v3_silent.mp4",
+  "sha256": "688e26616e58a9cc441865f477f09e2c8091fd24430cd45c15f6c6ff0a21f10d",
+  "drive_id": "1HUmtFVZYV8R1fNitzFY3wgf_q-S2TQWO",
+  "added": "2027-01-02",
+  "by": "session 4b, block b04"
  }
 ]

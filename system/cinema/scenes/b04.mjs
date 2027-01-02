@@ -362,7 +362,8 @@ shot(340.0, {rig: [[340.0, 342.4, {pos: [-.3, 1.44, .48], to: [.2, 1.4, -.9], fo
 
 let NEXT = null; export const init = async () => { const r = await fetch('/videos/014-uber-price/05_production/b06/first.jpg'); if (r.ok) NEXT = await createImageBitmap(await r.blob()); };
 const B06 = {camera: () => ({pos: [0, 0, 3], to: [0, 0, 0]}), set: () => ({fog: [0, 0, 0], fogD: 0, planes: [], sky: (c, W, H) => { c.fillStyle = '#fffdf2'; c.fillRect(0, 0, W, H); if (NEXT) c.drawImage(NEXT, 0, 0, W, H); }}), cast: () => []};
-shot(342.4, {rig: [[342.4, 342.65, PAGE.read], [343.7, 343.84, PAGE.fill]],
+const FILLED = {...PAGE.fill, pos: [0, -.0001, 1.1601]};   // as in b03: the page is exactly the picture, no jump at the cut
+shot(342.4, {rig: [[342.4, 342.65, PAGE.read], [343.7, 343.84, FILLED]],
   plan: {from: 'two front doors, dusk', to: 'notebook page', type: 'match', link: 'his crossed-out price becomes a line in the notebook', strong: true, why: 'the die is not enough; next: the discount', angle: 'above the page', eye_out: [.45, .55], eye_in: [.45, .45]},
   set: (t, cam) => page({lines: [{text: 'one source: 10% at most', y: 300, size: 112}, {text: "Leo's gap: $23", y: 500, size: 140}, {text: 'so what else?', y: 740, size: 140, red: 1}], turn: turning(t, 342.6, 1.09), under: cam.hole}), portal: (t) => t > 342.5 ? {t, scene: B06} : null,
   over: (c, cam, t, W, H) => vign(c, W, H, .22 * (1 - soft((t - 342.6) / .8)))});
