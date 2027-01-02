@@ -3,7 +3,7 @@ Subject and everyday moment: three things people did this week: ask for a ride, 
 Videos (numbers and order [A]; folder of 014 created): 014-uber-price (reach) · 015-tap-to-pay (curious) · 016-google-maps (regulars, The Bill)
 **One video at a time [F]** (D-166). Order [A]: Uber, tap to pay, Google Maps.
 **Current video: 014-uber-price.** Nothing starts for 015 and 016 before it is finished.
-Now: **block b02 (the merchant) approved by Franco** (« Marchand validé », 2027-01-01). Blocks b03 and b04 are running, two at a time; then b06, b07, b08; the kit session prepares their common parts (card `docs/v4/sessions/4b_block.md`, continuity `videos/014-uber-price/05_production/continuity.md`).
+Now: **hook, b02 and b03 approved by Franco** (b03: « Je valide . », 2027-01-02). Blocks b04 and b06 are running, two at a time; then b07 and b08, then sound pass 2 and assembly (card `docs/v4/sessions/4b_block.md`, continuity `videos/014-uber-price/05_production/continuity.md`).
 
 | Step | Session link | Status | Commit | Real duration |
 |---|---|---|---|---|
@@ -18,8 +18,9 @@ Now: **block b02 (the merchant) approved by Franco** (« Marchand validé », 20
 | 6 Animatic (014) | https://claude.ai/code/session_01Cw13LfzvGjdaASEASVKTXm | **staging refused by Franco** on the sample of chapters 1 and 2 (his words: last hand-off); v1 of the 8 chapters kept on Drive. **Cinema kit built** (`system/cinema/README.md`) and proof scene ready (14 s), to be judged by central, then Franco | see git log | |
 | 6 bis Hook A in pictures (014) | same session | **v3 complete (D-176: slower ending from 33.8 s; before it, same frames as v2), 39.2 s, 14 shots, 1920x1080, on the locked voice**; blocking accepted by central, its six points applied; `wd-camera` 0 to correct; **approved by Franco** (« Les deux sont validés »). Film, silent picture, stills: Drive `05_production/hook/`; times for the sound: `videos/014-uber-price/05_production/hook/actions.md` | see git log | hook 0:37 |
 | 7 Block b02, the merchant (014) | https://claude.ai/code/session_01Cw13LfB3wAz7UWJ8u4AJwg | **v3, accepted by central, approved by Franco** (« Marchand validé », 2027-01-01; he watched v2, v3 changes 11 pictures); **v4 for the film**: last 29 pictures on b03's corrected first picture, the rest identical: 52.3 s, 17 shots, 1920x1080, with the voice; `wd-camera` 0 to correct; **not listened to**. Drive `05_production/b02/`; times for the sound: `videos/014-uber-price/05_production/b02/actions.md` | see git log | 0:52.3 |
-| 7 Block b03, the napkin and the storm (014) | https://claude.ai/code/session_01Cw13LfrocWVwdhFrYEnDEb | **v2 delivered (round 1 of central), waiting for central**: 107.8 s, 26 shots, 1920x1080, on the locked voice; the eight points of round 1 applied, v1 kept; `wd-camera` 1 point kept with central (17 s between two strong moves). Film, silent picture, stills: Drive `05_production/b03/`; times for the sound: `videos/014-uber-price/05_production/b03/actions.md`. Last page turns on b04's first picture; `first.jpg` changed (Kalanick's phone readable) | see git log | 1:48 |
+| 7 Block b03, the napkin and the storm (014) | https://claude.ai/code/session_01Cw13LfrocWVwdhFrYEnDEb | **v2, accepted by central, approved by Franco** (« Je valide . », 2027-01-02): 107.8 s, 26 shots, 1920x1080, with the voice; Drive `05_production/b03/014_b03_v2.mp4`; times for the sound: `videos/014-uber-price/05_production/b03/actions.md` | see git log | 1:48 |
 | 7 Block b04, one price, and the die (014) | https://claude.ai/code/session_01Cw13LfRScjAXxhd13b9UFa | running | | 2:25 |
+| 7 Block b06, the coupon and the switch (014) | https://claude.ai/code/session_01Cw13LdJ4Kf4jEZtECdvdPe | running | | 1:51 |
 
 Franco's choices (exact words, date):
 - 2026-12-31, subjects: « je choisi le 2 , 3, 7. » (D-157)
@@ -29,6 +30,7 @@ Franco's choices (exact words, date):
 - 2027-01-01, order of work: « on fini une video  avant  de passer a une autre » (D-166)
 - 2027-01-01, hook v3 and drawing of Kalanick: « Les deux sont validés »
 - 2027-01-01, block b02, the merchant: « Marchand validé »
+- 2027-01-02, block b03, the napkin and the storm: « Je valide . »
 - 2027-01-01, packaging of 014: « JE prend F  et le titre. » (D-170)
 
 ## Characters (fixed, drawn in code: no Gemini sheet needed for them)
