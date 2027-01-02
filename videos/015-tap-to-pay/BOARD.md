@@ -50,6 +50,10 @@ Ready: detective, spirits, extras, shop with its bell, notebook, rooms, street, 
 To make: **Theo** exists only in the old flat code (`system/characters/mascot_v5/extras.mjs`, approved by Franco): bring him into `cinema_v6`. Café counter, payment terminal, cards, the $100 bill.
 Least certain link, so the subject of the 5 s sample: a card or phone touching a terminal, hand and contact readable, with Theo behind the counter.
 
+## Already made on YouTube (views read 2027-01-02; titles only, none watched)
+Large: Vox ySH5SudRwak 1.91 M and CNBC bkYx9R2k5pk 1.52 M (who pays for rewards); WSJ ugjhVHcYbMU 1.83 M (Apple against banks); WSJ Z1dgvwpxud8 1.13 M (cards more expensive); FINAiUS YpZiTrWGmL4 1.05 M, CNBC 0lpOMNC2Elo 1.05 M (Visa). Closest and recent: Mogulnomics nzZ8nwy2xSY 594 k in one month, small channel. Our exact angle (banks, Visa and Apple in one payment): only small ones found, Slightly Off fhmZk-uEjFM 2.3 k.
+For the script: look at Mogulnomics and Vox for what is already said; copy the pattern, never the content (D-103).
+
 ## Word list · Principle cards
 (research and script sessions)
 
