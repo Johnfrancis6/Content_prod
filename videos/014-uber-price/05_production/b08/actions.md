@@ -1,5 +1,5 @@
 # 014, block b08: exact time of each action in the picture (for the sound session)
-Film `014_b08_v2.mp4`, 521.47 to 601.87 s of the film, 30 frames a second, 2412 frames (15644 to 18055), scene `system/cinema/scenes/b08.mjs`. Times in seconds of the whole film, read in the scene, not listened to; frame = time x 30.
+Films `014_b08_v1.mp4` (in the film) and `014_b08_v2.mp4` (beside it, Franco decides), same times: 521.47 to 601.87 s of the film, 30 frames a second, 2412 frames (15644 to 18055), scene `system/cinema/scenes/b08.mjs`. Times in seconds of the whole film, read in the scene, not listened to; frame = time x 30.
 **No sound may give an answer**: umbrella, die and coupon weigh the same. Nothing is an accusation in the office (556 to 559).
 
 | Time | Frame | Action |
