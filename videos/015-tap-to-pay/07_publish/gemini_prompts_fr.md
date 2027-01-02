@@ -69,3 +69,24 @@ TEXT: above the giant pile, "YOUR BANK" in huge, heavy, yellow capital letters w
 
 Write only these words and numbers, spelled exactly, each one once: "YOUR BANK", "VISA". No other text, no logo, no watermark. No real person, no photo, no 3D. The coins and the card carry no writing.
 ```
+
+# Images reçues dans le chat (02/01/2027)
+A, B, C, D : mots et montants exacts. A : le chapeau cache le bas du L et du E de APPLE, à corriger si elle est choisie. B, C, D : rien à corriger. Pas encore importées ni listées dans `media.json`.
+
+## E. Who Takes a Cut When You Tap to Pay? (cinquième, demandée par Franco)
+Franco, 02/01/2027, avec une miniature (une femme entre une carte Visa et une carte Mastercard, fond bleu et orange) : « Je veux une   05 miniature  ou  la macotte sera  au milieu  qui fait l'expression why avec un leger point d'interrogation sur la tete.inpiration (images jointe) ». Composition seulement (D-103).
+Fichier : `E.png` · joindre l'image A reçue (la mascotte déjà bien dessinée)
+
+```
+YouTube thumbnail, 16:9, high resolution. Polished 2D cartoon illustration in full colour, clean dark outlines, soft shading, natural light and shadow.
+
+CHARACTER: use the man of the attached image, exactly the same: same round face, large round black glasses, brown felt hat with a burgundy band, short black hair, beige trench coat, white shirt, burgundy tie, same natural skin and same drawing style. Take only the man: not the shop, not the phone, not the receipt, not the words.
+
+SCENE: he stands in the exact centre, large, from the waist up, and looks straight at us with a "why?" expression: one eyebrow raised, the other lowered, head slightly tilted, mouth closed and pulled to one side. He shrugs: shoulders up, both forearms open to the sides, empty palms facing up, normal hands with five fingers. Just above his hat floats one small white question mark with a thin dark outline, about half as tall as the hat. It is light and discreet, it does not touch the hat or the top edge of the image.
+
+CARDS: two giant bank cards stand upright, one on each side, slightly tilted towards him, each almost three quarters of the height of the image. They float above his open palms. Left card: deep blue, one gold chip, small contactless waves, and "VISA" in large white capital letters. Right card: light silver grey, one gold chip, small contactless waves, and two large overlapping circles, red on the left and yellow-orange on the right. Both cards are fully visible: nothing covers the word, the circles or the chips, and his hands stay below the cards.
+
+BACKGROUND: split in two plain vivid colours behind him: bright blue on the left half, bright orange on the right half, with a soft lighter glow around him so that he stands out.
+
+Write only this word, spelled exactly, once: "VISA", and the single question mark. No other text, no card number, no name, no date, no watermark. Keep the bottom right corner free of anything important. No real person, no photo, no 3D.
+```
